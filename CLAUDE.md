@@ -49,6 +49,12 @@ Take the mp4 + txt from the `pronti` branch, put it in the media repo, then impo
 - cycle of 24/12 -> 7-clock for 27/12 15:30
 First check with vidiq_user_videos (channel UC00qFM83PLHYoUE8tmCriCw) that Andrea has not already scheduled it himself: if he has, skip it. Respect the limit of 3 uploads a day.
 
+## Stock (bonus cycle)
+- The night "bonus" cycle makes an extra video with the same full process (reviews included, PERMANENT GOAL included), but does NOT schedule it:
+  it puts the mp4 + txt (title/description/tags) on the `scorta` branch of this repo (`scorta/<date>-<name>.mp4` + `.txt`) and records it in REGISTRO as "in scorta".
+- If the daily cycle cannot finish its own video (errors, usage limit, render failed), it takes the oldest video in `scorta`, schedules it in its place and marks it as used in REGISTRO.
+- Andrea can also take videos from the stock and schedule them himself.
+
 ## Calendar
 - 19:30 Europe/Rome: the daily video from the cycle (scheduled for the next day).
 - 15:30 Europe/Rome: the backlog videos of 20/12 (branch `pronti`) until 27 December (see the section above). Do not use the 15:30 slots for anything else until then.

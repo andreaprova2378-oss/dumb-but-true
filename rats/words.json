@@ -1,0 +1,682 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.147
+ },
+ {
+  "word": "government",
+  "start": 0.163,
+  "end": 0.653
+ },
+ {
+  "word": "paid",
+  "start": 0.707,
+  "end": 0.903
+ },
+ {
+  "word": "people",
+  "start": 0.925,
+  "end": 1.219
+ },
+ {
+  "word": "for",
+  "start": 1.252,
+  "end": 1.399
+ },
+ {
+  "word": "every",
+  "start": 1.415,
+  "end": 1.66
+ },
+ {
+  "word": "rat",
+  "start": 1.687,
+  "end": 1.834
+ },
+ {
+  "word": "tail...",
+  "start": 1.85,
+  "end": 2.193
+ },
+ {
+  "word": "and",
+  "start": 2.611,
+  "end": 2.77
+ },
+ {
+  "word": "made",
+  "start": 2.787,
+  "end": 2.999
+ },
+ {
+  "word": "the",
+  "start": 3.022,
+  "end": 3.181
+ },
+ {
+  "word": "rat",
+  "start": 3.199,
+  "end": 3.357
+ },
+ {
+  "word": "problem",
+  "start": 3.375,
+  "end": 3.745
+ },
+ {
+  "word": "worse.",
+  "start": 3.786,
+  "end": 4.103
+ },
+ {
+  "word": "A",
+  "start": 4.418,
+  "end": 4.471
+ },
+ {
+  "word": "city",
+  "start": 4.477,
+  "end": 4.69
+ },
+ {
+  "word": "was",
+  "start": 4.714,
+  "end": 4.873
+ },
+ {
+  "word": "terrified",
+  "start": 4.891,
+  "end": 5.369
+ },
+ {
+  "word": "of",
+  "start": 5.422,
+  "end": 5.529
+ },
+ {
+  "word": "the",
+  "start": 5.541,
+  "end": 5.7
+ },
+ {
+  "word": "plague,",
+  "start": 5.718,
+  "end": 6.09
+ },
+ {
+  "word": "so",
+  "start": 6.131,
+  "end": 6.238
+ },
+ {
+  "word": "officials",
+  "start": 6.25,
+  "end": 6.728
+ },
+ {
+  "word": "sent",
+  "start": 6.781,
+  "end": 6.994
+ },
+ {
+  "word": "hunters",
+  "start": 7.017,
+  "end": 7.39
+ },
+ {
+  "word": "into",
+  "start": 7.431,
+  "end": 7.644
+ },
+ {
+  "word": "the",
+  "start": 7.667,
+  "end": 7.827
+ },
+ {
+  "word": "sewers.",
+  "start": 7.844,
+  "end": 8.217
+ },
+ {
+  "word": "In",
+  "start": 8.638,
+  "end": 8.749
+ },
+ {
+  "word": "one",
+  "start": 8.761,
+  "end": 8.928
+ },
+ {
+  "word": "single",
+  "start": 8.947,
+  "end": 9.28
+ },
+ {
+  "word": "day,",
+  "start": 9.317,
+  "end": 9.539
+ },
+ {
+  "word": "they",
+  "start": 9.564,
+  "end": 9.786
+ },
+ {
+  "word": "killed",
+  "start": 9.811,
+  "end": 10.144
+ },
+ {
+  "word": "over",
+  "start": 10.181,
+  "end": 10.404
+ },
+ {
+  "word": "twenty",
+  "start": 10.428,
+  "end": 10.762
+ },
+ {
+  "word": "thousand",
+  "start": 10.799,
+  "end": 11.243
+ },
+ {
+  "word": "rats.",
+  "start": 11.293,
+  "end": 11.571
+ },
+ {
+  "word": "Then",
+  "start": 11.982,
+  "end": 12.185
+ },
+ {
+  "word": "they",
+  "start": 12.208,
+  "end": 12.412
+ },
+ {
+  "word": "made",
+  "start": 12.434,
+  "end": 12.638
+ },
+ {
+  "word": "the",
+  "start": 12.661,
+  "end": 12.813
+ },
+ {
+  "word": "job",
+  "start": 12.83,
+  "end": 12.983
+ },
+ {
+  "word": "easier.",
+  "start": 13.0,
+  "end": 13.357
+ },
+ {
+  "word": "Anyone",
+  "start": 13.676,
+  "end": 13.996
+ },
+ {
+  "word": "could",
+  "start": 14.032,
+  "end": 14.298
+ },
+ {
+  "word": "bring",
+  "start": 14.328,
+  "end": 14.594
+ },
+ {
+  "word": "in",
+  "start": 14.624,
+  "end": 14.73
+ },
+ {
+  "word": "a",
+  "start": 14.742,
+  "end": 14.796
+ },
+ {
+  "word": "rat",
+  "start": 14.802,
+  "end": 14.961
+ },
+ {
+  "word": "tail",
+  "start": 14.979,
+  "end": 15.192
+ },
+ {
+  "word": "and",
+  "start": 15.216,
+  "end": 15.376
+ },
+ {
+  "word": "get",
+  "start": 15.394,
+  "end": 15.554
+ },
+ {
+  "word": "one",
+  "start": 15.572,
+  "end": 15.731
+ },
+ {
+  "word": "cent.",
+  "start": 15.749,
+  "end": 16.016
+ },
+ {
+  "word": "No",
+  "start": 16.425,
+  "end": 16.567
+ },
+ {
+  "word": "body",
+  "start": 16.583,
+  "end": 16.866
+ },
+ {
+  "word": "needed.",
+  "start": 16.898,
+  "end": 17.393
+ },
+ {
+  "word": "Easy",
+  "start": 17.728,
+  "end": 18.005
+ },
+ {
+  "word": "money.",
+  "start": 18.035,
+  "end": 18.449
+ },
+ {
+  "word": "But",
+  "start": 18.775,
+  "end": 18.92
+ },
+ {
+  "word": "soon,",
+  "start": 18.936,
+  "end": 19.178
+ },
+ {
+  "word": "people",
+  "start": 19.205,
+  "end": 19.495
+ },
+ {
+  "word": "noticed",
+  "start": 19.527,
+  "end": 19.865
+ },
+ {
+  "word": "something",
+  "start": 19.903,
+  "end": 20.337
+ },
+ {
+  "word": "strange.",
+  "start": 20.386,
+  "end": 20.772
+ },
+ {
+  "word": "Rats",
+  "start": 21.095,
+  "end": 21.264
+ },
+ {
+  "word": "running",
+  "start": 21.283,
+  "end": 21.579
+ },
+ {
+  "word": "around",
+  "start": 21.612,
+  "end": 21.866
+ },
+ {
+  "word": "the",
+  "start": 21.894,
+  "end": 22.021
+ },
+ {
+  "word": "streets...",
+  "start": 22.035,
+  "end": 22.458
+ },
+ {
+  "word": "with",
+  "start": 22.885,
+  "end": 23.156
+ },
+ {
+  "word": "no",
+  "start": 23.186,
+  "end": 23.321
+ },
+ {
+  "word": "tails.",
+  "start": 23.337,
+  "end": 23.743
+ },
+ {
+  "word": "Hunters",
+  "start": 24.068,
+  "end": 24.385
+ },
+ {
+  "word": "were",
+  "start": 24.42,
+  "end": 24.601
+ },
+ {
+  "word": "catching",
+  "start": 24.621,
+  "end": 24.983
+ },
+ {
+  "word": "rats,",
+  "start": 25.023,
+  "end": 25.25
+ },
+ {
+  "word": "cutting",
+  "start": 25.275,
+  "end": 25.591
+ },
+ {
+  "word": "off",
+  "start": 25.627,
+  "end": 25.762
+ },
+ {
+  "word": "the",
+  "start": 25.778,
+  "end": 25.913
+ },
+ {
+  "word": "tail...",
+  "start": 25.928,
+  "end": 26.245
+ },
+ {
+  "word": "and",
+  "start": 26.66,
+  "end": 26.82
+ },
+ {
+  "word": "letting",
+  "start": 26.838,
+  "end": 27.211
+ },
+ {
+  "word": "them",
+  "start": 27.252,
+  "end": 27.465
+ },
+ {
+  "word": "go.",
+  "start": 27.489,
+  "end": 27.648
+ },
+ {
+  "word": "Because",
+  "start": 27.946,
+  "end": 28.336
+ },
+ {
+  "word": "a",
+  "start": 28.379,
+  "end": 28.435
+ },
+ {
+  "word": "rat",
+  "start": 28.441,
+  "end": 28.608
+ },
+ {
+  "word": "with",
+  "start": 28.627,
+  "end": 28.849
+ },
+ {
+  "word": "no",
+  "start": 28.874,
+  "end": 28.985
+ },
+ {
+  "word": "tail",
+  "start": 28.998,
+  "end": 29.22
+ },
+ {
+  "word": "can",
+  "start": 29.245,
+  "end": 29.412
+ },
+ {
+  "word": "still",
+  "start": 29.431,
+  "end": 29.709
+ },
+ {
+  "word": "make",
+  "start": 29.74,
+  "end": 29.963
+ },
+ {
+  "word": "baby",
+  "start": 29.987,
+  "end": 30.21
+ },
+ {
+  "word": "rats.",
+  "start": 30.235,
+  "end": 30.513
+ },
+ {
+  "word": "And",
+  "start": 30.924,
+  "end": 31.107
+ },
+ {
+  "word": "baby",
+  "start": 31.128,
+  "end": 31.372
+ },
+ {
+  "word": "rats",
+  "start": 31.399,
+  "end": 31.643
+ },
+ {
+  "word": "have",
+  "start": 31.67,
+  "end": 31.915
+ },
+ {
+  "word": "tails.",
+  "start": 31.942,
+  "end": 32.308
+ },
+ {
+  "word": "Then",
+  "start": 32.629,
+  "end": 32.823
+ },
+ {
+  "word": "inspectors",
+  "start": 32.845,
+  "end": 33.331
+ },
+ {
+  "word": "went",
+  "start": 33.385,
+  "end": 33.579
+ },
+ {
+  "word": "outside",
+  "start": 33.601,
+  "end": 33.941
+ },
+ {
+  "word": "the",
+  "start": 33.979,
+  "end": 34.125
+ },
+ {
+  "word": "city...",
+  "start": 34.141,
+  "end": 34.481
+ },
+ {
+  "word": "and",
+  "start": 34.899,
+  "end": 35.088
+ },
+ {
+  "word": "found",
+  "start": 35.109,
+  "end": 35.425
+ },
+ {
+  "word": "rat",
+  "start": 35.46,
+  "end": 35.65
+ },
+ {
+  "word": "farms.",
+  "start": 35.671,
+  "end": 36.05
+ },
+ {
+  "word": "People",
+  "start": 36.372,
+  "end": 36.674
+ },
+ {
+  "word": "were",
+  "start": 36.708,
+  "end": 36.909
+ },
+ {
+  "word": "breeding",
+  "start": 36.931,
+  "end": 37.334
+ },
+ {
+  "word": "rats,",
+  "start": 37.379,
+  "end": 37.631
+ },
+ {
+  "word": "just",
+  "start": 37.659,
+  "end": 37.86
+ },
+ {
+  "word": "to",
+  "start": 37.883,
+  "end": 37.984
+ },
+ {
+  "word": "sell",
+  "start": 37.995,
+  "end": 38.196
+ },
+ {
+  "word": "their",
+  "start": 38.219,
+  "end": 38.47
+ },
+ {
+  "word": "tails.",
+  "start": 38.498,
+  "end": 38.801
+ },
+ {
+  "word": "So",
+  "start": 39.214,
+  "end": 39.31
+ },
+ {
+  "word": "the",
+  "start": 39.321,
+  "end": 39.466
+ },
+ {
+  "word": "government",
+  "start": 39.482,
+  "end": 39.964
+ },
+ {
+  "word": "cancelled",
+  "start": 40.017,
+  "end": 40.451
+ },
+ {
+  "word": "the",
+  "start": 40.499,
+  "end": 40.643
+ },
+ {
+  "word": "reward.",
+  "start": 40.66,
+  "end": 40.997
+ },
+ {
+  "word": "And",
+  "start": 41.314,
+  "end": 41.488
+ },
+ {
+  "word": "the",
+  "start": 41.508,
+  "end": 41.682
+ },
+ {
+  "word": "rats?",
+  "start": 41.701,
+  "end": 41.991
+ },
+ {
+  "word": "They",
+  "start": 42.403,
+  "end": 42.6
+ },
+ {
+  "word": "got",
+  "start": 42.622,
+  "end": 42.77
+ },
+ {
+  "word": "to",
+  "start": 42.786,
+  "end": 42.884
+ },
+ {
+  "word": "keep",
+  "start": 42.895,
+  "end": 43.092
+ },
+ {
+  "word": "their",
+  "start": 43.114,
+  "end": 43.36
+ },
+ {
+  "word": "tails.",
+  "start": 43.387,
+  "end": 43.683
+ }
+]

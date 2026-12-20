@@ -31,7 +31,9 @@ Read first: agents/CASA_AGENT.md (roles), GUIDA_STILE.md (lessons, the newest at
      media [{type: "video", id: uploadId}], publishAt 19:30 Europe/Rome; then vidiq_social_post_publish. Andrea has given permission to schedule.
    - Only if this route fails too: send Andrea the mp4 and the text file with SendUserFile (status proactive) and tell him in Italian the date and time to schedule it at in YouTube Studio.
 7. Commit + push here: script, code, GUIDA_STILE, REGISTRO, IDEE, REVIEW. Never commit mp4/wav/build files.
-8. Send Andrea a short message in Italian: title, voice, scores, publishing time.
+8. AGENT REPORT: each agent (CREATIVO, CREATORE, CRITICO, SPETTATORE, PUBBLICATORE) writes 2-3 lines: where it had trouble, what improved compared with the previous video, and one piece of feedback for next time. Add them, dated, to agents/RESOCONTI.md, together with the cycle's start and end times (for the cost estimate).
+9. Send Andrea a short message in Italian: title, voice, CRITICO score, SPETTATORE estimate, publishing time + the agent report in short.
+PERMANENT GOAL: every video must be better than the one before, until we match and then beat Ricks Clips.
 
 ## Calendar
 - 19:30 Europe/Rome: the daily video from the cycle (scheduled for the next day).

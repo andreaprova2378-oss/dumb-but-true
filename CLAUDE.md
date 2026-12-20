@@ -28,3 +28,8 @@ Read first: agents/CASA_AGENT.md (roles), GUIDA_STILE.md (lessons, the newest at
    - If the upload is blocked, send Andrea the mp4 and the text file to upload himself, and say so.
 7. Commit + push here: script, code, GUIDA_STILE, REGISTRO, IDEE, REVIEW. Never commit mp4/wav/build files.
 8. Send Andrea a short message in Italian: title, voice, scores, publishing time.
+
+## Calendar
+- 19:30 Europe/Rome: the daily video from the cycle (scheduled for the next day).
+- 15:30 Europe/Rome: the backlog videos of 20/12 (branch `pronti`, from 21 to 27 December). Do not use the 15:30 slots in that week.
+- The finished mp4s are not on main: if you need them, they are on the `pronti` branch (`git clone --depth 1 -b pronti ...`).

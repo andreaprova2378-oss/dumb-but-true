@@ -1,0 +1,101 @@
+# Dumb But True: guida di stile (studio di 6 Shorts di Ricks Clips, 19/12/2026)
+
+Video studiati: The Ancient Jar That Warned an Empire (36.7M), Why Perfect Railroads Don't Work (35M),
+The Job Nobody Wants in Japan (19.7M), Why Sailors Carried Storm Oil (18M), Why Cashiers Keep Winning
+The Lottery (14.2M), What If Humans Invented Teleportation? (7.4M). Copioni completi: ref/transcripts.
+
+## Numeri misurati
+- Durata 54-65 s. Voce dal primo fotogramma, nessuna intro, nessun outro, nessun "iscriviti".
+- Velocità voce 3,2-3,4 parole/s (il nostro Gimli: 3,33, ok).
+- Volume -14 LUFS, dinamica 1,8-3,1 LU (molto compresso). Il nostro: -14,2, ok.
+- Un solo narratore maschile, voce media (~160 Hz) ma molto espressiva: recita le battute dei personaggi
+  con intonazione diversa, stessa voce. Musica presente ma sotto la voce (~125 bpm nel video della nave).
+- Sottotitoli: 1-2 parole alla volta, minuscolo con punteggiatura, bianco, bordo nero sottile, carattere
+  bold arrotondato, ALTEZZA ~70% dello schermo, dimensione ~70 px su 1080 (i nostri erano 128: troppo grandi).
+- Immagine cambia ogni 1,5-3 s (ogni frase ha la sua inquadratura), quasi mai tagli secchi: movimenti di
+  camera, flash, voli attraverso la scena. Saturazione media 0,36-0,64, colori complementari forti
+  (arancio/blu, viola/giallo), molte scene notturne e tramonti.
+
+## Copione: la formula vera (6 su 6)
+1. GANCIO = un'azione assurda di "He" (senza nome) nella prima frase, oppure "Imagine..." / affermazione
+   impossibile. MAI una data all'inizio ("In 1983" è sbagliato), MAI nomi propri o aziende.
+2. DERISIONE: qualcuno lo prende in giro con una battuta tra virgolette ("You're making soup?",
+   "Hey, it's the toy guy"). 1-3 battute di dialogo per video, recitate dal narratore.
+3. ESCALATION: il protagonista insiste, la tensione sale, arriva il momento peggiore.
+4. "You see," = la spiegazione vera (a volte usato già all'inizio per dare il contesto).
+5. PARAGONE QUOTIDIANO quando c'è fisica: "Ever blown on a bowl of soup?".
+6. FINALE: colpo di scena secco, il video finisce sull'ultima parola. Nei video "Imagine" finisce con una
+   domanda al pubblico ("would you still step inside?") = molti commenti.
+- Schema più forte (3 su 6): DERISO -> HA RAGIONE. Altri: furbo che viene beccato, "what if", stranezza
+  di un paese.
+
+## Immagine: cosa cambiare rispetto al nostro Gimli
+- Più primi piani: i personaggi occupano metà schermo, non piccoli in campo lungo.
+- Ambienti ricchi e pieni di oggetti, luci colorate (notte blu, tramonto, lampade calde), non prato piatto.
+- Reazioni esagerate: faccia che diventa viola con fumo dalle orecchie, occhi a spirale, sudore.
+- Personaggi riconoscibili dal costume (cappello da cuoco enorme, baffi, tricorno).
+- Bocca che si muove quando un personaggio parla.
+
+## Il nostro tocco (per non essere una copia)
+- Il capitano mascotte compare in ogni video (cameo).
+- Occhi un po' più grandi e contorno colorato al posto del nero: da decidere con Andrea.
+
+## Storie: già provate (da rifare col nostro stile) e nuove
+Provate:
+- The Jar That Hid Two Nobel Prizes (6,4M su un canale da 33K): chimico scioglie le medaglie d'oro nell'acido
+  mentre i nazisti perquisiscono il laboratorio, poi le ricostruisce.
+- Il carro che misurava i chilometri da solo (Cina antica), il carro che indicava sempre il sud.
+- La sveglia ad acqua di Platone.
+- Le case antiche raffrescate senza aria condizionata.
+Nuove (schema deriso -> ha ragione / furbo beccato):
+- Le navi dipinte a strisce zebrate: un pittore deriso dagli ammiragli salva le navi dai sottomarini.
+- Il cuoco con i limoni: tutti ridono, l'unica nave senza marinai malati è la sua.
+- Il villaggio che si salvò fingendo un'epidemia: due medici fanno risultare positivi i test, i soldati
+  hanno paura e non entrano.
+- Perché le case di Amsterdam pendono in avanti (il gancio per i mobili).
+- Il soldato che continuò a combattere 29 anni nella giungla perché nessuno gli disse che era finita.
+
+## Aggiornamento dopo il video 3 (19/12/2026, studio fotogramma per fotogramma)
+Cosa rende Ricks riconoscibile e cosa abbiamo adottato nel motore:
+- Personaggi: testa grande, rotonda e BIANCA (non color pelle), corpo corto a botte, gambe e braccia come
+  bastoncini neri lunghi, faccia con pochi tratti. -> build "stick" + skin "#f7f4ee" (toon.ts).
+- Costumi che dicono subito chi è: parrucca bianca a riccioli (esperti), tricorno (capitano), corona (re),
+  berretto (marinai). -> cappelli nuovi "wig", "tricorn", "crown" in toon.ts.
+- Obiettivo grandangolare (60-72 gradi) con la camera BASSA e VICINA: la faccia occupa metà schermo e dietro
+  si vede tutto l'ambiente in prospettiva. Prima usavamo 38-44 gradi: immagine piatta.
+- Rabbia = faccia viola + nuvolette di vapore. Confusione = occhi a spirale. "HA!" e "?" che saltano fuori.
+- Notte blu con luna e stelle, tramonto con il disco del sole: preset luce "night" aggiunto (lights.ts, grade.ts).
+- Mare con onde disegnate, nebbia nelle scene drammatiche, lampi bianchi di 1-2 fotogrammi nella tempesta.
+
+## Aggiornamento video 4-5 (20/12/2026) — dopo le recensioni dei due spettatori virtuali
+Recensioni in /home/claude/review (review_viewer.md, review_critic.md). Cambi applicati al motore:
+- NIENTE tagli netti dentro un atto: ogni atto è UNA camera che si muove tra punti chiave (eiffel/story.ts pathAt),
+  nuova inquadratura ogni ~2 s senza tagliare. Tra un atto e l'altro: whip pan (rotazione veloce + sfocatura CSS).
+  Obiettivo: <= 10 tagli al minuto (Ricks 2-7, noi eravamo a 54).
+- Niente dissolvenze incrociate (sembravano doppie esposizioni sbiadite).
+- Bocca che si muove sulle frasi tra virgolette, sincronizzata con le parole della voce (cast.ts talk()).
+- Un'espressione nuova a ogni frase, mai un sorriso su una frase triste.
+- Luci pratiche con alone (lampioni, candele, lampadario) + bloom; una palette per atto.
+- Oggetti vicinissimi alla camera (tavolini, pali, grano) sfocati in primo piano.
+- Spiegazioni DENTRO la storia (pannelli FAKE/REAL nella stanza), mai mondi a parte tipo "macchina sul prato".
+- Testi pop dentro la fascia sicura, ridotti per stare nella carta (fxBang adatta la misura).
+- Voce a 1.08-1.12x (3.2-3.4 parole/s, come Ricks).
+
+## Aggiornamento 4 (Pig War = 7.0/10, il migliore finora; Ricks 8.6)
+Funziona (tenere): pop di testo in screen-space centrati e adattati al 78% della larghezza (POPS in story.ts, componente Pops nel .tsx) -> zero testi tagliati; fuoco DOF per atto sul soggetto (Act.focus); sole basso/laterale per atto (Act.sun) invece del mezzogiorno piatto; finale = primo piano del "vincitore" con gag + etichetta (maiale angelo "CASUALTIES: 1", coniglio col bicorno).
+Prossime correzioni (critico + spettatore, in ordine di impatto):
+1. Copione: niente data o nome proprio nella prima frase; il soggetto buffo in campo dal fotogramma 0; un paragone quotidiano.
+2. Escalation = movimento: truppe che marciano dentro, navi che entrano, cannoni che arrivano; dopo ogni numero una FACCIA che peggiora; mai piu' di 3 s di folla larga.
+3. Personaggi di profilo/3/4 che si fronteggiano, si sporgono, indicano, scuotono i pugni (non tutti frontali).
+4. Una mossa di camera firma per atto (pull-back sull'arrivo, orbita sul capo, match-cut oggetto->tomba).
+5. Mai una parola-azione su un fotogramma sfocato/fumo che copre tutto (es. "shot it" coperto dal fumo).
+6. Controllo oggetti d'epoca (bandiere giuste, coccarde, navi a vapore vs a vela) prima del render.
+7. Citazioni tra virgolette solo se sono parole reali; altrimenti niente virgolette.
+Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
+
+## Aggiornamento 5 (Wojtek 6.2/10, ~48-53% stimato dallo spettatore)
+- Se la battuta e' una rivelazione ("He was a bear"), NON mostrare il soggetto prima: inquadrare la cassa/le gambe e scoprire la faccia sulla parola.
+- Ogni storia ha bisogno di un conflitto/pericolo e di qualcuno che dubita; finale con "dopo" (es. zoo di Edimburgo).
+- Oggetti pesanti devono avere peso (piegarsi, camminare lento, polvere).
+- Ambienti: tende "a piramide" sembrano Egitto -> tende a capanna; nave = scafo con volumi, non un muro bianco.
+- Mai fotogrammi sfocati su un luogo chiave (Monte Cassino era sfocato): lo stabilisci con un campo NITIDO.

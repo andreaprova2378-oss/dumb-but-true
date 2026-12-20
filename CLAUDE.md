@@ -1,0 +1,30 @@
+# Dumb But True — the agent house (daily cycle)
+
+YouTube Shorts channel "Dumb But True" (id UC00qFM83PLHYoUE8tmCriCw): cartoon true stories in English, in the style of "Ricks Clips".
+Owner: Andrea (Italian). Write messages to him in Italian; write the videos in English.
+Read first: agents/CASA_AGENT.md (roles), GUIDA_STILE.md (lessons, the newest at the bottom), agents/REGISTRO.md (what has already been done), agents/IDEE.md.
+
+## Setup in a new session (about 5 min)
+1. Put the repo at /home/claude/shorts. The scripts use that path: `ln -s "$PWD" /home/claude/shorts`, or clone it there.
+2. `cd /home/claude/shorts && npm ci`. Chrome is at /usr/bin/google-chrome. Render with `--gl=swangle`, 2 workers maximum (OOM with more).
+3. Free voice: `pip install --break-system-packages kokoro-onnx soundfile`. Then into /home/claude/tts download
+   kokoro-v1.0.onnx (save it as kokoro.onnx) and voices-v1.0.bin (save it as voices.bin) from
+   https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/
+
+## Daily cycle (one video)
+1. CREATIVO: take the first story in agents/IDEE.md that is not in REGISTRO.md. If fewer than 3 are left, run agents/creativo.md as a subagent.
+2. CREATORE:
+   - Script ~140-150 words, 45-60 s, following GUIDA_STILE.md, in <name>/script.txt + SCRIPT.md (facts + sources).
+   - Voice: `python3 agents/tts.py <name>/script.txt <name>/voice <voice> 1.1`. Rotation: liam -> michael -> adam. Note the voice in REGISTRO.
+   - Video: copy the closest folder in src/videos/ (rats is the most recent and is a template with 4 sets, rat cards, screen-space POPS, focus and sun per act) into src/videos/<name>, rewrite story.ts / cast.ts / world.ts and register it in src/Root.tsx.
+   - `npx remotion bundle src/index.ts --out-dir build_<name>`, about 15 stills with stills_*.sh (copy and rename it). Check them yourself.
+3. CRITICO + SPETTATORE (2 subagents with agents/critico.md and agents/spettatore.md) on the stills, then fix the problems.
+4. Full render with render_*.sh (2 workers, about 35-45 min; poll it in the same turn with sleep ≤ 600 s, because background programs die when the reply ends).
+   Audio: copy rats/audio/mix.py (no saturation, -14 LUFS), concat the parts + mix, then QA: flick.sh, ebur128 ~-14, contact sheet.
+5. CRITICO + SPETTATORE on the finished video. Lessons go at the bottom of GUIDA_STILE.md. Never publish a REJECTED video.
+6. PUBBLICATORE (agents/pubblicatore.md):
+   - Upload with vidiq_video_upload localFile (needs network access to storage.googleapis.com).
+   - Then vidiq_social_post_draft_create for YOUTUBE, account UC00qFM83PLHYoUE8tmCriCw, privacyStatus public, publishAt 19:30 Europe/Rome of the day, then vidiq_social_post_publish. Andrea has given permission to schedule.
+   - If the upload is blocked, send Andrea the mp4 and the text file to upload himself, and say so.
+7. Commit + push here: script, code, GUIDA_STILE, REGISTRO, IDEE, REVIEW. Never commit mp4/wav/build files.
+8. Send Andrea a short message in Italian: title, voice, scores, publishing time.

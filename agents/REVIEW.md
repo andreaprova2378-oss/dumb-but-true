@@ -1,0 +1,127 @@
+# REVIEW
+
+---
+
+# UPDATE: our10_rats (The Rat Tail Bounty, 45.0 s, about 3 hard cuts by ffmpeg scene-detect), SPETTATORE
+
+Benchmark: Wojtek about 48-53%, Ricks 55-65%. Gut estimates, not analytics. No audio judged.
+
+**Hook**
+- **1 s: yes.** Frame 0 already shows the joke. A grinning guy dangles a pink rat tail at his mouth (it looks like he's slurping it like a noodle, gross-funny), a clerk holds a coin, and rats peek in at the bottom.
+- **No date in the first line: finally fixed.** "The government paid people for every rat tail..."
+- **3 s: yes.** "...and made the rat problem worse" plus a "MORE RATS?!" pop-up and the rats multiplying at the bottom.
+- **Small note:** both faces are the closed-eye grin again, and the blue desk takes up a third of the frame.
+
+**Retention guess: about 45-50%.** Slightly below Wojtek. The hook is great, but the video loses people early.
+
+**Most likely swipe: second 5 (stretch 4-8).** "A city was terrified... officials sent hunters into the sewers" plays over 5 seconds of a dark purple sewer tunnel with tiny, barely visible figures. It's the darkest and emptiest stretch of the video, right after the hook, which breaks the "no wide exposition in the first 10 s" rule. A second, smaller risk is the transition blur at 32 s ("new tails").
+
+**Best moment: 24-26 s.** A guy holds a rat, a snip flash on "cutting", then the rat is held up at the camera on "tail...". The con is visible and funny without needing the words. Runner-ups:
+- **21-23:** "NO TAILS?!" with a tailless rat running past a shocked woman.
+- **15-18:** "1 TAIL = 1 CENT" and "EASY MONEY".
+- **40:** the reward poster stamped "CANCELLED".
+- **Ending (42-44):** a close-up of a smug rat with "RATS: 1". The fourth good winner ending in a row.
+
+**Weak spots**
+- **27-31:** "a rat with no tail can still make baby rats, and baby rats have tails" is the clever line, but the picture is one lone rat on an empty orange floor. It should show a tailless parent with a litter of babies, each with a tail.
+- **35-38:** in the rat-farm shots the inspector's face is cut off at the frame edge, and the rats are tiny.
+
+**Wojtek TOP 2 check**
+- **Twist-first line with no date:** applied.
+- **Subject moves in frame 0:** applied.
+- **Sharp frame on every key setting:** not applied. The sewer is dark and tiny (4-8), and there's a blur frame at 32.
+
+**3 things that would make me watch to the end (most important first)**
+1. **The sewer scene (4-9) becomes a bright close-up.** A hunter's face lit by a lantern fills half the frame, rats swarm toward the camera, and the "20,000 RATS IN 1 DAY" counter is big. Check: no frame from 3 to 10 s has a face smaller than 30% of frame width or is mostly dark.
+2. **Show the logic beats.** Every "because" line gets its own picture: the tailless parent rat with tailed babies (27-31), and a farmer with a bucket of tails at the rat farm. Check: on the 1 fps sheet, each explanation line has a frame where the cause and the effect are both visible.
+3. **The QA pass still has to happen.** No blur frame on the 1 fps sheet (32), no face cut off at the frame edge (36-38), and the closed-eye grin in at most 2 frames.
+
+---
+
+# Review 6: our10_rats ("The Rat Tail Bounty", Hanoi 1902), CRITICO
+
+Material:
+- our10_rats_hook.jpg and our10_rats_1fps.jpg.
+- About 30 full-resolution frames I pulled from "Rat Tails v1.mp4".
+- script.txt and SCRIPT.md.
+- My own probe: 45.0 s; a scene-cut detector at threshold 0.3 finds 3 cuts; loudness **-15.3 LUFS** (target -14).
+
+This is the first short with the Kokoro am_adam voice. I could not hear the audio, so I can't judge the voice.
+
+## R6.1 Scores
+
+| Dimension | our7_pig | **our10_rats** | Ricks average |
+|---|---|---|---|
+| Hook (first 2 s) | 6 | **6** | 9.0 |
+| Story / script | 8 | **7** | 9.0 |
+| Visual clarity per beat | 7 | **6** | 8.3 |
+| Character acting | 7 | **6** | 8.0 |
+| Environment richness | 6 | **5** | 8.7 |
+| Lighting & color | 7 | **6** | 8.7 |
+| Camera work | 6 | **6** | 8.3 |
+| Transitions / continuity | 7 | **7** | 8.7 |
+| On-screen text / graphics | 8 | **8** | 8.0 |
+| Ending | 8 | **7** | 9.3 |
+| **Average** | **7.0** | **6.4** | **8.6** |
+
+**Why each score:**
+- **Hook 6.** A strong paradox line with no date and no name: the guide's rule is finally respected. Frame 0 has an action: a tail handed over a counter for a coin while rats gather and multiply ("MORE RATS?!").
+  - But the tail is a thin pink line held up at the man's mouth, so he reads as slurping spaghetti, not handing in a tail.
+  - Both men just grin; the camera is static and frontal.
+- **Story 7.** A clean cause-and-effect chain with two escalations (tails cut off and rats released, then rat farms) and a callback ending. It is also the thinnest of our scripts:
+  - 45 s long, with no quoted line (the guide asks for 1-3).
+  - No "You see," and no everyday comparison.
+  - The plague is set up as the stakes and never paid off. The sources say plague broke out anyway in 1903, which is the real twist, and it is left out.
+- **Clarity 6.** The **tail is the hero prop and is almost invisible.**
+  - The tails are thin lines; the "no tails" rats look like every other rat.
+  - The "NEW TAILS" baby rats show no visible tails.
+  - The sewer act is a dark purple box with tiny figures.
+  - What works: "1 TAIL = 1 CENT", "20,000 RATS IN 1 DAY", the stamped REWARD poster, and the "RAT FARMS" pens.
+- **Acting 6.** The rats are appealing (smug half-lidded eyes, the wink at the end). The humans stand frontal and upright. The tail-cutting is a scissors icon beside a man holding a rat, with no cutting action.
+- **Sets 5.**
+  - No Hanoi or 1902 identity: generic facades, a flat orange ground plane, the same lollipop trees.
+  - Nothing colonial or Vietnamese (no tube houses, French signage, pith helmets or conical hats).
+  - The sewer has no brick, no water channel and no lantern glow.
+- **Lighting 6.** Night sewer, warm town, sunset over the farms: the acts are varied. But the town ground is one flat orange and the sewer has a dull, flat key light.
+- **Camera 6.** Push-ins, one deep-perspective sewer shot, and focus on the subject. Still no orbit, track or match cut.
+- **Transitions 7.** 3 cuts, whips and defocus moves. The fully blurred frame I found (about 31.5 s) is mid-whip, *after* "tails." is spoken sharp, so it does not trigger the block rule.
+- **Text 8.** Every pop is inside the safe area and readable.
+- **Ending 7.** The smug rat winking over "RATS: 1" lands on the last word. But this is the third "X: 1" scoreboard in a row (BUNNIES: 1, CASUALTIES: 1, RATS: 1). The formula is becoming a template.
+
+## R6.2 Verdict: **APPROVED** (low)
+
+None of the block conditions in critico.md is met:
+- No cut-off text.
+- No fully blurred frame on a key word (the whip blur falls after "tails.").
+- No false fact found.
+- No easy-to-spot anachronism. The setting has *no* period identity, which is a weakness, not an error.
+
+Publish only if the schedule needs it. The fixes below would lift it to about 7.
+
+## R6.3 Top 5 fixes (by impact on retention)
+
+1. **[set/fx] Make the tail the hero prop.**
+   - Make the tail thick, about 1.5x scale, and pink with ring stripes. Hold it by the tip and dangle it, never near a mouth.
+   - Hook: a close-up of the tail slapped on the counter, a coin dropping, then pull back to reveal the rats multiplying.
+   - Tailless rats get a visible stump with a bandage. The baby rats get long, exaggerated tails.
+
+2. **[script] Add the real twist and a voice.**
+   - End on: "…and a year later, the plague came anyway." Drop the third "X: 1" scoreboard.
+   - Add one quoted line (an official: "One cent per tail! No questions asked!").
+   - Add one everyday comparison (e.g. "like paying a kid per weed: soon he's growing weeds").
+
+3. **[set] Give it Hanoi 1902 identity.**
+   - Colonial yellow facades with green shutters and balconies, narrow tube houses, a French street sign, French officials in white uniforms with pith helmets, catchers in conical hats.
+   - The sewer: a brick tunnel with a water channel and lantern glow.
+
+4. **[character] Act the cut and the farm.**
+   - A side view of a catcher with scissors, a snip, a tail-pop burst, and the rat scampering away.
+   - Farmers feeding pens and counting tails into baskets.
+   - Inspectors gasping in a reaction close-up.
+
+5. **[audio] Bring the loudness from -15.3 to -14 LUFS.** Every other short is at -14 ±0.3. Check that the new Kokoro voice still varies its tone on quoted lines; I can't hear it.
+
+## R6.4 Fact issues
+- **None blocking.** The 1902 plague fear, the sewer hunters, "over twenty thousand" in one day (the sources give 20,000+ on a single day in June 1902), one cent per tail with no body needed, tailless rats, rat farms on the outskirts and the cancelled bounty all match the sources.
+- **"Made the rat problem worse"** is the historians' reading (M. Vann). Fine.
+- **Omission, not an error:** plague broke out in 1903 anyway. That is the strongest true ending available.

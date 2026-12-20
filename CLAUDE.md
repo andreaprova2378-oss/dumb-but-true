@@ -25,11 +25,11 @@ Read first: agents/CASA_AGENT.md (roles), GUIDA_STILE.md (lessons, the newest at
 6. PUBBLICATORE (agents/pubblicatore.md):
    - Upload with vidiq_video_upload localFile (needs network access to storage.googleapis.com).
    - Then vidiq_social_post_draft_create for YOUTUBE, account UC00qFM83PLHYoUE8tmCriCw, privacyStatus public, publishAt 19:30 Europe/Rome of the day, then vidiq_social_post_publish. Andrea has given permission to schedule.
-   - If the upload is blocked, send Andrea the mp4 and the text file to upload himself, and say so.
+   - The cloud network currently BLOCKS storage.googleapis.com (tested 20/12). Check it with curl first; if it is still blocked, do not try other routes: send Andrea the mp4 and the text file with SendUserFile (status proactive) and tell him in Italian the date and time to schedule it at in YouTube Studio.
 7. Commit + push here: script, code, GUIDA_STILE, REGISTRO, IDEE, REVIEW. Never commit mp4/wav/build files.
 8. Send Andrea a short message in Italian: title, voice, scores, publishing time.
 
 ## Calendar
 - 19:30 Europe/Rome: the daily video from the cycle (scheduled for the next day).
-- 15:30 Europe/Rome: the backlog videos of 20/12 (branch `pronti`, from 21 to 27 December). Do not use the 15:30 slots in that week.
+- 15:30 Europe/Rome: the backlog videos of 20/12 (branch `pronti`), which Andrea is scheduling himself in YouTube Studio. Do not use the 15:30 slots until 27 December.
 - The finished mp4s are not on main: if you need them, they are on the `pronti` branch (`git clone --depth 1 -b pronti ...`).

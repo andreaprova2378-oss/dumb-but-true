@@ -2,7 +2,7 @@
 
 YouTube Shorts channel "Dumb But True" (id UC00qFM83PLHYoUE8tmCriCw): cartoon true stories in English, in the style of "Ricks Clips".
 Owner: Andrea (Italian). Write messages to him in Italian; write the videos in English.
-Read first: agents/CASA_AGENT.md (roles), GUIDA_STILE.md (lessons, the newest at the bottom), agents/REGISTRO.md (what has already been done), agents/IDEE.md.
+Read first: agents/OBIETTIVI.md (goals), agents/CASA_AGENT.md (roles), GUIDA_STILE.md (lessons, the newest at the bottom), agents/REGISTRO.md (what has already been done), agents/IDEE.md.
 
 ## Setup in a new session (about 5 min)
 1. Put the repo at /home/claude/shorts. The scripts use that path: `ln -s "$PWD" /home/claude/shorts`, or clone it there.
@@ -34,6 +34,12 @@ Read first: agents/CASA_AGENT.md (roles), GUIDA_STILE.md (lessons, the newest at
 8. AGENT REPORT: each agent (CREATIVO, CREATORE, CRITICO, SPETTATORE, PUBBLICATORE) writes 2-3 lines: where it had trouble, what improved compared with the previous video, and one piece of feedback for next time. Add them, dated, to agents/RESOCONTI.md, together with the cycle's start and end times (for the cost estimate).
 9. Send Andrea a short message in Italian: title, voice, CRITICO score, SPETTATORE estimate, publishing time + the agent report in short.
 PERMANENT GOAL: every video must be better than the one before, until we match and then beat Ricks Clips.
+
+## Pending (from 20/12)
+- vidIQ draft postId 27e70054-5b32-49cc-9f40-3766a8426ff6 (Napoleon Lost a Battle to Rabbits, 23/12 15:30, public, containsSyntheticMedia false, already approved by Andrea):
+  it was not published because of the vidIQ limit. At the next cycle check it with vidiq_social_post_draft_get and, if it is still a draft, publish it with vidiq_social_post_publish (current revision).
+- vidIQ free limit: 3 YouTube uploads a day (reset at midnight Pacific = 09:00 Italy). Andrea's manual uploads through vidIQ count too.
+- containsSyntheticMedia: always false (non-realistic cartoon, Andrea's answer).
 
 ## Calendar
 - 19:30 Europe/Rome: the daily video from the cycle (scheduled for the next day).

@@ -99,3 +99,11 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Oggetti pesanti devono avere peso (piegarsi, camminare lento, polvere).
 - Ambienti: tende "a piramide" sembrano Egitto -> tende a capanna; nave = scafo con volumi, non un muro bianco.
 - Mai fotogrammi sfocati su un luogo chiave (Monte Cassino era sfocato): lo stabilisci con un campo NITIDO.
+
+## Aggiornamento 6 (Rat Tails 6.4, primo ciclo completo della casa degli agent)
+- L'oggetto-protagonista (la coda) deve essere GROSSO e leggibile: 1.5x, mai vicino alla bocca.
+- Il finale deve usare il vero colpo di scena storico se esiste ("un anno dopo arrivò comunque la peste"); non tre "X: 1" di fila.
+- Ogni video: 1 battuta tra virgolette vera o chiaramente drammatizzata + 1 paragone quotidiano.
+- Identità del luogo: costumi e architettura d'epoca riconoscibili (elmetti coloniali, cappelli conici, cartelli francesi).
+- Scena 4-8 s (subito dopo l'hook): mai un ambiente buio con figure piccole -> primo piano luminoso.
+- Audio: mix senza saturazione, normalizzazione LRA=7 per arrivare davvero a -14 LUFS.

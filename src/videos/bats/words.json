@@ -1,0 +1,852 @@
+[
+ {
+  "word": "He",
+  "start": 0.0,
+  "end": 0.119
+ },
+ {
+  "word": "wanted",
+  "start": 0.132,
+  "end": 0.488
+ },
+ {
+  "word": "to",
+  "start": 0.527,
+  "end": 0.646
+ },
+ {
+  "word": "win",
+  "start": 0.659,
+  "end": 0.837
+ },
+ {
+  "word": "a",
+  "start": 0.857,
+  "end": 0.916
+ },
+ {
+  "word": "war...",
+  "start": 0.922,
+  "end": 1.278
+ },
+ {
+  "word": "by",
+  "start": 1.698,
+  "end": 1.831
+ },
+ {
+  "word": "strapping",
+  "start": 1.846,
+  "end": 2.447
+ },
+ {
+  "word": "tiny",
+  "start": 2.514,
+  "end": 2.781
+ },
+ {
+  "word": "bombs",
+  "start": 2.811,
+  "end": 3.145
+ },
+ {
+  "word": "to",
+  "start": 3.182,
+  "end": 3.315
+ },
+ {
+  "word": "bats.",
+  "start": 3.33,
+  "end": 3.664
+ },
+ {
+  "word": "He",
+  "start": 3.981,
+  "end": 4.105
+ },
+ {
+  "word": "was",
+  "start": 4.118,
+  "end": 4.303
+ },
+ {
+  "word": "a",
+  "start": 4.324,
+  "end": 4.386
+ },
+ {
+  "word": "dentist",
+  "start": 4.392,
+  "end": 4.824
+ },
+ {
+  "word": "who",
+  "start": 4.872,
+  "end": 5.058
+ },
+ {
+  "word": "had",
+  "start": 5.078,
+  "end": 5.263
+ },
+ {
+  "word": "just",
+  "start": 5.284,
+  "end": 5.531
+ },
+ {
+  "word": "seen",
+  "start": 5.558,
+  "end": 5.805
+ },
+ {
+  "word": "a",
+  "start": 5.832,
+  "end": 5.894
+ },
+ {
+  "word": "cave",
+  "start": 5.901,
+  "end": 6.148
+ },
+ {
+  "word": "with",
+  "start": 6.175,
+  "end": 6.422
+ },
+ {
+  "word": "millions",
+  "start": 6.449,
+  "end": 6.943
+ },
+ {
+  "word": "of",
+  "start": 6.998,
+  "end": 7.121
+ },
+ {
+  "word": "bats.",
+  "start": 7.135,
+  "end": 7.444
+ },
+ {
+  "word": "It",
+  "start": 7.858,
+  "end": 7.991
+ },
+ {
+  "word": "sounded",
+  "start": 8.006,
+  "end": 8.472
+ },
+ {
+  "word": "crazy.",
+  "start": 8.523,
+  "end": 8.923
+ },
+ {
+  "word": "But",
+  "start": 9.247,
+  "end": 9.438
+ },
+ {
+  "word": "the",
+  "start": 9.46,
+  "end": 9.651
+ },
+ {
+  "word": "President",
+  "start": 9.672,
+  "end": 10.246
+ },
+ {
+  "word": "wrote:",
+  "start": 10.31,
+  "end": 10.693
+ },
+ {
+  "word": "\"This",
+  "start": 10.735,
+  "end": 11.054
+ },
+ {
+  "word": "man",
+  "start": 11.09,
+  "end": 11.281
+ },
+ {
+  "word": "is",
+  "start": 11.302,
+  "end": 11.43
+ },
+ {
+  "word": "not",
+  "start": 11.444,
+  "end": 11.635
+ },
+ {
+  "word": "a",
+  "start": 11.657,
+  "end": 11.72
+ },
+ {
+  "word": "nut.\"",
+  "start": 11.727,
+  "end": 12.046
+ },
+ {
+  "word": "You",
+  "start": 12.082,
+  "end": 12.273
+ },
+ {
+  "word": "see,",
+  "start": 12.294,
+  "end": 12.55
+ },
+ {
+  "word": "Japanese",
+  "start": 12.578,
+  "end": 13.088
+ },
+ {
+  "word": "cities",
+  "start": 13.145,
+  "end": 13.528
+ },
+ {
+  "word": "were",
+  "start": 13.57,
+  "end": 13.825
+ },
+ {
+  "word": "built",
+  "start": 13.854,
+  "end": 14.172
+ },
+ {
+  "word": "of",
+  "start": 14.208,
+  "end": 14.335
+ },
+ {
+  "word": "wood",
+  "start": 14.35,
+  "end": 14.605
+ },
+ {
+  "word": "and",
+  "start": 14.633,
+  "end": 14.824
+ },
+ {
+  "word": "paper.",
+  "start": 14.846,
+  "end": 15.228
+ },
+ {
+  "word": "And",
+  "start": 15.651,
+  "end": 15.833
+ },
+ {
+  "word": "bats",
+  "start": 15.854,
+  "end": 16.097
+ },
+ {
+  "word": "love",
+  "start": 16.124,
+  "end": 16.367
+ },
+ {
+  "word": "to",
+  "start": 16.394,
+  "end": 16.516
+ },
+ {
+  "word": "hide",
+  "start": 16.53,
+  "end": 16.773
+ },
+ {
+  "word": "under",
+  "start": 16.8,
+  "end": 17.104
+ },
+ {
+  "word": "roofs.",
+  "start": 17.138,
+  "end": 17.503
+ },
+ {
+  "word": "So",
+  "start": 17.923,
+  "end": 18.048
+ },
+ {
+  "word": "pack",
+  "start": 18.061,
+  "end": 18.309
+ },
+ {
+  "word": "a",
+  "start": 18.337,
+  "end": 18.399
+ },
+ {
+  "word": "thousand",
+  "start": 18.406,
+  "end": 18.902
+ },
+ {
+  "word": "sleeping",
+  "start": 18.957,
+  "end": 19.454
+ },
+ {
+  "word": "bats",
+  "start": 19.509,
+  "end": 19.757
+ },
+ {
+  "word": "into",
+  "start": 19.785,
+  "end": 20.033
+ },
+ {
+  "word": "one",
+  "start": 20.06,
+  "end": 20.247
+ },
+ {
+  "word": "bomb.",
+  "start": 20.267,
+  "end": 20.577
+ },
+ {
+  "word": "Drop",
+  "start": 20.992,
+  "end": 21.256
+ },
+ {
+  "word": "it,",
+  "start": 21.285,
+  "end": 21.483
+ },
+ {
+  "word": "a",
+  "start": 21.505,
+  "end": 21.571
+ },
+ {
+  "word": "parachute",
+  "start": 21.579,
+  "end": 22.173
+ },
+ {
+  "word": "opens,",
+  "start": 22.239,
+  "end": 22.635
+ },
+ {
+  "word": "and",
+  "start": 22.679,
+  "end": 22.877
+ },
+ {
+  "word": "the",
+  "start": 22.899,
+  "end": 23.097
+ },
+ {
+  "word": "bats",
+  "start": 23.119,
+  "end": 23.383
+ },
+ {
+  "word": "fly",
+  "start": 23.412,
+  "end": 23.61
+ },
+ {
+  "word": "into",
+  "start": 23.632,
+  "end": 23.896
+ },
+ {
+  "word": "the",
+  "start": 23.925,
+  "end": 24.123
+ },
+ {
+  "word": "attics.",
+  "start": 24.145,
+  "end": 24.607
+ },
+ {
+  "word": "Each",
+  "start": 25.039,
+  "end": 25.291
+ },
+ {
+  "word": "one",
+  "start": 25.319,
+  "end": 25.508
+ },
+ {
+  "word": "carries",
+  "start": 25.529,
+  "end": 25.971
+ },
+ {
+  "word": "a",
+  "start": 26.02,
+  "end": 26.083
+ },
+ {
+  "word": "tiny",
+  "start": 26.09,
+  "end": 26.342
+ },
+ {
+  "word": "firebomb",
+  "start": 26.37,
+  "end": 26.875
+ },
+ {
+  "word": "with",
+  "start": 26.931,
+  "end": 27.183
+ },
+ {
+  "word": "a",
+  "start": 27.211,
+  "end": 27.274
+ },
+ {
+  "word": "timer.",
+  "start": 27.281,
+  "end": 27.66
+ },
+ {
+  "word": "Like",
+  "start": 28.082,
+  "end": 28.319
+ },
+ {
+  "word": "a",
+  "start": 28.345,
+  "end": 28.404
+ },
+ {
+  "word": "thousand",
+  "start": 28.411,
+  "end": 28.884
+ },
+ {
+  "word": "birthday",
+  "start": 28.936,
+  "end": 29.409
+ },
+ {
+  "word": "candles",
+  "start": 29.462,
+  "end": 29.876
+ },
+ {
+  "word": "that",
+  "start": 29.922,
+  "end": 30.158
+ },
+ {
+  "word": "can",
+  "start": 30.185,
+  "end": 30.362
+ },
+ {
+  "word": "fly.",
+  "start": 30.382,
+  "end": 30.618
+ },
+ {
+  "word": "To",
+  "start": 31.025,
+  "end": 31.143
+ },
+ {
+  "word": "keep",
+  "start": 31.156,
+  "end": 31.393
+ },
+ {
+  "word": "them",
+  "start": 31.419,
+  "end": 31.656
+ },
+ {
+  "word": "asleep,",
+  "start": 31.682,
+  "end": 32.097
+ },
+ {
+  "word": "the",
+  "start": 32.143,
+  "end": 32.32
+ },
+ {
+  "word": "army",
+  "start": 32.34,
+  "end": 32.577
+ },
+ {
+  "word": "kept",
+  "start": 32.603,
+  "end": 32.84
+ },
+ {
+  "word": "them",
+  "start": 32.866,
+  "end": 33.103
+ },
+ {
+  "word": "in",
+  "start": 33.129,
+  "end": 33.248
+ },
+ {
+  "word": "the",
+  "start": 33.261,
+  "end": 33.439
+ },
+ {
+  "word": "fridge.",
+  "start": 33.458,
+  "end": 33.873
+ },
+ {
+  "word": "Then,",
+  "start": 34.299,
+  "end": 34.64
+ },
+ {
+  "word": "at",
+  "start": 34.677,
+  "end": 34.814
+ },
+ {
+  "word": "a",
+  "start": 34.829,
+  "end": 34.897
+ },
+ {
+  "word": "desert",
+  "start": 34.905,
+  "end": 35.314
+ },
+ {
+  "word": "test",
+  "start": 35.359,
+  "end": 35.632
+ },
+ {
+  "word": "base,",
+  "start": 35.662,
+  "end": 36.003
+ },
+ {
+  "word": "someone",
+  "start": 36.041,
+  "end": 36.518
+ },
+ {
+  "word": "left",
+  "start": 36.571,
+  "end": 36.843
+ },
+ {
+  "word": "a",
+  "start": 36.874,
+  "end": 36.942
+ },
+ {
+  "word": "door",
+  "start": 36.949,
+  "end": 37.222
+ },
+ {
+  "word": "open.",
+  "start": 37.252,
+  "end": 37.593
+ },
+ {
+  "word": "The",
+  "start": 38.011,
+  "end": 38.186
+ },
+ {
+  "word": "armed",
+  "start": 38.206,
+  "end": 38.497
+ },
+ {
+  "word": "bats",
+  "start": 38.53,
+  "end": 38.763
+ },
+ {
+  "word": "woke",
+  "start": 38.789,
+  "end": 39.023
+ },
+ {
+  "word": "up...",
+  "start": 39.049,
+  "end": 39.34
+ },
+ {
+  "word": "and",
+  "start": 39.753,
+  "end": 39.922
+ },
+ {
+  "word": "flew",
+  "start": 39.94,
+  "end": 40.165
+ },
+ {
+  "word": "right",
+  "start": 40.19,
+  "end": 40.471
+ },
+ {
+  "word": "into",
+  "start": 40.502,
+  "end": 40.727
+ },
+ {
+  "word": "the",
+  "start": 40.752,
+  "end": 40.921
+ },
+ {
+  "word": "base.",
+  "start": 40.94,
+  "end": 41.221
+ },
+ {
+  "word": "They",
+  "start": 41.532,
+  "end": 41.778
+ },
+ {
+  "word": "hid",
+  "start": 41.805,
+  "end": 41.989
+ },
+ {
+  "word": "under",
+  "start": 42.01,
+  "end": 42.317
+ },
+ {
+  "word": "a",
+  "start": 42.351,
+  "end": 42.412
+ },
+ {
+  "word": "fuel",
+  "start": 42.419,
+  "end": 42.665
+ },
+ {
+  "word": "tank.",
+  "start": 42.692,
+  "end": 42.999
+ },
+ {
+  "word": "The",
+  "start": 43.314,
+  "end": 43.483
+ },
+ {
+  "word": "hangar",
+  "start": 43.502,
+  "end": 43.841
+ },
+ {
+  "word": "caught",
+  "start": 43.879,
+  "end": 44.218
+ },
+ {
+  "word": "fire.",
+  "start": 44.256,
+  "end": 44.538
+ },
+ {
+  "word": "Then",
+  "start": 44.85,
+  "end": 45.058
+ },
+ {
+  "word": "the",
+  "start": 45.081,
+  "end": 45.237
+ },
+ {
+  "word": "barracks.",
+  "start": 45.254,
+  "end": 45.722
+ },
+ {
+  "word": "Even",
+  "start": 46.054,
+  "end": 46.323
+ },
+ {
+  "word": "a",
+  "start": 46.353,
+  "end": 46.421
+ },
+ {
+  "word": "general's",
+  "start": 46.428,
+  "end": 47.035
+ },
+ {
+  "word": "car.",
+  "start": 47.102,
+  "end": 47.372
+ },
+ {
+  "word": "The",
+  "start": 47.682,
+  "end": 47.845
+ },
+ {
+  "word": "project",
+  "start": 47.863,
+  "end": 48.244
+ },
+ {
+  "word": "cost",
+  "start": 48.286,
+  "end": 48.504
+ },
+ {
+  "word": "two",
+  "start": 48.528,
+  "end": 48.691
+ },
+ {
+  "word": "million",
+  "start": 48.709,
+  "end": 49.09
+ },
+ {
+  "word": "dollars...",
+  "start": 49.132,
+  "end": 49.676
+ },
+ {
+  "word": "and",
+  "start": 50.117,
+  "end": 50.279
+ },
+ {
+  "word": "was",
+  "start": 50.297,
+  "end": 50.458
+ },
+ {
+  "word": "cancelled",
+  "start": 50.476,
+  "end": 50.962
+ },
+ {
+  "word": "anyway.",
+  "start": 51.016,
+  "end": 51.394
+ },
+ {
+  "word": "In",
+  "start": 51.716,
+  "end": 51.834
+ },
+ {
+  "word": "the",
+  "start": 51.847,
+  "end": 52.025
+ },
+ {
+  "word": "end,",
+  "start": 52.044,
+  "end": 52.281
+ },
+ {
+  "word": "the",
+  "start": 52.307,
+  "end": 52.485
+ },
+ {
+  "word": "only",
+  "start": 52.504,
+  "end": 52.741
+ },
+ {
+  "word": "real",
+  "start": 52.767,
+  "end": 53.004
+ },
+ {
+  "word": "thing",
+  "start": 53.03,
+  "end": 53.326
+ },
+ {
+  "word": "the",
+  "start": 53.359,
+  "end": 53.537
+ },
+ {
+  "word": "bat",
+  "start": 53.556,
+  "end": 53.734
+ },
+ {
+  "word": "bomb",
+  "start": 53.754,
+  "end": 53.99
+ },
+ {
+  "word": "burned",
+  "start": 54.016,
+  "end": 54.371
+ },
+ {
+  "word": "down...",
+  "start": 54.411,
+  "end": 54.825
+ },
+ {
+  "word": "was",
+  "start": 55.251,
+  "end": 55.457
+ },
+ {
+  "word": "its",
+  "start": 55.48,
+  "end": 55.685
+ },
+ {
+  "word": "own",
+  "start": 55.708,
+  "end": 55.914
+ },
+ {
+  "word": "base.",
+  "start": 55.937,
+  "end": 56.279
+ }
+]

@@ -143,3 +143,12 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Stessa strada e stesso asse di camera per meta' film: stanca. Minimo 3 luoghi davvero diversi (interno, tetto/alto, primo piano di un dettaglio). Cambiare solo il colore del cielo non basta.
 - Un film ha bisogno di un'attesa ("arrivera' l'onda?"): i ganci comici partono meglio, ma l'attesa tiene fino in fondo. Il culmine va negli ultimi 15 secondi.
 - Oggetto lanciato gia' in volo nel primo fotogramma. Effetti (stelle, BONK, cappello) solo al contatto.
+
+## Aggiornamento 8 (The Bat Bomb 6.5, spettatore 51-56%: NON migliore di Soda Jet)
+- Spiegazioni (12-24 s: tetti, bomba nel cielo, paracadute) senza nessuna faccia = calo. Regola: mai > 3 s senza un personaggio che reagisce; il dentista/protagonista deve restare in scena mentre si spiega il piano.
+- Il soggetto occupa almeno 1/3 dell'inquadratura: niente paracadute piccolo, sciame a puntini, pipistrello finale minuscolo. Per "MILLIONS"/"1,000" riempire lo schermo di animali grandi e luminosi.
+- Vietati i primi piani che diventano astratti (serbatoio che riempie lo schermo, fuoco su un muro scuro): ogni oggetto in fiamme deve essere riconoscibile dalla sagoma (hangar ad arco visto di 3/4).
+- Il pop del colpo di scena arriva SULLA parola chiave ("burned down"), poi 1 s fermo; non alla fine della frase.
+- Funziona (tenere): oggetto buffo + faccia + pop a frame 0; il frigo pieno di pipistrelli addormentati; porta buia con occhi gialli + "OOPS."; lettera in scena al posto di una persona reale.
+- Tecnica nuova: se si rigenera la voce dopo aver fatto le scene, warp.json + warpF in Bats.tsx rimappa i tempi frase per frase (nessun ritocco ai tempi delle scene).
+- Render: 14 min per blocco da 200 frame con 2 worker (~70 min per 57 s): lasciare tempo.

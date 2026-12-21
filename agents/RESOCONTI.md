@@ -11,3 +11,10 @@
 - CREATORE: motore nuovo di carta (circa 1 s a fotogramma, 13 min di render contro 46). Difficolta': memoria piena per i pupazzi ridisegnati a ogni fotogramma (risolto: cancella i piu' vecchi). Per la prossima volta: 40 fotogrammi di prova prima del render.
 - CRITICO: 7.15 APPROVATO. Prossima volta: impatto piu' chiaro, recitazione (6.5) piu' viva.
 - SPETTATORE: 60%. Prossima volta: niente pause a meta' (similitudine piu' corta).
+
+## Ciclo bonus 21/12/2026 — The Bat Bomb (inizio 21:09, fine ~23:05)
+- CREATIVO: storia #4 di IDEE (bombe-pipistrello), saltata la #3 riservata al giornaliero; restano 2 idee libere (aereo mangiato, Dagen H) -> il prossimo ciclo deve lanciare creativo.md. Feedback: servono idee con un personaggio presente in ogni parte della spiegazione.
+- CREATORE: 5 set nuovi (studio dentistico, grotta, citta' di legno e carta, laboratorio col frigo, base nel deserto), voce am_michael 1.1 (56,6 s), render 70 min (14 min/blocco, piu' lento di jet). Novita': warp temporale per rigenerare la voce dopo le correzioni di fatti senza rifare le scene. Difficolta': serbatoio/hangar che coprivano le inquadrature. Feedback: stills a 4 fps sulle spiegazioni prima del render.
+- CRITICO: stills 6.5 -> finale 6.5 APPROVATO, ma sotto Soda Jet (6.8): obiettivo "meglio del precedente" NON raggiunto. Corretti 3 fatti (nota di Roosevelt, "Japanese cities", finale "the only REAL thing"). Prossima volta: mai > 3 s senza faccia.
+- SPETTATORE: 54-58% sugli stills, 51-56% sul finale (pari a Soda Jet). Swipe a ~19 s (bomba nel cielo vuoto). Prossima volta: soggetti grandi, niente campi larghi statici > 2 s.
+- PUBBLICATORE: primo slot libero 24/12 19:30 (23/12 19:30 preso da Giant Wall). mp4 caricato su pronti e importato in vidIQ, bozza creata, ma pubblicazione rifiutata: limite 3 upload/giorno (reset 22/12 09:00). Messo in scorta (branch scorta) e inviato ad Andrea. ATTENZIONE: la bozza vidIQ 2b15aa78 e' salvata ma NON va pubblicata se Andrea lo programma da solo (duplicato).

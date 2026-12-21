@@ -9,4 +9,4 @@
 | 21/12 | He Tried to Buy a Fighter Jet With Soda Points (Soda Jet, Leonard v. PepsiCo) | Kokoro am_liam | APPROVATO, NON programmato: upload vidIQ fallito (repo media non autorizzato in questo run). mp4+txt su branch pronti (8-soda-jet), inviato ad Andrea per 22/12 19:30 | 6.8 | 52-57% |
 | 21/12 | wall — Everyone Laughed at His Giant Wall (Fudai, Giappone) — PRIMO COL MOTORE DI CARTA | Kokoro am_liam | APPROVATO, slot 23/12 19:30 (9-giant-wall su `pronti`) | 7.15 (prima delle ultime correzioni) | 55-65% |
 | 21/12 | umbrella — They Threw Trash at Him for Using an Umbrella (Jonas Hanway) — STICKMAN | liam provvisoria | pronto, aspetta la voce ElevenLabs | 7.2 (prima delle correzioni) | 57% |
-| 21/12 | bats — The Bat Bomb That Burned Its Own Base | - | in lavorazione (bonus) | - | - |
+| 21/12 | The Bat Bomb That Burned Its Own Base (bats, bonus) | Kokoro am_michael | APPROVATO, IN SCORTA: limite vidIQ 3/giorno raggiunto. mp4+txt su branch scorta (scorta/2026-12-21-bats) e pronti (10-bat-bomb), inviato ad Andrea per 24/12 19:30. Bozza vidIQ 2b15aa78-5fc9-479f-aad7-bd33a1ca323b (upload 14701395-...) salvata, NON pubblicata | 6.5 | 51-56% |

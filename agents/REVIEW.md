@@ -159,3 +159,31 @@ Facts: none blocking.
 ## R7 SPETTATORE (final render): 52-57% estimated (Rat Tails 45-50%)
 Stays at 1 s and 3 s (best cold open so far). Would swipe at 21-24 s (4 s of magnifier on a rules sheet) or 17-20 s (second couch beat). Best: 12-14 s jet landing; then the ending.
 Next: no beat longer than 2 s without a big change (show the key number first, explain after); a "wait, WHAT?" twist around 40%; close-ups of 2-3 faces instead of crowds of 5.
+
+## R8 CRITICO (stills, bonus 21/12): 6.5/10, APPROVED (narrowly)
+| Hook | Story | Clarity | Acting | Sets | Lighting | Camera | Transitions | Text | Ending |
+|---|---|---|---|---|---|---|---|---|---|
+| 6.5 | 7.5 | 6 | 6 | 6.5 | 6 | 6 | 6 | 6 | 7 |
+Fixes asked (and what was done):
+1. Hook: dentist's face cropped, no pop in the first second -> whole face in frame, "A BAT BOMB?!" from 0.25 s. DONE.
+2. Hangar unreadable (abstract flames on a brown wall) -> wider shot, flames on the roof, "HANGAR!" + "BARRACKS!" pops. DONE (the arch still reads only partly).
+3. Firebomb close-up dark and small -> brighter planks, 2x push-in on the timer, "+ TIMER" pop. DONE.
+4. Ending without a punch -> "TARGET HIT: OWN BASE" + pull-back on the burning base. DONE.
+5. Captions over the letter lines / cake / car wheel; stray blue window; pink winking general -> letter higher, camera lower on the cake, window removed, general shocked then dazed. DONE (the caption still touches the signature line).
+Facts: "the President wrote back" -> "the President wrote" (the note went to Donovan); "enemy cities" -> "Japanese cities"; last line -> "the only REAL thing the bat bomb burned down" (Dugway tests burned mock villages); "door left open" kept as dramatized (Air & Space), noted in SCRIPT.md.
+
+## R8 SPETTATORE (stills): 54-58% estimated (Soda Jet 52-57%)
+Stays at 1 s (scared bat with a bomb) and 3 s. Would swipe at ~13.5 s (static roofs, history lesson). Best: 37 s "OOPS." + glowing eyes in the dark door, then the swarm. Asked: faster 12.5-18 s (done: fly-through camera, bats swooping past, pop earlier), readable fire sequence (done: HANGAR!/BARRACKS! pops), clearer general face (done), parachute in frame (camera raised).
+
+## R8 CRITICO (final render): 6.5/10, APPROVED (Soda Jet 6.8: slightly worse)
+| Hook | Story | Clarity | Acting | Sets | Lighting | Camera | Transitions | Text | Ending |
+|---|---|---|---|---|---|---|---|---|---|
+| 6.5 | 7.5 | 6.5 | 6 | 6.5 | 6.5 | 6 | 6 | 6.5 | 7 |
+Works: fridge full of sleeping bats (31-33 s), "OOPS." + yellow eyes in the dark door (37-39 s), firebomb + timer close-up, dazed general, "TARGET HIT: OWN BASE".
+Sloppy (not blocking): dentist's head cut at 0 s and pop on his hair; soft/doubled dentist in the cave 5-7 s; caption on the letter's signature 11 s; fuel tank fills the frame 41-43 s and a near-empty frame at 43 s; hangar flames on an abstract dark wall 44 s; "$2,000,000" touches the thought bubble 49 s; 52-54 s no pop and a small bat.
+Lessons: 1) never > 3 s without a face (explanations need a reacting character); 2) the subject fills >= 1/3 of the frame (parachute, swarm, base people, final bat); 3) the punch pop lands on the key word ("burned down"), then 1 s hold.
+Facts: nothing blocking ("door left open" = dramatized, noted in SCRIPT.md).
+
+## R8 SPETTATORE (final render): 51-56% (Soda Jet 52-57%)
+Stays at 1 s and 3 s (strong hook). Would swipe at ~19 s: grey bomb in an empty night sky, third explanation in a row after the roofs. Small dips: dark cave with dot-sized bats (4-7 s), tank filling the frame (40-43 s). Best: fridge + "zZ", then "OOPS." door with eyes; ending "OWN BASE".
+Next: a reacting character in every explanation shot; never > 2 s on a static wide shot; big bright bats filling the frame for "huge number" moments.

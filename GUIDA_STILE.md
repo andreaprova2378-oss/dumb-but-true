@@ -128,3 +128,12 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Il narratore non si ferma mai (pause di 0,16 s); un solo silenzio voluto, sulla battuta ("And then... nothing happened").
 - Le parole-numero in giallo/rosso in alto (label) solo quando la voce le dice.
 - Testo e sottotitolo mai sopra gli occhi di un primo piano.
+
+## Aggiornamento 9 (Giant Wall 7.15, spettatore 60%: il migliore finora)
+- Hook: dopo "tutti ridevano" mostra per 1 secondo il pericolo ("until the ocean came"): promessa chiara entro 3 s.
+- Il momento clou va sulle FACCE grandi, con il pericolo dietro; mai coprire l'impatto con la schiuma e lasciare i personaggi minuscoli in basso.
+- Il mondo deve seguire la voce: "dodici anni" = cantiere che cresce, non un muro gia' finito. Lo stesso personaggio tiene lo stesso oggetto-firma (casco giallo) finche' non cambia eta'.
+- Una scena di due persone che parlano: massimo 2-3 s senza un grande cambiamento; il pericolo si vede gia' dal primo fotogramma.
+- Rispondi alla domanda ovvia dello spettatore (onda 66 piedi, muro 51: perche' ha retto? "the wall broke the wave").
+- Un luogo/anno solo verso il finale ("one afternoon in 2011"): da' verita' senza frenare l'inizio.
+- Sottotitolo mai sopra bocca/occhi nei primi piani: abbassa il punto di mira della camera.

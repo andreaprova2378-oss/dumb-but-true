@@ -23,9 +23,11 @@ export const tex = (key, w, h, draw, repeat) => {
     t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
     if (repeat) { t.wrapS = t.wrapT = THREE.RepeatWrapping; }
     texs.set(key, t);
-  }
+  } else if (key[0] === "P") { texs.delete(key); texs.set(key, t); } // keep recently used puppets last
   return t;
 };
+/** puppet drawings are new almost every frame: drop the oldest ones, or a long render runs out of memory */
+const evict = (keep = 26) => { const ks = [...texs.keys()].filter((k) => k[0] === "P"); for (const k of ks.slice(0, Math.max(0, ks.length - keep))) { const t = texs.get(k); t.dispose(); t.image.width = t.image.height = 0; texs.delete(k); } };
 /** gouache-like mottling: soft strokes around a base colour */
 export const gouache = (g, w, h, base, n = 260, amt = 0.1, seed = 1, long = 1) => {
   g.fillStyle = base; g.fillRect(0, 0, w, h);
@@ -168,7 +170,8 @@ export const puppet = (g, o, p) => {
   const bot = o.robe ? 940 : 780, bw = o.robe ? 190 : 158;
   g.beginPath(); g.moveTo(268, 440); g.bezierCurveTo(215, 450, 212, 520, 350 - bw, bot - 30); g.quadraticCurveTo(350 - bw, bot, 350 - bw + 34, bot); g.lineTo(350 + bw - 34, bot); g.quadraticCurveTo(350 + bw, bot, 350 + bw, bot - 30); g.bezierCurveTo(488, 520, 485, 450, 432, 440); g.closePath(); ink(g, top);
   g.save(); g.clip();
-  if (o.top === "suit") {
+  if (p.back) { if (o.belt || o.top === "happi") { g.fillStyle = o.belt ?? "#3a3560"; g.fillRect(150, 640, 400, 58); } }
+  else if (o.top === "suit") {
     g.beginPath(); g.moveTo(290, 430); g.lineTo(350, 610); g.lineTo(410, 430); g.closePath(); ink(g, "#fff6e2", 7);
     g.beginPath(); g.moveTo(335, 455); g.lineTo(365, 455); g.lineTo(374, 570); g.lineTo(350, 602); g.lineTo(326, 570); g.closePath(); ink(g, o.tie ?? "#d8483a", 6);
     for (const s of [-1, 1]) { g.beginPath(); g.moveTo(350 + s * 56, 430); g.lineTo(350 + s * 100, 520); g.lineTo(350 + s * 4, 640); ink(g, null, 8); }
@@ -198,6 +201,11 @@ export const puppet = (g, o, p) => {
   if (o.hair === "kerchief") { g.beginPath(); g.moveTo(176, 330); g.bezierCurveTo(140, 60, 560, 60, 524, 330); g.bezierCurveTo(500, 230, 430, 196, 350, 196); g.bezierCurveTo(270, 196, 200, 230, 176, 330); g.closePath(); ink(g, o.scarf); g.save(); g.clip(); g.fillStyle = "rgba(255,255,255,.75)"; for (let k = 0; k < 14; k++) { ell(g, 190 + (k * 97) % 330, 110 + (k * 53) % 200, 9, 9); g.fill(); } g.restore(); }
   if (o.hair === "helmet") { g.beginPath(); g.moveTo(180, 236); g.bezierCurveTo(180, 50, 520, 50, 520, 236); g.closePath(); ink(g, "#f4c23c"); rr(g, 160, 218, 380, 34, 17); ink(g, "#f4c23c"); g.beginPath(); g.moveTo(350, 92); g.lineTo(350, 216); ink(g, null, 8); }
   if (o.hair === "cap") { g.beginPath(); g.moveTo(182, 240); g.bezierCurveTo(180, 74, 520, 74, 518, 240); g.closePath(); ink(g, o.scarf); rr(g, 210, 222, 330, 34, 17); ink(g, mixc(o.scarf, "#301040", 0.25)); }
+  if (p.back) { // seen from behind: hair (or hat) covers the head, no face
+    if (!["kerchief", "helmet", "cap"].includes(o.hair) && o.hair !== "bald") { g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(180, 110, 520, 110, 510, 280); g.bezierCurveTo(516, 380, 450, 430, 350, 430); g.bezierCurveTo(250, 430, 184, 380, 190, 280); g.closePath(); ink(g, hc); if (o.hair === "band") { rr(g, 176, 212, 348, 46, 16); ink(g, "#fff6e2", 8); g.beginPath(); g.moveTo(350, 236); g.lineTo(300, 320); g.lineTo(334, 326); g.lineTo(350, 236); g.lineTo(404, 316); g.lineTo(374, 330); g.closePath(); ink(g, "#fff6e2", 7); } }
+    if (o.hair === "kerchief" || o.hair === "cap") { g.beginPath(); g.moveTo(182, 240); g.bezierCurveTo(180, 330, 230, 420, 350, 420); g.bezierCurveTo(470, 420, 520, 330, 518, 240); g.closePath(); ink(g, o.hair === "cap" ? o.hairCol : o.scarf); if (o.hair === "cap") { rr(g, 180, 214, 340, 36, 14); ink(g, o.scarf); } }
+    g.restore(); if (armL > 1.2) arm(-1, armL, foreL); if (armR > 1.2) arm(1, armR, foreR); g.restore(); return;
+  }
   // face
   const ex = 64, ey = 312, lx = look * 17, ly = lookY * 12;
   for (const s of [-1, 1]) {
@@ -281,6 +289,7 @@ export class Film {
     g.globalCompositeOperation = "screen"; g.globalAlpha = env.bloom ?? 0.2; g.imageSmoothingQuality = "high"; g.drawImage(this.small, 0, 0, W, H); g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
   }
   frame(f) {
+    evict();
     const t = f / FPS, a = this.actAt(t), i = this.acts.indexOf(a), g = this.g, D = 7 / FPS;
     this.render(a, t, g);
     const n = this.acts[i + 1];

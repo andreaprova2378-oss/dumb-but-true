@@ -1,0 +1,922 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.1
+ },
+ {
+  "word": "man",
+  "start": 0.12,
+  "end": 0.34
+ },
+ {
+  "word": "used",
+  "start": 0.36,
+  "end": 0.58
+ },
+ {
+  "word": "an",
+  "start": 0.6,
+  "end": 0.74
+ },
+ {
+  "word": "umbrella",
+  "start": 0.76,
+  "end": 1.18
+ },
+ {
+  "word": "in",
+  "start": 1.2,
+  "end": 1.3
+ },
+ {
+  "word": "the",
+  "start": 1.32,
+  "end": 1.42
+ },
+ {
+  "word": "rain,",
+  "start": 1.44,
+  "end": 1.78
+ },
+ {
+  "word": "so",
+  "start": 1.8,
+  "end": 2.06
+ },
+ {
+  "word": "people",
+  "start": 2.08,
+  "end": 2.34
+ },
+ {
+  "word": "threw",
+  "start": 2.36,
+  "end": 2.62
+ },
+ {
+  "word": "trash",
+  "start": 2.64,
+  "end": 2.94
+ },
+ {
+  "word": "at",
+  "start": 2.96,
+  "end": 3.06
+ },
+ {
+  "word": "him,",
+  "start": 3.08,
+  "end": 3.22
+ },
+ {
+  "word": "and",
+  "start": 3.24,
+  "end": 3.34
+ },
+ {
+  "word": "tried",
+  "start": 3.36,
+  "end": 3.62
+ },
+ {
+  "word": "to",
+  "start": 3.64,
+  "end": 3.74
+ },
+ {
+  "word": "run",
+  "start": 3.76,
+  "end": 3.94
+ },
+ {
+  "word": "him",
+  "start": 3.96,
+  "end": 4.18
+ },
+ {
+  "word": "over.",
+  "start": 4.2,
+  "end": 4.403
+ },
+ {
+  "word": "Because",
+  "start": 4.603,
+  "end": 4.843
+ },
+ {
+  "word": "back",
+  "start": 4.863,
+  "end": 5.043
+ },
+ {
+  "word": "then,",
+  "start": 5.063,
+  "end": 5.283
+ },
+ {
+  "word": "men",
+  "start": 5.303,
+  "end": 5.483
+ },
+ {
+  "word": "did",
+  "start": 5.503,
+  "end": 5.643
+ },
+ {
+  "word": "not",
+  "start": 5.663,
+  "end": 5.843
+ },
+ {
+  "word": "carry",
+  "start": 5.863,
+  "end": 6.123
+ },
+ {
+  "word": "umbrellas.",
+  "start": 6.143,
+  "end": 6.843
+ },
+ {
+  "word": "If",
+  "start": 7.043,
+  "end": 7.093
+ },
+ {
+  "word": "you",
+  "start": 7.063,
+  "end": 7.163
+ },
+ {
+  "word": "were",
+  "start": 7.183,
+  "end": 7.283
+ },
+ {
+  "word": "rich,",
+  "start": 7.303,
+  "end": 7.603
+ },
+ {
+  "word": "you",
+  "start": 7.623,
+  "end": 7.763
+ },
+ {
+  "word": "took",
+  "start": 7.783,
+  "end": 7.923
+ },
+ {
+  "word": "a",
+  "start": 7.943,
+  "end": 8.083
+ },
+ {
+  "word": "coach.",
+  "start": 8.103,
+  "end": 8.577
+ },
+ {
+  "word": "If",
+  "start": 8.777,
+  "end": 8.827
+ },
+ {
+  "word": "you",
+  "start": 8.797,
+  "end": 8.937
+ },
+ {
+  "word": "were",
+  "start": 8.957,
+  "end": 9.097
+ },
+ {
+  "word": "poor,",
+  "start": 9.117,
+  "end": 9.377
+ },
+ {
+  "word": "you",
+  "start": 9.397,
+  "end": 9.537
+ },
+ {
+  "word": "got",
+  "start": 9.557,
+  "end": 9.777
+ },
+ {
+  "word": "wet.",
+  "start": 9.797,
+  "end": 10.223
+ },
+ {
+  "word": "An",
+  "start": 10.422,
+  "end": 10.473
+ },
+ {
+  "word": "umbrella",
+  "start": 10.442,
+  "end": 10.862
+ },
+ {
+  "word": "meant",
+  "start": 10.882,
+  "end": 11.062
+ },
+ {
+  "word": "you",
+  "start": 11.082,
+  "end": 11.182
+ },
+ {
+  "word": "were",
+  "start": 11.202,
+  "end": 11.342
+ },
+ {
+  "word": "weak,",
+  "start": 11.363,
+  "end": 11.622
+ },
+ {
+  "word": "and",
+  "start": 11.642,
+  "end": 11.823
+ },
+ {
+  "word": "broke.",
+  "start": 11.843,
+  "end": 12.285
+ },
+ {
+  "word": "He",
+  "start": 12.485,
+  "end": 12.535
+ },
+ {
+  "word": "didn't",
+  "start": 12.545,
+  "end": 12.845
+ },
+ {
+  "word": "care.",
+  "start": 12.865,
+  "end": 13.312
+ },
+ {
+  "word": "He",
+  "start": 13.512,
+  "end": 13.592
+ },
+ {
+  "word": "was",
+  "start": 13.612,
+  "end": 13.832
+ },
+ {
+  "word": "dry.",
+  "start": 13.852,
+  "end": 14.434
+ },
+ {
+  "word": "But",
+  "start": 14.634,
+  "end": 14.684
+ },
+ {
+  "word": "the",
+  "start": 14.654,
+  "end": 14.754
+ },
+ {
+  "word": "coach",
+  "start": 14.774,
+  "end": 15.074
+ },
+ {
+  "word": "drivers",
+  "start": 15.094,
+  "end": 15.554
+ },
+ {
+  "word": "hated",
+  "start": 15.574,
+  "end": 15.954
+ },
+ {
+  "word": "him",
+  "start": 15.974,
+  "end": 16.114
+ },
+ {
+  "word": "the",
+  "start": 16.134,
+  "end": 16.274
+ },
+ {
+  "word": "most.",
+  "start": 16.294,
+  "end": 16.683
+ },
+ {
+  "word": "You",
+  "start": 16.883,
+  "end": 16.963
+ },
+ {
+  "word": "see,",
+  "start": 16.983,
+  "end": 17.123
+ },
+ {
+  "word": "rain",
+  "start": 17.143,
+  "end": 17.483
+ },
+ {
+  "word": "was",
+  "start": 17.503,
+  "end": 17.643
+ },
+ {
+  "word": "their",
+  "start": 17.663,
+  "end": 17.843
+ },
+ {
+  "word": "best",
+  "start": 17.863,
+  "end": 18.243
+ },
+ {
+  "word": "day.",
+  "start": 18.263,
+  "end": 18.519
+ },
+ {
+  "word": "Everybody",
+  "start": 18.719,
+  "end": 19.159
+ },
+ {
+  "word": "paid",
+  "start": 19.179,
+  "end": 19.439
+ },
+ {
+  "word": "for",
+  "start": 19.459,
+  "end": 19.559
+ },
+ {
+  "word": "a",
+  "start": 19.579,
+  "end": 19.679
+ },
+ {
+  "word": "ride",
+  "start": 19.699,
+  "end": 20.039
+ },
+ {
+  "word": "home.",
+  "start": 20.059,
+  "end": 20.427
+ },
+ {
+  "word": "And",
+  "start": 20.627,
+  "end": 20.677
+ },
+ {
+  "word": "now,",
+  "start": 20.627,
+  "end": 20.867
+ },
+ {
+  "word": "one",
+  "start": 20.887,
+  "end": 21.107
+ },
+ {
+  "word": "guy",
+  "start": 21.127,
+  "end": 21.387
+ },
+ {
+  "word": "walks",
+  "start": 21.407,
+  "end": 21.707
+ },
+ {
+  "word": "right",
+  "start": 21.727,
+  "end": 21.907
+ },
+ {
+  "word": "past",
+  "start": 21.927,
+  "end": 22.227
+ },
+ {
+  "word": "them,",
+  "start": 22.247,
+  "end": 22.427
+ },
+ {
+  "word": "dry,",
+  "start": 22.447,
+  "end": 22.747
+ },
+ {
+  "word": "for",
+  "start": 22.767,
+  "end": 22.947
+ },
+ {
+  "word": "free.",
+  "start": 22.967,
+  "end": 23.28
+ },
+ {
+  "word": "So",
+  "start": 23.48,
+  "end": 23.53
+ },
+ {
+  "word": "they",
+  "start": 23.54,
+  "end": 23.72
+ },
+ {
+  "word": "shouted",
+  "start": 23.74,
+  "end": 24.2
+ },
+ {
+  "word": "at",
+  "start": 24.22,
+  "end": 24.36
+ },
+ {
+  "word": "him.",
+  "start": 24.38,
+  "end": 24.655
+ },
+ {
+  "word": "They",
+  "start": 24.855,
+  "end": 24.935
+ },
+ {
+  "word": "splashed",
+  "start": 24.955,
+  "end": 25.535
+ },
+ {
+  "word": "him.",
+  "start": 25.555,
+  "end": 25.848
+ },
+ {
+  "word": "And",
+  "start": 26.048,
+  "end": 26.098
+ },
+ {
+  "word": "one",
+  "start": 26.108,
+  "end": 26.288
+ },
+ {
+  "word": "day,",
+  "start": 26.308,
+  "end": 26.528
+ },
+ {
+  "word": "a",
+  "start": 26.548,
+  "end": 26.688
+ },
+ {
+  "word": "driver",
+  "start": 26.708,
+  "end": 27.088
+ },
+ {
+  "word": "tried",
+  "start": 27.108,
+  "end": 27.288
+ },
+ {
+  "word": "to",
+  "start": 27.308,
+  "end": 27.408
+ },
+ {
+  "word": "run",
+  "start": 27.428,
+  "end": 27.608
+ },
+ {
+  "word": "him",
+  "start": 27.628,
+  "end": 27.768
+ },
+ {
+  "word": "over",
+  "start": 27.788,
+  "end": 27.968
+ },
+ {
+  "word": "with",
+  "start": 27.988,
+  "end": 28.088
+ },
+ {
+  "word": "his",
+  "start": 28.108,
+  "end": 28.248
+ },
+ {
+  "word": "own",
+  "start": 28.268,
+  "end": 28.488
+ },
+ {
+  "word": "horses!",
+  "start": 28.508,
+  "end": 29.037
+ },
+ {
+  "word": "He",
+  "start": 29.237,
+  "end": 29.357
+ },
+ {
+  "word": "jumped.",
+  "start": 29.377,
+  "end": 29.946
+ },
+ {
+  "word": "He",
+  "start": 30.146,
+  "end": 30.196
+ },
+ {
+  "word": "closed",
+  "start": 30.206,
+  "end": 30.586
+ },
+ {
+  "word": "his",
+  "start": 30.606,
+  "end": 30.786
+ },
+ {
+  "word": "umbrella.",
+  "start": 30.806,
+  "end": 31.478
+ },
+ {
+  "word": "And",
+  "start": 31.678,
+  "end": 31.728
+ },
+ {
+  "word": "he",
+  "start": 31.698,
+  "end": 31.798
+ },
+ {
+  "word": "beat",
+  "start": 31.818,
+  "end": 32.038
+ },
+ {
+  "word": "the",
+  "start": 32.058,
+  "end": 32.158
+ },
+ {
+  "word": "driver",
+  "start": 32.178,
+  "end": 32.638
+ },
+ {
+  "word": "with",
+  "start": 32.658,
+  "end": 32.838
+ },
+ {
+  "word": "it.",
+  "start": 32.858,
+  "end": 33.104
+ },
+ {
+  "word": "The",
+  "start": 33.304,
+  "end": 33.354
+ },
+ {
+  "word": "next",
+  "start": 33.324,
+  "end": 33.584
+ },
+ {
+  "word": "day,",
+  "start": 33.604,
+  "end": 33.784
+ },
+ {
+  "word": "it",
+  "start": 33.804,
+  "end": 33.944
+ },
+ {
+  "word": "rained",
+  "start": 33.964,
+  "end": 34.344
+ },
+ {
+  "word": "again.",
+  "start": 34.364,
+  "end": 34.748
+ },
+ {
+  "word": "And",
+  "start": 34.948,
+  "end": 34.998
+ },
+ {
+  "word": "he",
+  "start": 34.968,
+  "end": 35.108
+ },
+ {
+  "word": "walked",
+  "start": 35.128,
+  "end": 35.388
+ },
+ {
+  "word": "out",
+  "start": 35.408,
+  "end": 35.628
+ },
+ {
+  "word": "again.",
+  "start": 35.648,
+  "end": 36.081
+ },
+ {
+  "word": "He",
+  "start": 36.281,
+  "end": 36.331
+ },
+ {
+  "word": "did",
+  "start": 36.341,
+  "end": 36.521
+ },
+ {
+  "word": "that",
+  "start": 36.541,
+  "end": 36.721
+ },
+ {
+  "word": "for",
+  "start": 36.741,
+  "end": 36.921
+ },
+ {
+  "word": "thirty",
+  "start": 36.941,
+  "end": 37.401
+ },
+ {
+  "word": "years.",
+  "start": 37.421,
+  "end": 37.786
+ },
+ {
+  "word": "Thirty",
+  "start": 37.986,
+  "end": 38.306
+ },
+ {
+  "word": "years",
+  "start": 38.326,
+  "end": 38.586
+ },
+ {
+  "word": "of",
+  "start": 38.606,
+  "end": 38.775
+ },
+ {
+  "word": "rain.",
+  "start": 38.795,
+  "end": 39.248
+ },
+ {
+  "word": "Thirty",
+  "start": 39.448,
+  "end": 39.688
+ },
+ {
+  "word": "years",
+  "start": 39.708,
+  "end": 39.968
+ },
+ {
+  "word": "of",
+  "start": 39.988,
+  "end": 40.168
+ },
+ {
+  "word": "trash.",
+  "start": 40.188,
+  "end": 40.669
+ },
+ {
+  "word": "And",
+  "start": 40.869,
+  "end": 40.949
+ },
+ {
+  "word": "slowly,",
+  "start": 40.969,
+  "end": 41.389
+ },
+ {
+  "word": "very",
+  "start": 41.409,
+  "end": 41.669
+ },
+ {
+  "word": "slowly,",
+  "start": 41.689,
+  "end": 42.149
+ },
+ {
+  "word": "a",
+  "start": 42.169,
+  "end": 42.269
+ },
+ {
+  "word": "second",
+  "start": 42.289,
+  "end": 42.629
+ },
+ {
+  "word": "umbrella",
+  "start": 42.649,
+  "end": 43.149
+ },
+ {
+  "word": "opened.",
+  "start": 43.169,
+  "end": 43.528
+ },
+ {
+  "word": "Then",
+  "start": 43.728,
+  "end": 43.968
+ },
+ {
+  "word": "ten.",
+  "start": 43.988,
+  "end": 44.482
+ },
+ {
+  "word": "Then",
+  "start": 44.682,
+  "end": 44.802
+ },
+ {
+  "word": "a",
+  "start": 44.822,
+  "end": 45.042
+ },
+ {
+  "word": "hundred.",
+  "start": 45.062,
+  "end": 45.628
+ },
+ {
+  "word": "And",
+  "start": 45.828,
+  "end": 45.878
+ },
+ {
+  "word": "for",
+  "start": 45.888,
+  "end": 46.028
+ },
+ {
+  "word": "a",
+  "start": 46.048,
+  "end": 46.148
+ },
+ {
+  "word": "while,",
+  "start": 46.168,
+  "end": 46.508
+ },
+ {
+  "word": "people",
+  "start": 46.528,
+  "end": 46.828
+ },
+ {
+  "word": "even",
+  "start": 46.848,
+  "end": 47.068
+ },
+ {
+  "word": "had",
+  "start": 47.088,
+  "end": 47.228
+ },
+ {
+  "word": "a",
+  "start": 47.248,
+  "end": 47.348
+ },
+ {
+  "word": "new",
+  "start": 47.368,
+  "end": 47.508
+ },
+ {
+  "word": "name",
+  "start": 47.528,
+  "end": 47.748
+ },
+ {
+  "word": "for",
+  "start": 47.768,
+  "end": 47.868
+ },
+ {
+  "word": "the",
+  "start": 47.888,
+  "end": 48.028
+ },
+ {
+  "word": "umbrella.",
+  "start": 48.048,
+  "end": 48.591
+ },
+ {
+  "word": "They",
+  "start": 48.791,
+  "end": 48.911
+ },
+ {
+  "word": "called",
+  "start": 48.931,
+  "end": 49.151
+ },
+ {
+  "word": "it,",
+  "start": 49.171,
+  "end": 49.311
+ },
+ {
+  "word": "a",
+  "start": 49.331,
+  "end": 49.408
+ },
+ {
+  "word": "Hanway.",
+  "start": 49.428,
+  "end": 50.089
+ },
+ {
+  "word": "That",
+  "start": 50.289,
+  "end": 50.409
+ },
+ {
+  "word": "was",
+  "start": 50.429,
+  "end": 50.649
+ },
+ {
+  "word": "his",
+  "start": 50.669,
+  "end": 50.929
+ },
+ {
+  "word": "name.",
+  "start": 50.949,
+  "end": 51.406
+ }
+]

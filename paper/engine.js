@@ -1,0 +1,312 @@
+// Paper engine: the channel's own look. A pop-up paper diorama (three.js, soft light, cut-paper edges) with cut-out
+// puppets (coloured skin, white sticker border), one-word captions and torn-paper transitions between acts.
+import * as THREE from "three";
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
+export { THREE };
+export const FPS = 30, W = 1080, H = 1920;
+export const V = (x, y, z) => new THREE.Vector3(x, y, z);
+export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+export const lerp = (a, b, t) => a + (b - a) * t;
+export const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
+export const ramp = (t, a, b) => smooth((t - a) / (b - a));
+export const back = (x) => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; }; // overshoot pop
+export const hh = (i, s = 0) => { const v = Math.sin(i * 127.1 + s * 311.7) * 43758.5453; return v - Math.floor(v); };
+export const mixc = (a, b, t) => "#" + new THREE.Color(a).convertLinearToSRGB().lerp(new THREE.Color(b).convertLinearToSRGB(), t).convertSRGBToLinear().getHexString();
+export const LINE = "#40263a";
+
+// ---------------- canvas textures ----------------
+const texs = new Map();
+export const tex = (key, w, h, draw, repeat) => {
+  let t = texs.get(key);
+  if (!t) {
+    const c = document.createElement("canvas"); c.width = w; c.height = h; draw(c.getContext("2d"), w, h);
+    t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+    if (repeat) { t.wrapS = t.wrapT = THREE.RepeatWrapping; }
+    texs.set(key, t);
+  }
+  return t;
+};
+/** gouache-like mottling: soft strokes around a base colour */
+export const gouache = (g, w, h, base, n = 260, amt = 0.1, seed = 1, long = 1) => {
+  g.fillStyle = base; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < n; i++) {
+    const x = hh(i, seed) * w, y = hh(i, seed + 1) * h, r = (0.03 + 0.09 * hh(i, seed + 2)) * w, l = hh(i, seed + 3) > 0.5;
+    g.fillStyle = l ? `rgba(255,244,220,${amt * hh(i, seed + 4)})` : `rgba(50,24,70,${amt * hh(i, seed + 4)})`;
+    for (const ox of [0, -w, w]) for (const oy of [0, -h, h]) { g.beginPath(); g.ellipse(x + ox, y + oy, r * long, r * 0.45, 0.2 * (hh(i, 9) - 0.5), 0, 7); g.fill(); }
+  }
+};
+const grainTex = () => tex("grain", 512, 512, (g) => {
+  const d = g.createImageData(512, 512);
+  for (let i = 0; i < 512 * 512; i++) { const x = i % 512, y = i >> 9; let v = 128 + (hh(i, 3) - 0.5) * 46 + 9 * Math.sin(y * 0.9 + 3 * Math.sin(x * 0.02)) * hh(y, 5); d.data.set([v, v, v, 255], i * 4); }
+  g.putImageData(d, 0, 0);
+  g.strokeStyle = "rgba(255,255,255,.35)"; for (let k = 0; k < 260; k++) { g.lineWidth = 1; g.beginPath(); const x = hh(k, 1) * 512, y = hh(k, 2) * 512; g.moveTo(x, y); g.quadraticCurveTo(x + 8, y + 5 * hh(k, 4), x + 16 * hh(k, 5), y + 9); g.stroke(); }
+}, true);
+
+// ---------------- paper material ----------------
+const U = { uGrain: { value: null }, uGrainAmt: { value: 0.16 } };
+export const paper = (opt = {}) => {
+  U.uGrain.value ??= grainTex();
+  const m = new THREE.MeshLambertMaterial({ vertexColors: true, ...opt, side: opt.side ?? THREE.FrontSide });
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, U);
+    sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 fdim; varying vec4 vF; varying vec3 vWP; varying vec3 vWN;")
+      .replace("#include <project_vertex>", `#include <project_vertex>
+        vF = fdim; vec4 wp = vec4(transformed,1.0); vec3 wn = normal;
+        #ifdef USE_INSTANCING
+        wp = instanceMatrix * wp; wn = mat3(instanceMatrix) * wn;
+        #endif
+        vWP = (modelMatrix * wp).xyz; vWN = normalize(mat3(modelMatrix) * wn);`);
+    sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec4 vF; varying vec3 vWP; varying vec3 vWN; uniform sampler2D uGrain; uniform float uGrainAmt;")
+      .replace("#include <color_fragment>", `#include <color_fragment>
+        vec3 an = abs(vWN); vec2 guv = an.y > .6 ? vWP.xz : an.x > an.z ? vWP.zy : vWP.xy;
+        float dist = length(vWP - cameraPosition);
+        float gs = dist < 6. ? 1.6 : dist < 25. ? .5 : .12;
+        diffuseColor.rgb *= 1.0 + (texture2D(uGrain, guv * gs).r - .5) * uGrainAmt * 2.;
+        if (vF.z > 0.) {                                   // cut-paper edge: thin dark outline, pale worn rim inside it
+          vec2 q = min(vF.xy, vF.zw - vF.xy); float e = min(q.x, q.y), px = max(fwidth(vF.x), fwidth(vF.y));
+          float lw = max(.012, px * 1.1), rim = max(.05, px * 3.2);
+          diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.22 + .05, (1. - smoothstep(rim * .5, rim, e)) * .75);
+          diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(.34,.24,.36), (1. - smoothstep(lw * .5, lw, e)) * .85 * smoothstep(160., 40., dist));
+        }`);
+  };
+  m.customProgramCacheKey = () => "paper1";
+  return m;
+};
+const setCol = (g, c) => { const k = new THREE.Color(c), n = g.attributes.position.count, a = new Float32Array(n * 3); for (let i = 0; i < n; i++) a.set([k.r, k.g, k.b], i * 3); g.setAttribute("color", new THREE.BufferAttribute(a, 3)); return g; };
+/** make any geometry usable by paper(): vertex colour + (optional) edge coordinates */
+export const prep = (g, col = "#ffffff") => {
+  if (!g.attributes.fdim) g.setAttribute("fdim", new THREE.BufferAttribute(new Float32Array(g.attributes.position.count * 4), 4));
+  return setCol(g.index ? g.toNonIndexed() : g, col);
+};
+/** box standing on y0 with paper edges; tile = metres per texture repeat (0 = stretch once) */
+export const box = (w, h, d, col, x = 0, y = 0, z = 0, ry = 0, tile = 0, rz = 0) => {
+  const g = new THREE.BoxGeometry(w, h, d), uv = g.attributes.uv, f = new Float32Array(24 * 4), dims = [[d, h], [d, h], [w, d], [w, d], [w, h], [w, h]];
+  for (let i = 0; i < 24; i++) { const [a, b] = dims[i >> 2], u = uv.getX(i), v = uv.getY(i); f.set([u * a, v * b, a, b], i * 4); if (tile) uv.setXY(i, (u * a) / tile, (v * b) / tile); }
+  g.setAttribute("fdim", new THREE.BufferAttribute(f, 4));
+  g.translate(0, h / 2, 0); if (rz) g.rotateZ(rz); if (ry) g.rotateY(ry); g.translate(x, y, z);
+  return prep(g, col);
+};
+/** flat polygon list [[a,b,c,d]...] as quads with edges (roofs, ramps) */
+export const quad = (a, b, c, d, col, tile = 0) => {
+  const g = new THREE.BufferGeometry(), w = a.distanceTo(b), h = b.distanceTo(c), P = [a, b, c, a, c, d], Q = [[0, 0], [1, 0], [1, 1], [0, 0], [1, 1], [0, 1]];
+  g.setAttribute("position", new THREE.BufferAttribute(new Float32Array(P.flatMap((p) => [p.x, p.y, p.z])), 3));
+  g.setAttribute("uv", new THREE.BufferAttribute(new Float32Array(Q.flatMap(([u, v]) => tile ? [(u * w) / tile, (v * h) / tile] : [u, v])), 2));
+  g.setAttribute("fdim", new THREE.BufferAttribute(new Float32Array(Q.flatMap(([u, v]) => [u * w, v * h, w, h])), 4));
+  g.computeVertexNormals(); return setCol(g, col);
+};
+export const merged = (list, mat, shadow = true) => { const m = new THREE.Mesh(mergeGeometries(list), mat); m.castShadow = m.receiveShadow = shadow; return m; };
+/** extruded cardboard sheet from an outline in x/z, thickness h upwards from y0 */
+export const sheet = (pts, h, col, y0 = 0) => {
+  const s = new THREE.Shape(pts.map(([x, z]) => new THREE.Vector2(x, -z)));
+  const g = new THREE.ExtrudeGeometry(s, { depth: h, bevelEnabled: false }); g.rotateX(-Math.PI / 2); g.translate(0, y0, 0);
+  return prep(g, col);
+};
+
+// ---------------- cards (cut-out drawings) ----------------
+/** white sticker border + paper shading around whatever draw() paints */
+export const sticker = (key, w, h, draw, border = 13, s = 1) => tex(`${key}@${s}`, w * s, h * s, (g) => {
+  const a = document.createElement("canvas"); a.width = w * s; a.height = h * s; const q = a.getContext("2d"); q.scale(s, s); q.lineJoin = q.lineCap = "round"; draw(q, w, h);
+  q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = "source-atop";
+  const gr = q.createLinearGradient(0, 0, w * s, h * s * 0.35); gr.addColorStop(0, "rgba(255,240,205,.14)"); gr.addColorStop(0.45, "rgba(255,255,255,0)"); gr.addColorStop(1, "rgba(60,20,80,.2)"); q.fillStyle = gr; q.fillRect(0, 0, w * s, h * s);
+  if (border) {
+    const b = document.createElement("canvas"); b.width = w * s; b.height = h * s; const e = b.getContext("2d");
+    for (let k = 0; k < 28; k++) e.drawImage(a, Math.cos((k / 28) * 6.2832) * border * s, Math.sin((k / 28) * 6.2832) * border * s);
+    e.globalCompositeOperation = "source-in"; e.fillStyle = "#fff8ea"; e.fillRect(0, 0, w * s, h * s);
+    g.drawImage(b, 0, 0);
+  }
+  g.drawImage(a, 0, 0);
+});
+const cardGeo = new THREE.PlaneGeometry(1, 1); cardGeo.translate(0, 0.5, 0);
+const midGeo = new THREE.PlaneGeometry(1, 1);
+/** per-frame pool of cards: S.card(texture, pos, w, h, opts) */
+export class Stage {
+  constructor(scene) { this.scene = scene; this.pool = []; this.n = 0; this.tint = new THREE.Color("#ffffff"); }
+  begin() { this.n = 0; }
+  card(t, [x, y, z], w, h, o = {}) {
+    let m = this.pool[this.n];
+    if (!m) { m = new THREE.Mesh(cardGeo, new THREE.MeshBasicMaterial({ transparent: true, alphaTest: 0.35, side: THREE.DoubleSide })); m.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, alphaTest: 0.5, side: THREE.DoubleSide }); this.pool.push(m); this.scene.add(m); }
+    this.n++;
+    m.visible = true; m.geometry = o.mid ? midGeo : cardGeo; m.material.map = t; m.customDepthMaterial.map = t; m.material.alphaTest = o.soft ? 0.004 : 0.35; m.material.depthWrite = !o.soft;
+    m.material.opacity = o.opacity ?? 1; m.material.fog = o.fog ?? true; m.castShadow = !o.soft && o.shadow !== false; m.renderOrder = o.order ?? (o.soft ? 5 : 0);
+    m.material.color.copy(o.lit ? new THREE.Color("#ffffff") : this.tint); if (o.color) m.material.color.multiply(new THREE.Color(o.color));
+    m.position.set(x, y, z); m.scale.set(o.flip ? -w : w, h, 1); m.rotation.set(0, 0, 0);
+    if (o.flat) { m.rotation.set(-Math.PI / 2, 0, o.rot ?? 0); }
+    else if (o.yaw !== undefined) { m.rotation.order = "YXZ"; m.rotation.set(o.pitch ?? 0, o.yaw, o.rot ?? 0); }
+    else { m.rotation.order = "YXZ"; m.rotation.set(o.full ? Math.asin(clamp((y - this.cam.position.y) / this.cam.position.distanceTo(m.position), -1, 1)) : 0, Math.atan2(this.cam.position.x - x, this.cam.position.z - z), o.rot ?? 0); }
+    m.updateMatrixWorld(); m.material.needsUpdate = m.userData.t === undefined; m.userData.t = 1;
+    return m;
+  }
+  /** soft contact shadow on the ground */
+  blob(x, y, z, r, a = 0.4) { this.card(tex("blob", 128, 128, (g) => { const q = g.createRadialGradient(64, 64, 4, 64, 64, 62); q.addColorStop(0, "rgba(40,16,60,.9)"); q.addColorStop(1, "rgba(40,16,60,0)"); g.fillStyle = q; g.fillRect(0, 0, 128, 128); }), [x, y + 0.03, z], r * 2, r * 1.3, { flat: true, mid: true, soft: true, opacity: a, lit: true, order: 1 }); }
+  end() { for (let i = this.n; i < this.pool.length; i++) this.pool[i].visible = false; }
+}
+
+// ---------------- puppets ----------------
+const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
+const ell = (g, x, y, a, b, rot = 0, s = 0, e = 7) => { g.beginPath(); g.ellipse(x, y, a, b, rot, s, e); };
+const ink = (g, fill, lw = 9) => { if (fill) { g.fillStyle = fill; g.fill(); } if (lw) { g.strokeStyle = LINE; g.lineWidth = lw; g.stroke(); } };
+/** o = who (skin, top, topCol, pants, hair, hairCol, glasses, moustache, old, scarf...), p = pose. 700 x 1000 units, soles at y 965. */
+export const puppet = (g, o, p) => {
+  const { armL = 0.18, armR = 0.18, foreL = 0.1, foreR = 0.1, tilt = 0, lean = 0, eyes = "open", brow = 0, mouth = "flat", look = 0, lookY = 0, step = null, bow = 0, hold = null } = p;
+  const top = o.topCol, skin = o.skin, dark = mixc(skin, "#7a2a3a", 0.35);
+  const L = step === null ? [0, 0] : [Math.max(0, Math.sin(step)) * 46, Math.max(0, -Math.sin(step)) * 46], sx = step === null ? 0 : Math.cos(step) * 34;
+  // legs
+  if (!o.robe) [[-58, L[0], sx], [58, L[1], -sx]].forEach(([x, up, dx]) => {
+    g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x + dx, 925 - up); g.strokeStyle = LINE; g.lineWidth = 86; g.stroke(); g.strokeStyle = o.pants; g.lineWidth = 68; g.stroke();
+    ell(g, 350 + x + dx + Math.sign(x) * 12, 940 - up, 56, 28); ink(g, o.shoes ?? "#3a2a3c");
+  });
+  g.save(); g.translate(350, 760); g.rotate(lean + bow); g.translate(-350, -760);
+  const arm = (side, a, f) => {
+    const x0 = 350 + side * 112, y0 = 505, a1 = side * a, x1 = x0 + Math.sin(a1) * 112, y1 = y0 + Math.cos(a1) * 112, a2 = side * (a + f), x2 = x1 + Math.sin(a2) * 112, y2 = y1 + Math.cos(a2) * 112;
+    ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 36, 34); ink(g, skin);
+    for (const [c, w] of [[LINE, 84], [mixc(top, "#5a2a6a", 0.1), 66]]) { g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.lineTo(x2, y2); g.strokeStyle = c; g.lineWidth = w; g.stroke(); }
+    ell(g, x0, y0, 11, 11); ink(g, "#e9b94a", 5); // brass puppet pin
+    return [x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24];
+  };
+  if (armL <= 1.2) arm(-1, armL, foreL); if (armR <= 1.2 && !p.frontR) arm(1, armR, foreR);
+  // torso
+  const bot = o.robe ? 940 : 780, bw = o.robe ? 190 : 158;
+  g.beginPath(); g.moveTo(268, 440); g.bezierCurveTo(215, 450, 212, 520, 350 - bw, bot - 30); g.quadraticCurveTo(350 - bw, bot, 350 - bw + 34, bot); g.lineTo(350 + bw - 34, bot); g.quadraticCurveTo(350 + bw, bot, 350 + bw, bot - 30); g.bezierCurveTo(488, 520, 485, 450, 432, 440); g.closePath(); ink(g, top);
+  g.save(); g.clip();
+  if (o.top === "suit") {
+    g.beginPath(); g.moveTo(290, 430); g.lineTo(350, 610); g.lineTo(410, 430); g.closePath(); ink(g, "#fff6e2", 7);
+    g.beginPath(); g.moveTo(335, 455); g.lineTo(365, 455); g.lineTo(374, 570); g.lineTo(350, 602); g.lineTo(326, 570); g.closePath(); ink(g, o.tie ?? "#d8483a", 6);
+    for (const s of [-1, 1]) { g.beginPath(); g.moveTo(350 + s * 56, 430); g.lineTo(350 + s * 100, 520); g.lineTo(350 + s * 4, 640); ink(g, null, 8); }
+    ell(g, 350, 690, 9, 9); ink(g, "#e9b94a", 4);
+  } else if (o.top === "happi" || o.robe) {
+    g.beginPath(); g.moveTo(280, 425); g.lineTo(392, 640); g.moveTo(420, 425); g.lineTo(300, 640); g.strokeStyle = LINE; g.lineWidth = 46; g.stroke(); g.strokeStyle = o.trim ?? "#fff1d6"; g.lineWidth = 32; g.stroke();
+    g.fillStyle = o.belt ?? "#3a3560"; g.fillRect(150, 640, 400, 58); g.strokeStyle = LINE; g.lineWidth = 7; g.strokeRect(150, 640, 400, 58);
+  } else if (o.top === "apron") { rr(g, 262, 560, 176, 260, 26); ink(g, o.trim ?? "#fff1d6", 7); rr(g, 300, 640, 100, 66, 14); ink(g, null, 6); }
+  else { for (let k = 0; k < 6; k++) { g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(150, 470 + k * 62, 400, 24); } }
+  g.restore();
+  // head
+  g.save(); g.translate(350, 440); g.rotate(tilt); g.translate(-350, -440);
+  if (o.hair === "long" || o.hair === "bun") { ell(g, 350, 300, 190, 178); ink(g, o.hairCol); if (o.hair === "bun") { ell(g, 350, 112, 62, 52); ink(g, o.hairCol); } }
+  for (const s of [-1, 1]) { ell(g, 350 + s * 166, 318, 34, 40); ink(g, skin); }
+  g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(190, 120, 510, 120, 510, 280); g.bezierCurveTo(522, 400, 460, 462, 350, 462); g.bezierCurveTo(240, 462, 178, 400, 190, 280); g.closePath(); ink(g, skin);
+  g.save(); g.clip();
+  g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
+  g.restore();
+  g.fillStyle = "rgba(235,95,90,.38)"; for (const s of [-1, 1]) { ell(g, 350 + s * 108 + look * 6, 372, 34, 24); g.fill(); }
+  // hair + hats
+  const hc = o.hairCol, cap = (y, f) => { g.beginPath(); g.moveTo(183, y + 20); g.bezierCurveTo(170, 70, 530, 70, 517, y + 20); f(); g.closePath(); ink(g, hc); };
+  if (o.hair === "side") { g.beginPath(); g.moveTo(184, 312); g.bezierCurveTo(150, 90, 330, 70, 440, 120); g.bezierCurveTo(530, 140, 530, 250, 516, 312); g.bezierCurveTo(500, 240, 470, 214, 420, 206); g.bezierCurveTo(330, 232, 240, 210, 262, 178); g.bezierCurveTo(214, 214, 200, 260, 184, 312); g.closePath(); ink(g, hc); }
+  if (o.hair === "bald") for (const s of [-1, 1]) { g.beginPath(); g.moveTo(350 + s * 160, 220); g.bezierCurveTo(350 + s * 206, 230, 350 + s * 200, 320, 350 + s * 172, 336); g.bezierCurveTo(350 + s * 160, 300, 350 + s * 150, 260, 350 + s * 160, 220); g.closePath(); ink(g, hc, 7); }
+  if (o.hair === "short" || o.hair === "band") cap(240, () => { for (let k = 5; k >= 0; k--) g.quadraticCurveTo(183 + (k + 0.5) * 55.6, 205 + (k % 2) * 34, 183 + k * 55.6, k ? 232 : 260); });
+  if (o.hair === "long" || o.hair === "bun") cap(230, () => { g.bezierCurveTo(480, 190, 390, 170, 350, 168); g.bezierCurveTo(300, 170, 215, 190, 183, 250); });
+  if (o.hair === "band") { g.save(); g.translate(350, 214); rr(g, -176, -24, 352, 46, 18); ink(g, "#fff6e2", 8); g.fillStyle = "#3f73c4"; for (let k = -2; k <= 2; k++) { ell(g, k * 62, 0, 13, 13); g.fill(); } g.restore(); }
+  if (o.hair === "kerchief") { g.beginPath(); g.moveTo(176, 330); g.bezierCurveTo(140, 60, 560, 60, 524, 330); g.bezierCurveTo(500, 230, 430, 196, 350, 196); g.bezierCurveTo(270, 196, 200, 230, 176, 330); g.closePath(); ink(g, o.scarf); g.save(); g.clip(); g.fillStyle = "rgba(255,255,255,.75)"; for (let k = 0; k < 14; k++) { ell(g, 190 + (k * 97) % 330, 110 + (k * 53) % 200, 9, 9); g.fill(); } g.restore(); }
+  if (o.hair === "helmet") { g.beginPath(); g.moveTo(180, 236); g.bezierCurveTo(180, 50, 520, 50, 520, 236); g.closePath(); ink(g, "#f4c23c"); rr(g, 160, 218, 380, 34, 17); ink(g, "#f4c23c"); g.beginPath(); g.moveTo(350, 92); g.lineTo(350, 216); ink(g, null, 8); }
+  if (o.hair === "cap") { g.beginPath(); g.moveTo(182, 240); g.bezierCurveTo(180, 74, 520, 74, 518, 240); g.closePath(); ink(g, o.scarf); rr(g, 210, 222, 330, 34, 17); ink(g, mixc(o.scarf, "#301040", 0.25)); }
+  // face
+  const ex = 64, ey = 312, lx = look * 17, ly = lookY * 12;
+  for (const s of [-1, 1]) {
+    const x = 350 + s * ex + look * 8;
+    if (eyes === "happy") { g.beginPath(); g.arc(x, ey + 12, 28, 3.5, 5.92); g.strokeStyle = LINE; g.lineWidth = 12; g.stroke(); }
+    else if (eyes === "closed") { g.beginPath(); g.arc(x, ey - 8, 28, 0.45, 2.7); g.strokeStyle = LINE; g.lineWidth = 11; g.stroke(); }
+    else if (eyes === "squeeze") { g.beginPath(); g.moveTo(x + s * 26, ey - 20); g.lineTo(x - s * 18, ey); g.lineTo(x + s * 26, ey + 20); g.strokeStyle = LINE; g.lineWidth = 12; g.stroke(); }
+    else {
+      const wide = eyes === "wide"; ell(g, x, ey, wide ? 42 : 34, wide ? 46 : 38); ink(g, "#fffdf5", 8);
+      ell(g, x + lx, ey + ly, wide ? 12 : 18, wide ? 13 : 20); g.fillStyle = LINE; g.fill(); if (!wide) { ell(g, x + lx - 6, ey + ly - 7, 6, 6); g.fillStyle = "#fff"; g.fill(); }
+      if (eyes === "half" || eyes === "angry") { g.save(); ell(g, x, ey, 38, 42); g.clip(); g.translate(x, ey - 6); g.rotate(eyes === "angry" ? s * -0.32 : 0); g.fillStyle = dark; g.fillRect(-60, -70, 120, 66); g.fillStyle = LINE; g.fillRect(-60, -8, 120, 9); g.restore(); }
+    }
+    g.save(); g.translate(x, ey - (eyes === "wide" ? 72 : 58) - Math.abs(brow) * 4); g.rotate(s * -brow * 0.42); rr(g, -32, -8, 64, 17, 8); g.fillStyle = o.browCol ?? (o.hairCol === "#ffffff" ? "#cfc8d6" : o.hairCol ?? LINE); g.fill(); g.strokeStyle = LINE; g.lineWidth = 4; g.stroke(); g.restore();
+  }
+  if (o.glasses) { for (const s of [-1, 1]) { rr(g, 350 + s * ex + look * 8 - 50, ey - 46, 100, 92, 34); g.strokeStyle = o.glasses; g.lineWidth = 11; g.stroke(); } g.beginPath(); g.moveTo(336 + look * 8, ey - 8); g.lineTo(364 + look * 8, ey - 8); g.stroke(); }
+  const nx = 350 + look * 16; g.beginPath(); g.moveTo(nx - 13, 352); g.quadraticCurveTo(nx + 26 * (look < 0 ? -1 : 1), 350, nx + 2, 372); g.strokeStyle = dark; g.lineWidth = 9; g.stroke();
+  if (o.old) { g.strokeStyle = dark; g.lineWidth = 5; for (const s of [-1, 1]) { g.beginPath(); g.arc(350 + s * 70, 372, 34, s > 0 ? 0.1 : 2.2, s > 0 ? 0.95 : 3.04); g.stroke(); } }
+  const mx = 350 + look * 14, my = 412;
+  g.strokeStyle = LINE; g.lineWidth = 10;
+  const openM = (rx, ry, teeth, tongue) => { g.beginPath(); g.moveTo(mx - rx, my - 10); g.quadraticCurveTo(mx, my - 16, mx + rx, my - 10); g.bezierCurveTo(mx + rx, my + ry * 1.5, mx - rx, my + ry * 1.5, mx - rx, my - 10); g.closePath(); g.fillStyle = "#7a1f36"; g.fill(); g.save(); g.clip(); if (tongue) { ell(g, mx, my + ry, rx * 0.6, ry * 0.5); g.fillStyle = "#f0707a"; g.fill(); } if (teeth) { g.fillStyle = "#fffdf5"; g.fillRect(mx - rx, my - 20, rx * 2, 20); } g.restore(); g.stroke(); };
+  if (mouth === "flat") { g.beginPath(); g.moveTo(mx - 26, my); g.lineTo(mx + 26, my - 2); g.stroke(); }
+  if (mouth === "smile") { g.beginPath(); g.arc(mx, my - 24, 38, 0.5, 2.64); g.stroke(); }
+  if (mouth === "frown") { g.beginPath(); g.arc(mx, my + 32, 36, 3.75, 5.67); g.stroke(); }
+  if (mouth === "laugh") openM(62, 44, true, true);
+  if (mouth === "open") openM(34, 26, true, false);
+  if (mouth === "o") { ell(g, mx, my + 4, 22, 28); g.fillStyle = "#7a1f36"; g.fill(); g.stroke(); }
+  if (mouth === "grit") { rr(g, mx - 46, my - 20, 92, 36, 12); ink(g, "#fffdf5", 8); g.beginPath(); for (const k of [-22, 0, 22]) { g.moveTo(mx + k, my - 20); g.lineTo(mx + k, my + 16); } g.lineWidth = 4; g.stroke(); }
+  if (o.moustache) { for (const s of [-1, 1]) { g.beginPath(); g.moveTo(mx, 382); g.bezierCurveTo(mx + s * 34, 366, mx + s * 62, 384, mx + s * 74, 402); g.bezierCurveTo(mx + s * 40, 408, mx + s * 12, 404, mx, 396); g.closePath(); ink(g, o.moustache, 6); } }
+  if (p.sweat) { g.beginPath(); g.moveTo(520, 180); g.quadraticCurveTo(552, 236, 520, 240); g.quadraticCurveTo(488, 236, 520, 180); ink(g, "#9fdcf5", 6); }
+  if (p.tear) { for (const s of [-1, 1]) { ell(g, 350 + s * 70, 366, 10, 15); ink(g, "#9fdcf5", 5); } }
+  g.restore();
+  let hand = null;
+  if (armL > 1.2) arm(-1, armL, foreL); if (armR > 1.2 || p.frontR) hand = arm(1, armR, foreR);
+  if (hold && hand) hold(g, hand);
+  g.restore();
+};
+const q12 = (v) => typeof v === "number" ? Math.round(v * 24) / 24 : v;
+/** put a puppet in the scene; poses are quantised so redraws stay cheap. size = height in metres of the 1000-unit card */
+export const actor = (S, who, pos, pose = {}, o = {}) => {
+  const p = {}; for (const k in pose) p[k] = q12(pose[k]);
+  const size = o.size ?? 2, d = S.cam.position.distanceTo(V(pos[0], pos[1] + size * 0.6, pos[2])), s = d < size * 2.2 ? 2 : d < size * 6 ? 1 : 0.5;
+  const t = sticker("P" + who.id + JSON.stringify(p) + (o.key ?? ""), 700, 1000, (g) => puppet(g, who, p), 12, s);
+  S.blob(pos[0], o.ground ?? pos[1], pos[2], size * 0.3, 0.45);
+  return S.card(t, [pos[0], pos[1] - size * 0.035, pos[2]], size * 0.7, size, { flip: o.flip, rot: o.rot, yaw: o.yaw, color: o.color });
+};
+export const blinkAt = (t, i) => { const k = Math.floor(t / 2.7 + hh(i)), s = (t / 2.7 + hh(i) - k) * 2.7; return s < 0.12; };
+
+// ---------------- film ----------------
+export class Film {
+  /** words = words.json; acts = [{ from, to, group, env, keys: [[t, pos, look, fov]...], run(S, t, u) }] */
+  constructor({ words, acts, groups, envs, scene, sky, total, keywords = {}, overlay, shake }) {
+    Object.assign(this, { words, acts, groups, envs, scene, sky, total, keywords, overlay, shake });
+    this.r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); this.r.setSize(W, H, false);
+    this.r.shadowMap.enabled = true; this.r.shadowMap.type = THREE.PCFSoftShadowMap; this.r.toneMapping = THREE.NoToneMapping;
+    this.cam = new THREE.PerspectiveCamera(50, W / H, 0.1, 1600);
+    this.hemi = new THREE.HemisphereLight("#fff", "#888", 1); this.sun = new THREE.DirectionalLight("#fff", 2); this.sun.castShadow = true; this.sun.shadow.mapSize.set(2048, 2048); this.sun.shadow.bias = -0.0006; this.sun.shadow.normalBias = 0.06; this.sun.shadow.radius = 3;
+    scene.add(this.hemi, this.sun, this.sun.target); this.S = new Stage(scene); this.S.cam = this.cam; scene.fog = new THREE.Fog("#fff", 10, 100);
+    const cv = (w, h) => { const c = document.createElement("canvas"); c.width = w; c.height = h; return c; };
+    this.out = cv(W, H); this.g = this.out.getContext("2d"); this.prev = cv(W, H); this.small = cv(W / 4, H / 4);
+  }
+  actAt(t) { return this.acts.find((a) => t >= a.from && t < a.to) ?? this.acts[this.acts.length - 1]; }
+  path(a, t) {
+    const K = a.keys, n = K.length; if (n === 1 || t <= K[0][0]) return K[0]; if (t >= K[n - 1][0]) return K[n - 1];
+    let i = 0; while (t > K[i + 1][0]) i++; const [A, B] = [K[i], K[i + 1]], x = (t - A[0]) / (B[0] - A[0]), e = 0.35 * x + 0.65 * smooth(x), L = (p, q) => p.map((v, j) => lerp(v, q[j], e));
+    return [t, L(A[1], B[1]), L(A[2], B[2]), lerp(A[3], B[3], e)];
+  }
+  render(a, t, g) {
+    const env = typeof a.env === "function" ? a.env(t) : this.envs[a.env], [, p, l, fov] = this.path(a, t), k = this.shake?.(t) ?? 0;
+    this.cam.position.set(p[0] + 0.012 * Math.sin(t * 1.3), p[1] + 0.012 * Math.sin(t * 1.9), p[2]); this.cam.fov = fov;
+    this.cam.up.set(0, 1, 0); this.cam.lookAt(l[0] + k * Math.sin(t * 71), l[1] + k * Math.sin(t * 93), l[2]); this.cam.rotateZ((a.roll?.(t) ?? 0) + k * 0.05 * Math.sin(t * 57)); this.cam.updateProjectionMatrix(); this.cam.updateMatrixWorld();
+    for (const n in this.groups) this.groups[n].visible = a.group.split("+").includes(n);
+    this.hemi.color.set(env.sky2); this.hemi.groundColor.set(env.bounce); this.hemi.intensity = env.hemi; this.sun.color.set(env.sunCol); this.sun.intensity = env.sun;
+    const R = a.shadow ?? 60, c = V(...(a.center ?? l)), dir = V(...env.dir).normalize(); this.sun.target.position.copy(c); this.sun.position.copy(c).addScaledVector(dir, 300); this.sun.target.updateMatrixWorld();
+    const sc = this.sun.shadow.camera; sc.left = sc.bottom = -R; sc.right = sc.top = R; sc.near = 10; sc.far = 700; sc.updateProjectionMatrix(); this.sun.shadow.normalBias = R * 0.0016;
+    this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff");
+    this.sky(env, this.cam, t); this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
+    this.r.render(this.scene, this.cam);
+    g.globalCompositeOperation = "source-over"; g.filter = "none"; g.drawImage(this.r.domElement, 0, 0);
+    // bloom: a small, contrast-boosted, blurred copy added back
+    const s = this.small.getContext("2d"); s.globalCompositeOperation = "source-over"; s.filter = "brightness(.82) contrast(2.6) blur(9px)"; s.drawImage(g.canvas, 0, 0, W / 4, H / 4); s.filter = "none";
+    g.globalCompositeOperation = "screen"; g.globalAlpha = env.bloom ?? 0.2; g.imageSmoothingQuality = "high"; g.drawImage(this.small, 0, 0, W, H); g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
+  }
+  frame(f) {
+    const t = f / FPS, a = this.actAt(t), i = this.acts.indexOf(a), g = this.g, D = 7 / FPS;
+    this.render(a, t, g);
+    const n = this.acts[i + 1];
+    if (n && n.from - t <= D * 0.5 + 1e-6 || i > 0 && t - a.from < D * 0.5) { // torn-paper wipe centred on the act change
+      const A = t < a.from + D * 0.5 && i > 0 ? this.acts[i - 1] : a, B = A === a ? n : a, u = clamp((t - (B.from - D * 0.5)) / D), pg = this.prev.getContext("2d");
+      const other = A === a ? B : A; this.render(other, t, pg);
+      const from = A === a ? g : pg, to = A === a ? pg : g, dirn = i % 2 ? 1 : -1;
+      const tmp = this.tmp ??= Object.assign(document.createElement("canvas"), { width: W, height: H }), q = tmp.getContext("2d"); q.globalCompositeOperation = "source-over"; q.drawImage(from.canvas, 0, 0);
+      g.drawImage(to.canvas, 0, 0);
+      const x0 = lerp(-260, W + 260, smooth(u)), X = (x) => dirn > 0 ? x : W - x, edge = (off) => { const r = []; for (let y = -20; y <= H + 20; y += 24) r.push([X(x0 + off + 46 * (hh(y + i * 7, off) - 0.5) + 60 * Math.sin(y * 0.004 + i)), y]); return r; };
+      const poly = (c, off) => { const e = edge(off); c.beginPath(); c.moveTo(X(W + 700), -20); e.forEach(([x, y]) => c.lineTo(x, y)); c.lineTo(X(W + 700), H + 20); c.closePath(); };
+      g.save(); g.shadowColor = "rgba(30,10,40,.55)"; g.shadowBlur = 40; poly(g, -34); g.fillStyle = "#fff6e4"; g.fill(); g.restore(); g.save(); poly(g, 12); g.clip(); g.drawImage(tmp, 0, 0); g.restore();
+    }
+    const v = this.vig ??= (() => { const c = document.createElement("canvas"); c.width = W; c.height = H; const q = c.getContext("2d"), r = q.createRadialGradient(W / 2, H * 0.47, H * 0.3, W / 2, H * 0.47, H * 0.66); r.addColorStop(0, "rgba(40,10,60,0)"); r.addColorStop(1, "rgba(40,10,60,.42)"); q.fillStyle = r; q.fillRect(0, 0, W, H); return c; })();
+    g.drawImage(v, 0, 0);
+    this.overlay?.(g, t); this.caption(g, t);
+    return this.out;
+  }
+  caption(g, t) {
+    let i = -1; this.words.forEach((w, k) => { if (w.start - 0.02 <= t) i = k; }); const w = this.words[i]; if (!w || t > w.end + 0.4) return;
+    const s = 1 + 0.16 * (1 - clamp((t - w.start + 0.02) / 0.1)), key = this.keywords[w.word.toLowerCase().replace(/[^a-z'-]/g, "")];
+    this.label(g, w.word, W / 2, 1360, (key ? 128 : 104) * s, key ?? "#ffffff");
+  }
+  /** screen text, always inside the safe width */
+  label(g, s, x, y, size, col, rot = 0, maxW = 900) {
+    g.save(); g.translate(x, y); g.rotate(rot); g.font = `${size}px "Lilita One"`; const w = g.measureText(s).width; if (w > maxW) g.scale(maxW / w, maxW / w);
+    g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round"; g.strokeStyle = "#2a1638"; g.lineWidth = size * 0.2; g.shadowColor = "rgba(20,5,30,.45)"; g.shadowOffsetY = size * 0.07; g.strokeText(s, 0, 0); g.shadowColor = "transparent"; g.fillStyle = col; g.fillText(s, 0, 0); g.restore();
+  }
+}

@@ -1,0 +1,1 @@
+{ "name": "paper", "private": true, "type": "module", "dependencies": { "three": "0.170.0", "esbuild": "^0.24.0", "puppeteer-core": "^23.0.0", "@fontsource/lilita-one": "^5.0.0" } }

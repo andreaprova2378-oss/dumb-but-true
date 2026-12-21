@@ -6,3 +6,5 @@ out/
 *.mp3
 *.onnx
 *.bin
+__pycache__/
+*.wav

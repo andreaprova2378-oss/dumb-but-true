@@ -119,3 +119,12 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - I pop non devono sovrapporsi a cartelli della scena: inquadrare il cartello intero o toglierlo da quell'inquadratura.
 - Transizioni whip: nessun fotogramma tutto sfocato con una parola sopra; nessun pan che si ferma su un tavolo vuoto.
 - Audio: loudnorm a una passata resta ~1 dB sotto: mix.py ora alza di 1,1 dB + limiter (mix14.wav = -14,2 LUFS).
+
+## Aggiornamento 8 (21/12/2026) — dati veri + nuovo stile di carta
+- Curva di Gimli (57% visto in media): da 1.09 a 5 s crolla a 0.62 a 15 s, poi quasi piatta. Si perde la gente quando, dopo l'hook, la storia RIPARTE con nomi, luoghi, numeri e figure piccole.
+- Quindi, secondi 4-15: continua l'azione dell'hook; un secondo personaggio obietta entro 5 s; il protagonista rifiuta; il disastro/pericolo entro 10-12 s. Niente campi larghi con figure piccole, nomi, date, tratte.
+- Fotogramma 0: faccia grande + oggetto-eroe gigante dietro, poi la camera arretra e rivela.
+- Forma piu' forte: qualcuno insiste/rifiuta -> tutti ridono -> aveva ragione.
+- Il narratore non si ferma mai (pause di 0,16 s); un solo silenzio voluto, sulla battuta ("And then... nothing happened").
+- Le parole-numero in giallo/rosso in alto (label) solo quando la voce le dice.
+- Testo e sottotitolo mai sopra gli occhi di un primo piano.

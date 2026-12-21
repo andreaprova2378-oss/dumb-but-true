@@ -4,23 +4,35 @@ YouTube Shorts channel "Dumb But True" (id UC00qFM83PLHYoUE8tmCriCw): cartoon tr
 Owner: Andrea (Italian). Write messages to him in Italian; write the videos in English.
 Read first: agents/OBIETTIVI.md (goals), agents/CASA_AGENT.md (roles), GUIDA_STILE.md (lessons, the newest at the bottom), agents/REGISTRO.md (what has already been done), agents/IDEE.md.
 
-## Setup in a new session (about 5 min)
-1. Put the repo at /home/claude/shorts. The scripts use that path: `ln -s "$PWD" /home/claude/shorts`, or clone it there.
-2. `cd /home/claude/shorts && npm ci`. Chrome is at /usr/bin/google-chrome. Render with `--gl=swangle`, 2 workers maximum (OOM with more).
-3. Free voice: `pip install --break-system-packages kokoro-onnx soundfile`. Then into /home/claude/tts download
+## Setup in a new session (about 3 min)
+1. `cd paper && npm i` (three, esbuild, puppeteer-core, caption font). Chrome is at /usr/bin/google-chrome.
+2. Free voice: `pip install --break-system-packages kokoro-onnx soundfile sherpa-onnx scipy`. Then into /home/claude/tts download
    kokoro-v1.0.onnx (save it as kokoro.onnx) and voices-v1.0.bin (save it as voices.bin) from
-   https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/
+   https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ and unpack there
+   https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-small-en-2023-06-26.tar.bz2 (exact word times for the captions).
+
+## The look: PAPER ENGINE (since 21/12, replaces the old Remotion engine in src/)
+Our own style, NOT a copy of Ricks Clips: a pop-up paper diorama with cut-out puppets (coloured skin, white sticker border, brass pins), Lilita One captions, torn-paper transitions.
+Why: YouTube can demonetise a whole channel whose videos look mass produced or copied. Keep from Ricks only what makes it work (pace, story shape,
+one-word captions, a camera that never stops); characters, world, colours, font and music are ours. Never go back to white round heads on stick bodies.
+Also make each video look different from our last one: new sets, new palette, new cast, a different camera idea.
+- `paper/engine.js`: materials, box/quad/sheet geometry, stickers, `puppet` (outfits, poses, faces), `Film` (camera paths, light, captions, transitions).
+- `paper/videos/wall.js`: the reference video. Copy it to `paper/videos/<name>.js` and rewrite sets, envs, cast and acts. Times come from the voice: `at(sentence, word)`.
+- `paper/sound.py`: instruments, effects and `master()`; example `wall/audio/mix.py`.
+- `node film.mjs <name> stills 0,30,95 DIR` (1-2 s per frame), `node film.mjs <name> all out/<name>_v.mp4` (about 20 min, 2 workers, resumes finished parts).
+- Looking towards +z flips x on the screen. The frame is narrow: at 4 m and fov 60 only about 2.6 m are visible across.
 
 ## Daily cycle (one video)
 1. CREATIVO: take the first story in agents/IDEE.md that is not in REGISTRO.md. If fewer than 3 are left, run agents/creativo.md as a subagent.
 2. CREATORE:
-   - Script ~140-150 words, 45-60 s, following GUIDA_STILE.md, in <name>/script.txt + SCRIPT.md (facts + sources).
-   - Voice: `python3 agents/tts.py <name>/script.txt <name>/voice <voice> 1.1`. Rotation: liam -> michael -> adam. Note the voice in REGISTRO.
-   - Video: copy the closest folder in src/videos/ (rats is the most recent and is a template with 4 sets, rat cards, screen-space POPS, focus and sun per act) into src/videos/<name>, rewrite story.ts / cast.ts / world.ts and register it in src/Root.tsx.
-   - `npx remotion bundle src/index.ts --out-dir build_<name>`, about 15 stills with stills_*.sh (copy and rename it). Check them yourself.
+   - Script ~150-165 words, 45-52 s, following GUIDA_STILE.md, in <name>/script.txt + SCRIPT.md (facts + sources).
+   - Voice: `python3 agents/tts.py <name>/script.txt <name>/voice am_liam 1.13`. ALWAYS liam (21/12: measured closest to Ricks, pitch range 12 semitones against 6-7 of michael and adam).
+   - Video with the paper engine: at least 40 stills over the whole film, looked at in a sheet, fixed and redrawn until every one is right.
+     Every round: put our sheet next to a Ricks sheet, name the biggest gap, fix it, repeat.
 3. CRITICO + SPETTATORE (2 subagents with agents/critico.md and agents/spettatore.md) on the stills, then fix the problems.
-4. Full render with render_*.sh (2 workers, about 35-45 min; poll it in the same turn with sleep ≤ 600 s, because background programs die when the reply ends).
-   Audio: copy rats/audio/mix.py (no saturation, -14 LUFS), concat the parts + mix, then QA: flick.sh, ebur128 ~-14, contact sheet.
+4. Full render with `node film.mjs <name> all ...` (poll it in the same turn: background programs die when the reply ends).
+   Audio: `<name>/audio/mix.py` with paper/sound.py, then `ffmpeg -i video -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest`. QA: ebur128 about -14, contact sheet.
+   You cannot hear: never stretch, boost or distort the voice to match numbers.
 5. CRITICO + SPETTATORE on the finished video. Lessons go at the bottom of GUIDA_STILE.md. Never publish a REJECTED video.
 6. PUBBLICATORE (agents/pubblicatore.md):
    - Upload (this repo is PUBLIC since 21/12, tested): clone the `pronti` branch (`git clone --depth 1 -b pronti`), copy in the mp4 as <N>-<name>.mp4 (next number, max 95 MB) + <N>-<name>.txt, commit + push,

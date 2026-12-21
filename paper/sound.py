@@ -1,0 +1,162 @@
+"""Sound library for the shorts: synthesized instruments + effects, ducked mix at about -14 LUFS. Use: from sound import *"""
+import json, os, subprocess
+import numpy as np
+from scipy.io import wavfile
+from scipy.signal import butter, sosfilt
+SR = 48000
+rng = np.random.default_rng(1996)
+def tt(n): return np.arange(n) / SR
+def env(n, a=0.005, r=0.2):
+    e = np.ones(n); na, nr = max(1, int(a * SR)), max(1, int(r * SR))
+    e[:na] = np.linspace(0, 1, na); e[-nr:] *= np.linspace(1, 0, nr); return e
+def place(buf, x, t0, g=1.0):
+    i = int(t0 * SR); j = min(len(buf), i + len(x))
+    if i < len(buf): buf[i:j] += g * x[: j - i]
+def lp(x, f): return sosfilt(butter(2, f, "low", fs=SR, output="sos"), x)
+def hp(x, f): return sosfilt(butter(2, f, "high", fs=SR, output="sos"), x)
+def bp(x, a, b): return sosfilt(butter(2, [a, b], "band", fs=SR, output="sos"), x)
+def m2f(m): return 440 * 2 ** ((m - 69) / 12)
+
+# ---------------- instruments ----------------
+def pluck(m, d=0.35, bright=1.0):
+    n = int(d * SR); t = tt(n); f = m2f(m)
+    x = sum(np.sin(2 * np.pi * f * k * t) * (0.6 ** (k - 1)) * bright ** (k - 1) for k in range(1, 6))
+    return x * np.exp(-t * 9) * env(n, 0.002, 0.05)
+def glock(m, d=0.6):
+    n = int(d * SR); t = tt(n); f = m2f(m)
+    x = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 12)
+    return x * np.exp(-t * 5) * env(n, 0.001, 0.05)
+def bass(m, d=0.3):
+    n = int(d * SR); t = tt(n); f = m2f(m)
+    x = np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)
+    return x * np.exp(-t * 4) * env(n, 0.004, 0.06)
+def pad(ms, d):
+    n = int(d * SR); t = tt(n)
+    x = sum(np.sin(2 * np.pi * m2f(m) * t + np.sin(2 * np.pi * 0.3 * t + i)) for i, m in enumerate(ms))
+    return lp(x, 1800) * env(n, 0.4, 0.6) / len(ms)
+def kick():
+    n = int(0.25 * SR); t = tt(n); f = 120 * np.exp(-t * 30) + 45
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 14)
+def snare():
+    n = int(0.18 * SR); t = tt(n)
+    return (bp(rng.standard_normal(n), 900, 6000) * 0.8 + 0.3 * np.sin(2 * np.pi * 190 * t)) * np.exp(-t * 22)
+def hat():
+    n = int(0.05 * SR); t = tt(n); return hp(rng.standard_normal(n), 7000) * np.exp(-t * 80)
+
+def whoosh(d=0.6, f0=400, f1=3000):
+    n = int(d * SR); x = rng.standard_normal(n); out = np.zeros(n); seg = n // 16
+    for k in range(16):
+        f = f0 + (f1 - f0) * (k / 15); s = slice(k * seg, (k + 1) * seg); out[s] = bp(x, f * 0.7, min(f * 1.4, 20000))[s]
+    return out * np.sin(np.linspace(0, np.pi, n)) ** 2
+def pop():
+    n = int(0.12 * SR); t = tt(n); f = 600 + 900 * np.exp(-t * 40)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 30)
+def beep(f=1250, d=0.12):
+    n = int(d * SR); t = tt(n); return np.sign(np.sin(2 * np.pi * f * t)) * 0.5 * env(n, 0.003, 0.01)
+def spindown(d=2.2):
+    n = int(d * SR); t = tt(n); f = 900 * np.exp(-t * 1.4) + 60
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.3 * np.sin(2 * np.pi * np.cumsum(f * 2.01) / SR)
+    roar = lp(rng.standard_normal(n), 1500) * np.exp(-t * 2.2)
+    return (0.5 * tone + roar) * np.exp(-t * 1.1)
+def thump():
+    n = int(0.5 * SR); t = tt(n); f = 70 * np.exp(-t * 6) + 35
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7) + 0.4 * lp(rng.standard_normal(n), 400) * np.exp(-t * 10)
+def scrape(d):
+    n = int(d * SR); t = tt(n)
+    x = bp(rng.standard_normal(n), 1800, 7000) * (0.6 + 0.4 * np.sin(2 * np.pi * 13 * t) ** 2)
+    return x * env(n, 0.02, 0.6) * np.linspace(1, 0.3, n)
+def crowd(d):
+    n = int(d * SR); x = bp(rng.standard_normal(n), 300, 3000)
+    for k in range(8): x += 0.3 * np.sin(2 * np.pi * (220 + 40 * k) * tt(n) * (1 + 0.02 * np.sin(tt(n) * 3 + k)))
+    return x * env(n, 0.25, 0.4)
+def tick():
+    n = int(0.25 * SR); t = tt(n); return (glock(84, 0.25)[:n] + 0.7 * glock(88, 0.25)[:n])
+
+def splash():
+    n = int(0.6 * SR); t = tt(n); return lp(rng.standard_normal(n), 2500) * np.exp(-t * 7) + 0.5 * np.sin(2 * np.pi * np.cumsum(500 + 900 * np.exp(-t * 20)) / SR) * np.exp(-t * 18)
+def buzz():
+    n = int(0.3 * SR); t = tt(n); return np.sign(np.sin(2 * np.pi * 140 * t)) * 0.4 * env(n, 0.005, 0.05)
+def bubbles(d):
+    out = np.zeros(int(d * SR))
+    for k in range(int(d * 9)): place(out, pop() * 0.5, rng.uniform(0, d - 0.15), 0.6)
+    return out
+def sea(d, storm=0.0):
+    n = int(d * SR); t = tt(n); x = lp(rng.standard_normal(n), 600 + 900 * storm)
+    return x * (0.6 + 0.4 * np.sin(2 * np.pi * 0.25 * t)) * env(n, 0.3, 0.3)
+def hiss(d):
+    n = int(d * SR); return hp(rng.standard_normal(n), 3000) * env(n, 0.05, 0.3)
+def thunder():
+    n = int(1.6 * SR); t = tt(n); return lp(rng.standard_normal(n), 300) * np.exp(-t * 2.2) * 1.5
+def bang():
+    n = int(0.9 * SR); t = tt(n)
+    return np.tanh(3 * (lp(rng.standard_normal(n), 3000) * np.exp(-t * 9) + 0.8 * np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 8) + 40) / SR) * np.exp(-t * 6)))
+def ding():
+    return glock(88, 0.8) + 0.6 * glock(95, 0.8)
+def horn(d=1.4):
+    n = int(d * SR); t = tt(n); x = sum(np.sin(2 * np.pi * f * t) * a for f, a in [(98, 1), (196, 0.5), (147, 0.4)])
+    return lp(x, 900) * env(n, 0.15, 0.4)
+def snare_roll(d):
+    out = np.zeros(int(d * SR))
+    for k in range(int(d / 0.25)): place(out, snare(), k * 0.25, 0.6 if k % 4 == 0 else 0.35)
+    return out
+def oink():
+    n = int(0.35 * SR); t = tt(n); f = 260 + 120 * np.sin(np.pi * t / 0.35)
+    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.5 + bp(rng.standard_normal(n), 300, 1500) * 0.6
+    return lp(x, 1800) * env(n, 0.01, 0.1)
+def chomp():
+    n = int(0.1 * SR); t = tt(n); return bp(rng.standard_normal(n), 400, 2500) * np.exp(-t * 40)
+def growl(d=0.6):
+    n = int(d * SR); t = tt(n); f = 90 + 30 * np.sin(2 * np.pi * 3 * t)
+    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.4 + lp(rng.standard_normal(n), 600)
+    return lp(x, 900) * env(n, 0.05, 0.2)
+def boom(d=1.2):
+    n = int(d * SR); t = tt(n); return lp(rng.standard_normal(n), 250) * np.exp(-t * 3) * 1.4
+def stamp():
+    n = int(0.15 * SR); t = tt(n); return lp(rng.standard_normal(n), 1500) * np.exp(-t * 35)
+def gag_snd(d=0.35):
+    n = int(d * SR); t = tt(n); f = 180 + 60 * np.sin(2 * np.pi * 9 * t)
+    return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.4 + bp(rng.standard_normal(n), 300, 1800), 1600) * env(n, 0.02, 0.1)
+def flush(d=1.6):
+    n = int(d * SR); t = tt(n); x = bp(rng.standard_normal(n), 300, 2500) * (0.5 + 0.5 * np.sin(2 * np.pi * 3 * t) ** 2)
+    return x * env(n, 0.05, 0.6) * np.linspace(1, 0.2, n)
+def flies(d):
+    n = int(d * SR); t = tt(n); return np.sign(np.sin(2 * np.pi * (230 + 30 * np.sin(2 * np.pi * 7 * t)) * t)) * 0.3 * env(n, 0.1, 0.3)
+def squeak():
+    n = int(0.12 * SR); t = tt(n); f = 2400 + 900 * np.sin(np.pi * t / 0.12)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.005, 0.04)
+def snip():
+    n = int(0.08 * SR); t = tt(n); return hp(rng.standard_normal(n), 4000) * np.exp(-t * 60)
+def jet(d=2.0):
+    n = int(d * SR); t = tt(n); roar = bp(rng.standard_normal(n), 300, 5000) * env(n, 0.3, 0.6)
+    return roar + 0.3 * np.sin(2 * np.pi * np.cumsum(900 - 300 * t / d) / SR) * env(n, 0.3, 0.6)
+
+def koto(m, d=1.1):
+    """plucked string (Karplus-Strong), soft attack"""
+    n, p = int(d * SR), int(SR / m2f(m)); b = lp(rng.uniform(-1, 1, p), 5000); x = np.zeros(n + p); x[:p] = b
+    for i in range(p, n + p, p): j = min(i + p, n + p); s = x[i - p: j - p]; x[i:j] = 0.985 * 0.5 * (s + np.roll(x[i - p: i], 1)[: j - i])
+    x = x[:n]; return x / (np.max(np.abs(x)) + 1e-9) * env(n, 0.002, 0.3)
+def taiko(g=1.0, f=62):
+    n = int(0.9 * SR); t = tt(n); return g * (np.sin(2 * np.pi * np.cumsum(f + 60 * np.exp(-t * 28)) / SR) * np.exp(-t * 5) + 0.35 * lp(rng.standard_normal(n), 900) * np.exp(-t * 30))
+def flute(m, d, g=1.0):
+    n = int(d * SR); t = tt(n); f = m2f(m) * (1 + 0.006 * np.sin(2 * np.pi * 5 * t) * np.clip(t * 2, 0, 1)); ph = 2 * np.pi * np.cumsum(f) / SR
+    return g * (np.sin(ph) + 0.18 * np.sin(2 * ph) + 0.03 * bp(rng.standard_normal(n), 1500, 5000)) * env(n, 0.09, min(0.35, d / 2))
+def rumble(d):
+    n = int(d * SR); return lp(rng.standard_normal(n), 160) * env(n, d * 0.5, d * 0.3) * 5
+def crash(d=2.6):
+    n = int(d * SR); t = tt(n); return (bp(rng.standard_normal(n), 120, 7000) * np.exp(-t * 1.7) + 1.6 * lp(rng.standard_normal(n), 220) * np.exp(-t * 2.4)) * env(n, 0.01, 0.8)
+def paper_rip(d=0.24):
+    n = int(d * SR); t = tt(n); return hp(rng.standard_normal(n), 1800) * (0.35 + 0.65 * (rng.random(n // 240 + 1).repeat(240)[:n])) * env(n, 0.02, 0.09)
+def gull():
+    n = int(0.32 * SR); t = tt(n); f = 1500 - 700 * t / 0.32 + 120 * np.sin(2 * np.pi * 22 * t); return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)), 3500) * env(n, 0.03, 0.14)
+
+def master(root, music, sfx, music_db=0.0, out="mix.wav"):
+    """voice + ducked music + effects -> root/audio/<out>, two-pass loudness to -14 LUFS, true peak -1.2"""
+    N = len(music); sr, v = wavfile.read(os.path.join(root, "voice", "voice.wav")); v = v.astype(np.float64) / 32768; voice = np.zeros(N); voice[: min(N, len(v))] = v[:N]
+    duck = np.zeros(N)
+    for w in json.load(open(os.path.join(root, "voice", "words.json"))): duck[int(w["start"] * SR): int((w["end"] + 0.12) * SR)] = 1
+    k = int(0.1 * SR); duck = np.convolve(duck, np.ones(k) / k, mode="same"); rms = lambda x: np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2) + 1e-12)
+    music = hp(music, 60); music = (music - 0.35 * bp(music, 300, 700)) * 0.18 / rms(music); sfx = sfx * 0.2 / max(rms(sfx), 1e-6)
+    x = voice / rms(voice) * 0.25 + music * 10 ** (music_db / 20) * 0.5 * (1 - 0.4 * duck) + sfx * 0.6 * (1 - 0.25 * duck); x *= 0.95 / np.max(np.abs(x))
+    d = os.path.join(root, "audio"); os.makedirs(d, exist_ok=True); raw = os.path.join(d, "mix_raw.wav"); wavfile.write(raw, SR, (x * 32767).astype(np.int16))
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    I = float(r.rsplit("I:", 1)[1].split("LUFS")[0]); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,volume={-13.8 - I}dB,alimiter=limit=0.86:level=false", "-ar", "48000", os.path.join(d, out)], check=True)

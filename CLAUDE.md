@@ -28,7 +28,7 @@ Read first: agents/OBIETTIVI.md (goals), agents/CASA_AGENT.md (roles), GUIDA_STI
      url = https://raw.githubusercontent.com/andreaprova2378-oss/dumb-but-true-media/main/<name>.mp4 -> status "ready" + uploadId.
      (localFile does NOT work: the cloud network blocks storage.googleapis.com.)
    - Then vidiq_social_post_draft_create: YOUTUBE destination, platformAccountId UC00qFM83PLHYoUE8tmCriCw, privacyStatus "public", title/text/tags,
-     media [{type: "video", id: uploadId}], publishAt 19:30 Europe/Rome; then vidiq_social_post_publish. Andrea has given permission to schedule.
+     media [{type: "video", id: uploadId}], publishAt = the first free slot (see Publishing slots); then vidiq_social_post_publish. Andrea has given permission to schedule.
    - Only if this route fails too: send Andrea the mp4 and the text file with SendUserFile (status proactive) and tell him in Italian the date and time to schedule it at in YouTube Studio.
 7. Commit + push here: script, code, GUIDA_STILE, REGISTRO, IDEE, REVIEW. Never commit mp4/wav/build files.
 8. AGENT REPORT: each agent (CREATIVO, CREATORE, CRITICO, SPETTATORE, PUBBLICATORE) writes 2-3 lines: where it had trouble, what improved compared with the previous video, and one piece of feedback for next time. Add them, dated, to agents/RESOCONTI.md, together with the cycle's start and end times (for the cost estimate).
@@ -44,9 +44,15 @@ PERMANENT GOAL: every video must be better than the one before, until we match a
 ## Backlog (20/12)
 All backlog videos are already scheduled: Napoleon 23/12, Emu War 24/12 (done by vidIQ 21/12); Great Stink 25/12, Eiffel 26/12, Clock 27/12 are being scheduled by Andrea himself in YouTube Studio. Do NOT upload any of them.
 
+## Publishing slots (rule for EVERY video, daily or bonus)
+- Two slots a day: 15:30 and 19:30 Europe/Rome. Schedule each finished video in the FIRST FREE slot from tomorrow on
+  (check scheduledPublishAt and publishedAt with vidiq_user_videos, channel UC00qFM83PLHYoUE8tmCriCw; until 27/12 the 15:30 slots are taken by the backlog).
+- vidIQ limit: 3 uploads a day (reset 09:00 Italy). If the limit is reached, put the video in `scorta` (see below) and
+  the next cycle uploads the oldest video in `scorta` first, then its own.
+
 ## Stock (bonus cycle)
-- The night "bonus" cycle makes an extra video with the same full process (reviews included, PERMANENT GOAL included), but does NOT schedule it:
-  it puts the mp4 + txt (title/description/tags) on the `scorta` branch of this repo (`scorta/<date>-<name>.mp4` + `.txt`) and records it in REGISTRO as "in scorta".
+- The "bonus" cycle makes an extra video with the same full process (reviews included, PERMANENT GOAL included) and schedules it like the daily one, in the first free slot.
+  Only if the vidIQ limit is reached it puts the mp4 + txt (title/description/tags) on the `scorta` branch of this repo (`scorta/<date>-<name>.mp4` + `.txt`) and records it in REGISTRO as "in scorta".
 - If the daily cycle cannot finish its own video (errors, usage limit, render failed), it takes the oldest video in `scorta`, schedules it in its place and marks it as used in REGISTRO.
 - Andrea can also take videos from the stock and schedule them himself.
 

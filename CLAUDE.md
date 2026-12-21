@@ -41,13 +41,8 @@ PERMANENT GOAL: every video must be better than the one before, until we match a
 - vidIQ free limit: 3 YouTube uploads a day (reset at midnight Pacific = 09:00 Italy). Andrea's manual uploads through vidIQ count too.
 - containsSyntheticMedia: always false (non-realistic cartoon, Andrea's answer).
 
-## Backlog to schedule automatically (one per cycle, after the cycle's own video)
-Take the mp4 + txt from the `pronti` branch, put it in the media repo, then import, draft and publish as in step 6, at 15:30 Europe/Rome public:
-- cycle of 21/12 -> 4-emu-war for 24/12 15:30 (DONE: Andrea scheduled it himself)
-- cycle of 22/12 -> 5-great-stink for 25/12 15:30
-- cycle of 23/12 -> 6-eiffel for 26/12 15:30
-- cycle of 24/12 -> 7-clock for 27/12 15:30
-First check with vidiq_user_videos (channel UC00qFM83PLHYoUE8tmCriCw) that Andrea has not already scheduled it himself: if he has, skip it. Respect the limit of 3 uploads a day.
+## Backlog (20/12)
+All backlog videos are already scheduled: Napoleon 23/12, Emu War 24/12 (done by vidIQ 21/12); Great Stink 25/12, Eiffel 26/12, Clock 27/12 are being scheduled by Andrea himself in YouTube Studio. Do NOT upload any of them.
 
 ## Stock (bonus cycle)
 - The night "bonus" cycle makes an extra video with the same full process (reviews included, PERMANENT GOAL included), but does NOT schedule it:

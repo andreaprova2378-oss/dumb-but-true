@@ -159,4 +159,4 @@ def master(root, music, sfx, music_db=0.0, out="mix.wav"):
     x = voice / rms(voice) * 0.25 + music * 10 ** (music_db / 20) * 0.5 * (1 - 0.4 * duck) + sfx * 0.6 * (1 - 0.25 * duck); x *= 0.95 / np.max(np.abs(x))
     d = os.path.join(root, "audio"); os.makedirs(d, exist_ok=True); raw = os.path.join(d, "mix_raw.wav"); wavfile.write(raw, SR, (x * 32767).astype(np.int16))
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
-    I = float(r.rsplit("I:", 1)[1].split("LUFS")[0]); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,volume={-13.8 - I}dB,alimiter=limit=0.86:level=false", "-ar", "48000", os.path.join(d, out)], check=True)
+    I = float(r.rsplit("I:", 1)[1].split("LUFS")[0]); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,volume={-13.8 - I}dB,aresample=192000,alimiter=limit=0.82:level=false", "-ar", "48000", os.path.join(d, out)], check=True)

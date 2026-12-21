@@ -137,3 +137,9 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Rispondi alla domanda ovvia dello spettatore (onda 66 piedi, muro 51: perche' ha retto? "the wall broke the wave").
 - Un luogo/anno solo verso il finale ("one afternoon in 2011"): da' verita' senza frenare l'inizio.
 - Sottotitolo mai sopra bocca/occhi nei primi piani: abbassa il punto di mira della camera.
+
+## Aggiornamento 10 (Umbrella 7.2, spettatore 57%) + parere di Andrea (21/12)
+- Andrea: suoni, frequenze e ambientazione molto meglio; NON convinto dai pupazzi (provare meta' video con gli stickman); la voce gratuita e' la cosa peggiore.
+- Stessa strada e stesso asse di camera per meta' film: stanca. Minimo 3 luoghi davvero diversi (interno, tetto/alto, primo piano di un dettaglio). Cambiare solo il colore del cielo non basta.
+- Un film ha bisogno di un'attesa ("arrivera' l'onda?"): i ganci comici partono meglio, ma l'attesa tiene fino in fondo. Il culmine va negli ultimi 15 secondi.
+- Oggetto lanciato gia' in volo nel primo fotogramma. Effetti (stelle, BONK, cappello) solo al contatto.

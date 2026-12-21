@@ -14,7 +14,9 @@ Read first: agents/OBIETTIVI.md (goals), agents/CASA_AGENT.md (roles), GUIDA_STI
 ## The look: PAPER ENGINE (since 21/12, replaces the old Remotion engine in src/)
 Our own style, NOT a copy of Ricks Clips: a pop-up paper diorama with cut-out puppets (coloured skin, white sticker border, brass pins), Lilita One captions, torn-paper transitions.
 Why: YouTube can demonetise a whole channel whose videos look mass produced or copied. Keep from Ricks only what makes it work (pace, story shape,
-one-word captions, a camera that never stops); characters, world, colours, font and music are ours. Never go back to white round heads on stick bodies.
+one-word captions, a camera that never stops); world, colours, font and music are ours (Andrea loves the sound and the settings, 21/12).
+CAST (Andrea, 21/12: not convinced by the puppets): alternate, half and half. One video with stickmen (`setCast("stick")` at the top, as in videos/umbrella.js), the next with puppets (default, videos/wall.js).
+Write the cast in REGISTRO; after about 6 videos compare the retention and keep the better one.
 Also make each video look different from our last one: new sets, new palette, new cast, a different camera idea.
 - `paper/engine.js`: materials, box/quad/sheet geometry, stickers, `puppet` (outfits, poses, faces), `Film` (camera paths, light, captions, transitions).
 - `paper/videos/wall.js`: the reference video. Copy it to `paper/videos/<name>.js` and rewrite sets, envs, cast and acts. Times come from the voice: `at(sentence, word)`.
@@ -26,7 +28,10 @@ Also make each video look different from our last one: new sets, new palette, ne
 1. CREATIVO: take the first story in agents/IDEE.md that is not in REGISTRO.md. If fewer than 3 are left, run agents/creativo.md as a subagent.
 2. CREATORE:
    - Script ~150-165 words, 45-52 s, following GUIDA_STILE.md, in <name>/script.txt + SCRIPT.md (facts + sources).
-   - Voice: `python3 agents/tts.py <name>/script.txt <name>/voice am_liam 1.13`. ALWAYS liam (21/12: measured closest to Ricks, pitch range 12 semitones against 6-7 of michael and adam).
+   - Voice: Andrea does NOT like the free voices (21/12) and is reconnecting ElevenLabs to use the old voice (the one of Pig War / Wojtek / Great Stink; reference pig/voice/voice.wav).
+     ElevenLabs connected and with credits: use that voice (its voice_id will be written here), one take, then align the words with the recogniser in agents/tts.py (do not pay for a transcription).
+     Not connected: make the whole film with `python3 agents/tts.py <name>/script.txt <name>/voice am_liam 1.15` as a TEMPORARY voice and do NOT schedule it: put it in `scorta`, REGISTRO "pronto, aspetta la voce".
+     All times follow words.json, so changing the voice later is only a new mix and a new render.
    - Video with the paper engine: at least 40 stills over the whole film, looked at in a sheet, fixed and redrawn until every one is right.
      Every round: put our sheet next to a Ricks sheet, name the biggest gap, fix it, repeat.
 3. CRITICO + SPETTATORE (2 subagents with agents/critico.md and agents/spettatore.md) on the stills, then fix the problems.

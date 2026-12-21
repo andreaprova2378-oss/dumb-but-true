@@ -1,0 +1,937 @@
+[
+ {
+  "word": "They",
+  "start": 0.02,
+  "end": 0.1
+ },
+ {
+  "word": "are",
+  "start": 0.12,
+  "end": 0.22
+ },
+ {
+  "word": "about",
+  "start": 0.24,
+  "end": 0.46
+ },
+ {
+  "word": "to",
+  "start": 0.48,
+  "end": 0.58
+ },
+ {
+  "word": "blow",
+  "start": 0.6,
+  "end": 0.9
+ },
+ {
+  "word": "up",
+  "start": 0.92,
+  "end": 1.02
+ },
+ {
+  "word": "a",
+  "start": 1.04,
+  "end": 1.18
+ },
+ {
+  "word": "dead",
+  "start": 1.2,
+  "end": 1.46
+ },
+ {
+  "word": "whale,",
+  "start": 1.48,
+  "end": 1.9
+ },
+ {
+  "word": "with",
+  "start": 1.92,
+  "end": 2.06
+ },
+ {
+  "word": "half",
+  "start": 2.08,
+  "end": 2.3
+ },
+ {
+  "word": "a",
+  "start": 2.32,
+  "end": 2.46
+ },
+ {
+  "word": "ton",
+  "start": 2.48,
+  "end": 2.66
+ },
+ {
+  "word": "of",
+  "start": 2.68,
+  "end": 2.74
+ },
+ {
+  "word": "dynamite.",
+  "start": 2.76,
+  "end": 3.436
+ },
+ {
+  "word": "And",
+  "start": 3.636,
+  "end": 3.718
+ },
+ {
+  "word": "this",
+  "start": 3.738,
+  "end": 3.854
+ },
+ {
+  "word": "guy",
+  "start": 3.874,
+  "end": 3.956
+ },
+ {
+  "word": "is",
+  "start": 3.976,
+  "end": 4.116
+ },
+ {
+  "word": "yelling,",
+  "start": 4.136,
+  "end": 4.476
+ },
+ {
+  "word": "stop!",
+  "start": 4.496,
+  "end": 4.932
+ },
+ {
+  "word": "That",
+  "start": 5.132,
+  "end": 5.258
+ },
+ {
+  "word": "is",
+  "start": 5.278,
+  "end": 5.332
+ },
+ {
+  "word": "way",
+  "start": 5.352,
+  "end": 5.492
+ },
+ {
+  "word": "too",
+  "start": 5.512,
+  "end": 5.732
+ },
+ {
+  "word": "much!",
+  "start": 5.752,
+  "end": 6.084
+ },
+ {
+  "word": "He",
+  "start": 6.284,
+  "end": 6.334
+ },
+ {
+  "word": "knew",
+  "start": 6.284,
+  "end": 6.404
+ },
+ {
+  "word": "explosives",
+  "start": 6.424,
+  "end": 7.004
+ },
+ {
+  "word": "from",
+  "start": 7.024,
+  "end": 7.124
+ },
+ {
+  "word": "the",
+  "start": 7.144,
+  "end": 7.284
+ },
+ {
+  "word": "army.",
+  "start": 7.304,
+  "end": 7.685
+ },
+ {
+  "word": "He",
+  "start": 7.885,
+  "end": 7.935
+ },
+ {
+  "word": "said,",
+  "start": 7.905,
+  "end": 8.085
+ },
+ {
+  "word": "use",
+  "start": 8.105,
+  "end": 8.285
+ },
+ {
+  "word": "twenty",
+  "start": 8.305,
+  "end": 8.645
+ },
+ {
+  "word": "sticks.",
+  "start": 8.665,
+  "end": 9.083
+ },
+ {
+  "word": "They",
+  "start": 9.283,
+  "end": 9.333
+ },
+ {
+  "word": "had",
+  "start": 9.303,
+  "end": 9.443
+ },
+ {
+  "word": "twenty",
+  "start": 9.463,
+  "end": 9.763
+ },
+ {
+  "word": "boxes.",
+  "start": 9.783,
+  "end": 10.406
+ },
+ {
+  "word": "But",
+  "start": 10.606,
+  "end": 10.656
+ },
+ {
+  "word": "nobody",
+  "start": 10.606,
+  "end": 11.046
+ },
+ {
+  "word": "listened.",
+  "start": 11.066,
+  "end": 11.561
+ },
+ {
+  "word": "See,",
+  "start": 11.761,
+  "end": 11.841
+ },
+ {
+  "word": "the",
+  "start": 11.861,
+  "end": 12.001
+ },
+ {
+  "word": "whale",
+  "start": 12.021,
+  "end": 12.241
+ },
+ {
+  "word": "was",
+  "start": 12.261,
+  "end": 12.401
+ },
+ {
+  "word": "eight",
+  "start": 12.421,
+  "end": 12.681
+ },
+ {
+  "word": "tons,",
+  "start": 12.701,
+  "end": 13.041
+ },
+ {
+  "word": "it",
+  "start": 13.061,
+  "end": 13.201
+ },
+ {
+  "word": "was",
+  "start": 13.221,
+  "end": 13.401
+ },
+ {
+  "word": "rotting,",
+  "start": 13.421,
+  "end": 13.801
+ },
+ {
+  "word": "and",
+  "start": 13.821,
+  "end": 13.921
+ },
+ {
+  "word": "the",
+  "start": 13.941,
+  "end": 14.081
+ },
+ {
+  "word": "whole",
+  "start": 14.101,
+  "end": 14.241
+ },
+ {
+  "word": "beach",
+  "start": 14.261,
+  "end": 14.601
+ },
+ {
+  "word": "stank.",
+  "start": 14.621,
+  "end": 15.005
+ },
+ {
+  "word": "So",
+  "start": 15.205,
+  "end": 15.255
+ },
+ {
+  "word": "the",
+  "start": 15.225,
+  "end": 15.325
+ },
+ {
+  "word": "plan",
+  "start": 15.345,
+  "end": 15.565
+ },
+ {
+  "word": "was",
+  "start": 15.585,
+  "end": 15.765
+ },
+ {
+  "word": "simple.",
+  "start": 15.785,
+  "end": 16.177
+ },
+ {
+  "word": "Blow",
+  "start": 16.377,
+  "end": 16.537
+ },
+ {
+  "word": "it",
+  "start": 16.557,
+  "end": 16.697
+ },
+ {
+  "word": "into",
+  "start": 16.717,
+  "end": 16.897
+ },
+ {
+  "word": "tiny",
+  "start": 16.917,
+  "end": 17.257
+ },
+ {
+  "word": "pieces,",
+  "start": 17.277,
+  "end": 17.657
+ },
+ {
+  "word": "and",
+  "start": 17.677,
+  "end": 17.817
+ },
+ {
+  "word": "let",
+  "start": 17.837,
+  "end": 17.977
+ },
+ {
+  "word": "the",
+  "start": 17.997,
+  "end": 18.151
+ },
+ {
+  "word": "seagulls",
+  "start": 18.171,
+  "end": 18.617
+ },
+ {
+  "word": "eat",
+  "start": 18.637,
+  "end": 18.897
+ },
+ {
+  "word": "it.",
+  "start": 18.917,
+  "end": 18.967
+ },
+ {
+  "word": "Everybody",
+  "start": 19.114,
+  "end": 19.514
+ },
+ {
+  "word": "moved",
+  "start": 19.534,
+  "end": 19.834
+ },
+ {
+  "word": "back,",
+  "start": 19.854,
+  "end": 20.074
+ },
+ {
+  "word": "a",
+  "start": 20.094,
+  "end": 20.234
+ },
+ {
+  "word": "quarter",
+  "start": 20.254,
+  "end": 20.554
+ },
+ {
+  "word": "of",
+  "start": 20.574,
+  "end": 20.634
+ },
+ {
+  "word": "a",
+  "start": 20.654,
+  "end": 20.794
+ },
+ {
+  "word": "mile.",
+  "start": 20.814,
+  "end": 21.144
+ },
+ {
+  "word": "Three.",
+  "start": 21.344,
+  "end": 21.778
+ },
+ {
+  "word": "Two.",
+  "start": 21.978,
+  "end": 22.39
+ },
+ {
+  "word": "One.",
+  "start": 22.59,
+  "end": 22.96
+ },
+ {
+  "word": "Boom!",
+  "start": 23.16,
+  "end": 23.568
+ },
+ {
+  "word": "Everybody",
+  "start": 23.768,
+  "end": 24.208
+ },
+ {
+  "word": "cheered!",
+  "start": 24.228,
+  "end": 24.636
+ },
+ {
+  "word": "Then",
+  "start": 24.836,
+  "end": 24.886
+ },
+ {
+  "word": "somebody",
+  "start": 24.896,
+  "end": 25.316
+ },
+ {
+  "word": "looked",
+  "start": 25.336,
+  "end": 25.636
+ },
+ {
+  "word": "up.",
+  "start": 25.656,
+  "end": 25.854
+ },
+ {
+  "word": "It",
+  "start": 26.054,
+  "end": 26.104
+ },
+ {
+  "word": "was",
+  "start": 26.054,
+  "end": 26.134
+ },
+ {
+  "word": "raining",
+  "start": 26.154,
+  "end": 26.534
+ },
+ {
+  "word": "whale.",
+  "start": 26.554,
+  "end": 26.93
+ },
+ {
+  "word": "Giant",
+  "start": 27.13,
+  "end": 27.37
+ },
+ {
+  "word": "chunks",
+  "start": 27.39,
+  "end": 27.73
+ },
+ {
+  "word": "of",
+  "start": 27.75,
+  "end": 27.81
+ },
+ {
+  "word": "it,",
+  "start": 27.83,
+  "end": 28.01
+ },
+ {
+  "word": "falling",
+  "start": 28.03,
+  "end": 28.33
+ },
+ {
+  "word": "out",
+  "start": 28.35,
+  "end": 28.49
+ },
+ {
+  "word": "of",
+  "start": 28.51,
+  "end": 28.57
+ },
+ {
+  "word": "the",
+  "start": 28.59,
+  "end": 28.65
+ },
+ {
+  "word": "sky.",
+  "start": 28.67,
+  "end": 29.124
+ },
+ {
+  "word": "People",
+  "start": 29.324,
+  "end": 29.524
+ },
+ {
+  "word": "ran",
+  "start": 29.544,
+  "end": 29.764
+ },
+ {
+  "word": "for",
+  "start": 29.784,
+  "end": 29.924
+ },
+ {
+  "word": "their",
+  "start": 29.944,
+  "end": 30.124
+ },
+ {
+  "word": "lives.",
+  "start": 30.144,
+  "end": 30.587
+ },
+ {
+  "word": "And",
+  "start": 30.787,
+  "end": 30.837
+ },
+ {
+  "word": "one",
+  "start": 30.847,
+  "end": 31.067
+ },
+ {
+  "word": "huge",
+  "start": 31.087,
+  "end": 31.467
+ },
+ {
+  "word": "piece",
+  "start": 31.487,
+  "end": 31.787
+ },
+ {
+  "word": "flew",
+  "start": 31.807,
+  "end": 32.107
+ },
+ {
+  "word": "over",
+  "start": 32.127,
+  "end": 32.347
+ },
+ {
+  "word": "everybody,",
+  "start": 32.367,
+  "end": 33.027
+ },
+ {
+  "word": "all",
+  "start": 33.047,
+  "end": 33.227
+ },
+ {
+  "word": "the",
+  "start": 33.247,
+  "end": 33.387
+ },
+ {
+  "word": "way",
+  "start": 33.407,
+  "end": 33.627
+ },
+ {
+  "word": "to",
+  "start": 33.647,
+  "end": 33.747
+ },
+ {
+  "word": "the",
+  "start": 33.767,
+  "end": 33.867
+ },
+ {
+  "word": "parking",
+  "start": 33.887,
+  "end": 34.267
+ },
+ {
+  "word": "lot,",
+  "start": 34.287,
+  "end": 34.587
+ },
+ {
+  "word": "and",
+  "start": 34.607,
+  "end": 34.787
+ },
+ {
+  "word": "flattened",
+  "start": 34.807,
+  "end": 35.227
+ },
+ {
+  "word": "a",
+  "start": 35.247,
+  "end": 35.307
+ },
+ {
+  "word": "brand",
+  "start": 35.327,
+  "end": 35.707
+ },
+ {
+  "word": "new",
+  "start": 35.727,
+  "end": 35.947
+ },
+ {
+  "word": "car.",
+  "start": 35.967,
+  "end": 36.348
+ },
+ {
+  "word": "Guess",
+  "start": 36.548,
+  "end": 36.668
+ },
+ {
+  "word": "whose",
+  "start": 36.688,
+  "end": 36.948
+ },
+ {
+  "word": "car.",
+  "start": 36.968,
+  "end": 37.319
+ },
+ {
+  "word": "His.",
+  "start": 37.519,
+  "end": 37.892
+ },
+ {
+  "word": "The",
+  "start": 38.092,
+  "end": 38.142
+ },
+ {
+  "word": "guy",
+  "start": 38.092,
+  "end": 38.292
+ },
+ {
+  "word": "who",
+  "start": 38.312,
+  "end": 38.452
+ },
+ {
+  "word": "said",
+  "start": 38.472,
+  "end": 38.652
+ },
+ {
+  "word": "it",
+  "start": 38.672,
+  "end": 38.732
+ },
+ {
+  "word": "was",
+  "start": 38.752,
+  "end": 38.892
+ },
+ {
+  "word": "too",
+  "start": 38.912,
+  "end": 39.132
+ },
+ {
+  "word": "much.",
+  "start": 39.152,
+  "end": 39.446
+ },
+ {
+  "word": "And",
+  "start": 39.646,
+  "end": 39.696
+ },
+ {
+  "word": "he",
+  "start": 39.666,
+  "end": 39.766
+ },
+ {
+  "word": "had",
+  "start": 39.786,
+  "end": 39.886
+ },
+ {
+  "word": "just",
+  "start": 39.906,
+  "end": 40.086
+ },
+ {
+  "word": "bought",
+  "start": 40.106,
+  "end": 40.366
+ },
+ {
+  "word": "it,",
+  "start": 40.386,
+  "end": 40.526
+ },
+ {
+  "word": "at",
+  "start": 40.546,
+  "end": 40.646
+ },
+ {
+  "word": "a",
+  "start": 40.666,
+  "end": 40.726
+ },
+ {
+  "word": "sale",
+  "start": 40.746,
+  "end": 41.046
+ },
+ {
+  "word": "called,",
+  "start": 41.066,
+  "end": 41.446
+ },
+ {
+  "word": "Get",
+  "start": 41.466,
+  "end": 41.646
+ },
+ {
+  "word": "a",
+  "start": 41.666,
+  "end": 41.766
+ },
+ {
+  "word": "Whale",
+  "start": 41.786,
+  "end": 42.046
+ },
+ {
+  "word": "of",
+  "start": 42.066,
+  "end": 42.166
+ },
+ {
+  "word": "a",
+  "start": 42.186,
+  "end": 42.286
+ },
+ {
+  "word": "Deal.",
+  "start": 42.306,
+  "end": 42.641
+ },
+ {
+  "word": "And",
+  "start": 42.841,
+  "end": 42.891
+ },
+ {
+  "word": "the",
+  "start": 42.841,
+  "end": 43.01
+ },
+ {
+  "word": "seagulls?",
+  "start": 43.03,
+  "end": 43.576
+ },
+ {
+  "word": "Scared",
+  "start": 43.776,
+  "end": 44.016
+ },
+ {
+  "word": "away.",
+  "start": 44.036,
+  "end": 44.397
+ },
+ {
+  "word": "And",
+  "start": 44.597,
+  "end": 44.647
+ },
+ {
+  "word": "most",
+  "start": 44.617,
+  "end": 44.877
+ },
+ {
+  "word": "of",
+  "start": 44.897,
+  "end": 44.957
+ },
+ {
+  "word": "the",
+  "start": 44.977,
+  "end": 45.117
+ },
+ {
+  "word": "whale?",
+  "start": 45.137,
+  "end": 45.464
+ },
+ {
+  "word": "Still",
+  "start": 45.664,
+  "end": 45.904
+ },
+ {
+  "word": "there.",
+  "start": 45.924,
+  "end": 46.259
+ },
+ {
+  "word": "Nine",
+  "start": 46.459,
+  "end": 46.659
+ },
+ {
+  "word": "years",
+  "start": 46.679,
+  "end": 46.939
+ },
+ {
+  "word": "later,",
+  "start": 46.959,
+  "end": 47.299
+ },
+ {
+  "word": "forty",
+  "start": 47.319,
+  "end": 47.659
+ },
+ {
+  "word": "one",
+  "start": 47.679,
+  "end": 47.899
+ },
+ {
+  "word": "whales",
+  "start": 47.919,
+  "end": 48.299
+ },
+ {
+  "word": "washed",
+  "start": 48.319,
+  "end": 48.659
+ },
+ {
+  "word": "up",
+  "start": 48.679,
+  "end": 48.819
+ },
+ {
+  "word": "near",
+  "start": 48.839,
+  "end": 49.019
+ },
+ {
+  "word": "the",
+  "start": 49.039,
+  "end": 49.179
+ },
+ {
+  "word": "same",
+  "start": 49.199,
+  "end": 49.459
+ },
+ {
+  "word": "beach.",
+  "start": 49.479,
+  "end": 49.841
+ },
+ {
+  "word": "This",
+  "start": 50.041,
+  "end": 50.091
+ },
+ {
+  "word": "time,",
+  "start": 50.101,
+  "end": 50.321
+ },
+ {
+  "word": "they",
+  "start": 50.341,
+  "end": 50.481
+ },
+ {
+  "word": "brought",
+  "start": 50.501,
+  "end": 50.761
+ },
+ {
+  "word": "shovels.",
+  "start": 50.781,
+  "end": 51.309
+ }
+]

@@ -21,6 +21,7 @@ Also make each video look different from our last one: new sets, new palette, ne
 - `paper/engine.js`: materials, box/quad/sheet geometry, stickers, `puppet` (outfits, poses, faces), `Film` (camera paths, light, captions, transitions).
 - `paper/videos/wall.js`: the reference video. Copy it to `paper/videos/<name>.js` and rewrite sets, envs, cast and acts. Times come from the voice: `at(sentence, word)`.
 - `paper/sound.py`: instruments, effects and `master()`; example `wall/audio/mix.py`.
+- `./sheet.sh <name> 60 out.jpg 12` (contact sheet) and `./finish.sh <name>` (full render + sound + loudness check + sheet). `paper/videos/whale.js` is the best example so far (3D paper whale, cars, explosion).
 - `node film.mjs <name> stills 0,30,95 DIR` (1-2 s per frame), `node film.mjs <name> all out/<name>_v.mp4` (about 20 min, 2 workers, resumes finished parts).
 - Looking towards +z flips x on the screen. The frame is narrow: at 4 m and fov 60 only about 2.6 m are visible across.
 
@@ -28,9 +29,10 @@ Also make each video look different from our last one: new sets, new palette, ne
 1. CREATIVO: take the first story in agents/IDEE.md that is not in REGISTRO.md. If fewer than 3 are left, run agents/creativo.md as a subagent.
 2. CREATORE:
    - Script ~150-165 words, 45-52 s, following GUIDA_STILE.md, in <name>/script.txt + SCRIPT.md (facts + sources).
-   - Voice: Andrea does NOT like the free voices (21/12) and is reconnecting ElevenLabs to use the old voice (the one of Pig War / Wojtek / Great Stink; reference pig/voice/voice.wav).
-     ElevenLabs connected and with credits: use that voice (its voice_id will be written here), one take, then align the words with the recogniser in agents/tts.py (do not pay for a transcription).
-     Not connected: make the whole film with `python3 agents/tts.py <name>/script.txt <name>/voice am_liam 1.15` as a TEMPORARY voice and do NOT schedule it: put it in `scorta`, REGISTRO "pronto, aspetta la voce".
+   - Voice (Andrea, night of 21/12: "use the free voice you like best until we have ElevenLabs"): `python3 agents/tts.py <name>/script.txt <name>/voice am_fenrir 1.12`.
+     Fenrir is the free voice closest to the old ElevenLabs one (measured: 139 Hz / 10.1 semitones / sd 4.1 against 142 / 10.2 / 4.0). Do not use liam, adam or michael any more.
+     ElevenLabs is still the OLD account (free plan, 774 credits left on 21/12: not enough for one video, and the free plan is not for commercial use): do not spend it. When Andrea has a paid plan this line will change.
+   - NO SCHEDULING for now (Andrea, 21/12: "just make the videos, do not lose time scheduling them"): finished videos go to `scorta` (mp4 + txt) and in REGISTRO as "in scorta". Skip step 6.
      All times follow words.json, so changing the voice later is only a new mix and a new render.
    - Video with the paper engine: at least 40 stills over the whole film, looked at in a sheet, fixed and redrawn until every one is right.
      Every round: put our sheet next to a Ricks sheet, name the biggest gap, fix it, repeat.
@@ -61,15 +63,14 @@ PERMANENT GOAL: every video must be better than the one before, until we match a
 ## Backlog (20/12)
 All backlog videos are already scheduled: Napoleon 23/12, Emu War 24/12 (done by vidIQ 21/12); Great Stink 25/12, Eiffel 26/12, Clock 27/12 are being scheduled by Andrea himself in YouTube Studio. Do NOT upload any of them.
 
-## Publishing slots (rule for EVERY video, daily or bonus)
+## Publishing slots (rule for EVERY video, daily or bonus) — PAUSED since 21/12: see "NO SCHEDULING" in step 2
 - Two slots a day: 15:30 and 19:30 Europe/Rome. Schedule each finished video in the FIRST FREE slot from tomorrow on
   (check scheduledPublishAt and publishedAt with vidiq_user_videos, channel UC00qFM83PLHYoUE8tmCriCw; until 27/12 the 15:30 slots are taken by the backlog).
 - vidIQ limit: 3 uploads a day (reset 09:00 Italy). If the limit is reached, put the video in `scorta` (see below) and
   the next cycle uploads the oldest video in `scorta` first, then its own.
 
 ## Stock (bonus cycle)
-- The "bonus" cycle makes an extra video with the same full process (reviews included, PERMANENT GOAL included) and schedules it like the daily one, in the first free slot.
-  Only if the vidIQ limit is reached it puts the mp4 + txt (title/description/tags) on the `scorta` branch of this repo (`scorta/<date>-<name>.mp4` + `.txt`) and records it in REGISTRO as "in scorta".
+- The "bonus" cycle makes an extra video with the same full process (reviews included, PERMANENT GOAL included) and (while scheduling is paused, always) puts the mp4 + txt (title/description/tags) on the `scorta` branch of this repo (`scorta/<date>-<name>.mp4` + `.txt`) and records it in REGISTRO as "in scorta".
 - If the daily cycle cannot finish its own video (errors, usage limit, render failed), it takes the oldest video in `scorta`, schedules it in its place and marks it as used in REGISTRO.
 - Andrea can also take videos from the stock and schedule them himself.
 

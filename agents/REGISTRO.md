@@ -8,5 +8,8 @@
 | 20/12 | Rat Tails (Hanoi 1902) | Kokoro am_adam | consegnato, in attesa di programmazione | 6.4 (APPROVATO) | 45-50% |
 | 21/12 | He Tried to Buy a Fighter Jet With Soda Points (Soda Jet, Leonard v. PepsiCo) | Kokoro am_liam | APPROVATO, NON programmato: upload vidIQ fallito (repo media non autorizzato in questo run). mp4+txt su branch pronti (8-soda-jet), inviato ad Andrea per 22/12 19:30 | 6.8 | 52-57% |
 | 21/12 | wall — Everyone Laughed at His Giant Wall (Fudai, Giappone) — PRIMO COL MOTORE DI CARTA | Kokoro am_liam | APPROVATO, slot 23/12 19:30 (9-giant-wall su `pronti`) | 7.15 (prima delle ultime correzioni) | 55-65% |
-| 21/12 | umbrella — They Threw Trash at Him for Using an Umbrella (Jonas Hanway) — STICKMAN | liam provvisoria | pronto, aspetta la voce ElevenLabs | 7.2 (prima delle correzioni) | 57% |
+| 21/12 | umbrella — They Threw Trash at Him for Using an Umbrella (Jonas Hanway) — STICKMAN | Kokoro am_fenrir | FINITO, in scorta | 7.2 (prima delle correzioni) | 57% |
 | 21/12 | The Bat Bomb That Burned Its Own Base (bats, bonus, motore Remotion, cast stickman) | Kokoro am_michael | APPROVATO, IN SCORTA, pronto, aspetta la voce (voce gratuita: non programmato; limite vidIQ comunque raggiunto). mp4+txt su branch scorta (scorta/2026-12-21-bats) e pronti (10-bat-bomb). Bozza vidIQ 2b15aa78 salvata, NON pubblicare senza Andrea | 6.5 | 51-56% |
+| 22/12 | whale — They Blew Up a Whale (Florence, Oregon 1970) — STICKMAN | Kokoro am_fenrir | in lavorazione (chat) | 7.3 (prima delle correzioni) | 61% |
+| 22/12 | marathon — He Won the Olympic Marathon. By Car. (St. Louis 1904) — PUPAZZI | Kokoro am_fenrir | in lavorazione (chat) | - | - |
+| 22/12 | babymail — People Mailed Their Kids (USA 1913) — STICKMAN | Kokoro am_fenrir | in lavorazione (chat) | - | - |

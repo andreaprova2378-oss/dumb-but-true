@@ -12,3 +12,6 @@ with vidIQ (subscribers, views of the best video, average views of the last 5) a
 
 | Goal | Who set it | Deadline | Status |
 |---|---|---|---|
+| Critico >= 7.5 on every video by 31/12 (now 6.8) | CREATIVO + CRITICO | 31/12/2026 | in progress (6.4 -> 6.8) |
+| Estimated retention >= 55% by 31/12 (now 52-57%) | SPETTATORE | 31/12/2026 | in progress |
+| One video with 10,000 views by 31/12 (best: Nobel 3,802 on 21/12) | PUBBLICATORE | 31/12/2026 | in progress |

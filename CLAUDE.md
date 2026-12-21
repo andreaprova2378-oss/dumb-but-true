@@ -35,15 +35,15 @@ Read first: agents/OBIETTIVI.md (goals), agents/CASA_AGENT.md (roles), GUIDA_STI
 9. Send Andrea a short message in Italian: title, voice, CRITICO score, SPETTATORE estimate, publishing time + the agent report in short.
 PERMANENT GOAL: every video must be better than the one before, until we match and then beat Ricks Clips.
 
-## Pending (from 20/12)
-- vidIQ draft postId 27e70054-5b32-49cc-9f40-3766a8426ff6 (Napoleon Lost a Battle to Rabbits, 23/12 15:30, public, containsSyntheticMedia false, already approved by Andrea):
-  it was not published because of the vidIQ limit. At the next cycle check it with vidiq_social_post_draft_get and, if it is still a draft, publish it with vidiq_social_post_publish (current revision).
+## Pending (updated 21/12)
+- The old Napoleon draft 27e70054-... must NOT be published: Andrea uploaded Napoleon himself (scheduled 23/12 15:30) and Emu War (24/12 15:30). Publishing the old draft would make a duplicate.
+- 8-soda-jet (cycle 21/12, APPROVED 6.8) is on the `pronti` branch: it was NOT scheduled because this scheduled task's repo set does not include andreaprova2378-oss/dumb-but-true-media (push denied). It was sent to Andrea for 22/12 19:30. Next cycle: check with vidiq_user_videos whether Andrea scheduled it; if not and the media repo is reachable, schedule it at the first free 19:30 slot.
 - vidIQ free limit: 3 YouTube uploads a day (reset at midnight Pacific = 09:00 Italy). Andrea's manual uploads through vidIQ count too.
 - containsSyntheticMedia: always false (non-realistic cartoon, Andrea's answer).
 
 ## Backlog to schedule automatically (one per cycle, after the cycle's own video)
 Take the mp4 + txt from the `pronti` branch, put it in the media repo, then import, draft and publish as in step 6, at 15:30 Europe/Rome public:
-- cycle of 21/12 -> 4-emu-war for 24/12 15:30
+- cycle of 21/12 -> 4-emu-war for 24/12 15:30 (DONE: Andrea scheduled it himself)
 - cycle of 22/12 -> 5-great-stink for 25/12 15:30
 - cycle of 23/12 -> 6-eiffel for 26/12 15:30
 - cycle of 24/12 -> 7-clock for 27/12 15:30

@@ -6,3 +6,4 @@
 | 20/12 | Great Stink | ElevenLabs | consegnato | - | - |
 | 19/12 | Gimli Glider, Nobel, Clock (longitude), Eiffel sold twice, Emu War, Napoleon vs Rabbits | ElevenLabs | consegnati | 4.6-6.4 | - |
 | 20/12 | Rat Tails (Hanoi 1902) | Kokoro am_adam | consegnato, in attesa di programmazione | 6.4 (APPROVATO) | 45-50% |
+| 21/12 | He Tried to Buy a Fighter Jet With Soda Points (Soda Jet, Leonard v. PepsiCo) | Kokoro am_liam | APPROVATO, NON programmato: upload vidIQ fallito (repo media non autorizzato in questo run). mp4+txt su branch pronti (8-soda-jet), inviato ad Andrea per 22/12 19:30 | 6.8 | 52-57% |

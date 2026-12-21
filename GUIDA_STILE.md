@@ -107,3 +107,15 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Identità del luogo: costumi e architettura d'epoca riconoscibili (elmetti coloniali, cappelli conici, cartelli francesi).
 - Scena 4-8 s (subito dopo l'hook): mai un ambiente buio con figure piccole -> primo piano luminoso.
 - Audio: mix senza saturazione, normalizzazione LRA=7 per arrivare davvero a -14 LUFS.
+
+## Aggiornamento 7 (The Soda Jet 6.8, spettatore 52-57%: il migliore finora)
+- Hook che funziona: fotogramma 0 = l'oggetto della promessa a TUTTO schermo (TV con il jet e "7,000,000 PTS"), poi pan veloce (1,5 s) sulla faccia scioccata. Tenere.
+- Il prop-eroe in primo piano con una battuta vera in un fumetto ("SURE BEATS THE BUS!") e' il momento piu' forte: un fumetto nel mondo + la parola nel sottotitolo.
+- Finale con il vero colpo di scena (700,000,000 + "JUST KIDDING"), niente "X: 1": i recensori lo preferiscono.
+- Schermi/cartelli dentro la scena: carta "fixed" (non billboard), altrimenti il testo si taglia contro la cornice (world.ts, FxPlace.fixed).
+- Cartelli con testo: quad con UV 0-1, mai boxGeo (ripete la texture: "SODA CO.SODA").
+- Mai piu' di 2 s di "lettura" (foglio + lente): mostra SUBITO il numero chiave grande, poi spiegalo.
+- Un solo set per piu' della meta' del video stanca: max ~40% del tempo nello stesso ambiente.
+- I pop non devono sovrapporsi a cartelli della scena: inquadrare il cartello intero o toglierlo da quell'inquadratura.
+- Transizioni whip: nessun fotogramma tutto sfocato con una parola sopra; nessun pan che si ferma su un tavolo vuoto.
+- Audio: loudnorm a una passata resta ~1 dB sotto: mix.py ora alza di 1,1 dB + limiter (mix14.wav = -14,2 LUFS).

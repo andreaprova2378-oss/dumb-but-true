@@ -125,3 +125,37 @@ Publish only if the schedule needs it. The fixes below would lift it to about 7.
 - **None blocking.** The 1902 plague fear, the sewer hunters, "over twenty thousand" in one day (the sources give 20,000+ on a single day in June 1902), one cent per tail with no body needed, tailless rats, rat farms on the outskirts and the cancelled bounty all match the sources.
 - **"Made the rat problem worse"** is the historians' reading (M. Vann). Fine.
 - **Omission, not an error:** plague broke out in 1903 anyway. That is the strongest true ending available.
+
+---
+# R7 — The Soda Jet (21/12/2026), test stills
+
+## R7 CRITICO (stills): 6.6/10, REJECTED on stills (clipped text), fixed before the render
+| Hook | Story | Clarity | Acting | Sets | Lighting | Camera | Transitions | Text | Ending |
+|---|---|---|---|---|---|---|---|---|---|
+| 7 | 8 | 7 | 7 | 6 | 6 | 6 | 6 | 5 | 8 |
+Fixes asked (and what was done):
+1. Clipped text ("HA!" at the edge, "JUST KIDDIN" sticker, "SODA C" banner, captions over props) -> all moved inside the frame, props framed higher. DONE.
+2. Jet unreadable at 0-2 s -> frame 0 is now the TV filling the frame (jet + 7,000,000 PTS), quick pan to the shocked face at 1.5 s. DONE.
+3. Landing: low-angle shot of the jet coming down with dust puffs + "SURE BEATS THE BUS!" speech bubble. DONE (no hair flying).
+4. Blurred money stack over "WORTH $30,000,000+" removed after 29.8 s; investors: wider shot, 2x money bags, pop "5 INVESTORS". DONE.
+5. Court: porthole ring replaced by a "COURT" sign, closer on the judge, judge is now a woman (Kimba Wood) in a robe. 90s markers only partly (CRT, antenna, pennants). PARTIAL.
+Facts: all core facts OK; "fourteen hundred" vs 1,450 tag -> script changed to "fourteen fifty".
+
+## R7 SPETTATORE (stills): 50-55% estimated (Rat Tails 45-50%)
+- Stays after 1 s (bored -> shocked face next to the jet ad). After 3 s shaky: jet too small on TV (fixed).
+- Would swipe at ~30-31 s (math block with blurry cash, fixed partly) or 43-45 s (tiny court, fixed with closer shots).
+- Best moment: 12.5-14.3 s, kid lands the jet at school, "Sure beats the bus". Runner-up: the boss laughing "joke".
+- Wants: jet big in the first 2 s (done), one clean visual for the math (pops only, not a scale: TODO next time), a gavel/judge close-up (done).
+
+## R7 CRITICO (final render): 6.8/10, APPROVED (Rat Tails 6.4)
+| Hook | Story | Clarity | Acting | Sets | Lighting | Camera | Transitions | Text | Ending |
+|---|---|---|---|---|---|---|---|---|---|
+| 8 | 8 | 7 | 7 | 6 | 6 | 6 | 6 | 6 | 8 |
+Works: TV-filled hook + "A REAL JET?!", jet landing + "SURE BEATS THE BUS!", clean math pops, 700,000,000 + JUST KIDDING ending.
+Sloppy (not blocking): "HIGH SCHOO" sign cut 6-16 s; check text spills / cut while the camera pushes in (38-40 s); pops on top of scene signs (15, 25, 45 s); full-frame whip blur at 20.4 s; dead frame on an empty table at 9.3 s.
+Next video: 1) no dead/transition frames, every cut lands on a subject; 2) a free band for pops, never over a sign; 3) one big gag in the middle (17-30 s); 4) more sets (the living room was ~60% of the runtime); 5) a colour key + rim light per act.
+Facts: none blocking.
+
+## R7 SPETTATORE (final render): 52-57% estimated (Rat Tails 45-50%)
+Stays at 1 s and 3 s (best cold open so far). Would swipe at 21-24 s (4 s of magnifier on a rules sheet) or 17-20 s (second couch beat). Best: 12-14 s jet landing; then the ending.
+Next: no beat longer than 2 s without a big change (show the key number first, explain after); a "wait, WHAT?" twist around 40%; close-ups of 2-3 faces instead of crowds of 5.

@@ -17,7 +17,7 @@
 - **Perché è visivo:** contatore di code che sale + topo senza coda che saluta; fattoria di topi in stile cartoon; faccia del funzionario che crolla. Formato "come funzionava il trucco" = esattamente le hit di Ricks (Mine Salting, Cashiers).
 - **Fonti:** [Wikipedia – Great Hanoi Rat Massacre](https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre); [Atlas Obscura](https://www.atlasobscura.com/articles/hanoi-rat-massacre-1902); intervista a Michael Vann (storico) su [World History Connected](https://worldhistoryconnected.press.uillinois.edu/15.2/vann_interview.html).
 
-## 2. Il jet militare nella pubblicità della Pepsi — "The Man Who Tried to Buy a Fighter Jet With Soda"
+## 2. [FATTO 21/12: Soda Jet] Il jet militare nella pubblicità della Pepsi — "The Man Who Tried to Buy a Fighter Jet With Soda"
 - **Hook:** A soda ad said you could win a real fighter jet… so a guy actually tried to cash it in.
 - **Escalation:**
   1. The ad: T-shirt = 75 points, jacket = 1,450 points… military Harrier jet = **7,000,000 points**.

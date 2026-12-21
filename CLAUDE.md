@@ -23,10 +23,9 @@ Read first: agents/OBIETTIVI.md (goals), agents/CASA_AGENT.md (roles), GUIDA_STI
    Audio: copy rats/audio/mix.py (no saturation, -14 LUFS), concat the parts + mix, then QA: flick.sh, ebur128 ~-14, contact sheet.
 5. CRITICO + SPETTATORE on the finished video. Lessons go at the bottom of GUIDA_STILE.md. Never publish a REJECTED video.
 6. PUBBLICATORE (agents/pubblicatore.md):
-   - Upload (works, tested 20/12): attach the PUBLIC repo andreaprova2378-oss/dumb-but-true-media with push access (add_repo, access "push"), clone it (--depth 1),
-     copy in the mp4 as <name>.mp4 (max 95 MB), commit + push, then call vidiq_video_upload with
-     url = https://raw.githubusercontent.com/andreaprova2378-oss/dumb-but-true-media/main/<name>.mp4 -> status "ready" + uploadId.
-     (localFile does NOT work: the cloud network blocks storage.googleapis.com.)
+   - Upload (this repo is PUBLIC since 21/12, tested): clone the `pronti` branch (`git clone --depth 1 -b pronti`), copy in the mp4 as <N>-<name>.mp4 (next number, max 95 MB) + <N>-<name>.txt, commit + push,
+     then call vidiq_video_upload with url = https://raw.githubusercontent.com/andreaprova2378-oss/dumb-but-true/pronti/<N>-<name>.mp4 -> status "ready" + uploadId.
+     (No need for the media repo any more. localFile does NOT work: the cloud network blocks storage.googleapis.com.)
    - Then vidiq_social_post_draft_create: YOUTUBE destination, platformAccountId UC00qFM83PLHYoUE8tmCriCw, privacyStatus "public", title/text/tags,
      media [{type: "video", id: uploadId}], publishAt = the first free slot (see Publishing slots); then vidiq_social_post_publish. Andrea has given permission to schedule.
    - Only if this route fails too: send Andrea the mp4 and the text file with SendUserFile (status proactive) and tell him in Italian the date and time to schedule it at in YouTube Studio.
@@ -37,7 +36,7 @@ PERMANENT GOAL: every video must be better than the one before, until we match a
 
 ## Pending (updated 21/12)
 - The old Napoleon draft 27e70054-... must NOT be published: Andrea uploaded Napoleon himself (scheduled 23/12 15:30) and Emu War (24/12 15:30). Publishing the old draft would make a duplicate.
-- 8-soda-jet (cycle 21/12, APPROVED 6.8) is on the `pronti` branch: it was NOT scheduled because this scheduled task's repo set does not include andreaprova2378-oss/dumb-but-true-media (push denied). It was sent to Andrea for 22/12 19:30. Next cycle: check with vidiq_user_videos whether Andrea scheduled it; if not and the media repo is reachable, schedule it at the first free 19:30 slot.
+- 8-soda-jet (cycle 21/12, APPROVED 6.8) is on the `pronti` branch: it was NOT scheduled because this scheduled task's repo set does not include andreaprova2378-oss/dumb-but-true-media (push denied). It was sent to Andrea for 22/12 19:30. Andrea is scheduling it himself (21/12): check with vidiq_user_videos and, only if it is not on the channel, schedule it in the first free slot.
 - vidIQ free limit: 3 YouTube uploads a day (reset at midnight Pacific = 09:00 Italy). Andrea's manual uploads through vidIQ count too.
 - containsSyntheticMedia: always false (non-realistic cartoon, Andrea's answer).
 

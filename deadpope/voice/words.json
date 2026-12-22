@@ -1,0 +1,802 @@
+[
+ {
+  "word": "In",
+  "start": 0.02,
+  "end": 0.07
+ },
+ {
+  "word": "the",
+  "start": 0.064,
+  "end": 0.114
+ },
+ {
+  "word": "year",
+  "start": 0.12,
+  "end": 0.74
+ },
+ {
+  "word": "897,",
+  "start": 0.76,
+  "end": 1.41
+ },
+ {
+  "word": "a",
+  "start": 1.51,
+  "end": 1.56
+ },
+ {
+  "word": "pope",
+  "start": 1.56,
+  "end": 1.86
+ },
+ {
+  "word": "was",
+  "start": 1.88,
+  "end": 2.02
+ },
+ {
+  "word": "put",
+  "start": 2.04,
+  "end": 2.18
+ },
+ {
+  "word": "on",
+  "start": 2.2,
+  "end": 2.34
+ },
+ {
+  "word": "trial.",
+  "start": 2.36,
+  "end": 2.682
+ },
+ {
+  "word": "There",
+  "start": 2.8,
+  "end": 2.94
+ },
+ {
+  "word": "was",
+  "start": 2.96,
+  "end": 3.14
+ },
+ {
+  "word": "one",
+  "start": 3.16,
+  "end": 3.36
+ },
+ {
+  "word": "small",
+  "start": 3.43,
+  "end": 3.5
+ },
+ {
+  "word": "problem.",
+  "start": 3.683,
+  "end": 3.883
+ },
+ {
+  "word": "He",
+  "start": 4.16,
+  "end": 4.21
+ },
+ {
+  "word": "was",
+  "start": 4.2,
+  "end": 4.419
+ },
+ {
+  "word": "dead.",
+  "start": 4.52,
+  "end": 4.803
+ },
+ {
+  "word": "He'd",
+  "start": 5.066,
+  "end": 5.14
+ },
+ {
+  "word": "been",
+  "start": 5.16,
+  "end": 5.34
+ },
+ {
+  "word": "dead",
+  "start": 5.36,
+  "end": 5.62
+ },
+ {
+  "word": "for",
+  "start": 5.64,
+  "end": 5.82
+ },
+ {
+  "word": "seven",
+  "start": 5.84,
+  "end": 6.22
+ },
+ {
+  "word": "months.",
+  "start": 6.24,
+  "end": 6.436
+ },
+ {
+  "word": "But",
+  "start": 6.604,
+  "end": 6.654
+ },
+ {
+  "word": "the",
+  "start": 6.834,
+  "end": 6.904
+ },
+ {
+  "word": "new",
+  "start": 6.924,
+  "end": 7.144
+ },
+ {
+  "word": "pope",
+  "start": 7.164,
+  "end": 7.457
+ },
+ {
+  "word": "really",
+  "start": 7.524,
+  "end": 8.024
+ },
+ {
+  "word": "hated",
+  "start": 8.044,
+  "end": 8.424
+ },
+ {
+  "word": "him.",
+  "start": 8.444,
+  "end": 8.66
+ },
+ {
+  "word": "Dig",
+  "start": 8.804,
+  "end": 9.064
+ },
+ {
+  "word": "him",
+  "start": 9.084,
+  "end": 9.264
+ },
+ {
+  "word": "up!",
+  "start": 9.284,
+  "end": 9.386
+ },
+ {
+  "word": "So",
+  "start": 9.524,
+  "end": 9.724
+ },
+ {
+  "word": "they",
+  "start": 9.804,
+  "end": 9.984
+ },
+ {
+  "word": "did.",
+  "start": 10.004,
+  "end": 10.264
+ },
+ {
+  "word": "They",
+  "start": 10.284,
+  "end": 10.334
+ },
+ {
+  "word": "dressed",
+  "start": 10.484,
+  "end": 10.784
+ },
+ {
+  "word": "him",
+  "start": 10.804,
+  "end": 10.904
+ },
+ {
+  "word": "in",
+  "start": 10.924,
+  "end": 11.024
+ },
+ {
+  "word": "his",
+  "start": 11.044,
+  "end": 11.184
+ },
+ {
+  "word": "best",
+  "start": 11.204,
+  "end": 11.464
+ },
+ {
+  "word": "robes.",
+  "start": 11.484,
+  "end": 11.944
+ },
+ {
+  "word": "They",
+  "start": 11.964,
+  "end": 12.104
+ },
+ {
+  "word": "sat",
+  "start": 12.124,
+  "end": 12.304
+ },
+ {
+  "word": "him",
+  "start": 12.324,
+  "end": 12.424
+ },
+ {
+  "word": "on",
+  "start": 12.444,
+  "end": 12.544
+ },
+ {
+  "word": "a",
+  "start": 12.564,
+  "end": 12.624
+ },
+ {
+  "word": "throne.",
+  "start": 12.644,
+  "end": 12.948
+ },
+ {
+  "word": "And",
+  "start": 13.044,
+  "end": 13.144
+ },
+ {
+  "word": "the",
+  "start": 13.164,
+  "end": 13.304
+ },
+ {
+  "word": "trial",
+  "start": 13.324,
+  "end": 13.704
+ },
+ {
+  "word": "began.",
+  "start": 13.724,
+  "end": 14.047
+ },
+ {
+  "word": "Why",
+  "start": 14.284,
+  "end": 14.384
+ },
+ {
+  "word": "did",
+  "start": 14.404,
+  "end": 14.544
+ },
+ {
+  "word": "you",
+  "start": 14.564,
+  "end": 14.704
+ },
+ {
+  "word": "steal",
+  "start": 14.724,
+  "end": 14.984
+ },
+ {
+  "word": "the",
+  "start": 15.004,
+  "end": 15.144
+ },
+ {
+  "word": "throne?",
+  "start": 15.164,
+  "end": 15.483
+ },
+ {
+  "word": "The",
+  "start": 15.514,
+  "end": 15.714
+ },
+ {
+  "word": "dead",
+  "start": 15.754,
+  "end": 16.014
+ },
+ {
+  "word": "pope",
+  "start": 16.034,
+  "end": 16.318
+ },
+ {
+  "word": "said",
+  "start": 16.424,
+  "end": 16.614
+ },
+ {
+  "word": "nothing.",
+  "start": 16.634,
+  "end": 16.789
+ },
+ {
+  "word": "Luckily,",
+  "start": 17.154,
+  "end": 17.574
+ },
+ {
+  "word": "he",
+  "start": 17.594,
+  "end": 17.698
+ },
+ {
+  "word": "had",
+  "start": 17.754,
+  "end": 17.854
+ },
+ {
+  "word": "a",
+  "start": 17.874,
+  "end": 17.974
+ },
+ {
+  "word": "lawyer.",
+  "start": 17.994,
+  "end": 18.387
+ },
+ {
+  "word": "A",
+  "start": 18.574,
+  "end": 18.624
+ },
+ {
+  "word": "terrified",
+  "start": 18.594,
+  "end": 19.174
+ },
+ {
+  "word": "young",
+  "start": 19.194,
+  "end": 19.374
+ },
+ {
+  "word": "deacon,",
+  "start": 19.394,
+  "end": 19.774
+ },
+ {
+  "word": "hiding",
+  "start": 19.794,
+  "end": 20.094
+ },
+ {
+  "word": "behind",
+  "start": 20.114,
+  "end": 20.374
+ },
+ {
+  "word": "the",
+  "start": 20.394,
+  "end": 20.534
+ },
+ {
+  "word": "chair.",
+  "start": 20.554,
+  "end": 20.783
+ },
+ {
+  "word": "Uh...",
+  "start": 21.047,
+  "end": 21.233
+ },
+ {
+  "word": "he's",
+  "start": 21.253,
+  "end": 21.806
+ },
+ {
+  "word": "very",
+  "start": 21.883,
+  "end": 22.113
+ },
+ {
+  "word": "sorry?",
+  "start": 22.133,
+  "end": 22.624
+ },
+ {
+  "word": "Guilty!",
+  "start": 22.813,
+  "end": 23.231
+ },
+ {
+  "word": "They",
+  "start": 23.253,
+  "end": 23.393
+ },
+ {
+  "word": "took",
+  "start": 23.413,
+  "end": 23.633
+ },
+ {
+  "word": "his",
+  "start": 23.653,
+  "end": 23.793
+ },
+ {
+  "word": "robes.",
+  "start": 23.813,
+  "end": 24.233
+ },
+ {
+  "word": "They",
+  "start": 24.253,
+  "end": 24.303
+ },
+ {
+  "word": "took",
+  "start": 24.413,
+  "end": 24.691
+ },
+ {
+  "word": "three",
+  "start": 24.773,
+  "end": 24.873
+ },
+ {
+  "word": "of",
+  "start": 24.893,
+  "end": 24.993
+ },
+ {
+  "word": "his",
+  "start": 25.013,
+  "end": 25.113
+ },
+ {
+  "word": "fingers.",
+  "start": 25.133,
+  "end": 25.593
+ },
+ {
+  "word": "And",
+  "start": 25.613,
+  "end": 25.663
+ },
+ {
+  "word": "they",
+  "start": 25.733,
+  "end": 25.987
+ },
+ {
+  "word": "threw",
+  "start": 26.063,
+  "end": 26.193
+ },
+ {
+  "word": "him",
+  "start": 26.213,
+  "end": 26.353
+ },
+ {
+  "word": "in",
+  "start": 26.373,
+  "end": 26.433
+ },
+ {
+  "word": "the",
+  "start": 26.453,
+  "end": 26.593
+ },
+ {
+  "word": "river!",
+  "start": 26.613,
+  "end": 26.933
+ },
+ {
+  "word": "Finally.",
+  "start": 27.213,
+  "end": 27.503
+ },
+ {
+  "word": "It",
+  "start": 27.653,
+  "end": 27.793
+ },
+ {
+  "word": "was",
+  "start": 27.813,
+  "end": 27.993
+ },
+ {
+  "word": "over.",
+  "start": 28.013,
+  "end": 28.177
+ },
+ {
+  "word": "It",
+  "start": 28.267,
+  "end": 28.467
+ },
+ {
+  "word": "was",
+  "start": 28.553,
+  "end": 28.627
+ },
+ {
+  "word": "not",
+  "start": 28.669,
+  "end": 28.719
+ },
+ {
+  "word": "over.",
+  "start": 28.731,
+  "end": 28.799
+ },
+ {
+  "word": "The",
+  "start": 28.819,
+  "end": 28.883
+ },
+ {
+  "word": "body",
+  "start": 29.099,
+  "end": 29.439
+ },
+ {
+  "word": "washed",
+  "start": 29.459,
+  "end": 29.799
+ },
+ {
+  "word": "up.",
+  "start": 29.819,
+  "end": 29.952
+ },
+ {
+  "word": "And",
+  "start": 30.059,
+  "end": 30.259
+ },
+ {
+  "word": "people",
+  "start": 30.299,
+  "end": 30.519
+ },
+ {
+  "word": "said",
+  "start": 30.539,
+  "end": 30.759
+ },
+ {
+  "word": "it",
+  "start": 30.779,
+  "end": 30.839
+ },
+ {
+  "word": "was",
+  "start": 30.859,
+  "end": 30.959
+ },
+ {
+  "word": "doing",
+  "start": 30.979,
+  "end": 31.279
+ },
+ {
+  "word": "miracles!",
+  "start": 31.299,
+  "end": 32.056
+ },
+ {
+  "word": "The",
+  "start": 32.219,
+  "end": 32.269
+ },
+ {
+  "word": "whole",
+  "start": 32.259,
+  "end": 32.519
+ },
+ {
+  "word": "city",
+  "start": 32.539,
+  "end": 32.919
+ },
+ {
+  "word": "turned",
+  "start": 32.939,
+  "end": 33.199
+ },
+ {
+  "word": "on",
+  "start": 33.219,
+  "end": 33.279
+ },
+ {
+  "word": "the",
+  "start": 33.299,
+  "end": 33.399
+ },
+ {
+  "word": "new",
+  "start": 33.419,
+  "end": 33.599
+ },
+ {
+  "word": "pope.",
+  "start": 33.619,
+  "end": 33.81
+ },
+ {
+  "word": "They",
+  "start": 34.059,
+  "end": 34.109
+ },
+ {
+  "word": "took",
+  "start": 34.099,
+  "end": 34.319
+ },
+ {
+  "word": "his",
+  "start": 34.339,
+  "end": 34.559
+ },
+ {
+  "word": "robes.",
+  "start": 34.579,
+  "end": 34.919
+ },
+ {
+  "word": "And",
+  "start": 34.939,
+  "end": 35.024
+ },
+ {
+  "word": "they",
+  "start": 35.099,
+  "end": 35.199
+ },
+ {
+  "word": "threw",
+  "start": 35.219,
+  "end": 35.439
+ },
+ {
+  "word": "him",
+  "start": 35.459,
+  "end": 35.639
+ },
+ {
+  "word": "in",
+  "start": 35.659,
+  "end": 35.799
+ },
+ {
+  "word": "jail!",
+  "start": 35.819,
+  "end": 36.096
+ },
+ {
+  "word": "The",
+  "start": 36.329,
+  "end": 36.379
+ },
+ {
+  "word": "dead",
+  "start": 36.339,
+  "end": 36.519
+ },
+ {
+  "word": "pope?",
+  "start": 36.539,
+  "end": 36.821
+ },
+ {
+  "word": "He",
+  "start": 36.939,
+  "end": 37.079
+ },
+ {
+  "word": "got",
+  "start": 37.099,
+  "end": 37.279
+ },
+ {
+  "word": "a",
+  "start": 37.299,
+  "end": 37.359
+ },
+ {
+  "word": "beautiful",
+  "start": 37.379,
+  "end": 37.879
+ },
+ {
+  "word": "funeral.",
+  "start": 37.899,
+  "end": 38.071
+ },
+ {
+  "word": "Another",
+  "start": 38.459,
+  "end": 38.729
+ },
+ {
+  "word": "one.",
+  "start": 38.749,
+  "end": 39.009
+ },
+ {
+  "word": "And",
+  "start": 39.029,
+  "end": 39.079
+ },
+ {
+  "word": "the",
+  "start": 39.189,
+  "end": 39.289
+ },
+ {
+  "word": "church",
+  "start": 39.309,
+  "end": 39.649
+ },
+ {
+  "word": "made",
+  "start": 39.669,
+  "end": 39.809
+ },
+ {
+  "word": "a",
+  "start": 39.829,
+  "end": 39.929
+ },
+ {
+  "word": "new",
+  "start": 39.949,
+  "end": 40.129
+ },
+ {
+  "word": "rule.",
+  "start": 40.149,
+  "end": 40.376
+ },
+ {
+  "word": "No",
+  "start": 40.619,
+  "end": 40.689
+ },
+ {
+  "word": "more",
+  "start": 40.709,
+  "end": 40.889
+ },
+ {
+  "word": "trials...",
+  "start": 40.909,
+  "end": 41.451
+ },
+ {
+  "word": "for",
+  "start": 41.609,
+  "end": 41.659
+ },
+ {
+  "word": "dead",
+  "start": 41.629,
+  "end": 41.891
+ },
+ {
+  "word": "people.",
+  "start": 41.949,
+  "end": 42.149
+ }
+]

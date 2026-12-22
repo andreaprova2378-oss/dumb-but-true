@@ -30,3 +30,8 @@
 | 22/12 | dance — A Whole City Couldn't Stop Dancing (Strasburgo 1518) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian | IN LAVORAZIONE | - | - |
 | 22/12 | moon — A Newspaper Found Bat-People on the Moon (New York 1835) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian | IN LAVORAZIONE | - | - |
 | 22/12 | hippo — Congress Almost Filled America With Hippos (1910) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian | IN LAVORAZIONE | - | - |
+| 22/12 | norton — He Declared Himself Emperor of the United States (Norton I, San Francisco 1859-80) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | deadpope — They Put a Dead Pope on Trial (Sinodo del cadavere, Roma 897) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | bucket — Two Cities Went to War Over a Bucket (Modena-Bologna 1325, leggenda) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | fakeland — He Sold a Country That Didn't Exist (Poyais, Gregor MacGregor 1821-23) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | icedrink — He Sold Ice to the Tropics (Frederic Tudor 1806-33) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |

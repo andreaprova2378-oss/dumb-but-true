@@ -1,0 +1,717 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.26
+ },
+ {
+  "word": "is",
+  "start": 0.28,
+  "end": 0.46
+ },
+ {
+  "word": "a",
+  "start": 0.48,
+  "end": 0.62
+ },
+ {
+  "word": "bucket.",
+  "start": 0.64,
+  "end": 1.122
+ },
+ {
+  "word": "Two",
+  "start": 1.31,
+  "end": 1.38
+ },
+ {
+  "word": "cities",
+  "start": 1.4,
+  "end": 1.82
+ },
+ {
+  "word": "went",
+  "start": 1.84,
+  "end": 1.98
+ },
+ {
+  "word": "to",
+  "start": 2.0,
+  "end": 2.18
+ },
+ {
+  "word": "war",
+  "start": 2.2,
+  "end": 2.5
+ },
+ {
+  "word": "over",
+  "start": 2.52,
+  "end": 2.629
+ },
+ {
+  "word": "it.",
+  "start": 2.76,
+  "end": 2.941
+ },
+ {
+  "word": "Italy.",
+  "start": 3.12,
+  "end": 3.574
+ },
+ {
+  "word": "Thirteen",
+  "start": 3.73,
+  "end": 3.99
+ },
+ {
+  "word": "twenty-five.",
+  "start": 4.01,
+  "end": 4.596
+ },
+ {
+  "word": "Bologna",
+  "start": 4.79,
+  "end": 5.1
+ },
+ {
+  "word": "and",
+  "start": 5.12,
+  "end": 5.315
+ },
+ {
+  "word": "Modena",
+  "start": 5.335,
+  "end": 5.648
+ },
+ {
+  "word": "hated",
+  "start": 5.84,
+  "end": 6.1
+ },
+ {
+  "word": "each",
+  "start": 6.12,
+  "end": 6.3
+ },
+ {
+  "word": "other.",
+  "start": 6.32,
+  "end": 6.385
+ },
+ {
+  "word": "So",
+  "start": 6.705,
+  "end": 6.815
+ },
+ {
+  "word": "one",
+  "start": 6.835,
+  "end": 7.055
+ },
+ {
+  "word": "night,",
+  "start": 7.075,
+  "end": 7.335
+ },
+ {
+  "word": "as",
+  "start": 7.355,
+  "end": 7.441
+ },
+ {
+  "word": "the",
+  "start": 7.555,
+  "end": 7.655
+ },
+ {
+  "word": "legend",
+  "start": 7.675,
+  "end": 8.015
+ },
+ {
+  "word": "goes,",
+  "start": 8.035,
+  "end": 8.398
+ },
+ {
+  "word": "some",
+  "start": 8.575,
+  "end": 8.625
+ },
+ {
+  "word": "soldiers",
+  "start": 8.635,
+  "end": 9.015
+ },
+ {
+  "word": "from",
+  "start": 9.035,
+  "end": 9.255
+ },
+ {
+  "word": "Modena",
+  "start": 9.275,
+  "end": 9.575
+ },
+ {
+  "word": "sneaked",
+  "start": 9.595,
+  "end": 9.935
+ },
+ {
+  "word": "into",
+  "start": 9.955,
+  "end": 10.095
+ },
+ {
+  "word": "Bologna...",
+  "start": 10.115,
+  "end": 10.62
+ },
+ {
+  "word": "and",
+  "start": 10.785,
+  "end": 10.895
+ },
+ {
+  "word": "stole",
+  "start": 10.915,
+  "end": 11.175
+ },
+ {
+  "word": "the",
+  "start": 11.195,
+  "end": 11.359
+ },
+ {
+  "word": "bucket",
+  "start": 11.379,
+  "end": 11.655
+ },
+ {
+  "word": "from",
+  "start": 11.675,
+  "end": 11.775
+ },
+ {
+  "word": "the",
+  "start": 11.795,
+  "end": 11.935
+ },
+ {
+  "word": "well.",
+  "start": 11.955,
+  "end": 12.165
+ },
+ {
+  "word": "Give",
+  "start": 12.375,
+  "end": 12.455
+ },
+ {
+  "word": "it",
+  "start": 12.475,
+  "end": 12.695
+ },
+ {
+  "word": "back!",
+  "start": 12.715,
+  "end": 13.127
+ },
+ {
+  "word": "No.",
+  "start": 13.285,
+  "end": 13.655
+ },
+ {
+  "word": "So",
+  "start": 13.675,
+  "end": 13.725
+ },
+ {
+  "word": "Bologna",
+  "start": 13.915,
+  "end": 14.335
+ },
+ {
+  "word": "did",
+  "start": 14.355,
+  "end": 14.455
+ },
+ {
+  "word": "the",
+  "start": 14.475,
+  "end": 14.535
+ },
+ {
+  "word": "reasonable",
+  "start": 14.555,
+  "end": 15.027
+ },
+ {
+  "word": "thing.",
+  "start": 15.075,
+  "end": 15.275
+ },
+ {
+  "word": "They",
+  "start": 15.378,
+  "end": 15.428
+ },
+ {
+  "word": "raised",
+  "start": 15.435,
+  "end": 15.655
+ },
+ {
+  "word": "an",
+  "start": 15.675,
+  "end": 15.815
+ },
+ {
+  "word": "army",
+  "start": 15.835,
+  "end": 16.095
+ },
+ {
+  "word": "of",
+  "start": 16.115,
+  "end": 16.241
+ },
+ {
+  "word": "thirty-two",
+  "start": 16.315,
+  "end": 16.957
+ },
+ {
+  "word": "thousand",
+  "start": 17.055,
+  "end": 17.415
+ },
+ {
+  "word": "men.",
+  "start": 17.435,
+  "end": 17.703
+ },
+ {
+  "word": "For",
+  "start": 17.755,
+  "end": 17.935
+ },
+ {
+  "word": "a",
+  "start": 17.955,
+  "end": 18.074
+ },
+ {
+  "word": "bucket.",
+  "start": 18.115,
+  "end": 18.416
+ },
+ {
+  "word": "Modena",
+  "start": 18.776,
+  "end": 19.041
+ },
+ {
+  "word": "had",
+  "start": 19.061,
+  "end": 19.201
+ },
+ {
+  "word": "seven",
+  "start": 19.221,
+  "end": 19.561
+ },
+ {
+  "word": "thousand.",
+  "start": 19.582,
+  "end": 19.719
+ },
+ {
+  "word": "This",
+  "start": 20.131,
+  "end": 20.201
+ },
+ {
+  "word": "should",
+  "start": 20.221,
+  "end": 20.401
+ },
+ {
+  "word": "have",
+  "start": 20.421,
+  "end": 20.481
+ },
+ {
+  "word": "been",
+  "start": 20.501,
+  "end": 20.641
+ },
+ {
+  "word": "easy.",
+  "start": 20.662,
+  "end": 20.845
+ },
+ {
+  "word": "The",
+  "start": 21.161,
+  "end": 21.211
+ },
+ {
+  "word": "armies",
+  "start": 21.182,
+  "end": 21.561
+ },
+ {
+  "word": "met.",
+  "start": 21.581,
+  "end": 21.909
+ },
+ {
+  "word": "The",
+  "start": 22.041,
+  "end": 22.091
+ },
+ {
+  "word": "trumpets",
+  "start": 22.061,
+  "end": 22.481
+ },
+ {
+  "word": "sounded.",
+  "start": 22.501,
+  "end": 22.945
+ },
+ {
+  "word": "They",
+  "start": 23.101,
+  "end": 23.241
+ },
+ {
+  "word": "charged!",
+  "start": 23.261,
+  "end": 23.881
+ },
+ {
+  "word": "And",
+  "start": 23.902,
+  "end": 24.121
+ },
+ {
+  "word": "two",
+  "start": 24.141,
+  "end": 24.361
+ },
+ {
+  "word": "hours",
+  "start": 24.382,
+  "end": 24.721
+ },
+ {
+  "word": "later...",
+  "start": 24.741,
+  "end": 25.142
+ },
+ {
+  "word": "Bologna",
+  "start": 25.311,
+  "end": 25.681
+ },
+ {
+  "word": "was",
+  "start": 25.701,
+  "end": 25.881
+ },
+ {
+  "word": "running!",
+  "start": 25.902,
+  "end": 26.294
+ },
+ {
+  "word": "Modena",
+  "start": 26.477,
+  "end": 26.917
+ },
+ {
+  "word": "chased",
+  "start": 26.937,
+  "end": 27.157
+ },
+ {
+  "word": "them",
+  "start": 27.177,
+  "end": 27.317
+ },
+ {
+  "word": "all",
+  "start": 27.337,
+  "end": 27.437
+ },
+ {
+  "word": "the",
+  "start": 27.457,
+  "end": 27.557
+ },
+ {
+  "word": "way",
+  "start": 27.577,
+  "end": 27.717
+ },
+ {
+  "word": "back",
+  "start": 27.737,
+  "end": 27.917
+ },
+ {
+  "word": "to",
+  "start": 27.937,
+  "end": 27.997
+ },
+ {
+  "word": "their",
+  "start": 28.017,
+  "end": 28.157
+ },
+ {
+  "word": "own",
+  "start": 28.177,
+  "end": 28.397
+ },
+ {
+  "word": "city",
+  "start": 28.417,
+  "end": 28.677
+ },
+ {
+  "word": "gates!",
+  "start": 28.697,
+  "end": 29.13
+ },
+ {
+  "word": "They",
+  "start": 29.267,
+  "end": 29.317
+ },
+ {
+  "word": "could",
+  "start": 29.297,
+  "end": 29.397
+ },
+ {
+  "word": "have",
+  "start": 29.417,
+  "end": 29.557
+ },
+ {
+  "word": "taken",
+  "start": 29.577,
+  "end": 29.863
+ },
+ {
+  "word": "everything!",
+  "start": 29.897,
+  "end": 30.471
+ },
+ {
+  "word": "The",
+  "start": 30.677,
+  "end": 30.727
+ },
+ {
+  "word": "gold!",
+  "start": 30.737,
+  "end": 31.117
+ },
+ {
+  "word": "The",
+  "start": 31.137,
+  "end": 31.277
+ },
+ {
+  "word": "palaces!",
+  "start": 31.297,
+  "end": 31.889
+ },
+ {
+  "word": "What",
+  "start": 31.912,
+  "end": 32.035
+ },
+ {
+  "word": "did",
+  "start": 32.232,
+  "end": 32.372
+ },
+ {
+  "word": "they",
+  "start": 32.392,
+  "end": 32.572
+ },
+ {
+  "word": "take?",
+  "start": 32.592,
+  "end": 32.826
+ },
+ {
+  "word": "Another",
+  "start": 32.952,
+  "end": 33.412
+ },
+ {
+  "word": "bucket.",
+  "start": 33.432,
+  "end": 33.647
+ },
+ {
+  "word": "Historians",
+  "start": 34.022,
+  "end": 34.452
+ },
+ {
+  "word": "say",
+  "start": 34.472,
+  "end": 34.572
+ },
+ {
+  "word": "the",
+  "start": 34.592,
+  "end": 34.692
+ },
+ {
+  "word": "real",
+  "start": 34.712,
+  "end": 34.972
+ },
+ {
+  "word": "reasons",
+  "start": 34.992,
+  "end": 35.332
+ },
+ {
+  "word": "were",
+  "start": 35.352,
+  "end": 35.452
+ },
+ {
+  "word": "more",
+  "start": 35.472,
+  "end": 35.612
+ },
+ {
+  "word": "complicated.",
+  "start": 35.632,
+  "end": 35.837
+ },
+ {
+  "word": "But",
+  "start": 36.392,
+  "end": 36.442
+ },
+ {
+  "word": "nobody",
+  "start": 36.432,
+  "end": 36.852
+ },
+ {
+  "word": "remembers",
+  "start": 36.872,
+  "end": 37.06
+ },
+ {
+  "word": "those.",
+  "start": 37.492,
+  "end": 37.57
+ },
+ {
+  "word": "Seven",
+  "start": 37.802,
+  "end": 37.932
+ },
+ {
+  "word": "hundred",
+  "start": 37.952,
+  "end": 38.172
+ },
+ {
+  "word": "years",
+  "start": 38.192,
+  "end": 38.412
+ },
+ {
+  "word": "later,",
+  "start": 38.432,
+  "end": 38.692
+ },
+ {
+  "word": "the",
+  "start": 38.712,
+  "end": 38.79
+ },
+ {
+  "word": "bucket",
+  "start": 38.832,
+  "end": 39.132
+ },
+ {
+  "word": "is",
+  "start": 39.152,
+  "end": 39.292
+ },
+ {
+  "word": "still",
+  "start": 39.312,
+  "end": 39.492
+ },
+ {
+  "word": "in",
+  "start": 39.512,
+  "end": 39.676
+ },
+ {
+  "word": "Modena.",
+  "start": 39.697,
+  "end": 39.948
+ },
+ {
+  "word": "On",
+  "start": 40.222,
+  "end": 40.272
+ },
+ {
+  "word": "display.",
+  "start": 40.272,
+  "end": 40.66
+ },
+ {
+  "word": "And",
+  "start": 40.712,
+  "end": 40.912
+ },
+ {
+  "word": "Bologna...",
+  "start": 40.982,
+  "end": 41.436
+ },
+ {
+  "word": "never",
+  "start": 41.632,
+  "end": 41.717
+ },
+ {
+  "word": "got",
+  "start": 41.872,
+  "end": 41.932
+ },
+ {
+  "word": "it",
+  "start": 41.952,
+  "end": 42.092
+ },
+ {
+  "word": "back.",
+  "start": 42.112,
+  "end": 42.162
+ }
+]

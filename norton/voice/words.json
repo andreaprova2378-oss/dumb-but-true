@@ -1,0 +1,782 @@
+[
+ {
+  "word": "In",
+  "start": 0.02,
+  "end": 0.385
+ },
+ {
+  "word": "1859,",
+  "start": 0.405,
+  "end": 1.111
+ },
+ {
+  "word": "a",
+  "start": 1.22,
+  "end": 1.27
+ },
+ {
+  "word": "broke",
+  "start": 1.24,
+  "end": 1.58
+ },
+ {
+  "word": "man",
+  "start": 1.6,
+  "end": 1.82
+ },
+ {
+  "word": "walked",
+  "start": 1.84,
+  "end": 2.06
+ },
+ {
+  "word": "into",
+  "start": 2.08,
+  "end": 2.22
+ },
+ {
+  "word": "a",
+  "start": 2.24,
+  "end": 2.3
+ },
+ {
+  "word": "newspaper",
+  "start": 2.32,
+  "end": 2.74
+ },
+ {
+  "word": "office",
+  "start": 2.76,
+  "end": 3.06
+ },
+ {
+  "word": "and",
+  "start": 3.08,
+  "end": 3.22
+ },
+ {
+  "word": "said...",
+  "start": 3.24,
+  "end": 3.507
+ },
+ {
+  "word": "I",
+  "start": 3.67,
+  "end": 3.86
+ },
+ {
+  "word": "am",
+  "start": 3.88,
+  "end": 4.02
+ },
+ {
+  "word": "the",
+  "start": 4.04,
+  "end": 4.22
+ },
+ {
+  "word": "Emperor",
+  "start": 4.24,
+  "end": 4.7
+ },
+ {
+  "word": "of",
+  "start": 4.72,
+  "end": 4.82
+ },
+ {
+  "word": "the",
+  "start": 4.84,
+  "end": 4.94
+ },
+ {
+  "word": "United",
+  "start": 4.96,
+  "end": 5.46
+ },
+ {
+  "word": "States!",
+  "start": 5.48,
+  "end": 5.687
+ },
+ {
+  "word": "They",
+  "start": 5.804,
+  "end": 5.884
+ },
+ {
+  "word": "printed",
+  "start": 6.044,
+  "end": 6.424
+ },
+ {
+  "word": "it.",
+  "start": 6.444,
+  "end": 6.568
+ },
+ {
+  "word": "And",
+  "start": 6.604,
+  "end": 6.704
+ },
+ {
+  "word": "then",
+  "start": 6.724,
+  "end": 6.824
+ },
+ {
+  "word": "San",
+  "start": 6.844,
+  "end": 6.984
+ },
+ {
+  "word": "Francisco...",
+  "start": 7.004,
+  "end": 7.658
+ },
+ {
+  "word": "just",
+  "start": 7.804,
+  "end": 7.864
+ },
+ {
+  "word": "went",
+  "start": 7.884,
+  "end": 8.024
+ },
+ {
+  "word": "along",
+  "start": 8.044,
+  "end": 8.304
+ },
+ {
+  "word": "with",
+  "start": 8.324,
+  "end": 8.424
+ },
+ {
+  "word": "it.",
+  "start": 8.444,
+  "end": 8.576
+ },
+ {
+  "word": "I",
+  "start": 8.734,
+  "end": 8.864
+ },
+ {
+  "word": "hereby",
+  "start": 8.884,
+  "end": 9.392
+ },
+ {
+  "word": "abolish",
+  "start": 9.412,
+  "end": 9.984
+ },
+ {
+  "word": "Congress!",
+  "start": 10.004,
+  "end": 10.482
+ },
+ {
+  "word": "Congress",
+  "start": 10.704,
+  "end": 10.984
+ },
+ {
+  "word": "did",
+  "start": 11.004,
+  "end": 11.144
+ },
+ {
+  "word": "not",
+  "start": 11.164,
+  "end": 11.344
+ },
+ {
+  "word": "notice.",
+  "start": 11.364,
+  "end": 11.701
+ },
+ {
+  "word": "Army!",
+  "start": 11.934,
+  "end": 12.339
+ },
+ {
+  "word": "Clear",
+  "start": 12.474,
+  "end": 12.704
+ },
+ {
+  "word": "them",
+  "start": 12.724,
+  "end": 12.904
+ },
+ {
+  "word": "out!",
+  "start": 12.924,
+  "end": 13.049
+ },
+ {
+  "word": "The",
+  "start": 13.069,
+  "end": 13.269
+ },
+ {
+  "word": "army",
+  "start": 13.309,
+  "end": 13.568
+ },
+ {
+  "word": "was",
+  "start": 13.589,
+  "end": 13.729
+ },
+ {
+  "word": "busy.",
+  "start": 13.749,
+  "end": 13.935
+ },
+ {
+  "word": "But",
+  "start": 14.079,
+  "end": 14.129
+ },
+ {
+  "word": "in",
+  "start": 14.109,
+  "end": 14.208
+ },
+ {
+  "word": "his",
+  "start": 14.229,
+  "end": 14.409
+ },
+ {
+  "word": "city?",
+  "start": 14.429,
+  "end": 14.728
+ },
+ {
+  "word": "He",
+  "start": 14.749,
+  "end": 14.799
+ },
+ {
+  "word": "wore",
+  "start": 14.909,
+  "end": 15.049
+ },
+ {
+  "word": "a",
+  "start": 15.069,
+  "end": 15.208
+ },
+ {
+  "word": "uniform.",
+  "start": 15.229,
+  "end": 15.63
+ },
+ {
+  "word": "He",
+  "start": 15.789,
+  "end": 15.839
+ },
+ {
+  "word": "inspected",
+  "start": 15.789,
+  "end": 16.208
+ },
+ {
+  "word": "the",
+  "start": 16.229,
+  "end": 16.328
+ },
+ {
+  "word": "sidewalks.",
+  "start": 16.349,
+  "end": 16.875
+ },
+ {
+  "word": "He",
+  "start": 16.909,
+  "end": 17.049
+ },
+ {
+  "word": "even",
+  "start": 17.069,
+  "end": 17.288
+ },
+ {
+  "word": "printed",
+  "start": 17.309,
+  "end": 17.608
+ },
+ {
+  "word": "his",
+  "start": 17.629,
+  "end": 17.768
+ },
+ {
+  "word": "own",
+  "start": 17.789,
+  "end": 17.969
+ },
+ {
+  "word": "money...",
+  "start": 17.989,
+  "end": 18.281
+ },
+ {
+  "word": "and",
+  "start": 18.469,
+  "end": 18.519
+ },
+ {
+  "word": "restaurants",
+  "start": 18.509,
+  "end": 19.11
+ },
+ {
+  "word": "took",
+  "start": 19.149,
+  "end": 19.408
+ },
+ {
+  "word": "it!",
+  "start": 19.429,
+  "end": 19.527
+ },
+ {
+  "word": "Then",
+  "start": 19.775,
+  "end": 19.825
+ },
+ {
+  "word": "one",
+  "start": 19.795,
+  "end": 20.015
+ },
+ {
+  "word": "day,",
+  "start": 20.035,
+  "end": 20.295
+ },
+ {
+  "word": "a",
+  "start": 20.315,
+  "end": 20.365
+ },
+ {
+  "word": "guard",
+  "start": 20.515,
+  "end": 20.735
+ },
+ {
+  "word": "arrested",
+  "start": 20.755,
+  "end": 21.175
+ },
+ {
+  "word": "him.",
+  "start": 21.195,
+  "end": 21.245
+ },
+ {
+  "word": "You're",
+  "start": 21.425,
+  "end": 21.495
+ },
+ {
+  "word": "no",
+  "start": 21.515,
+  "end": 21.655
+ },
+ {
+  "word": "emperor.",
+  "start": 21.675,
+  "end": 22.15
+ },
+ {
+  "word": "You're",
+  "start": 22.285,
+  "end": 22.375
+ },
+ {
+  "word": "crazy.",
+  "start": 22.395,
+  "end": 22.84
+ },
+ {
+  "word": "The",
+  "start": 23.015,
+  "end": 23.095
+ },
+ {
+  "word": "whole",
+  "start": 23.115,
+  "end": 23.295
+ },
+ {
+  "word": "city",
+  "start": 23.315,
+  "end": 23.695
+ },
+ {
+  "word": "exploded!",
+  "start": 23.715,
+  "end": 24.375
+ },
+ {
+  "word": "The",
+  "start": 24.395,
+  "end": 24.445
+ },
+ {
+  "word": "police",
+  "start": 24.555,
+  "end": 24.815
+ },
+ {
+  "word": "chief",
+  "start": 24.835,
+  "end": 25.015
+ },
+ {
+  "word": "let",
+  "start": 25.035,
+  "end": 25.175
+ },
+ {
+  "word": "him",
+  "start": 25.195,
+  "end": 25.295
+ },
+ {
+  "word": "go,",
+  "start": 25.315,
+  "end": 25.495
+ },
+ {
+  "word": "and",
+  "start": 25.515,
+  "end": 25.565
+ },
+ {
+  "word": "said",
+  "start": 25.714,
+  "end": 25.895
+ },
+ {
+  "word": "sorry.",
+  "start": 25.915,
+  "end": 26.029
+ },
+ {
+  "word": "And",
+  "start": 26.049,
+  "end": 26.152
+ },
+ {
+  "word": "from",
+  "start": 26.289,
+  "end": 26.429
+ },
+ {
+  "word": "that",
+  "start": 26.449,
+  "end": 26.629
+ },
+ {
+  "word": "day",
+  "start": 26.649,
+  "end": 26.869
+ },
+ {
+  "word": "on,",
+  "start": 26.889,
+  "end": 27.15
+ },
+ {
+  "word": "every",
+  "start": 27.309,
+  "end": 27.509
+ },
+ {
+  "word": "cop",
+  "start": 27.529,
+  "end": 27.749
+ },
+ {
+  "word": "who",
+  "start": 27.769,
+  "end": 27.869
+ },
+ {
+  "word": "saw",
+  "start": 27.889,
+  "end": 28.149
+ },
+ {
+  "word": "him...",
+  "start": 28.169,
+  "end": 28.363
+ },
+ {
+  "word": "saluted.",
+  "start": 28.569,
+  "end": 28.982
+ },
+ {
+  "word": "He",
+  "start": 29.009,
+  "end": 29.109
+ },
+ {
+  "word": "even",
+  "start": 29.129,
+  "end": 29.349
+ },
+ {
+  "word": "ordered",
+  "start": 29.369,
+  "end": 29.629
+ },
+ {
+  "word": "a",
+  "start": 29.649,
+  "end": 29.789
+ },
+ {
+  "word": "giant",
+  "start": 29.809,
+  "end": 30.109
+ },
+ {
+  "word": "bridge",
+  "start": 30.129,
+  "end": 30.429
+ },
+ {
+  "word": "across",
+  "start": 30.449,
+  "end": 30.709
+ },
+ {
+  "word": "the",
+  "start": 30.729,
+  "end": 30.829
+ },
+ {
+  "word": "bay.",
+  "start": 30.849,
+  "end": 31.088
+ },
+ {
+  "word": "Everyone",
+  "start": 31.289,
+  "end": 31.749
+ },
+ {
+  "word": "laughed!",
+  "start": 31.769,
+  "end": 32.089
+ },
+ {
+  "word": "Sixty",
+  "start": 32.469,
+  "end": 32.669
+ },
+ {
+  "word": "years",
+  "start": 32.689,
+  "end": 32.909
+ },
+ {
+  "word": "later...",
+  "start": 32.929,
+  "end": 33.155
+ },
+ {
+  "word": "they",
+  "start": 33.175,
+  "end": 33.264
+ },
+ {
+  "word": "built",
+  "start": 33.415,
+  "end": 33.715
+ },
+ {
+  "word": "it.",
+  "start": 33.735,
+  "end": 33.785
+ },
+ {
+  "word": "When",
+  "start": 34.005,
+  "end": 34.055
+ },
+ {
+  "word": "he",
+  "start": 34.055,
+  "end": 34.195
+ },
+ {
+  "word": "died,",
+  "start": 34.215,
+  "end": 34.515
+ },
+ {
+  "word": "he",
+  "start": 34.535,
+  "end": 34.585
+ },
+ {
+  "word": "had",
+  "start": 34.695,
+  "end": 34.835
+ },
+ {
+  "word": "almost",
+  "start": 34.855,
+  "end": 35.195
+ },
+ {
+  "word": "nothing.",
+  "start": 35.215,
+  "end": 35.407
+ },
+ {
+  "word": "But",
+  "start": 35.655,
+  "end": 35.787
+ },
+ {
+  "word": "ten",
+  "start": 35.895,
+  "end": 36.035
+ },
+ {
+  "word": "thousand",
+  "start": 36.055,
+  "end": 36.515
+ },
+ {
+  "word": "people",
+  "start": 36.535,
+  "end": 36.755
+ },
+ {
+  "word": "came",
+  "start": 36.775,
+  "end": 36.915
+ },
+ {
+  "word": "to",
+  "start": 36.935,
+  "end": 37.035
+ },
+ {
+  "word": "say",
+  "start": 37.055,
+  "end": 37.208
+ },
+ {
+  "word": "goodbye.",
+  "start": 37.228,
+  "end": 37.555
+ },
+ {
+  "word": "He",
+  "start": 37.575,
+  "end": 37.715
+ },
+ {
+  "word": "ruled",
+  "start": 37.735,
+  "end": 37.995
+ },
+ {
+  "word": "for",
+  "start": 38.015,
+  "end": 38.23
+ },
+ {
+  "word": "twenty-one",
+  "start": 38.25,
+  "end": 38.795
+ },
+ {
+  "word": "years.",
+  "start": 38.815,
+  "end": 39.078
+ },
+ {
+  "word": "And",
+  "start": 39.135,
+  "end": 39.315
+ },
+ {
+  "word": "he",
+  "start": 39.335,
+  "end": 39.475
+ },
+ {
+  "word": "never",
+  "start": 39.495,
+  "end": 39.787
+ },
+ {
+  "word": "hurt",
+  "start": 39.807,
+  "end": 40.046
+ },
+ {
+  "word": "anyone.",
+  "start": 40.067,
+  "end": 40.34
+ },
+ {
+  "word": "Name",
+  "start": 40.545,
+  "end": 40.715
+ },
+ {
+  "word": "one",
+  "start": 40.735,
+  "end": 40.915
+ },
+ {
+  "word": "other",
+  "start": 40.935,
+  "end": 41.115
+ },
+ {
+  "word": "emperor",
+  "start": 41.135,
+  "end": 41.475
+ },
+ {
+  "word": "who",
+  "start": 41.495,
+  "end": 41.595
+ },
+ {
+  "word": "can",
+  "start": 41.615,
+  "end": 41.755
+ },
+ {
+  "word": "say",
+  "start": 41.775,
+  "end": 41.955
+ },
+ {
+  "word": "that.",
+  "start": 41.975,
+  "end": 42.08
+ }
+]

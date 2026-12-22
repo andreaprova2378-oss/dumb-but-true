@@ -1,0 +1,882 @@
+[
+ {
+  "word": "In",
+  "start": 0.02,
+  "end": 0.284
+ },
+ {
+  "word": "1806,",
+  "start": 0.304,
+  "end": 0.78
+ },
+ {
+  "word": "a",
+  "start": 0.8,
+  "end": 0.94
+ },
+ {
+  "word": "man",
+  "start": 0.96,
+  "end": 1.18
+ },
+ {
+  "word": "had",
+  "start": 1.2,
+  "end": 1.34
+ },
+ {
+  "word": "the",
+  "start": 1.36,
+  "end": 1.54
+ },
+ {
+  "word": "worst",
+  "start": 1.56,
+  "end": 1.9
+ },
+ {
+  "word": "business",
+  "start": 1.92,
+  "end": 2.3
+ },
+ {
+  "word": "idea",
+  "start": 2.32,
+  "end": 2.62
+ },
+ {
+  "word": "in",
+  "start": 2.64,
+  "end": 2.82
+ },
+ {
+  "word": "history.",
+  "start": 2.84,
+  "end": 3.229
+ },
+ {
+  "word": "I'm",
+  "start": 3.44,
+  "end": 3.54
+ },
+ {
+  "word": "going",
+  "start": 3.56,
+  "end": 3.66
+ },
+ {
+  "word": "to",
+  "start": 3.68,
+  "end": 3.78
+ },
+ {
+  "word": "sell",
+  "start": 3.8,
+  "end": 4.06
+ },
+ {
+  "word": "ice...",
+  "start": 4.08,
+  "end": 4.47
+ },
+ {
+  "word": "to",
+  "start": 4.62,
+  "end": 4.67
+ },
+ {
+  "word": "the",
+  "start": 4.64,
+  "end": 4.82
+ },
+ {
+  "word": "tropics!",
+  "start": 4.84,
+  "end": 5.449
+ },
+ {
+  "word": "Everybody",
+  "start": 5.662,
+  "end": 6.552
+ },
+ {
+  "word": "laughed.",
+  "start": 6.573,
+  "end": 6.734
+ },
+ {
+  "word": "The",
+  "start": 7.032,
+  "end": 7.082
+ },
+ {
+  "word": "newspapers",
+  "start": 7.052,
+  "end": 7.672
+ },
+ {
+  "word": "laughed.",
+  "start": 7.692,
+  "end": 7.97
+ },
+ {
+  "word": "No",
+  "start": 8.173,
+  "end": 8.272
+ },
+ {
+  "word": "ship",
+  "start": 8.293,
+  "end": 8.472
+ },
+ {
+  "word": "would",
+  "start": 8.492,
+  "end": 8.632
+ },
+ {
+  "word": "even",
+  "start": 8.652,
+  "end": 8.872
+ },
+ {
+  "word": "take",
+  "start": 8.892,
+  "end": 9.112
+ },
+ {
+  "word": "him.",
+  "start": 9.132,
+  "end": 9.227
+ },
+ {
+  "word": "So",
+  "start": 9.442,
+  "end": 9.492
+ },
+ {
+  "word": "he",
+  "start": 9.492,
+  "end": 9.592
+ },
+ {
+  "word": "bought",
+  "start": 9.612,
+  "end": 9.792
+ },
+ {
+  "word": "his",
+  "start": 9.813,
+  "end": 9.912
+ },
+ {
+  "word": "own",
+  "start": 9.932,
+  "end": 10.112
+ },
+ {
+  "word": "ship!",
+  "start": 10.132,
+  "end": 10.343
+ },
+ {
+  "word": "He",
+  "start": 10.372,
+  "end": 10.512
+ },
+ {
+  "word": "filled",
+  "start": 10.532,
+  "end": 10.752
+ },
+ {
+  "word": "it",
+  "start": 10.773,
+  "end": 10.832
+ },
+ {
+  "word": "with",
+  "start": 10.852,
+  "end": 10.992
+ },
+ {
+  "word": "ice",
+  "start": 11.012,
+  "end": 11.192
+ },
+ {
+  "word": "from",
+  "start": 11.212,
+  "end": 11.312
+ },
+ {
+  "word": "a",
+  "start": 11.333,
+  "end": 11.454
+ },
+ {
+  "word": "frozen",
+  "start": 11.542,
+  "end": 11.792
+ },
+ {
+  "word": "lake,",
+  "start": 11.813,
+  "end": 12.008
+ },
+ {
+  "word": "and",
+  "start": 12.192,
+  "end": 12.242
+ },
+ {
+  "word": "sailed",
+  "start": 12.212,
+  "end": 12.512
+ },
+ {
+  "word": "to",
+  "start": 12.532,
+  "end": 12.632
+ },
+ {
+  "word": "a",
+  "start": 12.652,
+  "end": 12.813
+ },
+ {
+  "word": "hot,",
+  "start": 12.893,
+  "end": 13.068
+ },
+ {
+  "word": "sunny",
+  "start": 13.092,
+  "end": 13.392
+ },
+ {
+  "word": "island.",
+  "start": 13.412,
+  "end": 13.601
+ },
+ {
+  "word": "Who",
+  "start": 13.732,
+  "end": 13.832
+ },
+ {
+  "word": "wants",
+  "start": 13.852,
+  "end": 14.112
+ },
+ {
+  "word": "ice?",
+  "start": 14.133,
+  "end": 14.537
+ },
+ {
+  "word": "What's...",
+  "start": 14.742,
+  "end": 14.894
+ },
+ {
+  "word": "ice?",
+  "start": 15.283,
+  "end": 15.435
+ },
+ {
+  "word": "They",
+  "start": 15.543,
+  "end": 15.743
+ },
+ {
+  "word": "didn't",
+  "start": 15.783,
+  "end": 16.003
+ },
+ {
+  "word": "know",
+  "start": 16.023,
+  "end": 16.123
+ },
+ {
+  "word": "what",
+  "start": 16.143,
+  "end": 16.243
+ },
+ {
+  "word": "to",
+  "start": 16.263,
+  "end": 16.403
+ },
+ {
+  "word": "do",
+  "start": 16.423,
+  "end": 16.603
+ },
+ {
+  "word": "with",
+  "start": 16.623,
+  "end": 16.763
+ },
+ {
+  "word": "it!",
+  "start": 16.783,
+  "end": 16.904
+ },
+ {
+  "word": "One",
+  "start": 17.143,
+  "end": 17.203
+ },
+ {
+  "word": "man",
+  "start": 17.223,
+  "end": 17.443
+ },
+ {
+  "word": "put",
+  "start": 17.463,
+  "end": 17.643
+ },
+ {
+  "word": "his",
+  "start": 17.663,
+  "end": 17.803
+ },
+ {
+  "word": "in",
+  "start": 17.823,
+  "end": 17.923
+ },
+ {
+  "word": "water...",
+  "start": 17.943,
+  "end": 18.287
+ },
+ {
+  "word": "to",
+  "start": 18.343,
+  "end": 18.543
+ },
+ {
+  "word": "keep",
+  "start": 18.663,
+  "end": 18.713
+ },
+ {
+  "word": "it",
+  "start": 18.703,
+  "end": 18.787
+ },
+ {
+  "word": "safe.",
+  "start": 18.863,
+  "end": 19.02
+ },
+ {
+  "word": "The",
+  "start": 19.103,
+  "end": 19.303
+ },
+ {
+  "word": "whole",
+  "start": 19.333,
+  "end": 19.383
+ },
+ {
+  "word": "thing",
+  "start": 19.383,
+  "end": 19.563
+ },
+ {
+  "word": "melted.",
+  "start": 19.583,
+  "end": 19.854
+ },
+ {
+  "word": "He",
+  "start": 20.023,
+  "end": 20.123
+ },
+ {
+  "word": "lost",
+  "start": 20.143,
+  "end": 20.443
+ },
+ {
+  "word": "everything.",
+  "start": 20.463,
+  "end": 20.753
+ },
+ {
+  "word": "He",
+  "start": 20.908,
+  "end": 21.033
+ },
+ {
+  "word": "even",
+  "start": 21.053,
+  "end": 21.203
+ },
+ {
+  "word": "went",
+  "start": 21.223,
+  "end": 21.363
+ },
+ {
+  "word": "to",
+  "start": 21.383,
+  "end": 21.483
+ },
+ {
+  "word": "jail.",
+  "start": 21.503,
+  "end": 21.821
+ },
+ {
+  "word": "But",
+  "start": 21.993,
+  "end": 22.163
+ },
+ {
+  "word": "he",
+  "start": 22.183,
+  "end": 22.233
+ },
+ {
+  "word": "learned",
+  "start": 22.343,
+  "end": 22.683
+ },
+ {
+  "word": "two",
+  "start": 22.703,
+  "end": 22.883
+ },
+ {
+  "word": "tricks.",
+  "start": 22.903,
+  "end": 23.307
+ },
+ {
+  "word": "One.",
+  "start": 23.531,
+  "end": 23.722
+ },
+ {
+  "word": "Sawdust.",
+  "start": 23.921,
+  "end": 24.212
+ },
+ {
+  "word": "Pack",
+  "start": 24.701,
+  "end": 24.791
+ },
+ {
+  "word": "ice",
+  "start": 24.811,
+  "end": 24.991
+ },
+ {
+  "word": "in",
+  "start": 25.011,
+  "end": 25.151
+ },
+ {
+  "word": "sawdust,",
+  "start": 25.171,
+  "end": 25.551
+ },
+ {
+  "word": "and",
+  "start": 25.571,
+  "end": 25.649
+ },
+ {
+  "word": "it",
+  "start": 25.721,
+  "end": 25.821
+ },
+ {
+  "word": "stays",
+  "start": 25.841,
+  "end": 26.031
+ },
+ {
+  "word": "frozen",
+  "start": 26.051,
+  "end": 26.431
+ },
+ {
+  "word": "for",
+  "start": 26.451,
+  "end": 26.631
+ },
+ {
+  "word": "months!",
+  "start": 26.651,
+  "end": 27.092
+ },
+ {
+  "word": "Two.",
+  "start": 27.291,
+  "end": 27.406
+ },
+ {
+  "word": "Give",
+  "start": 27.451,
+  "end": 27.631
+ },
+ {
+  "word": "the",
+  "start": 27.651,
+  "end": 27.831
+ },
+ {
+  "word": "bartenders",
+  "start": 27.851,
+  "end": 28.301
+ },
+ {
+  "word": "ice",
+  "start": 28.331,
+  "end": 28.479
+ },
+ {
+  "word": "for",
+  "start": 28.571,
+  "end": 28.671
+ },
+ {
+  "word": "free.",
+  "start": 28.691,
+  "end": 28.891
+ },
+ {
+  "word": "Because",
+  "start": 29.061,
+  "end": 29.231
+ },
+ {
+  "word": "once",
+  "start": 29.251,
+  "end": 29.471
+ },
+ {
+  "word": "you've",
+  "start": 29.491,
+  "end": 29.631
+ },
+ {
+  "word": "had",
+  "start": 29.651,
+  "end": 29.711
+ },
+ {
+  "word": "a",
+  "start": 29.731,
+  "end": 29.831
+ },
+ {
+  "word": "cold",
+  "start": 29.851,
+  "end": 30.071
+ },
+ {
+  "word": "drink...",
+  "start": 30.091,
+  "end": 30.753
+ },
+ {
+  "word": "you",
+  "start": 31.001,
+  "end": 31.051
+ },
+ {
+  "word": "can",
+  "start": 31.011,
+  "end": 31.191
+ },
+ {
+  "word": "never",
+  "start": 31.211,
+  "end": 31.511
+ },
+ {
+  "word": "go",
+  "start": 31.531,
+  "end": 31.751
+ },
+ {
+  "word": "back.",
+  "start": 31.771,
+  "end": 31.827
+ },
+ {
+  "word": "It",
+  "start": 32.149,
+  "end": 32.229
+ },
+ {
+  "word": "worked!",
+  "start": 32.249,
+  "end": 32.737
+ },
+ {
+  "word": "Cuba",
+  "start": 32.909,
+  "end": 33.149
+ },
+ {
+  "word": "wanted",
+  "start": 33.169,
+  "end": 33.429
+ },
+ {
+  "word": "ice!",
+  "start": 33.449,
+  "end": 33.709
+ },
+ {
+  "word": "New",
+  "start": 33.729,
+  "end": 33.869
+ },
+ {
+  "word": "Orleans",
+  "start": 33.889,
+  "end": 34.309
+ },
+ {
+  "word": "wanted",
+  "start": 34.329,
+  "end": 34.589
+ },
+ {
+  "word": "ice!",
+  "start": 34.609,
+  "end": 34.892
+ },
+ {
+  "word": "Then",
+  "start": 35.119,
+  "end": 35.229
+ },
+ {
+  "word": "he",
+  "start": 35.249,
+  "end": 35.429
+ },
+ {
+  "word": "sent",
+  "start": 35.449,
+  "end": 35.669
+ },
+ {
+  "word": "a",
+  "start": 35.689,
+  "end": 35.789
+ },
+ {
+  "word": "ship",
+  "start": 35.809,
+  "end": 35.989
+ },
+ {
+  "word": "to",
+  "start": 36.009,
+  "end": 36.173
+ },
+ {
+  "word": "India.",
+  "start": 36.279,
+  "end": 36.568
+ },
+ {
+  "word": "Four",
+  "start": 36.799,
+  "end": 36.909
+ },
+ {
+  "word": "months",
+  "start": 36.929,
+  "end": 37.229
+ },
+ {
+  "word": "at",
+  "start": 37.249,
+  "end": 37.349
+ },
+ {
+  "word": "sea.",
+  "start": 37.369,
+  "end": 37.544
+ },
+ {
+  "word": "They",
+  "start": 37.569,
+  "end": 37.749
+ },
+ {
+  "word": "opened",
+  "start": 37.769,
+  "end": 37.989
+ },
+ {
+  "word": "the",
+  "start": 38.009,
+  "end": 38.109
+ },
+ {
+  "word": "doors...",
+  "start": 38.129,
+  "end": 38.615
+ },
+ {
+  "word": "and",
+  "start": 38.809,
+  "end": 38.859
+ },
+ {
+  "word": "a",
+  "start": 38.849,
+  "end": 39.069
+ },
+ {
+  "word": "hundred",
+  "start": 39.089,
+  "end": 39.509
+ },
+ {
+  "word": "tons",
+  "start": 39.529,
+  "end": 39.909
+ },
+ {
+  "word": "of",
+  "start": 39.929,
+  "end": 40.069
+ },
+ {
+  "word": "ice",
+  "start": 40.089,
+  "end": 40.349
+ },
+ {
+  "word": "was",
+  "start": 40.369,
+  "end": 40.549
+ },
+ {
+  "word": "still",
+  "start": 40.569,
+  "end": 40.829
+ },
+ {
+  "word": "there!",
+  "start": 40.849,
+  "end": 41.001
+ },
+ {
+  "word": "The",
+  "start": 41.021,
+  "end": 41.099
+ },
+ {
+  "word": "man",
+  "start": 41.261,
+  "end": 41.481
+ },
+ {
+  "word": "everyone",
+  "start": 41.501,
+  "end": 41.921
+ },
+ {
+  "word": "laughed",
+  "start": 41.941,
+  "end": 42.241
+ },
+ {
+  "word": "at",
+  "start": 42.261,
+  "end": 42.434
+ },
+ {
+  "word": "died",
+  "start": 42.621,
+  "end": 42.966
+ },
+ {
+  "word": "rich.",
+  "start": 43.051,
+  "end": 43.321
+ },
+ {
+  "word": "So",
+  "start": 43.341,
+  "end": 43.419
+ },
+ {
+  "word": "the",
+  "start": 43.621,
+  "end": 43.671
+ },
+ {
+  "word": "next",
+  "start": 43.661,
+  "end": 43.841
+ },
+ {
+  "word": "time",
+  "start": 43.861,
+  "end": 44.001
+ },
+ {
+  "word": "you",
+  "start": 44.021,
+  "end": 44.121
+ },
+ {
+  "word": "put",
+  "start": 44.141,
+  "end": 44.245
+ },
+ {
+  "word": "ice",
+  "start": 44.265,
+  "end": 44.405
+ },
+ {
+  "word": "in",
+  "start": 44.425,
+  "end": 44.485
+ },
+ {
+  "word": "your",
+  "start": 44.505,
+  "end": 44.685
+ },
+ {
+  "word": "drink...",
+  "start": 44.705,
+  "end": 44.891
+ },
+ {
+  "word": "say",
+  "start": 45.151,
+  "end": 45.241
+ },
+ {
+  "word": "thank",
+  "start": 45.261,
+  "end": 45.461
+ },
+ {
+  "word": "you.",
+  "start": 45.581,
+  "end": 45.721
+ }
+]

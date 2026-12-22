@@ -1,0 +1,767 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.14
+ },
+ {
+  "word": "man",
+  "start": 0.16,
+  "end": 0.5
+ },
+ {
+  "word": "sold",
+  "start": 0.52,
+  "end": 0.94
+ },
+ {
+  "word": "a",
+  "start": 0.96,
+  "end": 1.092
+ },
+ {
+  "word": "country.",
+  "start": 1.12,
+  "end": 1.456
+ },
+ {
+  "word": "The",
+  "start": 1.6,
+  "end": 1.74
+ },
+ {
+  "word": "country",
+  "start": 1.76,
+  "end": 2.14
+ },
+ {
+  "word": "did",
+  "start": 2.16,
+  "end": 2.34
+ },
+ {
+  "word": "not",
+  "start": 2.36,
+  "end": 2.58
+ },
+ {
+  "word": "exist.",
+  "start": 2.6,
+  "end": 3.082
+ },
+ {
+  "word": "In",
+  "start": 3.26,
+  "end": 3.496
+ },
+ {
+  "word": "1821,",
+  "start": 3.516,
+  "end": 4.26
+ },
+ {
+  "word": "a",
+  "start": 4.28,
+  "end": 4.38
+ },
+ {
+  "word": "Scottish",
+  "start": 4.4,
+  "end": 4.78
+ },
+ {
+  "word": "soldier",
+  "start": 4.8,
+  "end": 5.18
+ },
+ {
+  "word": "came",
+  "start": 5.2,
+  "end": 5.3
+ },
+ {
+  "word": "to",
+  "start": 5.32,
+  "end": 5.46
+ },
+ {
+  "word": "London",
+  "start": 5.48,
+  "end": 5.82
+ },
+ {
+  "word": "and",
+  "start": 5.84,
+  "end": 5.98
+ },
+ {
+  "word": "said...",
+  "start": 6.0,
+  "end": 6.274
+ },
+ {
+  "word": "I",
+  "start": 6.43,
+  "end": 6.58
+ },
+ {
+  "word": "am",
+  "start": 6.6,
+  "end": 6.78
+ },
+ {
+  "word": "the",
+  "start": 6.8,
+  "end": 6.94
+ },
+ {
+  "word": "Prince",
+  "start": 6.96,
+  "end": 7.22
+ },
+ {
+  "word": "of",
+  "start": 7.24,
+  "end": 7.428
+ },
+ {
+  "word": "Poyais!",
+  "start": 7.449,
+  "end": 8.024
+ },
+ {
+  "word": "Nobody",
+  "start": 8.248,
+  "end": 8.497
+ },
+ {
+  "word": "had",
+  "start": 8.518,
+  "end": 8.703
+ },
+ {
+  "word": "ever",
+  "start": 8.798,
+  "end": 8.978
+ },
+ {
+  "word": "heard",
+  "start": 8.998,
+  "end": 9.218
+ },
+ {
+  "word": "of",
+  "start": 9.238,
+  "end": 9.365
+ },
+ {
+  "word": "Poyais.",
+  "start": 9.422,
+  "end": 9.837
+ },
+ {
+  "word": "Which",
+  "start": 10.058,
+  "end": 10.108
+ },
+ {
+  "word": "was",
+  "start": 10.118,
+  "end": 10.315
+ },
+ {
+  "word": "perfect.",
+  "start": 10.498,
+  "end": 10.938
+ },
+ {
+  "word": "He",
+  "start": 11.128,
+  "end": 11.178
+ },
+ {
+  "word": "had",
+  "start": 11.158,
+  "end": 11.298
+ },
+ {
+  "word": "a",
+  "start": 11.318,
+  "end": 11.418
+ },
+ {
+  "word": "map!",
+  "start": 11.438,
+  "end": 11.738
+ },
+ {
+  "word": "He",
+  "start": 11.758,
+  "end": 11.898
+ },
+ {
+  "word": "had",
+  "start": 11.918,
+  "end": 12.058
+ },
+ {
+  "word": "a",
+  "start": 12.078,
+  "end": 12.218
+ },
+ {
+  "word": "flag!",
+  "start": 12.238,
+  "end": 12.658
+ },
+ {
+  "word": "He",
+  "start": 12.678,
+  "end": 12.728
+ },
+ {
+  "word": "had",
+  "start": 12.838,
+  "end": 12.938
+ },
+ {
+  "word": "a",
+  "start": 12.958,
+  "end": 13.074
+ },
+ {
+  "word": "guidebook,",
+  "start": 13.094,
+  "end": 13.659
+ },
+ {
+  "word": "three",
+  "start": 13.748,
+  "end": 13.858
+ },
+ {
+  "word": "hundred",
+  "start": 13.878,
+  "end": 14.138
+ },
+ {
+  "word": "and",
+  "start": 14.158,
+  "end": 14.358
+ },
+ {
+  "word": "fifty",
+  "start": 14.438,
+  "end": 14.618
+ },
+ {
+  "word": "pages",
+  "start": 14.638,
+  "end": 15.018
+ },
+ {
+  "word": "long!",
+  "start": 15.038,
+  "end": 15.243
+ },
+ {
+  "word": "The",
+  "start": 15.448,
+  "end": 15.498
+ },
+ {
+  "word": "rivers",
+  "start": 15.478,
+  "end": 15.898
+ },
+ {
+  "word": "are",
+  "start": 15.918,
+  "end": 16.036
+ },
+ {
+  "word": "full",
+  "start": 16.248,
+  "end": 16.329
+ },
+ {
+  "word": "of",
+  "start": 16.508,
+  "end": 16.558
+ },
+ {
+  "word": "gold!",
+  "start": 16.558,
+  "end": 16.884
+ },
+ {
+  "word": "I'll",
+  "start": 17.281,
+  "end": 17.331
+ },
+ {
+  "word": "take",
+  "start": 17.331,
+  "end": 17.511
+ },
+ {
+  "word": "some",
+  "start": 17.531,
+  "end": 17.711
+ },
+ {
+  "word": "land!",
+  "start": 17.731,
+  "end": 18.048
+ },
+ {
+  "word": "Me",
+  "start": 18.138,
+  "end": 18.351
+ },
+ {
+  "word": "too!",
+  "start": 18.371,
+  "end": 18.711
+ },
+ {
+  "word": "He",
+  "start": 18.731,
+  "end": 18.951
+ },
+ {
+  "word": "even",
+  "start": 18.971,
+  "end": 19.231
+ },
+ {
+  "word": "swapped",
+  "start": 19.251,
+  "end": 19.576
+ },
+ {
+  "word": "their",
+  "start": 19.611,
+  "end": 19.751
+ },
+ {
+  "word": "real",
+  "start": 19.771,
+  "end": 20.031
+ },
+ {
+  "word": "money...",
+  "start": 20.051,
+  "end": 20.438
+ },
+ {
+  "word": "for",
+  "start": 20.601,
+  "end": 20.712
+ },
+ {
+  "word": "Poyais",
+  "start": 20.817,
+  "end": 21.071
+ },
+ {
+  "word": "dollars.",
+  "start": 21.091,
+  "end": 21.471
+ },
+ {
+  "word": "He",
+  "start": 21.491,
+  "end": 21.541
+ },
+ {
+  "word": "printed",
+  "start": 21.761,
+  "end": 21.904
+ },
+ {
+  "word": "them",
+  "start": 22.011,
+  "end": 22.125
+ },
+ {
+  "word": "himself.",
+  "start": 22.211,
+  "end": 22.496
+ },
+ {
+  "word": "So",
+  "start": 22.711,
+  "end": 22.791
+ },
+ {
+  "word": "two",
+  "start": 22.811,
+  "end": 23.071
+ },
+ {
+  "word": "ships",
+  "start": 23.091,
+  "end": 23.351
+ },
+ {
+  "word": "sailed",
+  "start": 23.371,
+  "end": 23.631
+ },
+ {
+  "word": "across",
+  "start": 23.651,
+  "end": 23.911
+ },
+ {
+  "word": "the",
+  "start": 23.931,
+  "end": 24.031
+ },
+ {
+  "word": "ocean.",
+  "start": 24.051,
+  "end": 24.303
+ },
+ {
+  "word": "Two",
+  "start": 24.411,
+  "end": 24.631
+ },
+ {
+  "word": "hundred",
+  "start": 24.651,
+  "end": 24.871
+ },
+ {
+  "word": "and",
+  "start": 24.891,
+  "end": 25.031
+ },
+ {
+  "word": "fifty",
+  "start": 25.051,
+  "end": 25.391
+ },
+ {
+  "word": "people.",
+  "start": 25.411,
+  "end": 25.545
+ },
+ {
+  "word": "One",
+  "start": 25.811,
+  "end": 25.991
+ },
+ {
+  "word": "man",
+  "start": 26.011,
+  "end": 26.191
+ },
+ {
+  "word": "was",
+  "start": 26.211,
+  "end": 26.311
+ },
+ {
+  "word": "going",
+  "start": 26.331,
+  "end": 26.471
+ },
+ {
+  "word": "to",
+  "start": 26.491,
+  "end": 26.591
+ },
+ {
+  "word": "be",
+  "start": 26.611,
+  "end": 26.671
+ },
+ {
+  "word": "the",
+  "start": 26.691,
+  "end": 26.791
+ },
+ {
+  "word": "royal",
+  "start": 26.811,
+  "end": 27.071
+ },
+ {
+  "word": "shoemaker.",
+  "start": 27.091,
+  "end": 27.743
+ },
+ {
+  "word": "Land!",
+  "start": 27.919,
+  "end": 28.269
+ },
+ {
+  "word": "We're",
+  "start": 28.289,
+  "end": 28.589
+ },
+ {
+  "word": "here!",
+  "start": 28.609,
+  "end": 29.035
+ },
+ {
+  "word": "Where's...",
+  "start": 29.249,
+  "end": 29.566
+ },
+ {
+  "word": "the",
+  "start": 29.749,
+  "end": 29.799
+ },
+ {
+  "word": "city?",
+  "start": 29.809,
+  "end": 30.175
+ },
+ {
+  "word": "There",
+  "start": 30.369,
+  "end": 30.419
+ },
+ {
+  "word": "was",
+  "start": 30.369,
+  "end": 30.549
+ },
+ {
+  "word": "no",
+  "start": 30.569,
+  "end": 30.749
+ },
+ {
+  "word": "city.",
+  "start": 30.769,
+  "end": 30.974
+ },
+ {
+  "word": "There",
+  "start": 31.089,
+  "end": 31.189
+ },
+ {
+  "word": "was",
+  "start": 31.209,
+  "end": 31.349
+ },
+ {
+  "word": "no",
+  "start": 31.369,
+  "end": 31.509
+ },
+ {
+  "word": "bank.",
+  "start": 31.529,
+  "end": 31.824
+ },
+ {
+  "word": "There",
+  "start": 31.889,
+  "end": 32.029
+ },
+ {
+  "word": "was",
+  "start": 32.049,
+  "end": 32.189
+ },
+ {
+  "word": "no",
+  "start": 32.209,
+  "end": 32.349
+ },
+ {
+  "word": "palace.",
+  "start": 32.369,
+  "end": 32.869
+ },
+ {
+  "word": "There",
+  "start": 32.889,
+  "end": 33.029
+ },
+ {
+  "word": "was",
+  "start": 33.049,
+  "end": 33.3
+ },
+ {
+  "word": "jungle.",
+  "start": 33.429,
+  "end": 33.721
+ },
+ {
+  "word": "Many",
+  "start": 33.949,
+  "end": 34.109
+ },
+ {
+  "word": "of",
+  "start": 34.129,
+  "end": 34.229
+ },
+ {
+  "word": "them",
+  "start": 34.249,
+  "end": 34.469
+ },
+ {
+  "word": "never",
+  "start": 34.489,
+  "end": 34.749
+ },
+ {
+  "word": "made",
+  "start": 34.769,
+  "end": 34.965
+ },
+ {
+  "word": "it",
+  "start": 34.985,
+  "end": 35.057
+ },
+ {
+  "word": "home.",
+  "start": 35.129,
+  "end": 35.226
+ },
+ {
+  "word": "And",
+  "start": 35.369,
+  "end": 35.509
+ },
+ {
+  "word": "the",
+  "start": 35.529,
+  "end": 35.709
+ },
+ {
+  "word": "prince?",
+  "start": 35.729,
+  "end": 36.149
+ },
+ {
+  "word": "He",
+  "start": 36.169,
+  "end": 36.219
+ },
+ {
+  "word": "ran",
+  "start": 36.369,
+  "end": 36.589
+ },
+ {
+  "word": "to",
+  "start": 36.609,
+  "end": 36.789
+ },
+ {
+  "word": "Paris...",
+  "start": 36.809,
+  "end": 37.229
+ },
+ {
+  "word": "and",
+  "start": 37.249,
+  "end": 37.316
+ },
+ {
+  "word": "sold",
+  "start": 37.449,
+  "end": 37.749
+ },
+ {
+  "word": "it",
+  "start": 37.769,
+  "end": 37.989
+ },
+ {
+  "word": "again!",
+  "start": 38.009,
+  "end": 38.394
+ },
+ {
+  "word": "So",
+  "start": 38.737,
+  "end": 38.807
+ },
+ {
+  "word": "if",
+  "start": 38.827,
+  "end": 38.967
+ },
+ {
+  "word": "somebody",
+  "start": 38.987,
+  "end": 39.367
+ },
+ {
+  "word": "offers",
+  "start": 39.387,
+  "end": 39.687
+ },
+ {
+  "word": "you",
+  "start": 39.708,
+  "end": 39.807
+ },
+ {
+  "word": "a",
+  "start": 39.828,
+  "end": 39.887
+ },
+ {
+  "word": "river",
+  "start": 39.907,
+  "end": 40.207
+ },
+ {
+  "word": "full",
+  "start": 40.227,
+  "end": 40.327
+ },
+ {
+  "word": "of",
+  "start": 40.347,
+  "end": 40.455
+ },
+ {
+  "word": "gold...",
+  "start": 40.507,
+  "end": 40.898
+ },
+ {
+  "word": "ask",
+  "start": 41.127,
+  "end": 41.287
+ },
+ {
+  "word": "to",
+  "start": 41.308,
+  "end": 41.447
+ },
+ {
+  "word": "see",
+  "start": 41.467,
+  "end": 41.598
+ },
+ {
+  "word": "it",
+  "start": 41.623,
+  "end": 41.823
+ },
+ {
+  "word": "first.",
+  "start": 41.967,
+  "end": 42.017
+ }
+]

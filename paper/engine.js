@@ -124,16 +124,22 @@ export const sticker = (key, w, h, draw, border = 13, s = 1) => (CLEAN && (borde
 });
 const cardGeo = new THREE.PlaneGeometry(1, 1); cardGeo.translate(0, 0.5, 0);
 const midGeo = new THREE.PlaneGeometry(1, 1);
+/** drawings keep their own flat colours but fall into the shadow of the scene (roof, tree, big object); u.sun = towards the sun, u.shade = colour of the shadow */
+const cardMat = (u) => { const m = new THREE.MeshLambertMaterial({ transparent: true, alphaTest: 0.35, side: THREE.DoubleSide }), k = (m.userData.k = { value: 1 }); m.onBeforeCompile = (s) => {
+  Object.assign(s.uniforms, { uSun: u.sun, uShade: u.shade, uK: k });
+  s.vertexShader = "uniform vec3 uSun;\n" + s.vertexShader.replace("#include <shadowmap_vertex>", "#include <shadowmap_vertex>\n#if NUM_DIR_LIGHT_SHADOWS > 0\nvDirectionalShadowCoord[0] = directionalShadowMatrix[0] * vec4(worldPosition.xyz + uSun * 0.7, 1.);\n#endif"); // sampled 0.7 m towards the sun: never its own shadow
+  s.fragmentShader = "uniform vec3 uShade; uniform float uK;\n" + s.fragmentShader.replace("#include <shadowmap_pars_fragment>", "#include <shadowmap_pars_fragment>\n#include <shadowmask_pars_fragment>").replace(/vec3 outgoingLight = [^;]+;/, "vec3 outgoingLight = diffuseColor.rgb * mix(vec3(1.), mix(uShade, vec3(1.), getShadowMask()), uK);");
+}; return m; };
 /** per-frame pool of cards: S.card(texture, pos, w, h, opts) */
 export class Stage {
-  constructor(scene) { this.scene = scene; this.pool = []; this.n = 0; this.tint = new THREE.Color("#ffffff"); }
+  constructor(scene) { this.scene = scene; this.pool = []; this.n = 0; this.tint = new THREE.Color("#ffffff"); this.lit = { sun: { value: new THREE.Vector3(0, 1, 0) }, shade: { value: new THREE.Color("#8f86b8") } }; }
   begin() { this.n = 0; }
   card(t, [x, y, z], w, h, o = {}) {
     let m = this.pool[this.n];
-    if (!m) { m = new THREE.Mesh(cardGeo, new THREE.MeshBasicMaterial({ transparent: true, alphaTest: 0.35, side: THREE.DoubleSide })); m.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, alphaTest: 0.5, side: THREE.DoubleSide }); this.pool.push(m); this.scene.add(m); }
+    if (!m) { m = new THREE.Mesh(cardGeo, cardMat(this.lit)); m.receiveShadow = true; m.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, alphaTest: 0.5, side: THREE.DoubleSide }); this.pool.push(m); this.scene.add(m); }
     this.n++;
     m.visible = true; m.geometry = o.mid ? midGeo : cardGeo; m.material.map = t; m.customDepthMaterial.map = t; m.material.alphaTest = o.soft ? 0.004 : 0.35; m.material.depthWrite = !o.soft;
-    m.material.opacity = o.opacity ?? 1; m.material.fog = o.fog ?? true; m.castShadow = !o.soft && o.shadow !== false; m.renderOrder = o.order ?? (o.soft ? 5 : 0);
+    m.material.userData.k.value = o.lit || o.soft || o.mid ? 0 : 1; m.material.opacity = o.opacity ?? 1; m.material.fog = o.fog ?? true; m.castShadow = !o.soft && o.shadow !== false; m.renderOrder = o.order ?? (o.soft ? 5 : 0);
     m.material.color.copy(o.lit ? new THREE.Color("#ffffff") : this.tint); if (o.color) m.material.color.multiply(new THREE.Color(o.color));
     m.position.set(x, y, z); m.scale.set(o.flip ? -w : w, h, 1); m.rotation.set(0, 0, 0);
     if (o.flat) { m.rotation.set(-Math.PI / 2, 0, o.rot ?? 0); }
@@ -316,7 +322,7 @@ export class Film {
     this.cam.up.set(0, 1, 0); this.cam.lookAt(l[0] + k * Math.sin(t * 71), l[1] + k * Math.sin(t * 93), l[2]); this.cam.rotateZ((a.roll?.(t) ?? 0) + k * 0.05 * Math.sin(t * 57)); this.cam.updateProjectionMatrix(); this.cam.updateMatrixWorld();
     for (const n in this.groups) this.groups[n].visible = a.group.split("+").includes(n);
     this.hemi.color.set(env.sky2); this.hemi.groundColor.set(env.bounce); this.hemi.intensity = env.hemi; this.sun.color.set(env.sunCol); this.sun.intensity = env.sun;
-    const R = a.shadow ?? 60, c = V(...(a.center ?? l)), dir = V(...env.dir).normalize(); this.sun.target.position.copy(c); this.sun.position.copy(c).addScaledVector(dir, 300); this.sun.target.updateMatrixWorld();
+    const R = a.shadow ?? 60, c = V(...(a.center ?? l)), dir = V(...env.dir).normalize(); this.S.lit.sun.value.copy(dir); this.S.lit.shade.value.set(env.shade ?? "#8f86b8"); this.sun.target.position.copy(c); this.sun.position.copy(c).addScaledVector(dir, 300); this.sun.target.updateMatrixWorld();
     const sc = this.sun.shadow.camera; sc.left = sc.bottom = -R; sc.right = sc.top = R; sc.near = 10; sc.far = 700; sc.updateProjectionMatrix(); this.sun.shadow.normalBias = R * 0.0016;
     this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff"); { const v = dir.clone().transformDirection(this.cam.matrixWorldInverse), A = Math.round(Math.atan2(Math.max(0.25, v.y), v.x) * 4 / Math.PI) * Math.PI / 4; this.S.sunXY = [+Math.cos(A).toFixed(2), +Math.sin(A).toFixed(2)]; }
     this.sky(env, this.cam, t); this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();

@@ -6,6 +6,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 |---|---|
 | 24/12 ore 13:30 | [This Army School Had a RIOT Over Eggnog 🥛🎄](#eggnog) |
 | 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
+| 25/12 ore 13:30 | [Two Armies Stopped a War for Christmas 🎄⚽](#truce) |
 | 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
 | 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
 | 26/12 ore 19:30 | [He Won the Olympic Marathon. By Car. 🚗🏃](#marathon) |
@@ -83,6 +84,34 @@ True story: the 23rd Headquarters Special Troops, the "Ghost Army", 1944-45. Sec
 Tag
 ```
 true story, ghost army, ww2, inflatable tank, fake army, secret mission, weird history, funny history, history shorts, animation
+```
+
+---
+
+<a name="truce"></a>
+
+## 25/12 ore 13:30
+### Two Armies Stopped a War for Christmas 🎄⚽
+
+<img src="img/truce.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-truce.mp4)**
+
+Titolo
+```
+Two Armies Stopped a War for Christmas 🎄⚽
+```
+Descrizione
+```
+Christmas Eve, 1914. Soldiers on one side see lights in the enemy trench. It's not an attack. It's Christmas trees.
+
+True story: the Christmas truce of 1914, on parts of the Western Front. (The dialogue is ours.)
+
+#shorts #history #truestory #christmas #animation
+```
+Tag
+```
+christmas truce, 1914, world war 1, christmas story, true story, history shorts, football, silent night, weird history, animation
 ```
 
 ---

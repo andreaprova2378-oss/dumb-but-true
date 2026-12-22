@@ -69,4 +69,5 @@ while t < cut(32): place(sfx, flap(), t, 0.45); t += 0.21
 place(sfx, barf(), at(31, 3) - 0.05, 0.7); [place(sfx, barf(), at(31, 4) + 0.13 * k, 0.45) for k in range(5)]; place(sfx, ding(), at(33, 2), 0.5); [place(sfx, chomp(), at(33) + 0.2 * k, 0.4) for k in range(3)]; place(sfx, slap(), at(34), 1.2); place(sfx, gag_snd(0.4), at(34) + 0.12, 0.5)
 [place(sfx, chomp(), cut(35) + 0.17 * k, 0.6) for k in range(8)]; place(sfx, gag_snd(0.6), at(37, 1) + 0.05, 0.6); [place(sfx, ding() * 0.5, at(37, 1) + 0.42 + 0.03 * k, 0.4) for k in range(2)]; place(sfx, bong() * 0.4, at(37, 1) + 0.45, 0.4)
 place(sfx, tick(), at(38, 7), 0.4); place(sfx, stamp(), at(39, 1), 1.4); place(sfx, squeak(), at(39, 2), 0.3); place(sfx, ding(), at(39, 4) + 0.1, 0.35); place(sfx, chomp(), DUR - 0.25, 1.0)
+place(sfx, slap(0.6), at(3, 2), 0.8)
 master(ROOT, music, sfx)

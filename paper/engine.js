@@ -337,7 +337,7 @@ export class Film {
     const t = f / FPS, a = this.actAt(t), i = this.acts.indexOf(a), g = this.g, D = (CLEAN ? 5 : 7) / FPS;
     this.render(a, t, g);
     const n = this.acts[i + 1];
-    if (n && n.from - t <= D * 0.5 + 1e-6 || i > 0 && t - a.from < D * 0.5) { // torn-paper wipe centred on the act change
+    if (n && !n.cut && n.from - t <= D * 0.5 + 1e-6 || i > 0 && !a.cut && t - a.from < D * 0.5) { // torn-paper wipe centred on the act change
       const A = t < a.from + D * 0.5 && i > 0 ? this.acts[i - 1] : a, B = A === a ? n : a, u = clamp((t - (B.from - D * 0.5)) / D), pg = this.prev.getContext("2d");
       const other = A === a ? B : A; this.render(other, t, pg);
       const from = A === a ? g : pg, to = A === a ? pg : g, dirn = i % 2 ? 1 : -1;

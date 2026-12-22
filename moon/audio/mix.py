@@ -6,7 +6,7 @@ for w in json.load(open(ROOT + "/voice/words.json")):
     c.append(w)
     if w["word"][-1] in ".!?": S.append(c); c = []
 at = lambda i, j=0: S[i][min(j, len(S[i]) - 1)]["start"]; end = lambda i: S[i][-1]["end"]; cut = lambda i: (end(i - 1) + at(i)) / 2 if i else 0
-DUR = round((end(len(S) - 1) + 0.8) * 30) / 30; N = int(DUR * SR); music, sfx = np.zeros(N), np.zeros(N)
+DUR = round((end(len(S) - 1) + 1.7) * 30) / 30; N = int(DUR * SR); music, sfx = np.zeros(N), np.zeros(N)
 def there(m0, m1, d): n = int(d * SR); t = tt(n); g = np.clip(t / 0.12, 0, 1); f = m2f(m0 + (m1 - m0) * g) * (1 + 0.012 * np.sin(2 * np.pi * 5.6 * t)); p = 2 * np.pi * np.cumsum(f) / SR; return (np.sin(p) + 0.15 * np.sin(2 * p)) * env(n, 0.06, 0.12) * 0.42
 def horns(ms, d=0.3): n = int(d * SR); t = tt(n); return lp(sum(2 * ((m2f(m) * t) % 1) - 1 for m in ms), 1600) / len(ms) * env(n, 0.02, 0.1) * 0.8
 def marim(m, d=0.4): n = int(d * SR); t = tt(n); f = m2f(m); return (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 3.9 * f * t) * np.exp(-t * 40)) * np.exp(-t * 11) * 0.8

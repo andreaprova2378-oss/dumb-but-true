@@ -16,6 +16,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 28/12 ore 22:30 | [They Threw Trash at Him for Using an Umbrella](#umbrella) |
 | 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
 | 29/12 ore 19:30 | [He Flew to the Wrong Country. "By Accident." ✈️](#wrongway) |
+| 29/12 ore 22:30 | [The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️](#catspy) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -355,6 +356,34 @@ True story of Douglas "Wrong Way" Corrigan. A few lines of dialogue are dramatiz
 Tag
 ```
 wrong way corrigan, douglas corrigan, aviation history, 1938, ireland, dublin, funny history, true story, history shorts, animation, pilot, wrong way
+```
+
+---
+
+<a name="catspy"></a>
+
+## 29/12 ore 22:30
+### The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️
+
+<img src="img/catspy.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-catspy.mp4)**
+
+Titolo
+```
+The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️
+```
+Descrizione
+```
+In the 1960s the CIA hid a microphone, a battery and an antenna in a cat and sent it to spy on two men on a park bench. There was only one problem: it was a cat.
+
+The project (Acoustic Kitty) was real. The taxi part is the story a former CIA officer told; another one said the cat was fine and lived a long, happy life.
+
+#shorts #history #cat #cia #animation
+```
+Tag
+```
+acoustic kitty, cia cat, spy cat, cia, cold war, weird history, funny history, history shorts, animation, cats, true story
 ```
 
 ---

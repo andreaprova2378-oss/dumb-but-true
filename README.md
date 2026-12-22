@@ -12,6 +12,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 26/12 ore 13:30 | [He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦](#lemon) |
 | 26/12 ore 19:30 | [He Won the Olympic Marathon. By Car. 🚗🏃](#marathon) |
 | 26/12 ore 22:30 | [This Monkey Had a Real Railway Job 🐒🚂](#jack) |
+| 27/12 ore 13:30 | [Your Mom Lied to You About Carrots 🥕👀](#carrots) |
 | 27/12 ore 19:30 | [It Rained Meat. Two Guys Tasted It. 🥩☔](#meat) |
 | 27/12 ore 22:30 | [The King's Warship Sank on Day 1 🚢👑](#vasa) |
 | 28/12 ore 15:30 | [The Day a Whole Country Switched Sides of the Road](#dagenh) |
@@ -253,6 +254,34 @@ Based on the true story of Jack, the baboon signalman of Uitenhage. His pay and 
 Tag
 ```
 true story, jack the baboon, monkey, railway, south africa, trains, animals with jobs, weird history, history shorts, animation
+```
+
+---
+
+<a name="carrots"></a>
+
+## 27/12 ore 13:30
+### Your Mom Lied to You About Carrots 🥕👀
+
+<img src="img/carrots.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-carrots.mp4)**
+
+Titolo
+```
+Your Mom Lied to You About Carrots 🥕👀
+```
+Descrizione
+```
+1940. British pilots suddenly start hitting planes in total darkness. The enemy wants to know how. The answer they gave the newspapers? Carrots.
+
+True story of the radar secret. The part about the enemy pilots eating carrots is a legend. (The dialogue is ours.)
+
+#shorts #history #truestory #carrots #animation
+```
+Tag
+```
+carrots, night vision, carrots myth, ww2, radar, weird history, true story, history shorts, food facts, funny history, animation
 ```
 
 ---

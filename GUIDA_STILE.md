@@ -215,3 +215,7 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - La nebbia grigia e' un punto di uscita: alba viola/arancio + luci di pista.
 
 - 22/12 (video "Version 6"): misurare, non chiedere pareri. Numeri e regia nuova in agents/RICK_MISURE.md. Difetto numero uno: troppi stacchi (33-35 contro 1-3).
+
+- 22/12 sera: cartello di lato = tagliato in ogni primo piano. Cartello SOPRA la testa, su un palo alto (samoa) = sempre dentro.
+- 22/12 sera: se il personaggio corre, la camera deve partire con lui (stesso `ramp`), altrimenti esce dal quadro in 3 fotogrammi.
+- 22/12 sera: un oggetto astratto (la linea del cambio di data) diventa una cosa che si puo' afferrare: una corda con le boe, tirata a mano.

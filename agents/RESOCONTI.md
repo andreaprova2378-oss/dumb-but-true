@@ -61,3 +61,11 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO 7.3 / SPETTATORE 56% sui fermi, prima delle correzioni: scritte tagliate, faccia piccola nella svolta, nebbia grigia, sfilata vuota. Tutti e 8 i punti corretti; il film finito non e' stato rivotato.
 - Per la prossima volta: controllare i cartelli al primo e all'ultimo fotogramma dell'inquadratura PRIMA della revisione.
 - CONSUMO MISURATO (Andrea, 22/12 17:15): 13% della sessione e 3% della settimana, chat compresa, per 1 video (con il x2 fino al 4/1). Voce: Sebastian confermato per ora.
+
+## 22/12 sera (chat, 17:20-notte) - 15 video con la voce Sebastian: catspy, hippo, potato, dance, moon, norton, bucket, deadpope, fakeland, icedrink, eggnog, truce, lemon, carrots, samoa
+- ANALISTA: misurati 6 video di Rick (RICK_MISURE.md). Difetto principale: 33-35 stacchi contro 1-3; ombre e basso del quadro troppo chiari.
+- CREATORE: nuovo aspetto da eggnog in poi; truce, lemon, carrots, samoa con telecamera che viaggia (8-9 luoghi). Fatica: cartelli tagliati ai bordi, voce presa dal sito. bucket, deadpope, fakeland, icedrink hanno il nuovo aspetto ma ancora molti stacchi.
+- CRITICO: un solo giro per 5 film (bucket 7.2, deadpope 7.4, fakeland 6.9, icedrink 7.3): punti corretti, non rivotati. eggnog, truce, lemon, carrots, samoa controllati solo dal CREATORE su 60 fermi: NON votati.
+- SPETTATORE: non usato in questo giro.
+- PUBBLICATORE: niente caricamenti, programma Andrea; file sul branch scorta e in chat.
+- Per la prossima volta: critico su truce/samoa finiti, per sapere se la telecamera che viaggia vale davvero di piu'.

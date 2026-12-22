@@ -69,6 +69,13 @@ Copy HOW he does it (light, camera, pace, line), never WHAT (characters, sets, s
 9. Send Andrea a short message in Italian: title, voice, CRITICO score, SPETTATORE estimate, publishing time + the agent report in short.
 PERMANENT GOAL: every video must be better than the one before, until we match and then beat Ricks Clips.
 
+## UPDATE 22/12 evening (wins over older lines in this file)
+- Andrea schedules EVERYTHING himself in YouTube Studio: 15:30 / 19:30 / 22:30 Rome until at least 1 January, extras at 13:30. Do not call a video "scorta" with him: every finished video gets a proposed day and time (dates in REGISTRO and in indice.py QUANDO, branch `scorta`).
+- Voice in chat sessions: ElevenLabs WEBSITE in his Chrome (Sebastian, Eleven v4), about 1,100 credits per video (1 credit per character). He types passwords himself, only in the page.
+- Look: `engine.js` + `parts.js` (brush outline, wedge eyebrows, shade that follows the sun). In clean films a change of act is a 5-frame dissolve; `cut: true` = hard cut, `dis: false` = old whip.
+- Film shape: 8 worlds, one travelling camera each, 1-2 hard cuts. Models: `videos/truce.js`, `lemon.js`, `carrots.js`, `samoa.js`. Signs go ABOVE the head of the character, on a tall post: they stay in frame in every close-up.
+- One CRITICO subagent can judge several films in one run (cheaper).
+
 ## Pending (updated 21/12)
 - The old Napoleon draft 27e70054-... must NOT be published: Andrea uploaded Napoleon himself (scheduled 23/12 15:30) and Emu War (24/12 15:30). Publishing the old draft would make a duplicate.
 - 8-soda-jet (cycle 21/12, APPROVED 6.8) is on the `pronti` branch: it was NOT scheduled because this scheduled task's repo set does not include andreaprova2378-oss/dumb-but-true-media (push denied). It was sent to Andrea for 22/12 19:30. Checked 22/12 07:50 with vidiq_user_videos: it IS on the channel, scheduled 22/12 19:30 (done).

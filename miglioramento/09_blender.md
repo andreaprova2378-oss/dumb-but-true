@@ -31,3 +31,7 @@ Quadro vuoto: prima 48,5%, ora 36% (golf) e 35% (guanti); Rick 40%. Sono fotogra
 - Interni un po' scuri: alzare `hemi` a 2,2-2,4 e una lampada vera nel quadro.
 - Acqua del laghetto piatta: usare quella mossa di `zz_ship.js`. Schizzi disegnati meglio.
 - Controllare sempre che un palo, una bitta o una lampada non copra una faccia (è successo due volte).
+
+## Prova di movimento (4 s, golf)
+Camera che passa davanti alla palla, erba che si muove, il ricco che tira: movimento 51,7% (Rick 46%, noi prima 36%), vuoto 43% (Rick 40%); in alto resta tanto cielo (83%): aggiungere rami, mongolfiere o insegne.
+Costo: 2,2 s a fotogramma. Un film da 65 s = 40-50 minuti di render con due lavoratori: dentro i 20-30 minuti in più che Andrea ha accettato.

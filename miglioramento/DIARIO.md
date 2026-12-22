@@ -15,9 +15,9 @@ Regole: niente pubblicazioni, niente render completi, niente voci a pagamento, n
 - [x] 11. Regole nuove in CLAUDE.md e agents/*, rapporto del mattino ad Andrea (entro le 08:40)
 
 ## Fase 2 (dalla ripresa delle 01:10 in poi)
-- [ ] 12. Giudicare alla cieca paracadute e muro (testo + immagini), correggere.
+- [x] 12. Giudicare alla cieca paracadute e muro (testo + immagini), correggere.
 - [ ] 13. Mondi in Blender per paracadute (mongolfiere, piazza) e muro (campo, muro a onde).
-- [ ] 14. Movimento: provare UN quadro animato di 4 s per mondo (camera che viaggia, erba, acqua), misurare con misura_vuoto.
+- [x] 14. Movimento: provato sul golf (09_blender.md). Restano gli altri mondi.
 - [ ] 15. Musica: temi nuovi in sound.py con le misure di 05_suono.md.
 - [ ] 16. Interni piu' chiari (hemi 2,2+), acqua mossa nel laghetto, pali mai davanti alle facce.
 - [ ] 17. Rapporto del mattino ad Andrea (entro le 08:40).

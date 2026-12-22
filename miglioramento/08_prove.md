@@ -45,3 +45,9 @@ Ipotesi di prima: "trucchi nascosti dei posti di tutti i giorni". Le prove la co
 **Proposta: "la cosa sbagliata che funziona"** - un oggetto che sembra rovinato, storto o assurdo e invece vince, con la ragione vera (palla ammaccata, strada storta, buco nel finestrino).
 È lo stesso motore delle hit di meccanismo di Rick, ma con oggetti nostri. Un video su tre: un furbo con un piano (guanti, lotteria), per non ripetersi.
 Prova vera quando Andrea riapre la produzione: 3 di un tipo e 3 dell'altro, poi si guarda la ritenzione.
+
+## Giro 3: i cinque finali (critico, giudicati come film)
+Golf 8,1 · paracadute 8,0 · guanti 7,8 · lotteria 7,0 · muro 6,6. Testi poi corretti sulle sue note (frasi ambigue, spiegazioni in una sola immagine, colpo finale nel golf, buco nella trama della lotteria).
+- **Ordine di uscita consigliato: golf, lotteria, paracadute, guanti, muro.** Tre su cinque sono "il brutto vince": mai uno dopo l'altro.
+- Lunghezza: 215-235 parole = circa 65 s al passo di Rick (3,5 parole al secondo). Da ascoltare: se Sebastian corre, tagliare a 200.
+- Il paracadute e il muro hanno l'aiuto della fisica vera; la gara, il sindaco e i fratelli sono inventati: "inspired by", non #truestory.

@@ -1,0 +1,5 @@
+# He Robbed Two Banks With Lemon Juice on His Face (Greater Pittsburgh, 6 January 1995)
+Voice: ElevenLabs v4, Sebastian (website, take 1). Travelling camera, 8 scenes. We do NOT name the man (private person) or draw him like the photos.
+- Two banks, no mask, lemon juice on the face because it works as invisible ink; a friend told him; he tested it with a Polaroid and was not in the picture (probably badly aimed or a bad film). Surveillance pictures shown on the late news on 19 April; arrested within about an hour. "But I wore the juice." The story led psychologists Dunning and Kruger to study why people overrate themselves (1999).
+- Simplified: we say "the less we know, the smarter we feel" (popular summary; the study is more careful). He was armed and had a partner: not told.
+Sources: https://en.wikipedia.org/wiki/1995_Greater_Pittsburgh_bank_robberies - https://nowiknow.com/on-the-juice/ - https://www.officer.com/investigations/article/55252442/how-to-catch-a-criminal-when-life-gives-you-lemons

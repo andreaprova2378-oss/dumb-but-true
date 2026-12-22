@@ -60,3 +60,4 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CREATORE: prima voce ElevenLabs a pagamento (752 crediti), 46 inquadrature in 8 luoghi; circa 45 min in tutto, render 14 min. Fatica: la generazione voce e' rimasta in coda alcuni minuti; il riconoscitore si perdeva dopo le urla (risolto in agents/eleven.py).
 - CRITICO 7.3 / SPETTATORE 56% sui fermi, prima delle correzioni: scritte tagliate, faccia piccola nella svolta, nebbia grigia, sfilata vuota. Tutti e 8 i punti corretti; il film finito non e' stato rivotato.
 - Per la prossima volta: controllare i cartelli al primo e all'ultimo fotogramma dell'inquadratura PRIMA della revisione.
+- CONSUMO MISURATO (Andrea, 22/12 17:15): 13% della sessione e 3% della settimana, chat compresa, per 1 video (con il x2 fino al 4/1). Voce: Sebastian confermato per ora.

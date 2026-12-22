@@ -21,3 +21,4 @@
 | 22/12 | coffee — The King Who Tried to Prove Coffee Kills (Gustav III, bonus) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, IN SCORTA (scorta/2026-12-22-coffee, programmazione in pausa). Andrea 22/12: ok pubblicarla anche se e' leggenda | 7.3 (stills 7.0) | 57-59% |
 | 22/12 | ghost — Four Men Lifted a Tank. It Was a Balloon. (Ghost Army 1944-45) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |
 | 22/12 | jack — This Monkey Had a Real Railway Job (Jack the baboon, Uitenhage 1881-90) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |
+| 22/12 | robot — This Robot Beat Napoleon at Chess. In 1809. (l'automa scacchista, 1770-1854) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |

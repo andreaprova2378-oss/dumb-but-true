@@ -1,0 +1,862 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.1
+ },
+ {
+  "word": "robot",
+  "start": 0.12,
+  "end": 0.46
+ },
+ {
+  "word": "just",
+  "start": 0.48,
+  "end": 0.62
+ },
+ {
+  "word": "beat",
+  "start": 0.64,
+  "end": 0.78
+ },
+ {
+  "word": "Napoleon",
+  "start": 0.8,
+  "end": 1.3
+ },
+ {
+  "word": "at",
+  "start": 1.32,
+  "end": 1.46
+ },
+ {
+  "word": "chess.",
+  "start": 1.48,
+  "end": 1.882
+ },
+ {
+  "word": "In",
+  "start": 2.082,
+  "end": 2.492
+ },
+ {
+  "word": "1809!",
+  "start": 2.512,
+  "end": 3.568
+ },
+ {
+  "word": "Before",
+  "start": 3.768,
+  "end": 4.008
+ },
+ {
+  "word": "phones.",
+  "start": 4.028,
+  "end": 4.539
+ },
+ {
+  "word": "Before",
+  "start": 4.739,
+  "end": 4.899
+ },
+ {
+  "word": "light",
+  "start": 4.919,
+  "end": 5.139
+ },
+ {
+  "word": "bulbs.",
+  "start": 5.159,
+  "end": 5.659
+ },
+ {
+  "word": "So",
+  "start": 5.859,
+  "end": 5.909
+ },
+ {
+  "word": "how",
+  "start": 5.879,
+  "end": 6.059
+ },
+ {
+  "word": "did",
+  "start": 6.079,
+  "end": 6.179
+ },
+ {
+  "word": "it",
+  "start": 6.199,
+  "end": 6.419
+ },
+ {
+  "word": "work?",
+  "start": 6.439,
+  "end": 6.773
+ },
+ {
+  "word": "Well,",
+  "start": 6.973,
+  "end": 7.093
+ },
+ {
+  "word": "first,",
+  "start": 7.113,
+  "end": 7.333
+ },
+ {
+  "word": "the",
+  "start": 7.353,
+  "end": 7.493
+ },
+ {
+  "word": "owner",
+  "start": 7.513,
+  "end": 7.813
+ },
+ {
+  "word": "opened",
+  "start": 7.833,
+  "end": 8.093
+ },
+ {
+  "word": "a",
+  "start": 8.113,
+  "end": 8.213
+ },
+ {
+  "word": "door.",
+  "start": 8.233,
+  "end": 8.541
+ },
+ {
+  "word": "Just",
+  "start": 8.741,
+  "end": 8.901
+ },
+ {
+  "word": "gears.",
+  "start": 8.921,
+  "end": 9.385
+ },
+ {
+  "word": "Then",
+  "start": 9.585,
+  "end": 9.635
+ },
+ {
+  "word": "he",
+  "start": 9.605,
+  "end": 9.705
+ },
+ {
+  "word": "opened",
+  "start": 9.725,
+  "end": 9.985
+ },
+ {
+  "word": "another",
+  "start": 10.005,
+  "end": 10.385
+ },
+ {
+  "word": "door.",
+  "start": 10.405,
+  "end": 10.754
+ },
+ {
+  "word": "Nothing!",
+  "start": 10.954,
+  "end": 11.43
+ },
+ {
+  "word": "So",
+  "start": 11.63,
+  "end": 11.68
+ },
+ {
+  "word": "he",
+  "start": 11.65,
+  "end": 11.764
+ },
+ {
+  "word": "wound",
+  "start": 11.784,
+  "end": 12.097
+ },
+ {
+  "word": "it",
+  "start": 12.117,
+  "end": 12.23
+ },
+ {
+  "word": "up.",
+  "start": 12.25,
+  "end": 12.457
+ },
+ {
+  "word": "And",
+  "start": 12.657,
+  "end": 12.707
+ },
+ {
+  "word": "it",
+  "start": 12.677,
+  "end": 12.817
+ },
+ {
+  "word": "played.",
+  "start": 12.837,
+  "end": 13.27
+ },
+ {
+  "word": "Now,",
+  "start": 13.47,
+  "end": 13.55
+ },
+ {
+  "word": "Napoleon",
+  "start": 13.57,
+  "end": 14.07
+ },
+ {
+  "word": "tried",
+  "start": 14.09,
+  "end": 14.27
+ },
+ {
+  "word": "to",
+  "start": 14.29,
+  "end": 14.43
+ },
+ {
+  "word": "cheat.",
+  "start": 14.45,
+  "end": 14.793
+ },
+ {
+  "word": "The",
+  "start": 14.993,
+  "end": 15.043
+ },
+ {
+  "word": "robot",
+  "start": 15.013,
+  "end": 15.353
+ },
+ {
+  "word": "put",
+  "start": 15.373,
+  "end": 15.513
+ },
+ {
+  "word": "the",
+  "start": 15.533,
+  "end": 15.673
+ },
+ {
+  "word": "piece",
+  "start": 15.693,
+  "end": 16.033
+ },
+ {
+  "word": "back.",
+  "start": 16.053,
+  "end": 16.284
+ },
+ {
+  "word": "He",
+  "start": 16.484,
+  "end": 16.534
+ },
+ {
+  "word": "cheated",
+  "start": 16.504,
+  "end": 16.884
+ },
+ {
+  "word": "again.",
+  "start": 16.904,
+  "end": 17.258
+ },
+ {
+  "word": "The",
+  "start": 17.458,
+  "end": 17.58
+ },
+ {
+  "word": "robot",
+  "start": 17.6,
+  "end": 17.818
+ },
+ {
+  "word": "took",
+  "start": 17.838,
+  "end": 17.978
+ },
+ {
+  "word": "the",
+  "start": 17.998,
+  "end": 18.098
+ },
+ {
+  "word": "piece",
+  "start": 18.118,
+  "end": 18.418
+ },
+ {
+  "word": "away.",
+  "start": 18.438,
+  "end": 18.76
+ },
+ {
+  "word": "He",
+  "start": 18.96,
+  "end": 19.01
+ },
+ {
+  "word": "cheated",
+  "start": 18.98,
+  "end": 19.36
+ },
+ {
+  "word": "again!",
+  "start": 19.38,
+  "end": 19.734
+ },
+ {
+  "word": "And",
+  "start": 19.934,
+  "end": 19.984
+ },
+ {
+  "word": "the",
+  "start": 19.934,
+  "end": 20.014
+ },
+ {
+  "word": "robot",
+  "start": 20.034,
+  "end": 20.454
+ },
+ {
+  "word": "threw",
+  "start": 20.474,
+  "end": 20.694
+ },
+ {
+  "word": "everything",
+  "start": 20.714,
+  "end": 21.214
+ },
+ {
+  "word": "on",
+  "start": 21.234,
+  "end": 21.334
+ },
+ {
+  "word": "the",
+  "start": 21.354,
+  "end": 21.454
+ },
+ {
+  "word": "floor.",
+  "start": 21.474,
+  "end": 21.887
+ },
+ {
+  "word": "For",
+  "start": 22.087,
+  "end": 22.137
+ },
+ {
+  "word": "decades,",
+  "start": 22.147,
+  "end": 22.607
+ },
+ {
+  "word": "it",
+  "start": 22.627,
+  "end": 22.727
+ },
+ {
+  "word": "beat",
+  "start": 22.747,
+  "end": 23.007
+ },
+ {
+  "word": "almost",
+  "start": 23.027,
+  "end": 23.346
+ },
+ {
+  "word": "everyone.",
+  "start": 23.366,
+  "end": 23.853
+ },
+ {
+  "word": "Some",
+  "start": 24.053,
+  "end": 24.173
+ },
+ {
+  "word": "people",
+  "start": 24.193,
+  "end": 24.453
+ },
+ {
+  "word": "said",
+  "start": 24.473,
+  "end": 24.693
+ },
+ {
+  "word": "it",
+  "start": 24.713,
+  "end": 24.813
+ },
+ {
+  "word": "was",
+  "start": 24.833,
+  "end": 24.973
+ },
+ {
+  "word": "magic.",
+  "start": 24.993,
+  "end": 25.5
+ },
+ {
+  "word": "Some",
+  "start": 25.7,
+  "end": 25.82
+ },
+ {
+  "word": "said",
+  "start": 25.84,
+  "end": 26.02
+ },
+ {
+  "word": "it",
+  "start": 26.04,
+  "end": 26.1
+ },
+ {
+  "word": "was",
+  "start": 26.12,
+  "end": 26.26
+ },
+ {
+  "word": "a",
+  "start": 26.28,
+  "end": 26.38
+ },
+ {
+  "word": "ghost.",
+  "start": 26.4,
+  "end": 26.795
+ },
+ {
+  "word": "But",
+  "start": 26.995,
+  "end": 27.045
+ },
+ {
+  "word": "one",
+  "start": 26.995,
+  "end": 27.235
+ },
+ {
+  "word": "night,",
+  "start": 27.255,
+  "end": 27.475
+ },
+ {
+  "word": "after",
+  "start": 27.495,
+  "end": 27.755
+ },
+ {
+  "word": "the",
+  "start": 27.775,
+  "end": 27.875
+ },
+ {
+  "word": "show,",
+  "start": 27.895,
+  "end": 28.275
+ },
+ {
+  "word": "two",
+  "start": 28.295,
+  "end": 28.515
+ },
+ {
+  "word": "boys",
+  "start": 28.535,
+  "end": 28.875
+ },
+ {
+  "word": "were",
+  "start": 28.895,
+  "end": 28.995
+ },
+ {
+  "word": "hiding",
+  "start": 29.015,
+  "end": 29.355
+ },
+ {
+  "word": "on",
+  "start": 29.375,
+  "end": 29.475
+ },
+ {
+  "word": "a",
+  "start": 29.495,
+  "end": 29.555
+ },
+ {
+  "word": "roof.",
+  "start": 29.575,
+  "end": 29.938
+ },
+ {
+  "word": "And",
+  "start": 30.138,
+  "end": 30.188
+ },
+ {
+  "word": "they",
+  "start": 30.158,
+  "end": 30.258
+ },
+ {
+  "word": "saw",
+  "start": 30.278,
+  "end": 30.418
+ },
+ {
+  "word": "the",
+  "start": 30.438,
+  "end": 30.643
+ },
+ {
+  "word": "robot",
+  "start": 30.663,
+  "end": 31.018
+ },
+ {
+  "word": "open",
+  "start": 31.038,
+  "end": 31.418
+ },
+ {
+  "word": "up.",
+  "start": 31.438,
+  "end": 31.581
+ },
+ {
+  "word": "And",
+  "start": 31.781,
+  "end": 31.831
+ },
+ {
+  "word": "out",
+  "start": 31.801,
+  "end": 31.981
+ },
+ {
+  "word": "came,",
+  "start": 32.001,
+  "end": 32.221
+ },
+ {
+  "word": "a",
+  "start": 32.241,
+  "end": 32.341
+ },
+ {
+  "word": "guy.",
+  "start": 32.361,
+  "end": 32.721
+ },
+ {
+  "word": "Yep.",
+  "start": 32.921,
+  "end": 33.318
+ },
+ {
+  "word": "There",
+  "start": 33.518,
+  "end": 33.568
+ },
+ {
+  "word": "was",
+  "start": 33.538,
+  "end": 33.598
+ },
+ {
+  "word": "a",
+  "start": 33.618,
+  "end": 33.718
+ },
+ {
+  "word": "chess",
+  "start": 33.738,
+  "end": 33.958
+ },
+ {
+  "word": "master",
+  "start": 33.978,
+  "end": 34.318
+ },
+ {
+  "word": "in",
+  "start": 34.338,
+  "end": 34.438
+ },
+ {
+  "word": "there,",
+  "start": 34.458,
+  "end": 34.638
+ },
+ {
+  "word": "the",
+  "start": 34.658,
+  "end": 34.798
+ },
+ {
+  "word": "whole",
+  "start": 34.818,
+  "end": 35.118
+ },
+ {
+  "word": "time!",
+  "start": 35.138,
+  "end": 35.454
+ },
+ {
+  "word": "He",
+  "start": 35.654,
+  "end": 35.704
+ },
+ {
+  "word": "had",
+  "start": 35.654,
+  "end": 35.734
+ },
+ {
+  "word": "a",
+  "start": 35.754,
+  "end": 35.814
+ },
+ {
+  "word": "sliding",
+  "start": 35.834,
+  "end": 36.294
+ },
+ {
+  "word": "seat.",
+  "start": 36.314,
+  "end": 36.654
+ },
+ {
+  "word": "Open",
+  "start": 36.854,
+  "end": 37.054
+ },
+ {
+  "word": "this",
+  "start": 37.074,
+  "end": 37.294
+ },
+ {
+  "word": "door?",
+  "start": 37.314,
+  "end": 37.656
+ },
+ {
+  "word": "He",
+  "start": 37.856,
+  "end": 37.906
+ },
+ {
+  "word": "slides",
+  "start": 37.876,
+  "end": 38.256
+ },
+ {
+  "word": "that",
+  "start": 38.276,
+  "end": 38.496
+ },
+ {
+  "word": "way.",
+  "start": 38.516,
+  "end": 38.769
+ },
+ {
+  "word": "Open",
+  "start": 38.969,
+  "end": 39.169
+ },
+ {
+  "word": "that",
+  "start": 39.189,
+  "end": 39.369
+ },
+ {
+  "word": "door?",
+  "start": 39.389,
+  "end": 39.757
+ },
+ {
+  "word": "He",
+  "start": 39.957,
+  "end": 40.007
+ },
+ {
+  "word": "slides",
+  "start": 39.977,
+  "end": 40.437
+ },
+ {
+  "word": "back.",
+  "start": 40.457,
+  "end": 40.75
+ },
+ {
+  "word": "He",
+  "start": 40.95,
+  "end": 41.0
+ },
+ {
+  "word": "played",
+  "start": 40.97,
+  "end": 41.19
+ },
+ {
+  "word": "in",
+  "start": 41.21,
+  "end": 41.27
+ },
+ {
+  "word": "the",
+  "start": 41.29,
+  "end": 41.43
+ },
+ {
+  "word": "dark,",
+  "start": 41.45,
+  "end": 41.75
+ },
+ {
+  "word": "with",
+  "start": 41.77,
+  "end": 41.91
+ },
+ {
+  "word": "one",
+  "start": 41.93,
+  "end": 42.19
+ },
+ {
+  "word": "candle.",
+  "start": 42.21,
+  "end": 42.672
+ },
+ {
+  "word": "The",
+  "start": 42.872,
+  "end": 42.922
+ },
+ {
+  "word": "boys",
+  "start": 42.872,
+  "end": 43.152
+ },
+ {
+  "word": "told",
+  "start": 43.172,
+  "end": 43.393
+ },
+ {
+  "word": "everyone.",
+  "start": 43.413,
+  "end": 43.934
+ },
+ {
+  "word": "And",
+  "start": 44.134,
+  "end": 44.184
+ },
+ {
+  "word": "people",
+  "start": 44.194,
+  "end": 44.454
+ },
+ {
+  "word": "still",
+  "start": 44.474,
+  "end": 44.694
+ },
+ {
+  "word": "bought",
+  "start": 44.714,
+  "end": 44.974
+ },
+ {
+  "word": "tickets.",
+  "start": 44.994,
+  "end": 45.501
+ },
+ {
+  "word": "So,",
+  "start": 45.701,
+  "end": 45.751
+ },
+ {
+  "word": "are",
+  "start": 45.761,
+  "end": 45.861
+ },
+ {
+  "word": "you",
+  "start": 45.881,
+  "end": 46.021
+ },
+ {
+  "word": "sure,",
+  "start": 46.041,
+  "end": 46.301
+ },
+ {
+  "word": "there's",
+  "start": 46.321,
+  "end": 46.581
+ },
+ {
+  "word": "no",
+  "start": 46.601,
+  "end": 46.741
+ },
+ {
+  "word": "guy",
+  "start": 46.761,
+  "end": 46.981
+ },
+ {
+  "word": "in",
+  "start": 47.001,
+  "end": 47.101
+ },
+ {
+  "word": "your",
+  "start": 47.121,
+  "end": 47.261
+ },
+ {
+  "word": "phone?",
+  "start": 47.281,
+  "end": 47.633
+ }
+]

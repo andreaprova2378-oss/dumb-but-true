@@ -5,8 +5,8 @@ Regole: niente pubblicazioni, niente render completi, niente voci a pagamento, n
 - [x] 1. Tutti i video di Rick: titolo, data, durata, views -> `rick_video.csv`; quando e' cambiato e perche' i primi floppavano -> `01_la_storia_di_rick.md`
 - [x] 2. Copioni di Rick (hit e flop) smontati frase per frase: struttura, battute, parole, finali -> `02_copioni.md`
 - [x] 3. I nostri copioni contro i suoi: quali battute e schemi ripetiamo -> `03_noi_ci_ripetiamo.md`
-- [ ] 4. Camera, inquadrature, sfondi, personaggi, luce: misure sui suoi video -> `04_regia_e_mondo.md`
-- [ ] 5. Musica, effetti e voce di Rick -> `05_suono.md`
+- [x] 4. Camera, inquadrature, sfondi, personaggi, luce: misure sui suoi video -> `04_regia_e_mondo.md`
+- [x] 5. Musica, effetti e voce di Rick -> `05_suono.md`
 - [ ] 6. Come si fanno gli hook: fonti e regole -> `06_hook.md` + aggiornare agents/hook_master.md
 - [ ] 7. Nicchie: domanda e concorrenza, 5 candidate -> `07_nicchie.md`
 - [ ] 8. Prove a vuoto: copioni + fotogramma 0 per le nicchie migliori, votati da CRITICO e SPETTATORE -> `08_prove.md`

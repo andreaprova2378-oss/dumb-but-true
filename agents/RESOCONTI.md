@@ -46,3 +46,11 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - SPETTATORE: Rats 58%, Robot 52%, Jack 52%. Punto di uscita comune: due inquadrature simili di fila nello stesso luogo.
 - PUBBLICATORE: niente programmato (pausa chiesta da Andrea), tutto in scorta con titolo, descrizione e tag.
 - Tempi: un render da solo dura 13-19 minuti; con i fermi immagine in parallelo piu' del doppio. Prima finire i render, poi disegnare.
+
+## 22/12 pomeriggio (ciclo programmato 13:37-14:45) — lawnchair
+- CREATIVO: prima storia libera = sedia con i palloncini (controllato anche sul canale con vidiq_user_videos, come da nuova regola). Restavano < 3 idee: 5 nuove in IDEE.md (Wrong-Way Corrigan, ippopotami in America, epidemia di ballo 1518, bufala della Luna 1835, gatto spia della CIA). Feedback: le fonti trovate vanno aperte, non solo cercate.
+- CREATORE: copione 176 parole, am_fenrir 1.12 (47,8 s), stickman + stile liscio, musica synth-pop anni '80 (nuova). 7 luoghi nuovi, sedia 3D con 45 palloncini che si possono far scoppiare. 4 giri di fermi + 1 dopo la revisione. Corrette le 2 priorita' di R10 (fotogramma 0 in movimento, colpo di scena in primo piano). Difficolta': inquadrature larghe con il protagonista minuscolo (cork, 30 ft, blackout). Feedback: per ogni battuta chiedersi "dov'e' la faccia?".
+- CRITICO: stills 7.2 -> finale 7.4 APPROVATO (pari al migliore, rats 7.4). Prossima volta: un evento di massa ha bisogno di un primo piano del cambiamento.
+- SPETTATORE: 56-59% -> 58-60%. Swipe a 40-42 s (blackout lontano), poi corretto. Migliore: 21-29 s (corda che si spezza, 15.000 piedi, faccia gelata, jet).
+- PUBBLICATORE: programmazione in pausa (CLAUDE.md) -> mp4 (56 MB) + txt su branch scorta (scorta/2026-12-22-lawnchair).
+- Tempi: inizio 13:37, render completo 16 min + 3,5 min per i 2 pezzi rifatti, fine ~14:45.

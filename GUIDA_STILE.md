@@ -196,3 +196,12 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - "Butta tutto a terra": 24 pezzi che restano sul pavimento + uno verso l'obiettivo.
 - Mai fumo o biglietti davanti a una faccia o a una scritta.
 - Tecnica: una texture con la stessa chiave deve avere sempre lo stesso disegno (ogni pezzo di render riparte da zero).
+
+## Aggiornamento 14 (Lawn Chair 7.4 / 58-60%, ciclo 22/12 pomeriggio, stickman, stile liscio)
+- Funziona (tenere): un OGGETTO-FIRMA in 3D che resta in scena quasi sempre (sedia + 45 palloncini colorati): ogni luogo nuovo e' leggibile subito. 7 luoghi diversi (cielo, cortile, ufficio, cabina, torre, strada al tramonto, museo) e luce che va giorno -> tramonto -> notte.
+- Le due priorita' di R10 hanno funzionato: fotogramma 0 = faccia grande gia' in movimento (nuvole che cadono) + "3 MILES UP!" entro 1 s; colpo di scena ("dropped the gun") in primo piano centrato con l'oggetto che cade davanti alla faccia.
+- Evento che riguarda una citta' (blackout, esplosione): mai solo il campo lungo. Una sola inquadratura con la faccia E il cambiamento insieme (Larry nei fili in alto, finestre grandi accese sotto che si spengono di colpo sulla parola).
+- Battuta "di passaggio" (jet che passa): il soggetto deve essere gia' nel quadro sulla prima parola e attraversarlo in 1-2 s, non in 0,2 s.
+- Il colore del protagonista va controllato in ogni set: con la luce o i "vestiti bruciati" il berretto rosso diventava marrone = sembra un altro.
+- Sopra la spalla di un personaggio (cabina): la nuca al bordo del quadro, mai al centro (copre tutto).
+- Tecnica: `rod(a, b, r, col)` per corde/fili/gambe 3D; `putRig()` con palloncini nascosti uno per uno per gli spari; Larry seduto = carta con `noLegs` + gambe 3D sul sedile. Per rifare un pezzo: cancellare parts/<k>.mp4 (6-7 = ultimi 12 s) e rilanciare: 3,5 min.

@@ -11,7 +11,7 @@
 # NUOVE IDEE 22/12 (CREATIVO) — in ordine di potenziale
 Debolezze da correggere (REVIEW R7-R8, GUIDA_STILE agg. 8-10): mai > 3 s senza una faccia; soggetto grande (>= 1/3 del quadro); serve un'ATTESA che tiene fino al culmine negli ultimi 15 s; minimo 3 luoghi davvero diversi; forma piu' forte "insiste -> tutti ridono/tacciono -> succede".
 
-## 1. La sedia da giardino con 45 palloncini — "He Tied Balloons to a Lawn Chair. Then the Rope Snapped."
+## 1. [IN LAVORAZIONE 22/12: lawnchair] La sedia da giardino con 45 palloncini — "He Tied Balloons to a Lawn Chair. Then the Rope Snapped."
 - **Hook:** He tied 45 weather balloons to a lawn chair… and pilots spotted him at 16,000 feet.
 - **Escalation:**
   1. He always wanted to fly, but the Air Force said no (bad eyesight). So he buys 45 big weather balloons, fills them with helium and ties them to a cheap garden chair. Plan: float 30 feet over the backyard, tied to the car.
@@ -65,6 +65,66 @@ Debolezze da correggere (REVIEW R7-R8, GUIDA_STILE agg. 8-10): mai > 3 s senza u
 - **Perché è visivo / cosa corregge:** gag forte nel mezzo (i due che assaggiano, 17-30 s: richiesto da R7); oggetti GRANDI che cadono gia' al fotogramma 0 (regola "oggetto gia' in volo"); 3 luoghi: cortile/campo, laboratorio coi barattoli, cielo con stormo enorme di avvoltoi di carta. Trend "corpi assurdi/schifo" degli outlier (22 anni senza cacca).
 - **Note:** cartoon, carne come pezzi rosa stilizzati, niente sangue; NON citare l'analisi "polmone di neonato". Rischio: un po' disgustoso -> tono comico, il vomito si vede solo come "splash" fuori scena. Teoria, non certezza: dire "the best explanation".
 - **Fonti:** [Wikipedia – Kentucky meat shower](https://en.wikipedia.org/wiki/Kentucky_meat_shower); [Scientific American](https://www.scientificamerican.com/blog/running-ponies/the-great-kentucky-meat-shower-mystery-unwound-by-projectile-vulture-vomit/); [Mental Floss](https://www.mentalfloss.com/history/time-it-rained-flesh-kentucky).
+
+---
+
+# NUOVE IDEE 22/12 pomeriggio (CREATIVO) — in ordine di potenziale
+Debolezze da correggere (REVIEW R9-R10): conflitto in scena e nella voce entro 1 s; frame 0 gia' in movimento; una faccia su ogni taglio; mai lo stesso set+angolo > 4 s; dati resi fisici (non grafici statici); ogni battuta finale in un primo piano grande e centrato; dire una regola una volta sola.
+
+## 1. Il pilota che ha sbagliato "per caso" oceano — "He Flew to Ireland. By Accident. (Allegedly)"
+- **Hook:** He took off for California… and landed in Ireland.
+- **Escalation:**
+  1. A mechanic patches together an old, cheap plane and asks permission to fly across the Atlantic. The officials say NO: the plane is junk. Again and again: NO.
+  2. He is allowed to fly home from New York to California instead. He takes off in thick fog at dawn… and turns east, over the ocean. No radio, no parachute, the fuel tank so big he can't see forward: he looks out of the side window.
+  3. 28 hours over water. His feet get wet: fuel is leaking into the cabin, so he punches a hole in the floor to drain it.
+- **Twist:** He lands in Dublin, climbs out and says: "Just got in from New York. Where am I? I meant to fly to California." He blames the compass. Nobody believes him — and he never changes his story. Back home: a ticker-tape parade, with a giant newspaper headline printed BACKWARDS: "NAGIRROC YAW GNORW".
+- **Perche' e' visivo / cosa corregge:** una FACCIA sola sempre in quadro (lui nell'abitacolo, che sbircia dal finestrino laterale) = faccia su ogni taglio; forma forte "insiste -> tutti dicono NO -> lo fa comunque"; ATTESA fino agli ultimi 15 s ("dove atterra?"). Luoghi diversi: ufficio dei NO, pista nella nebbia, oceano infinito, Dublino, parata. Il contatore del carburante e la bussola rendono fisici i dati.
+- **Note:** persona reale (1938) -> personaggio cartoon generico. Il "per sbaglio" e' la sua versione ufficiale: dire "he swore it was the compass". Buco nel pavimento col cacciavite: riportato dalle fonti, raccontarlo senza dettagli tecnici.
+- **Fonti:** [Wikipedia – Douglas Corrigan](https://en.wikipedia.org/wiki/Douglas_Corrigan); [National Park Service – Douglas "Wrong Way" Corrigan](https://www.nps.gov/gate/learn/historyculture/douglas-corrigan.htm); [History.com – "Wrong Way" Corrigan crosses the Atlantic](https://www.history.com/this-day-in-history/July-17/wrong-way-corrigan-crosses-the-atlantic).
+
+## 2. Il piano per allevare ippopotami in America — "Congress Almost Filled America With Hippos"
+- **Hook:** America ran out of meat… so Congress wanted hippos in the swamps.
+- **Escalation:**
+  1. The country is short of meat and prices explode. At the same time, a giant floating weed is choking every river in the South.
+  2. A congressman has the "perfect" idea: import hippos from Africa. They eat the weed, they get fat, and Americans eat them. He calls the meat "lake cow bacon".
+  3. Experts, a famous explorer and a spy line up to support it in Congress; newspapers love it. The bill is real, with a real hearing.
+- **Twist:** The bill fails by a hair… and America never gets its hippos. But 70 years later, a drug lord in Colombia brings in four hippos for his private zoo. Today there are over 100 wild hippos in Colombia, and nobody knows how to get rid of them.
+- **Perche' e' visivo / cosa corregge:** ippopotamo enorme = soggetto grande; facce che reagiscono in ogni taglio (deputati, cuoco, ippopotamo stesso). Conflitto entro 1 s (un piatto VUOTO + un ippopotamo che appare). Luoghi: macelleria vuota, fiume soffocato dalle alghe, Congresso, palude con ippopotami, Colombia. Oggetto quotidiano (la bistecca) + piano serio e assurdo = tema outlier 22/12.
+- **Note:** vero (H.R. 23261, 1910). Il narcotrafficante: NON nominarlo, nessun volto, solo "a drug lord" e uno zoo; o chiudere solo con "100 wild hippos in Colombia". Numeri hippo Colombia: fonti dicono 130-170 (2022-23), usare "over 100".
+- **Fonti:** [Wikipedia – American Hippo bill](https://en.wikipedia.org/wiki/American_Hippo_bill); [Smithsonian – How the U.S. Almost Became a Nation of Hippo Ranchers](https://www.smithsonianmag.com/history/how-the-us-almost-became-a-nation-of-hippo-ranchers-180982244/); [Library of Congress – Hungry for Hippo?](https://blogs.loc.gov/headlinesandheroes/2018/08/hungry-for-hippo/).
+
+## 3. La citta' che non riusciva a smettere di ballare — "A Whole City Couldn't Stop Dancing"
+- **Hook:** One woman started dancing in the street… and she couldn't stop.
+- **Escalation:**
+  1. A woman steps outside and starts to dance. No music. She dances for days.
+  2. A week later, 30 people are dancing with her. Then dozens more. Nobody knows why: they cry, they beg for help, and their feet keep going.
+  3. The city leaders ask the doctors. Diagnosis: "hot blood". The cure? MORE dancing.
+- **Twist:** So the city builds a stage, hires musicians and professional dancers to keep them moving… and it only gets worse: the music pulls even more people in. In the end the city does the opposite: it BANS music and dancing in public — even drums at weddings.
+- **Perche' e' visivo / cosa corregge:** frame 0 gia' in movimento (lei che balla); folla che cresce = dato reso fisico (contatore di ballerini che sale, non un grafico); stickmen danzanti = movimento continuo, ottimo per la camera che non si ferma. Ottimo culmine: palco, banda, tutti che ballano, poi cartello "NO MUSIC" con la faccia del sindaco.
+- **Note:** Strasburgo 1518, documentato; numero (fino a ~400) e morti sono DISPUTATI: non parlare di morti, dire "dozens, maybe hundreds" e "as the records say". Cause ancora discusse (isteria di massa, ergot): non affermarne una.
+- **Fonti:** [History.com – What Was the Dancing Plague of 1518?](https://www.history.com/articles/what-was-the-dancing-plague-of-1518); [The Public Domain Review – The Dancing Plague of 1518](https://publicdomainreview.org/essay/the-dancing-plague-of-1518/); [Discover Magazine – The mysterious dancing epidemic of 1518](https://www.discovermagazine.com/flashback-friday-the-mysterious-dancing-epidemic-of-1518-6268).
+
+## 4. Il giornale che trovo' la vita sulla luna — "A Newspaper Found Bat-People on the Moon"
+- **Hook:** A newspaper said a giant telescope found people on the Moon… and the whole city believed it.
+- **Escalation:**
+  1. A small New York paper prints a big story: a famous astronomer, with a new giant telescope, has seen the Moon up close.
+  2. Day after day, more: forests, a blue lake, bison, unicorns… and then winged bat-people flying around a temple.
+  3. Crowds fight over every copy; it becomes the best-selling newspaper in the world. Other papers reprint it; a group of scientists from a university comes to see the "original" notes.
+- **Twist:** None of it was real: a reporter made it all up to sell papers. The astronomer was in South Africa and had no idea — he found out from strangers asking about his bat-people. And when the paper admitted the joke… almost nobody cancelled.
+- **Perche' e' visivo / cosa corregge:** mondi completamente diversi in un solo video (redazione, telescopio gigante, luna colorata con unicorni e uomini-pipistrello, folla in strada): rinnova palette e set. Faccia su ogni taglio: lettori sempre piu' sconvolti. Battuta finale in primo piano: l'astronomo che legge il giornale.
+- **Note:** storia vera (The Sun, agosto 1835). "Nessuno disdisse": le fonti dicono che le vendite restarono alte, non c'e' un numero preciso: dire "and the sales stayed high". Astronomo reale -> cartoon generico, non nominarlo nel titolo.
+- **Fonti:** [Wikipedia – Great Moon Hoax](https://en.wikipedia.org/wiki/Great_Moon_Hoax); [Smithsonian Libraries – The Great Moon Hoax of 1835](https://blog.library.si.edu/2013/08/great_moon_hoax_1835); [JSTOR Daily – How the Sun Conned the World With the "Moon Hoax"](https://daily.jstor.org/how-the-sun-conned-the-world-with-the-moon-hoax).
+
+## 5. La CIA ha trasformato un gatto in una spia — "The CIA Turned a Cat Into a Spy"
+- **Hook:** The CIA spent millions to turn a cat into a spy.
+- **Escalation:**
+  1. Plan: a cat can walk anywhere unnoticed. So the scientists hide a microphone in its ear, a battery in its body and an antenna in its tail.
+  2. Problem: cats don't take orders. It wanders off whenever it's hungry, so they need ANOTHER operation to switch off its hunger.
+  3. After years of work, the first mission: walk to two men on a park bench and listen.
+- **Twist:** As the story goes, the cat stepped out of the van, crossed the street… and was hit by a taxi. Mission over in seconds. The final report said: cats can be trained, but it's "not practical". (Later a CIA man said the cat actually survived and only the project died.)
+- **Perche' e' visivo / cosa corregge:** gatto grande con antenna che fa da protagonista sempre in quadro (faccia del gatto + facce degli scienziati); oggetto quotidiano (gatto) + piano serissimo = tema outlier 22/12 (barba di Castro 72x); ATTESA "ce la fara'?" fino all'ultimo. Luoghi: laboratorio, stanza dei test, furgone, parco, strada. Taxi = culmine fuori campo + BONK, nessuna violenza visibile.
+- **Note:** il progetto (anni '60) e' reale e documentato dalla CIA (FOIA 2001); l'incidente col taxi e' DISPUTATO (Victor Marchetti vs Robert Wallace): usare "as the story goes" in voce e descrizione. Niente dettagli chirurgici: solo icone (microfono, batteria, antenna). Non pubblicare con #truestory piu' forte del dovuto.
+- **Fonti:** [Wikipedia – Acoustic Kitty](https://en.wikipedia.org/wiki/Acoustic_Kitty); [Smithsonian – The CIA Experimented on Animals in the 1960s. Just Ask "Acoustic Kitty"](https://www.smithsonianmag.com/smart-news/cia-experimented-animals-1960s-too-just-ask-acoustic-kitty-180964313/); [History.com – The CIA's spy cat](https://www.history.com/articles/cia-spy-cat-espionage-fail).
 
 ---
 

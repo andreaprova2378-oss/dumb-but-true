@@ -23,4 +23,4 @@
 | 22/12 | jack — This Monkey Had a Real Railway Job (Jack the baboon, Uitenhage 1881-90) — STICKMAN, stile liscio | Kokoro am_fenrir | FINITO, in scorta (2026-12-22-jack) | 6.9 (prima delle 8 correzioni) | 52% |
 | 22/12 | robot — This Robot Beat Napoleon at Chess. In 1809. (l'automa scacchista, 1770-1854) — STICKMAN, stile liscio | Kokoro am_fenrir | FINITO, in scorta (2026-12-22-robot) | 7.3 (prima delle 8 correzioni) | 52% |
 | 22/12 | rats — This Rat Sold His Tail for One Cent (taglia sulle code, Hanoi 1902) — STICKMAN, stile liscio | Kokoro am_fenrir | DOPPIONE del video gia' uscito il 21/12: non programmare | 7.4 (prima delle 8 correzioni) | 58% |
-| 22/12 | lawnchair — He Tied Balloons to a Lawn Chair (Los Angeles 1982) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (ciclo 13:37) | - | - |
+| 22/12 | lawnchair — He Tied Balloons to a Lawn Chair (Los Angeles 1982) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, IN SCORTA (scorta/2026-12-22-lawnchair, programmazione in pausa) | 7.4 (stills 7.2) | 58-60% |

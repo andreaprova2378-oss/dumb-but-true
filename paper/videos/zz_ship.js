@@ -1,0 +1,32 @@
+// TEST (not a video): the old box ship against the Blender ship, same scene.
+import "../clean.js";
+import { setCast, prep, THREE, Film, tex, actor, hh, lerp, ramp, LINE } from "../engine.js";
+import { scene, groups, G, M, Bag, flat, noEdge, sky, clouds, E } from "../kit.js";
+import { model } from "../models.js"; import SHIP from "../models/ship.glb";
+import * as P from "../parts.js";
+setCast("stick"); const { tube, rb, rod, box: _, prop, put, wire, ball } = P; import { box } from "../engine.js"; import { paper } from "../engine.js";
+const { PI } = Math;
+const BUY = [{ id: "u1", top: "suit", topCol: "#5a5a8a", tie: "#e2483d", hair: "side", hairCol: "#5a3020", hat: "top", hatCol: "#2a2440", moustache: "#5a3020" }, { id: "u2", topCol: "#e87a9a", hair: "bun", hairCol: "#a8582a" }, { id: "u4", topCol: "#ffb84a", hair: "long", hairCol: "#2a1a1a" }];
+const old = prop([box(5.0, 0.9, 1.7, "#a8623a", 0, 0.1, 0), box(5.3, 0.16, 1.9, "#ffd84a", 0, 0.98, 0), box(1.3, 0.7, 1.7, "#a8623a", -2.2, 1.0, 0), box(1.45, 0.14, 1.8, "#ffd84a", -2.2, 1.7, 0), rod([2.5, 1.0, 0], [4.2, 2.0, 0], 0.08, "#6a4030"), tube(0.1, 5.2, "#6a4030", -0.9, 3.4, 0, "y"), tube(0.1, 5.6, "#6a4030", 1.1, 3.6, 0, "y"), ...[[-0.9, 1.7, 2.2, 1.7], [-0.9, 3.8, 1.7, 1.3], [1.1, 1.7, 2.3, 1.8], [1.1, 3.9, 1.8, 1.4]].map(([x, y, w, h]) => rb(w * 0.85, h, 0.16, "#fff6e4", x, y, 0.2, 0.07))]);
+const ship = model(SHIP);
+const sea = G("sea"), seaOld = G("seaOld"); { const b = new Bag(); b.add(M.plain, noEdge(flat(-160, 160, -160, 30, 0, "#2f8ad0"))); b.to(seaOld); }
+// water: rolling mesh + drawn foam net (two scales, drifting)
+const net = tex("net", 1024, 1024, (g) => { g.fillStyle = "#2a86c8"; g.fillRect(0, 0, 1024, 1024); const pt = [...Array(46)].map((_, k) => [1024 * hh(k, 1), 1024 * hh(k, 2)]), im = g.getImageData(0, 0, 1024, 1024), d = im.data;
+  for (let y = 0; y < 1024; y += 2) for (let x = 0; x < 1024; x += 2) { let a = 9e9, b = 9e9; for (const [u, v] of pt) { let dx = Math.abs(x - u + 40 * Math.sin(y / 70)), dy = Math.abs(y - v + 30 * Math.sin(x / 60)); dx = Math.min(dx, Math.abs(1024 - dx)); dy = Math.min(dy, Math.abs(1024 - dy)) * 1.9; const q = Math.hypot(dx, dy); if (q < a) { b = a; a = q; } else if (q < b) b = q; } const e = b - a, c = e < 9 ? [205, 240, 250] : e < 26 ? [84, 178, 226] : a < 60 ? [30, 116, 186] : [42, 138, 204]; for (const [i, j] of [[0, 0], [1, 0], [0, 1], [1, 1]]) { const o = 4 * ((y + j) * 1024 + x + i); d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; } } g.putImageData(im, 0, 0); }, true);
+net.wrapS = net.wrapT = THREE.RepeatWrapping; const wg = new THREE.PlaneGeometry(120, 120, 150, 150).rotateX(-PI / 2); wg.translate(0, 0, -40); { const u = wg.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getX(i) * 17, u.getY(i) * 17); }
+const wgeo = prep(wg), base = wgeo.attributes.position.array.slice(), water = new THREE.Mesh(wgeo, paper({ map: net })); water.receiveShadow = true; water.frustumCulled = false; sea.add(water);
+const hgt = (x, z, t) => 0.13 * Math.sin(x * 0.9 + t * 1.9) + 0.1 * Math.sin(z * 1.1 - t * 1.5 + x * 0.4) + 0.05 * Math.sin(x * 2.3 - t * 3);
+const swell = (t) => { const p = wgeo.attributes.position; for (let i = 0; i < p.count; i++) p.array[i * 3 + 1] = base[i * 3 + 1] + hgt(base[i * 3], base[i * 3 + 2], t); p.needsUpdate = true; wgeo.computeVertexNormals(); net.offset.set(-t * 0.05, t * 0.012); };
+{ const b = new Bag(), R = (x, z, s, c) => { for (let k = 0; k < 7; k++) { const h = s * (1.2 + 2.4 * hh(k, x)), g = new THREE.CylinderGeometry(s * (0.35 + 0.3 * hh(k, 3)), s * (0.7 + 0.4 * hh(k, 5)), h, 7); g.rotateY(k); g.translate(x + s * 1.1 * (k - 3) * 0.7, h / 2 - 0.4, z - s * hh(k, 7)); b.add(M.plain, prep(g, k % 2 ? c : "#6f8f6a")); const t = new THREE.SphereGeometry(s * 0.62, 10, 7); t.scale(1.15, 0.45, 1); t.translate(x + s * 1.1 * (k - 3) * 0.7, h - 0.35, z - s * hh(k, 7)); b.add(M.plain, prep(t, k % 3 ? "#5fb060" : "#4a9a58")); } }; R(-9, -30, 3.0, "#b08a6a"); R(12, -40, 4.2, "#a87f68"); R(1, -62, 5, "#9a86a0"); b.to(sea); }
+const oldW = tex("waves", 1024, 256, (g) => { g.strokeStyle = "rgba(255,255,255,.8)"; g.lineWidth = 12; for (let k = 0; k < 9; k++) { const x = 1024 * hh(k, 1), y = 30 + 200 * hh(k, 2); g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 50, y - 26, x + 100, y); g.stroke(); } });
+const base1 = { near: 60, far: 300, bounce: "#7ab0d8", hemi: 2.5, sunCol: "#fff0c8", sun: 3.2, bloom: 0.26 };
+const envs = { old: E({ ...base1, s0: "#fff4d0", s1: "#8fdcf8", s2: "#2f8ae0", fog: "#c8e8f4", dir: [0.5, 0.7, 0.6] }), day: E({ ...base1, s0: "#ffe9b8", s1: "#6cc6f0", s2: "#1c62c0", fog: "#a8dcf0", near: 30, far: 130, dir: [-0.55, 0.62, 0.6], hemi: 1.7, sun: 3.3 }), eve: E({ ...base1, s0: "#ffb45a", s1: "#e0587a", s2: "#3a2a80", fog: "#d8788a", near: 26, far: 110, bounce: "#9a5a80", dir: [-0.7, 0.34, 0.5], hemi: 1.25, sunCol: "#ffb070", sun: 3.4 }) };
+const crew = (S, t, y, z, x0, s) => BUY.forEach((w, k) => actor(S, w, [x0 + k * 0.62, y, z], { eyes: "happy", mouth: Math.floor(t * 5 + k) % 2 ? "laugh" : "smile", armL: 0.5, armR: 2.3 + 0.3 * Math.sin(t * 8 + k), foreR: 0.2 }, { size: s, ground: -9 }));
+const NEW = (env, from, keys) => ({ from, cut: true, group: "sea", env, focus: 14, shadow: 9, center: [0, 0, -2], keys, run(S, t) { swell(t); clouds(S, t, env === "eve" ? "#ffc0a8" : "#ffffff", 6); const y = hgt(0, -2, t) - 0.05, r = 0.05 * Math.sin(t * 1.7); ship.visible = true; put(ship, 0, y, -2, -0.42, 1, r); water.material.color.set(env === "eve" ? "#ffb0a8" : "#ffffff"); crew(S, t, 0.80 + y, -1.55, -0.55, 0.95); } });
+const acts = [
+  { from: 0, group: "seaOld", env: "old", focus: 60, shadow: 20, center: [0, 0, -2], keys: [[0, [-2.4, 1.6, 7.6], [0, 2.4, -2], 60], [3, [2.0, 2.0, 6.6], [0.3, 2.4, -2], 60]], run(S, t) { for (let k = 0; k < 7; k++) S.card(oldW, [((k * 7.3 - t * 1.6) % 24 + 24) % 24 - 12, 0.06, 3 - k * 3.4], 11, 1.3, { shadow: false, lit: true, opacity: 0.7 }); clouds(S, t, "#ffffff", 5); put(old, 0, -0.1 + 0.12 * Math.sin(t * 2.2), -2.2, -0.25, 0.8, 0.05 * Math.sin(t * 2)); crew(S, t, 0.72, -1.5, -0.8, 0.8); } },
+  NEW("day", 3, [[3, [-3.4, 0.9, 5.6], [0.2, 2.3, -2], 60], [5.2, [2.8, 2.2, 4.8], [0.1, 2.1, -2], 60], [6.5, [1.6, 1.9, 1.5], [0.1, 1.55, -1.7], 56]]),
+  NEW("eve", 6.5, [[6.5, [1.4, 0.7, 3.6], [0.4, 2.0, -2], 60], [9, [-3.8, 2.6, 5.6], [0, 2.6, -2], 60]]),
+];
+wire(acts, 9);
+window.film = new Film({ words: [], acts, groups, envs, scene, sky, total: 270 });

@@ -33,6 +33,7 @@ Also make each video look different from our last one: new sets, new palette, ne
 Copy HOW he does it (light, camera, pace, line), never WHAT (characters, sets, stories, shots). Run `python3 agents/misura.py film.mp4` on every finished film.
 
 ## Daily cycle (one video)
+0a. HOOK MASTER (since 22/12): agents/hook_master.md, before the script and on the stills.
 0. ANALISTA (since 22/12): if agents/NICCHIA.md has no block with today's date, follow agents/analista.md first. CREATIVO and CREATORE read the newest block.
 1. CREATIVO: take the first story in agents/IDEE.md that is not in REGISTRO.md. If fewer than 3 are left, run agents/creativo.md as a subagent.
    STORIES (Andrea, 22/12: "even if it is not completely true or half fantasy the story is fine, you can create them yourself, as long as they are engaging"):
@@ -68,6 +69,14 @@ Copy HOW he does it (light, camera, pace, line), never WHAT (characters, sets, s
 8. AGENT REPORT: each agent (CREATIVO, CREATORE, CRITICO, SPETTATORE, PUBBLICATORE) writes 2-3 lines: where it had trouble, what improved compared with the previous video, and one piece of feedback for next time. Add them, dated, to agents/RESOCONTI.md, together with the cycle's start and end times (for the cost estimate).
 9. Send Andrea a short message in Italian: title, voice, CRITICO score, SPETTATORE estimate, publishing time + the agent report in short.
 PERMANENT GOAL: every video must be better than the one before, until we match and then beat Ricks Clips.
+
+## STUDY PHASE (Andrea, 22/12 20:40, wins over EVERYTHING below)
+- **NO NEW VIDEOS until Andrea says so.** The daily and bonus scheduled tasks are paused.
+- Target: the same LEVEL as Ricks Clips in style, colour, shadows, cuts, music and voice; stories are ours. Never his characters, his sets, his shots or his voice recordings.
+- Read agents/STUDIO_22-12.md (measured gaps) before anything else. New agent HOOK MASTER (agents/hook_master.md) works before the script and has a veto.
+- Every hero object is a textured 3D model from `paper/blender/`; no box ships, no flat cards for big things. Captions: plain white, smaller, like Rick (done in `caption()`).
+- Before a render: `agents/misura.py`, `agents/misura_audio.py`, `agents/misura_vuoto.py`.
+- Setup adds: `pip install --break-system-packages bpy`.
 
 ## UPDATE 22/12 evening (wins over older lines in this file)
 - Andrea schedules EVERYTHING himself in YouTube Studio: 15:30 / 19:30 / 22:30 Rome until at least 1 January, extras at 13:30. Do not call a video "scorta" with him: every finished video gets a proposed day and time (dates in REGISTRO and in indice.py QUANDO, branch `scorta`).

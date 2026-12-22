@@ -366,7 +366,7 @@ export class Film {
   caption(g, t) {
     let i = -1; this.words.forEach((w, k) => { if (w.start - 0.02 <= t) i = k; }); const w = this.words[i]; if (!w || t > w.end + 0.4) return;
     const s = 1 + 0.16 * (1 - clamp((t - w.start + 0.02) / 0.1)), key = this.keywords[w.word.toLowerCase().replace(/[^a-z'-]/g, "")];
-    this.label(g, w.word, W / 2, 1360, (key ? 128 : 104) * s, key ?? "#ffffff");
+    if (CLEAN) this.label(g, w.word, W / 2, 1360, 88 * s, "#ffffff"); else this.label(g, w.word, W / 2, 1360, (key ? 128 : 104) * s, key ?? "#ffffff"); // clean films: plain white like Rick (22/12)
   }
   /** screen text, always inside the safe width */
   label(g, s, x, y, size, col, rot = 0, maxW = 900) {

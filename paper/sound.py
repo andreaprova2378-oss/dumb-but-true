@@ -2,7 +2,7 @@
 import json, os, subprocess
 import numpy as np
 from scipy.io import wavfile
-from scipy.signal import butter, sosfilt
+from scipy.signal import butter, sosfilt, firwin2, fftconvolve
 SR = 48000
 rng = np.random.default_rng(1996)
 def tt(n): return np.arange(n) / SR
@@ -154,14 +154,20 @@ def wind(d, g=1.0): n = int(d * SR); x = bp(rng.standard_normal(n), 300, 1600); 
 def chimes(fs, step, k, d): out = np.zeros(int(d * SR)); [place(out, np.sin(2 * np.pi * f * tt(int(0.3 * SR))) * np.exp(-tt(int(0.3 * SR)) * k), step * i, 0.35) for i, f in enumerate(fs)]; return out
 def coins(): return chimes([2637, 3520, 2960, 3951, 3136, 4186], 0.055, 22, 0.7)
 def sparkle(): return chimes([1568, 2093, 2637, 3136, 4186], 0.06, 10, 0.7)
-def master(root, music, sfx, music_db=-4.0, out="mix.wav"):
-    """voice + ducked music + effects -> root/audio/<out>, two-pass loudness to -14 LUFS, true peak -1.2. No compressor on the sum: with loud music it made the voice sound dirty (Andrea, 22/12)"""
+VOICE_EQ = ((60, 0), (110, 2.5), (180, 4), (300, 1.5), (450, -0.5), (700, -1.5), (1000, 0), (2500, 0.5), (3500, 1.5), (5000, 4), (6500, 1.5), (7500, -1), (9000, -1), (11500, 2.5), (16000, 5), (24000, 0)) # dB, measured 22/12 against 6 Ricks films (agents/misura_audio.py): our voice lacked body and presence, "ovattata"
+def eq(x, pts):
+    """linear-phase EQ through (Hz, dB) points"""
+    h = firwin2(4001, [0] + [f for f, _ in pts], [10 ** (pts[0][1] / 20)] + [10 ** (d / 20) for _, d in pts], fs=SR); return fftconvolve(x, h, mode="same")
+def master(root, music, sfx, music_db=-4.0, out="mix.wav", voice_eq=VOICE_EQ, width=0.35):
+    """voice (EQ) + ducked music (slightly wide) + effects -> root/audio/<out>, stereo, loudness to -14 LUFS, true peak -1.2. No compressor on the sum: with loud music it made the voice sound dirty (Andrea, 22/12)"""
     N = len(music); sr, v = wavfile.read(os.path.join(root, "voice", "voice.wav")); v = v.astype(np.float64) / 32768; voice = np.zeros(N); voice[: min(N, len(v))] = v[:N]
+    if voice_eq: voice = eq(voice, voice_eq)
     duck = np.zeros(N)
     for w in json.load(open(os.path.join(root, "voice", "words.json"))): duck[int(w["start"] * SR): int((w["end"] + 0.12) * SR)] = 1
     k = int(0.1 * SR); duck = np.convolve(duck, np.ones(k) / k, mode="same"); rms = lambda x: np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2) + 1e-12)
     music = hp(music, 60); music = (music - 0.35 * bp(music, 300, 700)) * 0.18 / rms(music); sfx = sfx * 0.2 / max(rms(sfx), 1e-6)
-    x = voice / rms(voice) * 0.25 + music * 10 ** (music_db / 20) * 0.5 * (1 - 0.4 * duck) + sfx * 0.6 * (1 - 0.25 * duck); x *= 0.95 / np.max(np.abs(x))
+    bed = music * 10 ** (music_db / 20) * 0.5 * (1 - 0.4 * duck) + sfx * 0.6 * (1 - 0.25 * duck); d = int(0.011 * SR); side = hp(np.concatenate([np.zeros(d), bed[:-d]]), 300) * width # the voice stays in the middle; summed to mono the side cancels
+    x = (voice / rms(voice) * 0.25 + bed)[:, None] + np.stack([side, -side], 1); x *= 0.95 / np.max(np.abs(x))
     d = os.path.join(root, "audio"); os.makedirs(d, exist_ok=True); raw = os.path.join(d, "mix_raw.wav"); wavfile.write(raw, SR, (x * 32767).astype(np.int16))
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     I = float(r.rsplit("I:", 1)[1].split("LUFS")[0]); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"volume={-13.8 - I}dB,aresample=192000,alimiter=limit=0.82:attack=2:release=80:level=false", "-ar", "48000", os.path.join(d, out)], check=True)

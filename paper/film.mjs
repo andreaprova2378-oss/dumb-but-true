@@ -7,13 +7,13 @@ if (mode === "all") { // two workers, then join without re-encoding
   const run = () => { const j = jobs.shift(); return j ? new Promise((ok, no) => spawn("node", [import.meta.filename, name, "part", j[0], j[1], j[2]], { stdio: "inherit" }).on("exit", (c) => c ? no(new Error("part " + j)) : ok())).then(run) : null; };
   await Promise.all([run(), run()]); fs.writeFileSync(dir + "/list.txt", files); const r = spawnSync("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", dir + "/list.txt", "-c", "copy", out], { stdio: "inherit" }); process.exit(r.status);
 }
-const js = (await build({ entryPoints: [`${here}/videos/${name}.js`], bundle: true, write: false, format: "iife", loader: { ".json": "json" }, logLevel: "error" })).outputFiles[0].text;
+const js = (await build({ entryPoints: [`${here}/videos/${name}.js`], bundle: true, write: false, format: "iife", loader: { ".json": "json", ".glb": "binary" }, logLevel: "error" })).outputFiles[0].text;
 const font = fs.readFileSync(`${here}/node_modules/@fontsource/lilita-one/files/lilita-one-latin-400-normal.woff2`).toString("base64");
 const html = `<!doctype html><style>@font-face{font-family:"Lilita One";src:url(data:font/woff2;base64,${font})}</style><body><script src="/v.js"></script>`;
 const srv = http.createServer((q, r) => { r.setHeader("content-type", q.url === "/v.js" ? "text/javascript" : "text/html; charset=utf-8"); r.end(q.url === "/v.js" ? js : html); }).listen(0);
 const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"], protocolTimeout: 600000 });
 const pg = await b.newPage(); pg.on("pageerror", (e) => { console.error("PAGE", e.message); process.exitCode = 1; }); pg.on("console", (m) => m.type() === "error" && console.error("PAGE", m.text()));
-await pg.goto(`http://127.0.0.1:${srv.address().port}/`); await pg.evaluate(() => document.fonts.load('40px "Lilita One"'));
+await pg.goto(`http://127.0.0.1:${srv.address().port}/`); await pg.evaluate(async () => { await document.fonts.load("40px \"Lilita One\""); await Promise.all(globalThis.READY ?? []); });
 const shot = async (f) => Buffer.from((await pg.evaluate((n) => window.film.frame(n).toDataURL("image/jpeg", 0.94), f)).split(",")[1], "base64");
 if (mode === "info") console.log(JSON.stringify(await pg.evaluate(() => ({ total: window.film.total, acts: window.film.acts.map((x) => x.from) }))));
 else if (mode === "stills") { fs.mkdirSync(a[1], { recursive: true }); for (const f of a[0].split(",")) { const t0 = Date.now(); fs.writeFileSync(`${a[1]}/${f.padStart(4, "0")}.jpg`, await shot(+f)); console.log(f, Date.now() - t0, "ms"); } }

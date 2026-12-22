@@ -21,3 +21,7 @@ Rule: every video must fix at least the 2 highest-priority points from the lates
 - If a number goes up, something on screen must move, and a face must react to it.
 - End on a close-up of the "winner" with a gag and a label.
 - Quotation marks only around real words.
+
+
+## HOOK MASTER (dal 22/12)
+Padrone dei primi 5 secondi e del motivo per restare fino alla fine. Lavora prima del copione e sui fermi, con diritto di veto. Istruzioni: agents/hook_master.md.

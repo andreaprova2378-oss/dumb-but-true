@@ -76,7 +76,8 @@ PERMANENT GOAL: every video must be better than the one before, until we match a
 - Read agents/STUDIO_22-12.md (measured gaps) before anything else. New agent HOOK MASTER (agents/hook_master.md) works before the script and has a veto.
 - Every hero object is a textured 3D model from `paper/blender/`; no box ships, no flat cards for big things. Captions: plain white, smaller, like Rick (done in `caption()`).
 - Before a render: `agents/misura.py`, `agents/misura_audio.py`, `agents/misura_vuoto.py`.
-- Setup adds: `pip install --break-system-packages bpy`.
+- Setup adds: `pip install --break-system-packages bpy`; CC0 props: clone the three KayKit repos into /tmp/kk (see `paper/blender/things.py`).
+- **Night study 22-23/12: read `miglioramento/` (DIARIO first, then 08, 09).** When Andrea reopens production start from `miglioramento/prove/FINALE_golf.txt` and the still test `paper/videos/zz_golf.js`. New helpers: `paper/shots.js`, `paper/models.js`. Script check: `python3 agents/misura_copione.py`. A story device never returns within 5 videos.
 
 ## UPDATE 22/12 evening (wins over older lines in this file)
 - Andrea schedules EVERYTHING himself in YouTube Studio: 15:30 / 19:30 / 22:30 Rome until at least 1 January, extras at 13:30. Do not call a video "scorta" with him: every finished video gets a proposed day and time (dates in REGISTRO and in indice.py QUANDO, branch `scorta`).

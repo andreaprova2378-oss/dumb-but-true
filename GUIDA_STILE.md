@@ -219,3 +219,10 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - 22/12 sera: cartello di lato = tagliato in ogni primo piano. Cartello SOPRA la testa, su un palo alto (samoa) = sempre dentro.
 - 22/12 sera: se il personaggio corre, la camera deve partire con lui (stesso `ramp`), altrimenti esce dal quadro in 3 fotogrammi.
 - 22/12 sera: un oggetto astratto (la linea del cambio di data) diventa una cosa che si puo' afferrare: una corda con le boe, tirata a mano.
+
+## Notte 22-23/12: studio (dettagli in miglioramento/)
+- Oggetti e stanze da Blender (`paper/blender/things.py`), mai piu' scatole. Mucchi enormi veri.
+- Personaggi nell'ombra della scena; faccia `dead()` di base, occhi spalancati 1-2 volte per film.
+- Per ogni film almeno: una sopra la spalla, una dall'alto, un dettaglio enorme, un omino piccolo in un mondo grande.
+- Primo piano sempre occupato (erba, banco, casse); soffitto nelle stanze.
+- Frasi lunghe e legate, zero "!", spiegazione in una sola immagine, ultimo quadro che paga, nessuna morale.

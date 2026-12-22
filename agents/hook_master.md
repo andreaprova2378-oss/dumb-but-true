@@ -30,3 +30,9 @@ Ask Andrea (or vidIQ when there are credits) for "Viewed vs swiped away" and the
 | "In 1914, two armies stopped a war for Christmas." two still faces | He climbed out of the trench holding a Christmas tree. (frame 0: man standing in no man's land with a lit tree, a hundred rifles pointed at him) |
 | "This country deleted a Friday." a calendar | He went to bed on Thursday, and by morning his birthday was gone. (frame 0: he lights the candles, the cake vanishes from the plate) |
 | "This man robbed two banks... with lemon juice on his face." says the trick at once | He smiled straight at the bank's camera, because he was sure it couldn't see him. (the lemon is seen, explained at 60%) |
+
+## Aggiunte della notte 22-23/12 (da miglioramento/08_prove.md)
+- Il gancio si giudica come COPPIA: prima frase + fotogramma 0. Se l'oggetto strano non si vede nel fotogramma 0, veto.
+- Forme che hanno retto meglio: oggetto brutto che vince ("The ugliest ball on the golf course kept beating everybody"), quantita' assurda con un dettaglio sbagliato ("Ten thousand gloves... every single one was for the left hand"), gesto quotidiano spostato di poco.
+- Veto ai trucchi che tutti hanno gia' visto (mosca nel bagno, bagagli, specchi nell'ascensore).
+- Controllare REGISTRO: lo stesso scheletro non torna prima di 5 video.

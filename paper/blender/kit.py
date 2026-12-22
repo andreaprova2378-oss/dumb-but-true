@@ -44,7 +44,7 @@ def bake(out, size=2048, ao=0.75, samples=24, png=None):
         im = bpy.data.images.new(kind, size, size); im.colorspace_settings.name = "sRGB" if kind == "DIFFUSE" else "Non-Color"
         for m in o.data.materials: t = m.node_tree.nodes.new("ShaderNodeTexImage"); t.image = im; m.node_tree.nodes.active = t
         s.cycles.samples = 4 if kind == "DIFFUSE" else samples; bpy.ops.object.bake(type=kind, **({"pass_filter": {"COLOR"}} if kind == "DIFFUSE" else {})); a = np.empty(size * size * 4, np.float32); im.pixels.foreach_get(a); px.append(a.reshape(-1, 4))
-    c = px[0]; k = 1 - ao * (1 - px[1][:, :1]); c[:, :3] *= k * np.array([1, 1, 1]) + (1 - k) * np.array([0.42, 0.22, 0.38]) # shadows go warm violet, never grey
+    c = px[0]; k = 1 - ao * (1 - px[1][:, :1]); c[:, :3] *= k * np.array([1, 1, 1]) + (1 - k) * np.array([0.30, 0.20, 0.50]) # shadows go blue-violet like Rick, never brown or grey
     im = bpy.data.images.new("baked", size, size); im.pixels.foreach_set(c.reshape(-1)); im.file_format = "JPEG"; im.filepath_raw = out + ".jpg"; im.save()
     m = bpy.data.materials.new("baked"); m.use_nodes = True; t = m.node_tree.nodes.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(out + ".jpg"); m.node_tree.links.new(t.outputs[0], next(x for x in m.node_tree.nodes if x.type == "BSDF_PRINCIPLED").inputs["Base Color"])
     o.data.materials.clear(); o.data.materials.append(m); 

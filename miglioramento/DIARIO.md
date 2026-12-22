@@ -10,6 +10,6 @@ Regole: niente pubblicazioni, niente render completi, niente voci a pagamento, n
 - [x] 6. Come si fanno gli hook: fonti e regole -> `06_hook.md` + aggiornare agents/hook_master.md
 - [x] 7. Nicchie: domanda e concorrenza, 5 candidate -> `07_nicchie.md`
 - [x] 8. Prove a vuoto: copioni + fotogramma 0 per le nicchie migliori, votati da CRITICO e SPETTATORE -> `08_prove.md`
-- [ ] 9. Blender: libreria di oggetti e fondali pieni; provare anche il PC di Andrea se ha dato l'ok -> `09_blender.md`
-- [ ] 10. Plugin e skill utili -> `10_strumenti.md`
+- [x] 9. Blender: libreria di oggetti e fondali pieni; provare anche il PC di Andrea se ha dato l'ok -> `09_blender.md`
+- [x] 10. Plugin e skill utili -> `10_strumenti.md`
 - [ ] 11. Regole nuove in CLAUDE.md e agents/*, rapporto del mattino ad Andrea (entro le 08:40)

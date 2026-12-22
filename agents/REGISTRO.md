@@ -13,3 +13,4 @@
 | 22/12 | whale — They Blew Up a Whale (Florence, Oregon 1970) — STICKMAN | Kokoro am_fenrir | in lavorazione (chat) | 7.3 (prima delle correzioni) | 61% |
 | 22/12 | marathon — He Won the Olympic Marathon. By Car. (St. Louis 1904) — PUPAZZI | Kokoro am_fenrir | in lavorazione (chat) | - | - |
 | 22/12 | babymail — People Mailed Their Kids (USA 1913) — STICKMAN | Kokoro am_fenrir | in lavorazione (chat) | - | - |
+| 22/12 | dagenh — The Day a Whole Country Switched Sides of the Road (Dagen H, Svezia 1967) | Kokoro am_fenrir | in lavorazione (bonus) | - | - |

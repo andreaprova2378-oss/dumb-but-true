@@ -1,0 +1,827 @@
+[
+ {
+  "word": "It's",
+  "start": 0.02,
+  "end": 0.1
+ },
+ {
+  "word": "raining",
+  "start": 0.12,
+  "end": 0.5
+ },
+ {
+  "word": "meat.",
+  "start": 0.52,
+  "end": 0.831
+ },
+ {
+  "word": "Real",
+  "start": 1.031,
+  "end": 1.271
+ },
+ {
+  "word": "meat.",
+  "start": 1.291,
+  "end": 1.677
+ },
+ {
+  "word": "Falling",
+  "start": 1.877,
+  "end": 2.011
+ },
+ {
+  "word": "out",
+  "start": 2.031,
+  "end": 2.081
+ },
+ {
+  "word": "of",
+  "start": 2.097,
+  "end": 2.197
+ },
+ {
+  "word": "a",
+  "start": 2.217,
+  "end": 2.317
+ },
+ {
+  "word": "clear,",
+  "start": 2.337,
+  "end": 2.557
+ },
+ {
+  "word": "blue",
+  "start": 2.577,
+  "end": 2.837
+ },
+ {
+  "word": "sky!",
+  "start": 2.857,
+  "end": 3.291
+ },
+ {
+  "word": "This",
+  "start": 3.491,
+  "end": 3.571
+ },
+ {
+  "word": "woman",
+  "start": 3.591,
+  "end": 3.851
+ },
+ {
+  "word": "was",
+  "start": 3.871,
+  "end": 4.051
+ },
+ {
+  "word": "outside,",
+  "start": 4.071,
+  "end": 4.571
+ },
+ {
+  "word": "making",
+  "start": 4.591,
+  "end": 4.931
+ },
+ {
+  "word": "soap,",
+  "start": 4.951,
+  "end": 5.331
+ },
+ {
+  "word": "when",
+  "start": 5.351,
+  "end": 5.571
+ },
+ {
+  "word": "something",
+  "start": 5.591,
+  "end": 5.931
+ },
+ {
+  "word": "hit",
+  "start": 5.951,
+  "end": 6.131
+ },
+ {
+  "word": "the",
+  "start": 6.151,
+  "end": 6.291
+ },
+ {
+  "word": "ground.",
+  "start": 6.311,
+  "end": 6.732
+ },
+ {
+  "word": "Splat.",
+  "start": 6.932,
+  "end": 7.409
+ },
+ {
+  "word": "No",
+  "start": 7.609,
+  "end": 7.769
+ },
+ {
+  "word": "clouds.",
+  "start": 7.789,
+  "end": 8.299
+ },
+ {
+  "word": "No",
+  "start": 8.498,
+  "end": 8.658
+ },
+ {
+  "word": "storm.",
+  "start": 8.678,
+  "end": 9.157
+ },
+ {
+  "word": "Just,",
+  "start": 9.357,
+  "end": 9.664
+ },
+ {
+  "word": "meat.",
+  "start": 9.684,
+  "end": 9.991
+ },
+ {
+  "word": "On",
+  "start": 10.191,
+  "end": 10.241
+ },
+ {
+  "word": "the",
+  "start": 10.211,
+  "end": 10.351
+ },
+ {
+  "word": "fence.",
+  "start": 10.371,
+  "end": 10.785
+ },
+ {
+  "word": "On",
+  "start": 10.985,
+  "end": 11.035
+ },
+ {
+  "word": "the",
+  "start": 11.005,
+  "end": 11.145
+ },
+ {
+  "word": "grass.",
+  "start": 11.165,
+  "end": 11.602
+ },
+ {
+  "word": "All",
+  "start": 11.802,
+  "end": 11.852
+ },
+ {
+  "word": "over",
+  "start": 11.862,
+  "end": 12.002
+ },
+ {
+  "word": "the",
+  "start": 12.022,
+  "end": 12.162
+ },
+ {
+  "word": "farm!",
+  "start": 12.182,
+  "end": 12.608
+ },
+ {
+  "word": "So",
+  "start": 12.808,
+  "end": 12.858
+ },
+ {
+  "word": "the",
+  "start": 12.828,
+  "end": 12.888
+ },
+ {
+  "word": "neighbors",
+  "start": 12.908,
+  "end": 13.368
+ },
+ {
+  "word": "came",
+  "start": 13.388,
+  "end": 13.528
+ },
+ {
+  "word": "to",
+  "start": 13.548,
+  "end": 13.688
+ },
+ {
+  "word": "look.",
+  "start": 13.708,
+  "end": 14.018
+ },
+ {
+  "word": "And",
+  "start": 14.218,
+  "end": 14.268
+ },
+ {
+  "word": "two",
+  "start": 14.218,
+  "end": 14.338
+ },
+ {
+  "word": "of",
+  "start": 14.358,
+  "end": 14.458
+ },
+ {
+  "word": "them",
+  "start": 14.478,
+  "end": 14.578
+ },
+ {
+  "word": "had",
+  "start": 14.598,
+  "end": 14.738
+ },
+ {
+  "word": "an",
+  "start": 14.758,
+  "end": 14.898
+ },
+ {
+  "word": "idea.",
+  "start": 14.918,
+  "end": 15.398
+ },
+ {
+  "word": "A",
+  "start": 15.598,
+  "end": 15.648
+ },
+ {
+  "word": "terrible",
+  "start": 15.598,
+  "end": 15.998
+ },
+ {
+  "word": "idea.",
+  "start": 16.018,
+  "end": 16.507
+ },
+ {
+  "word": "They",
+  "start": 16.707,
+  "end": 16.827
+ },
+ {
+  "word": "tasted",
+  "start": 16.847,
+  "end": 17.267
+ },
+ {
+  "word": "it.",
+  "start": 17.287,
+  "end": 17.42
+ },
+ {
+  "word": "Hmm.",
+  "start": 17.62,
+  "end": 17.994
+ },
+ {
+  "word": "I",
+  "start": 18.194,
+  "end": 18.244
+ },
+ {
+  "word": "think",
+  "start": 18.213,
+  "end": 18.394
+ },
+ {
+  "word": "it's",
+  "start": 18.414,
+  "end": 18.651
+ },
+ {
+  "word": "deer.",
+  "start": 18.671,
+  "end": 18.972
+ },
+ {
+  "word": "No,",
+  "start": 19.172,
+  "end": 19.412
+ },
+ {
+  "word": "no.",
+  "start": 19.432,
+  "end": 19.737
+ },
+ {
+  "word": "It's",
+  "start": 19.937,
+  "end": 19.987
+ },
+ {
+  "word": "sheep.",
+  "start": 19.996,
+  "end": 20.451
+ },
+ {
+  "word": "The",
+  "start": 20.651,
+  "end": 20.701
+ },
+ {
+  "word": "news",
+  "start": 20.671,
+  "end": 20.931
+ },
+ {
+  "word": "went",
+  "start": 20.951,
+  "end": 21.131
+ },
+ {
+  "word": "everywhere.",
+  "start": 21.151,
+  "end": 21.702
+ },
+ {
+  "word": "But",
+  "start": 21.902,
+  "end": 21.952
+ },
+ {
+  "word": "nobody",
+  "start": 21.922,
+  "end": 22.302
+ },
+ {
+  "word": "could",
+  "start": 22.322,
+  "end": 22.462
+ },
+ {
+  "word": "explain",
+  "start": 22.482,
+  "end": 23.022
+ },
+ {
+  "word": "it.",
+  "start": 23.042,
+  "end": 23.187
+ },
+ {
+  "word": "One",
+  "start": 23.387,
+  "end": 23.467
+ },
+ {
+  "word": "newspaper",
+  "start": 23.487,
+  "end": 24.107
+ },
+ {
+  "word": "even",
+  "start": 24.127,
+  "end": 24.427
+ },
+ {
+  "word": "joked,",
+  "start": 24.447,
+  "end": 24.859
+ },
+ {
+  "word": "it's",
+  "start": 24.879,
+  "end": 25.147
+ },
+ {
+  "word": "meat",
+  "start": 25.167,
+  "end": 25.427
+ },
+ {
+  "word": "from",
+  "start": 25.447,
+  "end": 25.587
+ },
+ {
+  "word": "outer",
+  "start": 25.607,
+  "end": 25.907
+ },
+ {
+  "word": "space!",
+  "start": 25.927,
+  "end": 26.37
+ },
+ {
+  "word": "So",
+  "start": 26.57,
+  "end": 26.65
+ },
+ {
+  "word": "scientists",
+  "start": 26.67,
+  "end": 27.17
+ },
+ {
+  "word": "put",
+  "start": 27.19,
+  "end": 27.29
+ },
+ {
+  "word": "it",
+  "start": 27.31,
+  "end": 27.45
+ },
+ {
+  "word": "under",
+  "start": 27.47,
+  "end": 27.61
+ },
+ {
+  "word": "a",
+  "start": 27.63,
+  "end": 27.69
+ },
+ {
+  "word": "microscope.",
+  "start": 27.71,
+  "end": 28.422
+ },
+ {
+  "word": "And,",
+  "start": 28.622,
+  "end": 28.702
+ },
+ {
+  "word": "yep.",
+  "start": 28.722,
+  "end": 29.129
+ },
+ {
+  "word": "It's",
+  "start": 29.329,
+  "end": 29.409
+ },
+ {
+  "word": "real",
+  "start": 29.429,
+  "end": 29.729
+ },
+ {
+  "word": "meat.",
+  "start": 29.749,
+  "end": 30.115
+ },
+ {
+  "word": "So",
+  "start": 30.315,
+  "end": 30.365
+ },
+ {
+  "word": "where",
+  "start": 30.335,
+  "end": 30.475
+ },
+ {
+  "word": "did",
+  "start": 30.495,
+  "end": 30.595
+ },
+ {
+  "word": "it",
+  "start": 30.615,
+  "end": 30.795
+ },
+ {
+  "word": "come",
+  "start": 30.815,
+  "end": 31.035
+ },
+ {
+  "word": "from?",
+  "start": 31.055,
+  "end": 31.301
+ },
+ {
+  "word": "The",
+  "start": 31.501,
+  "end": 31.551
+ },
+ {
+  "word": "best",
+  "start": 31.521,
+  "end": 31.781
+ },
+ {
+  "word": "guess?",
+  "start": 31.801,
+  "end": 32.182
+ },
+ {
+  "word": "Look",
+  "start": 32.382,
+  "end": 32.622
+ },
+ {
+  "word": "up.",
+  "start": 32.642,
+  "end": 32.901
+ },
+ {
+  "word": "Way,",
+  "start": 33.101,
+  "end": 33.367
+ },
+ {
+  "word": "way",
+  "start": 33.387,
+  "end": 33.581
+ },
+ {
+  "word": "up.",
+  "start": 33.601,
+  "end": 33.803
+ },
+ {
+  "word": "Vultures!",
+  "start": 34.003,
+  "end": 34.562
+ },
+ {
+  "word": "When",
+  "start": 34.762,
+  "end": 34.842
+ },
+ {
+  "word": "vultures",
+  "start": 34.862,
+  "end": 35.282
+ },
+ {
+  "word": "get",
+  "start": 35.302,
+  "end": 35.482
+ },
+ {
+  "word": "scared,",
+  "start": 35.502,
+  "end": 35.882
+ },
+ {
+  "word": "they",
+  "start": 35.902,
+  "end": 36.082
+ },
+ {
+  "word": "throw",
+  "start": 36.102,
+  "end": 36.402
+ },
+ {
+  "word": "up,",
+  "start": 36.422,
+  "end": 36.602
+ },
+ {
+  "word": "so",
+  "start": 36.622,
+  "end": 36.802
+ },
+ {
+  "word": "they",
+  "start": 36.822,
+  "end": 36.962
+ },
+ {
+  "word": "can",
+  "start": 36.982,
+  "end": 37.122
+ },
+ {
+  "word": "fly",
+  "start": 37.142,
+  "end": 37.482
+ },
+ {
+  "word": "away",
+  "start": 37.502,
+  "end": 37.802
+ },
+ {
+  "word": "faster.",
+  "start": 37.822,
+  "end": 38.362
+ },
+ {
+  "word": "And",
+  "start": 38.562,
+  "end": 38.612
+ },
+ {
+  "word": "when",
+  "start": 38.562,
+  "end": 38.682
+ },
+ {
+  "word": "one",
+  "start": 38.702,
+  "end": 38.882
+ },
+ {
+  "word": "starts,",
+  "start": 38.902,
+  "end": 39.282
+ },
+ {
+  "word": "they",
+  "start": 39.302,
+  "end": 39.442
+ },
+ {
+  "word": "all",
+  "start": 39.462,
+  "end": 39.682
+ },
+ {
+  "word": "start.",
+  "start": 39.702,
+  "end": 40.134
+ },
+ {
+  "word": "So,",
+  "start": 40.334,
+  "end": 40.384
+ },
+ {
+  "word": "that",
+  "start": 40.394,
+  "end": 40.534
+ },
+ {
+  "word": "wasn't",
+  "start": 40.554,
+  "end": 40.814
+ },
+ {
+  "word": "rain.",
+  "start": 40.834,
+  "end": 41.229
+ },
+ {
+  "word": "That",
+  "start": 41.429,
+  "end": 41.479
+ },
+ {
+  "word": "was",
+  "start": 41.489,
+  "end": 41.669
+ },
+ {
+  "word": "lunch.",
+  "start": 41.689,
+  "end": 42.113
+ },
+ {
+  "word": "Used",
+  "start": 42.313,
+  "end": 42.593
+ },
+ {
+  "word": "lunch.",
+  "start": 42.613,
+  "end": 42.981
+ },
+ {
+  "word": "And",
+  "start": 43.181,
+  "end": 43.231
+ },
+ {
+  "word": "remember",
+  "start": 43.181,
+  "end": 43.501
+ },
+ {
+  "word": "those",
+  "start": 43.521,
+  "end": 43.701
+ },
+ {
+  "word": "two",
+  "start": 43.721,
+  "end": 43.954
+ },
+ {
+  "word": "guys?",
+  "start": 43.974,
+  "end": 44.376
+ },
+ {
+  "word": "Yeah.",
+  "start": 44.576,
+  "end": 44.991
+ },
+ {
+  "word": "They",
+  "start": 45.191,
+  "end": 45.311
+ },
+ {
+  "word": "tasted",
+  "start": 45.331,
+  "end": 45.751
+ },
+ {
+  "word": "it.",
+  "start": 45.771,
+  "end": 45.904
+ },
+ {
+  "word": "And",
+  "start": 46.104,
+  "end": 46.154
+ },
+ {
+  "word": "one",
+  "start": 46.124,
+  "end": 46.26
+ },
+ {
+  "word": "piece",
+  "start": 46.28,
+  "end": 46.52
+ },
+ {
+  "word": "is",
+  "start": 46.54,
+  "end": 46.624
+ },
+ {
+  "word": "still",
+  "start": 46.644,
+  "end": 46.784
+ },
+ {
+  "word": "in",
+  "start": 46.804,
+  "end": 46.944
+ },
+ {
+  "word": "a",
+  "start": 46.964,
+  "end": 47.064
+ },
+ {
+  "word": "jar,",
+  "start": 47.084,
+  "end": 47.377
+ },
+ {
+  "word": "today.",
+  "start": 47.397,
+  "end": 47.846
+ },
+ {
+  "word": "Please,",
+  "start": 48.046,
+  "end": 48.246
+ },
+ {
+  "word": "do",
+  "start": 48.266,
+  "end": 48.406
+ },
+ {
+  "word": "not",
+  "start": 48.426,
+  "end": 48.606
+ },
+ {
+  "word": "taste",
+  "start": 48.626,
+  "end": 49.006
+ },
+ {
+  "word": "it.",
+  "start": 49.026,
+  "end": 49.1
+ }
+]

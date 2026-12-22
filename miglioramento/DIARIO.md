@@ -7,8 +7,8 @@ Regole: niente pubblicazioni, niente render completi, niente voci a pagamento, n
 - [x] 3. I nostri copioni contro i suoi: quali battute e schemi ripetiamo -> `03_noi_ci_ripetiamo.md`
 - [x] 4. Camera, inquadrature, sfondi, personaggi, luce: misure sui suoi video -> `04_regia_e_mondo.md`
 - [x] 5. Musica, effetti e voce di Rick -> `05_suono.md`
-- [ ] 6. Come si fanno gli hook: fonti e regole -> `06_hook.md` + aggiornare agents/hook_master.md
-- [ ] 7. Nicchie: domanda e concorrenza, 5 candidate -> `07_nicchie.md`
+- [x] 6. Come si fanno gli hook: fonti e regole -> `06_hook.md` + aggiornare agents/hook_master.md
+- [x] 7. Nicchie: domanda e concorrenza, 5 candidate -> `07_nicchie.md`
 - [ ] 8. Prove a vuoto: copioni + fotogramma 0 per le nicchie migliori, votati da CRITICO e SPETTATORE -> `08_prove.md`
 - [ ] 9. Blender: libreria di oggetti e fondali pieni; provare anche il PC di Andrea se ha dato l'ok -> `09_blender.md`
 - [ ] 10. Plugin e skill utili -> `10_strumenti.md`

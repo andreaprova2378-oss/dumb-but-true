@@ -18,6 +18,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 29/12 ore 19:30 | [He Flew to the Wrong Country. "By Accident." ✈️](#wrongway) |
 | 29/12 ore 22:30 | [The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️](#catspy) |
 | 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
+| 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -413,6 +414,34 @@ True story: the American Hippo bill of 1910, and the wild hippos of Colombia.
 Tag
 ```
 hippo, american hippo bill, lake cow bacon, colombia hippos, weird history, true story, history shorts, funny history, animation, animals
+```
+
+---
+
+<a name="potato"></a>
+
+## 30/12 ore 19:30
+### This King Tricked Everyone Into Stealing Potatoes 🥔👑
+
+<img src="img/potato.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-potato.mp4)**
+
+Titolo
+```
+This King Tricked Everyone Into Stealing Potatoes 🥔👑
+```
+Descrizione
+```
+Nobody wanted to eat potatoes. So, as the legend goes, King Frederick the Great planted a royal potato field, surrounded it with soldiers... and gave the guards one secret order.
+
+The legend may not be 100% true. But people really do leave potatoes on his grave.
+
+#shorts #history #potato #legend #animation
+```
+Tag
+```
+frederick the great, potato king, potatoes, reverse psychology, legend, funny history, weird history, history shorts, animation, prussia, king
 ```
 
 ---

@@ -15,6 +15,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 28/12 ore 19:30 | [The King Who Tried to Prove Coffee Kills](#coffee) |
 | 28/12 ore 22:30 | [They Threw Trash at Him for Using an Umbrella](#umbrella) |
 | 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
+| 29/12 ore 19:30 | [He Flew to the Wrong Country. "By Accident." ✈️](#wrongway) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -326,6 +327,34 @@ Some details are dramatized for the cartoon. Don't try this!
 Tag
 ```
 lawn chair balloons, lawnchair larry, weather balloons, 1982, los angeles, funny history, true story, history shorts, animation, aviation history
+```
+
+---
+
+<a name="wrongway"></a>
+
+## 29/12 ore 19:30
+### He Flew to the Wrong Country. "By Accident." ✈️
+
+<img src="img/wrongway.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-wrongway.mp4)**
+
+Titolo
+```
+He Flew to the Wrong Country. "By Accident." ✈️
+```
+Descrizione
+```
+In 1938 a mechanic with a $900 plane begged for years to fly across the Atlantic. The answer was always NO. So he took off for California... and landed in Ireland. He blamed his compass for the rest of his life.
+
+True story of Douglas "Wrong Way" Corrigan. A few lines of dialogue are dramatized.
+
+#shorts #history #truestory #aviation #animation
+```
+Tag
+```
+wrong way corrigan, douglas corrigan, aviation history, 1938, ireland, dublin, funny history, true story, history shorts, animation, pilot, wrong way
 ```
 
 ---

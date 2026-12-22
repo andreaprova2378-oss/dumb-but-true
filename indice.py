@@ -3,7 +3,7 @@ import os, re, subprocess
 QUANDO = {  # name: (order, text)
  "ghost": (1, "24/12 ore 22:30"), "babymail": (2, "25/12 ore 19:30"), "robot": (3, "25/12 ore 22:30"), "marathon": (4, "26/12 ore 19:30"),
  "jack": (5, "26/12 ore 22:30"), "meat": (6, "27/12 ore 19:30"), "vasa": (7, "27/12 ore 22:30"), "dagenh": (8, "28/12 ore 15:30"),
- "coffee": (9, "28/12 ore 19:30"), "umbrella": (10, "28/12 ore 22:30"), "lawnchair": (11, "29/12 ore 15:30"),
+ "coffee": (9, "28/12 ore 19:30"), "umbrella": (10, "28/12 ore 22:30"), "lawnchair": (11, "29/12 ore 15:30"), "wrongway": (12, "29/12 ore 19:30"),
  "whale": (91, "GIÀ PROGRAMMATO 22/12 ore 22:30"), "lake": (92, "GIÀ PROGRAMMATO 23/12 ore 22:30"), "maple": (93, "GIÀ PROGRAMMATO 24/12 ore 19:30"),
  "bats": (95, "RISERVA, non programmare"), "rats": (99, "NON CARICARE: storia già uscita il 21/12")}
 URL = "https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/"

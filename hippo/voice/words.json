@@ -1,0 +1,872 @@
+[
+ {
+  "word": "America",
+  "start": 0.02,
+  "end": 0.5
+ },
+ {
+  "word": "was",
+  "start": 0.52,
+  "end": 0.74
+ },
+ {
+  "word": "running",
+  "start": 0.76,
+  "end": 1.1
+ },
+ {
+  "word": "out",
+  "start": 1.12,
+  "end": 1.18
+ },
+ {
+  "word": "of",
+  "start": 1.2,
+  "end": 1.34
+ },
+ {
+  "word": "meat.",
+  "start": 1.36,
+  "end": 1.643
+ },
+ {
+  "word": "So",
+  "start": 1.85,
+  "end": 1.9
+ },
+ {
+  "word": "Congress",
+  "start": 1.88,
+  "end": 2.34
+ },
+ {
+  "word": "had",
+  "start": 2.36,
+  "end": 2.46
+ },
+ {
+  "word": "a",
+  "start": 2.48,
+  "end": 2.58
+ },
+ {
+  "word": "plan.",
+  "start": 2.6,
+  "end": 2.829
+ },
+ {
+  "word": "Hippos.",
+  "start": 3.01,
+  "end": 3.468
+ },
+ {
+  "word": "See,",
+  "start": 3.68,
+  "end": 3.78
+ },
+ {
+  "word": "a",
+  "start": 3.8,
+  "end": 3.98
+ },
+ {
+  "word": "water",
+  "start": 4.0,
+  "end": 4.22
+ },
+ {
+  "word": "plant",
+  "start": 4.24,
+  "end": 4.54
+ },
+ {
+  "word": "was",
+  "start": 4.56,
+  "end": 4.7
+ },
+ {
+  "word": "choking",
+  "start": 4.72,
+  "end": 5.1
+ },
+ {
+  "word": "every",
+  "start": 5.12,
+  "end": 5.38
+ },
+ {
+  "word": "river",
+  "start": 5.4,
+  "end": 5.66
+ },
+ {
+  "word": "in",
+  "start": 5.68,
+  "end": 5.78
+ },
+ {
+  "word": "the",
+  "start": 5.8,
+  "end": 5.9
+ },
+ {
+  "word": "South.",
+  "start": 5.92,
+  "end": 6.121
+ },
+ {
+  "word": "Hippos",
+  "start": 6.37,
+  "end": 6.62
+ },
+ {
+  "word": "eat",
+  "start": 6.64,
+  "end": 6.86
+ },
+ {
+  "word": "the",
+  "start": 6.88,
+  "end": 6.98
+ },
+ {
+  "word": "plant!",
+  "start": 7.0,
+  "end": 7.284
+ },
+ {
+  "word": "And",
+  "start": 7.36,
+  "end": 7.5
+ },
+ {
+  "word": "then",
+  "start": 7.52,
+  "end": 7.7
+ },
+ {
+  "word": "we",
+  "start": 7.72,
+  "end": 7.9
+ },
+ {
+  "word": "eat",
+  "start": 7.92,
+  "end": 8.14
+ },
+ {
+  "word": "the",
+  "start": 8.16,
+  "end": 8.26
+ },
+ {
+  "word": "hippos!",
+  "start": 8.28,
+  "end": 8.589
+ },
+ {
+  "word": "The",
+  "start": 8.609,
+  "end": 8.768
+ },
+ {
+  "word": "room",
+  "start": 8.929,
+  "end": 9.149
+ },
+ {
+  "word": "went",
+  "start": 9.169,
+  "end": 9.389
+ },
+ {
+  "word": "quiet.",
+  "start": 9.409,
+  "end": 9.698
+ },
+ {
+  "word": "Then",
+  "start": 9.979,
+  "end": 10.189
+ },
+ {
+  "word": "everybody",
+  "start": 10.209,
+  "end": 10.909
+ },
+ {
+  "word": "loved",
+  "start": 10.929,
+  "end": 11.229
+ },
+ {
+  "word": "it.",
+  "start": 11.249,
+  "end": 11.399
+ },
+ {
+  "word": "His",
+  "start": 11.669,
+  "end": 11.719
+ },
+ {
+  "word": "two",
+  "start": 11.689,
+  "end": 11.829
+ },
+ {
+  "word": "experts",
+  "start": 11.849,
+  "end": 12.229
+ },
+ {
+  "word": "were",
+  "start": 12.249,
+  "end": 12.349
+ },
+ {
+  "word": "a",
+  "start": 12.369,
+  "end": 12.482
+ },
+ {
+  "word": "famous",
+  "start": 12.559,
+  "end": 12.789
+ },
+ {
+  "word": "scout",
+  "start": 12.809,
+  "end": 13.069
+ },
+ {
+  "word": "and",
+  "start": 13.089,
+  "end": 13.144
+ },
+ {
+  "word": "a",
+  "start": 13.209,
+  "end": 13.309
+ },
+ {
+  "word": "spy...",
+  "start": 13.329,
+  "end": 13.665
+ },
+ {
+  "word": "who",
+  "start": 13.689,
+  "end": 13.829
+ },
+ {
+  "word": "had",
+  "start": 13.849,
+  "end": 14.029
+ },
+ {
+  "word": "once",
+  "start": 14.049,
+  "end": 14.269
+ },
+ {
+  "word": "sworn",
+  "start": 14.289,
+  "end": 14.549
+ },
+ {
+  "word": "to",
+  "start": 14.569,
+  "end": 14.709
+ },
+ {
+  "word": "kill",
+  "start": 14.729,
+  "end": 14.949
+ },
+ {
+  "word": "each",
+  "start": 14.969,
+  "end": 15.149
+ },
+ {
+  "word": "other.",
+  "start": 15.169,
+  "end": 15.366
+ },
+ {
+  "word": "They",
+  "start": 15.529,
+  "end": 15.579
+ },
+ {
+  "word": "promised",
+  "start": 15.569,
+  "end": 15.949
+ },
+ {
+  "word": "meat",
+  "start": 15.969,
+  "end": 16.229
+ },
+ {
+  "word": "by",
+  "start": 16.249,
+  "end": 16.349
+ },
+ {
+  "word": "the",
+  "start": 16.369,
+  "end": 16.549
+ },
+ {
+  "word": "ton.",
+  "start": 16.569,
+  "end": 16.869
+ },
+ {
+  "word": "The",
+  "start": 16.889,
+  "end": 16.939
+ },
+ {
+  "word": "newspapers",
+  "start": 17.009,
+  "end": 17.549
+ },
+ {
+  "word": "even",
+  "start": 17.569,
+  "end": 17.749
+ },
+ {
+  "word": "gave",
+  "start": 17.769,
+  "end": 17.869
+ },
+ {
+  "word": "it",
+  "start": 17.889,
+  "end": 18.029
+ },
+ {
+  "word": "a",
+  "start": 18.049,
+  "end": 18.149
+ },
+ {
+  "word": "name.",
+  "start": 18.169,
+  "end": 18.383
+ },
+ {
+  "word": "Lake",
+  "start": 18.569,
+  "end": 18.909
+ },
+ {
+  "word": "cow",
+  "start": 18.929,
+  "end": 19.269
+ },
+ {
+  "word": "bacon!",
+  "start": 19.289,
+  "end": 19.672
+ },
+ {
+  "word": "Just",
+  "start": 19.873,
+  "end": 20.067
+ },
+ {
+  "word": "one",
+  "start": 20.223,
+  "end": 20.443
+ },
+ {
+  "word": "tiny",
+  "start": 20.463,
+  "end": 20.803
+ },
+ {
+  "word": "problem.",
+  "start": 20.823,
+  "end": 21.183
+ },
+ {
+  "word": "Has",
+  "start": 21.363,
+  "end": 21.413
+ },
+ {
+  "word": "anyone",
+  "start": 21.423,
+  "end": 21.723
+ },
+ {
+  "word": "here...",
+  "start": 21.743,
+  "end": 22.12
+ },
+ {
+  "word": "met",
+  "start": 22.303,
+  "end": 22.563
+ },
+ {
+  "word": "a",
+  "start": 22.583,
+  "end": 22.723
+ },
+ {
+  "word": "hippo?",
+  "start": 22.743,
+  "end": 23.17
+ },
+ {
+  "word": "It",
+  "start": 23.353,
+  "end": 23.403
+ },
+ {
+  "word": "weighs",
+  "start": 23.383,
+  "end": 23.603
+ },
+ {
+  "word": "as",
+  "start": 23.623,
+  "end": 23.723
+ },
+ {
+  "word": "much",
+  "start": 23.743,
+  "end": 23.883
+ },
+ {
+  "word": "as",
+  "start": 23.903,
+  "end": 24.003
+ },
+ {
+  "word": "a",
+  "start": 24.023,
+  "end": 24.123
+ },
+ {
+  "word": "truck!",
+  "start": 24.143,
+  "end": 24.446
+ },
+ {
+  "word": "It",
+  "start": 24.643,
+  "end": 24.693
+ },
+ {
+  "word": "runs",
+  "start": 24.663,
+  "end": 24.923
+ },
+ {
+  "word": "faster",
+  "start": 24.943,
+  "end": 25.243
+ },
+ {
+  "word": "than",
+  "start": 25.263,
+  "end": 25.443
+ },
+ {
+  "word": "you!",
+  "start": 25.463,
+  "end": 25.683
+ },
+ {
+  "word": "And",
+  "start": 25.703,
+  "end": 25.781
+ },
+ {
+  "word": "it",
+  "start": 25.903,
+  "end": 26.043
+ },
+ {
+  "word": "is",
+  "start": 26.063,
+  "end": 26.251
+ },
+ {
+  "word": "always",
+  "start": 26.303,
+  "end": 26.763
+ },
+ {
+  "word": "angry!",
+  "start": 26.783,
+  "end": 27.141
+ },
+ {
+  "word": "Luckily,",
+  "start": 27.334,
+  "end": 27.766
+ },
+ {
+  "word": "Congress",
+  "start": 27.934,
+  "end": 28.114
+ },
+ {
+  "word": "ran",
+  "start": 28.134,
+  "end": 28.314
+ },
+ {
+  "word": "out",
+  "start": 28.334,
+  "end": 28.434
+ },
+ {
+  "word": "of",
+  "start": 28.454,
+  "end": 28.538
+ },
+ {
+  "word": "time.",
+  "start": 28.574,
+  "end": 28.677
+ },
+ {
+  "word": "No",
+  "start": 28.814,
+  "end": 28.983
+ },
+ {
+  "word": "hippos.",
+  "start": 29.003,
+  "end": 29.357
+ },
+ {
+  "word": "End",
+  "start": 29.429,
+  "end": 29.629
+ },
+ {
+  "word": "of",
+  "start": 29.665,
+  "end": 29.834
+ },
+ {
+  "word": "story?",
+  "start": 29.854,
+  "end": 30.286
+ },
+ {
+  "word": "Not",
+  "start": 30.514,
+  "end": 30.564
+ },
+ {
+  "word": "quite.",
+  "start": 30.574,
+  "end": 30.791
+ },
+ {
+  "word": "Seventy",
+  "start": 31.134,
+  "end": 31.514
+ },
+ {
+  "word": "years",
+  "start": 31.534,
+  "end": 31.754
+ },
+ {
+  "word": "later,",
+  "start": 31.774,
+  "end": 32.105
+ },
+ {
+  "word": "a",
+  "start": 32.134,
+  "end": 32.234
+ },
+ {
+  "word": "drug",
+  "start": 32.254,
+  "end": 32.514
+ },
+ {
+  "word": "lord",
+  "start": 32.534,
+  "end": 32.714
+ },
+ {
+  "word": "in",
+  "start": 32.734,
+  "end": 32.794
+ },
+ {
+  "word": "Colombia",
+  "start": 32.814,
+  "end": 33.274
+ },
+ {
+  "word": "bought",
+  "start": 33.294,
+  "end": 33.525
+ },
+ {
+  "word": "four",
+  "start": 33.654,
+  "end": 33.754
+ },
+ {
+  "word": "hippos",
+  "start": 33.774,
+  "end": 34.114
+ },
+ {
+  "word": "for",
+  "start": 34.134,
+  "end": 34.234
+ },
+ {
+  "word": "his",
+  "start": 34.254,
+  "end": 34.354
+ },
+ {
+  "word": "private",
+  "start": 34.374,
+  "end": 34.674
+ },
+ {
+  "word": "zoo.",
+  "start": 34.694,
+  "end": 34.744
+ },
+ {
+  "word": "Then",
+  "start": 34.756,
+  "end": 34.884
+ },
+ {
+  "word": "he",
+  "start": 35.037,
+  "end": 35.176
+ },
+ {
+  "word": "was",
+  "start": 35.196,
+  "end": 35.376
+ },
+ {
+  "word": "gone.",
+  "start": 35.396,
+  "end": 35.628
+ },
+ {
+  "word": "And",
+  "start": 35.806,
+  "end": 35.856
+ },
+ {
+  "word": "nobody",
+  "start": 35.836,
+  "end": 36.296
+ },
+ {
+  "word": "wanted",
+  "start": 36.316,
+  "end": 36.496
+ },
+ {
+  "word": "to",
+  "start": 36.516,
+  "end": 36.576
+ },
+ {
+  "word": "move",
+  "start": 36.596,
+  "end": 36.736
+ },
+ {
+  "word": "the",
+  "start": 36.756,
+  "end": 36.816
+ },
+ {
+  "word": "hippos.",
+  "start": 36.836,
+  "end": 37.206
+ },
+ {
+  "word": "So",
+  "start": 37.276,
+  "end": 37.416
+ },
+ {
+  "word": "they",
+  "start": 37.436,
+  "end": 37.536
+ },
+ {
+  "word": "moved",
+  "start": 37.556,
+  "end": 37.776
+ },
+ {
+  "word": "themselves.",
+  "start": 37.796,
+  "end": 38.256
+ },
+ {
+  "word": "Into",
+  "start": 38.486,
+  "end": 38.616
+ },
+ {
+  "word": "the",
+  "start": 38.636,
+  "end": 38.776
+ },
+ {
+  "word": "river.",
+  "start": 38.796,
+  "end": 39.071
+ },
+ {
+  "word": "And",
+  "start": 39.117,
+  "end": 39.256
+ },
+ {
+  "word": "they",
+  "start": 39.276,
+  "end": 39.376
+ },
+ {
+  "word": "had",
+  "start": 39.396,
+  "end": 39.536
+ },
+ {
+  "word": "babies.",
+  "start": 39.556,
+  "end": 40.031
+ },
+ {
+  "word": "Lots",
+  "start": 40.196,
+  "end": 40.496
+ },
+ {
+  "word": "of",
+  "start": 40.516,
+  "end": 40.656
+ },
+ {
+  "word": "babies!",
+  "start": 40.677,
+  "end": 41.131
+ },
+ {
+  "word": "Today",
+  "start": 41.391,
+  "end": 41.536
+ },
+ {
+  "word": "there",
+  "start": 41.556,
+  "end": 41.656
+ },
+ {
+  "word": "are",
+  "start": 41.677,
+  "end": 41.776
+ },
+ {
+  "word": "more",
+  "start": 41.796,
+  "end": 41.936
+ },
+ {
+  "word": "than",
+  "start": 41.956,
+  "end": 42.096
+ },
+ {
+  "word": "a",
+  "start": 42.116,
+  "end": 42.256
+ },
+ {
+  "word": "hundred.",
+  "start": 42.276,
+  "end": 42.558
+ },
+ {
+  "word": "Wild.",
+  "start": 42.756,
+  "end": 43.117
+ },
+ {
+  "word": "And",
+  "start": 43.196,
+  "end": 43.376
+ },
+ {
+  "word": "nobody",
+  "start": 43.396,
+  "end": 43.816
+ },
+ {
+  "word": "knows",
+  "start": 43.836,
+  "end": 44.016
+ },
+ {
+  "word": "how",
+  "start": 44.036,
+  "end": 44.096
+ },
+ {
+  "word": "to",
+  "start": 44.116,
+  "end": 44.176
+ },
+ {
+  "word": "stop",
+  "start": 44.196,
+  "end": 44.403
+ },
+ {
+  "word": "them.",
+  "start": 44.436,
+  "end": 44.636
+ },
+ {
+  "word": "America...",
+  "start": 44.767,
+  "end": 45.176
+ },
+ {
+  "word": "you",
+  "start": 45.196,
+  "end": 45.336
+ },
+ {
+  "word": "got",
+  "start": 45.356,
+  "end": 45.536
+ },
+ {
+  "word": "lucky.",
+  "start": 45.557,
+  "end": 45.732
+ }
+]

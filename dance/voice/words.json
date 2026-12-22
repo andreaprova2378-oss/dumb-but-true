@@ -1,0 +1,822 @@
+[
+ {
+  "word": "One",
+  "start": 0.02,
+  "end": 0.1
+ },
+ {
+  "word": "morning,",
+  "start": 0.12,
+  "end": 0.5
+ },
+ {
+  "word": "a",
+  "start": 0.52,
+  "end": 0.611
+ },
+ {
+  "word": "woman",
+  "start": 0.68,
+  "end": 0.94
+ },
+ {
+  "word": "walked",
+  "start": 0.96,
+  "end": 1.18
+ },
+ {
+  "word": "into",
+  "start": 1.2,
+  "end": 1.34
+ },
+ {
+  "word": "the",
+  "start": 1.36,
+  "end": 1.46
+ },
+ {
+  "word": "street",
+  "start": 1.48,
+  "end": 1.7
+ },
+ {
+  "word": "and",
+  "start": 1.72,
+  "end": 1.82
+ },
+ {
+  "word": "started",
+  "start": 1.84,
+  "end": 2.18
+ },
+ {
+  "word": "dancing...",
+  "start": 2.2,
+  "end": 2.66
+ },
+ {
+  "word": "and",
+  "start": 2.68,
+  "end": 2.73
+ },
+ {
+  "word": "she",
+  "start": 2.88,
+  "end": 3.1
+ },
+ {
+  "word": "could",
+  "start": 3.12,
+  "end": 3.3
+ },
+ {
+  "word": "not",
+  "start": 3.32,
+  "end": 3.62
+ },
+ {
+  "word": "stop.",
+  "start": 3.64,
+  "end": 3.895
+ },
+ {
+  "word": "No",
+  "start": 4.25,
+  "end": 4.34
+ },
+ {
+  "word": "music.",
+  "start": 4.36,
+  "end": 4.685
+ },
+ {
+  "word": "No",
+  "start": 4.98,
+  "end": 5.1
+ },
+ {
+  "word": "party.",
+  "start": 5.12,
+  "end": 5.458
+ },
+ {
+  "word": "She",
+  "start": 5.64,
+  "end": 5.7
+ },
+ {
+  "word": "danced",
+  "start": 5.72,
+  "end": 6.06
+ },
+ {
+  "word": "for",
+  "start": 6.08,
+  "end": 6.312
+ },
+ {
+  "word": "days.",
+  "start": 6.36,
+  "end": 6.868
+ },
+ {
+  "word": "Please",
+  "start": 7.154,
+  "end": 7.334
+ },
+ {
+  "word": "stop!",
+  "start": 7.354,
+  "end": 7.803
+ },
+ {
+  "word": "I",
+  "start": 8.054,
+  "end": 8.214
+ },
+ {
+  "word": "can't!",
+  "start": 8.234,
+  "end": 8.76
+ },
+ {
+  "word": "Within",
+  "start": 9.044,
+  "end": 9.174
+ },
+ {
+  "word": "a",
+  "start": 9.194,
+  "end": 9.294
+ },
+ {
+  "word": "week,",
+  "start": 9.314,
+  "end": 9.551
+ },
+ {
+  "word": "thirty",
+  "start": 9.904,
+  "end": 10.094
+ },
+ {
+  "word": "people",
+  "start": 10.114,
+  "end": 10.334
+ },
+ {
+  "word": "were",
+  "start": 10.354,
+  "end": 10.454
+ },
+ {
+  "word": "dancing",
+  "start": 10.474,
+  "end": 10.814
+ },
+ {
+  "word": "with",
+  "start": 10.834,
+  "end": 10.928
+ },
+ {
+  "word": "her.",
+  "start": 10.994,
+  "end": 11.103
+ },
+ {
+  "word": "They",
+  "start": 11.154,
+  "end": 11.294
+ },
+ {
+  "word": "were",
+  "start": 11.314,
+  "end": 11.454
+ },
+ {
+  "word": "crying.",
+  "start": 11.474,
+  "end": 11.982
+ },
+ {
+  "word": "Their",
+  "start": 12.174,
+  "end": 12.224
+ },
+ {
+  "word": "shoes",
+  "start": 12.194,
+  "end": 12.494
+ },
+ {
+  "word": "were",
+  "start": 12.514,
+  "end": 12.654
+ },
+ {
+  "word": "falling",
+  "start": 12.674,
+  "end": 12.934
+ },
+ {
+  "word": "apart.",
+  "start": 12.954,
+  "end": 13.177
+ },
+ {
+  "word": "And",
+  "start": 13.197,
+  "end": 13.255
+ },
+ {
+  "word": "their",
+  "start": 13.437,
+  "end": 13.657
+ },
+ {
+  "word": "feet",
+  "start": 13.677,
+  "end": 13.897
+ },
+ {
+  "word": "kept",
+  "start": 13.917,
+  "end": 14.217
+ },
+ {
+  "word": "going!",
+  "start": 14.237,
+  "end": 14.657
+ },
+ {
+  "word": "So",
+  "start": 14.677,
+  "end": 14.727
+ },
+ {
+  "word": "the",
+  "start": 14.947,
+  "end": 15.017
+ },
+ {
+  "word": "city",
+  "start": 15.037,
+  "end": 15.297
+ },
+ {
+  "word": "called",
+  "start": 15.317,
+  "end": 15.497
+ },
+ {
+  "word": "the",
+  "start": 15.517,
+  "end": 15.617
+ },
+ {
+  "word": "doctors.",
+  "start": 15.637,
+  "end": 16.125
+ },
+ {
+  "word": "Hmm.",
+  "start": 16.262,
+  "end": 16.595
+ },
+ {
+  "word": "Hot",
+  "start": 16.817,
+  "end": 16.97
+ },
+ {
+  "word": "blood.",
+  "start": 17.057,
+  "end": 17.271
+ },
+ {
+  "word": "And",
+  "start": 17.357,
+  "end": 17.497
+ },
+ {
+  "word": "the",
+  "start": 17.517,
+  "end": 17.657
+ },
+ {
+  "word": "cure?",
+  "start": 17.677,
+  "end": 18.049
+ },
+ {
+  "word": "More",
+  "start": 18.197,
+  "end": 18.457
+ },
+ {
+  "word": "dancing!",
+  "start": 18.477,
+  "end": 18.927
+ },
+ {
+  "word": "I'm",
+  "start": 19.137,
+  "end": 19.187
+ },
+ {
+  "word": "not",
+  "start": 19.197,
+  "end": 19.417
+ },
+ {
+  "word": "joking.",
+  "start": 19.437,
+  "end": 19.662
+ },
+ {
+  "word": "They",
+  "start": 19.715,
+  "end": 19.915
+ },
+ {
+  "word": "built",
+  "start": 19.955,
+  "end": 20.255
+ },
+ {
+  "word": "a",
+  "start": 20.275,
+  "end": 20.375
+ },
+ {
+  "word": "stage.",
+  "start": 20.395,
+  "end": 20.775
+ },
+ {
+  "word": "They",
+  "start": 20.795,
+  "end": 20.975
+ },
+ {
+  "word": "hired",
+  "start": 20.995,
+  "end": 21.255
+ },
+ {
+  "word": "a",
+  "start": 21.275,
+  "end": 21.415
+ },
+ {
+  "word": "band.",
+  "start": 21.435,
+  "end": 21.777
+ },
+ {
+  "word": "They",
+  "start": 21.955,
+  "end": 22.005
+ },
+ {
+  "word": "even",
+  "start": 21.955,
+  "end": 22.175
+ },
+ {
+  "word": "paid",
+  "start": 22.195,
+  "end": 22.415
+ },
+ {
+  "word": "strong",
+  "start": 22.435,
+  "end": 22.775
+ },
+ {
+  "word": "men",
+  "start": 22.795,
+  "end": 22.895
+ },
+ {
+  "word": "to",
+  "start": 22.915,
+  "end": 23.055
+ },
+ {
+  "word": "hold",
+  "start": 23.075,
+  "end": 23.255
+ },
+ {
+  "word": "the",
+  "start": 23.275,
+  "end": 23.415
+ },
+ {
+  "word": "dancers",
+  "start": 23.435,
+  "end": 23.855
+ },
+ {
+  "word": "up.",
+  "start": 23.875,
+  "end": 24.016
+ },
+ {
+  "word": "Guess",
+  "start": 24.315,
+  "end": 24.375
+ },
+ {
+  "word": "what",
+  "start": 24.395,
+  "end": 24.575
+ },
+ {
+  "word": "happened.",
+  "start": 24.595,
+  "end": 24.785
+ },
+ {
+  "word": "People",
+  "start": 25.185,
+  "end": 25.295
+ },
+ {
+  "word": "heard",
+  "start": 25.315,
+  "end": 25.495
+ },
+ {
+  "word": "the",
+  "start": 25.515,
+  "end": 25.575
+ },
+ {
+  "word": "music...",
+  "start": 25.595,
+  "end": 26.059
+ },
+ {
+  "word": "and",
+  "start": 26.245,
+  "end": 26.375
+ },
+ {
+  "word": "joined",
+  "start": 26.395,
+  "end": 26.815
+ },
+ {
+  "word": "in!",
+  "start": 26.835,
+  "end": 27.056
+ },
+ {
+  "word": "Now",
+  "start": 27.193,
+  "end": 27.303
+ },
+ {
+  "word": "it",
+  "start": 27.323,
+  "end": 27.383
+ },
+ {
+  "word": "was",
+  "start": 27.403,
+  "end": 27.543
+ },
+ {
+  "word": "up",
+  "start": 27.563,
+  "end": 27.703
+ },
+ {
+  "word": "to",
+  "start": 27.723,
+  "end": 27.863
+ },
+ {
+  "word": "four",
+  "start": 27.883,
+  "end": 28.183
+ },
+ {
+  "word": "hundred!",
+  "start": 28.203,
+  "end": 28.749
+ },
+ {
+  "word": "Stop",
+  "start": 28.943,
+  "end": 29.103
+ },
+ {
+  "word": "the",
+  "start": 29.123,
+  "end": 29.263
+ },
+ {
+  "word": "band!",
+  "start": 29.283,
+  "end": 29.534
+ },
+ {
+  "word": "Ban",
+  "start": 29.689,
+  "end": 29.823
+ },
+ {
+  "word": "the",
+  "start": 29.843,
+  "end": 29.943
+ },
+ {
+  "word": "music!",
+  "start": 29.963,
+  "end": 30.3
+ },
+ {
+  "word": "Ban",
+  "start": 30.406,
+  "end": 30.663
+ },
+ {
+  "word": "everything!",
+  "start": 30.683,
+  "end": 31.227
+ },
+ {
+  "word": "No",
+  "start": 31.403,
+  "end": 31.543
+ },
+ {
+  "word": "drums.",
+  "start": 31.563,
+  "end": 32.051
+ },
+ {
+  "word": "No",
+  "start": 32.143,
+  "end": 32.303
+ },
+ {
+  "word": "dancing.",
+  "start": 32.323,
+  "end": 32.845
+ },
+ {
+  "word": "Not",
+  "start": 32.963,
+  "end": 33.063
+ },
+ {
+  "word": "even",
+  "start": 33.083,
+  "end": 33.263
+ },
+ {
+  "word": "at",
+  "start": 33.283,
+  "end": 33.423
+ },
+ {
+  "word": "weddings.",
+  "start": 33.443,
+  "end": 33.681
+ },
+ {
+  "word": "They",
+  "start": 33.812,
+  "end": 33.908
+ },
+ {
+  "word": "took",
+  "start": 34.052,
+  "end": 34.192
+ },
+ {
+  "word": "the",
+  "start": 34.212,
+  "end": 34.352
+ },
+ {
+  "word": "dancers",
+  "start": 34.372,
+  "end": 34.672
+ },
+ {
+  "word": "to",
+  "start": 34.692,
+  "end": 34.792
+ },
+ {
+  "word": "a",
+  "start": 34.812,
+  "end": 34.872
+ },
+ {
+  "word": "shrine",
+  "start": 34.892,
+  "end": 35.192
+ },
+ {
+  "word": "in",
+  "start": 35.212,
+  "end": 35.272
+ },
+ {
+  "word": "the",
+  "start": 35.292,
+  "end": 35.392
+ },
+ {
+  "word": "hills,",
+  "start": 35.412,
+  "end": 35.713
+ },
+ {
+  "word": "gave",
+  "start": 35.992,
+  "end": 36.042
+ },
+ {
+  "word": "them",
+  "start": 36.012,
+  "end": 36.152
+ },
+ {
+  "word": "little",
+  "start": 36.172,
+  "end": 36.352
+ },
+ {
+  "word": "red",
+  "start": 36.372,
+  "end": 36.592
+ },
+ {
+  "word": "shoes...",
+  "start": 36.612,
+  "end": 36.974
+ },
+ {
+  "word": "and",
+  "start": 37.192,
+  "end": 37.242
+ },
+ {
+  "word": "slowly,",
+  "start": 37.212,
+  "end": 37.787
+ },
+ {
+  "word": "one",
+  "start": 37.962,
+  "end": 38.032
+ },
+ {
+  "word": "by",
+  "start": 38.052,
+  "end": 38.272
+ },
+ {
+  "word": "one,",
+  "start": 38.292,
+  "end": 38.619
+ },
+ {
+  "word": "they",
+  "start": 38.802,
+  "end": 38.872
+ },
+ {
+  "word": "stopped.",
+  "start": 38.892,
+  "end": 39.137
+ },
+ {
+  "word": "Strasbourg.",
+  "start": 39.563,
+  "end": 39.938
+ },
+ {
+  "word": "Fifteen",
+  "start": 40.164,
+  "end": 40.424
+ },
+ {
+  "word": "eighteen.",
+  "start": 40.444,
+  "end": 40.716
+ },
+ {
+  "word": "And",
+  "start": 40.944,
+  "end": 40.994
+ },
+ {
+  "word": "five",
+  "start": 40.964,
+  "end": 41.144
+ },
+ {
+  "word": "hundred",
+  "start": 41.164,
+  "end": 41.424
+ },
+ {
+  "word": "years",
+  "start": 41.444,
+  "end": 41.664
+ },
+ {
+  "word": "later,",
+  "start": 41.684,
+  "end": 41.988
+ },
+ {
+  "word": "nobody",
+  "start": 42.224,
+  "end": 42.424
+ },
+ {
+  "word": "knows",
+  "start": 42.444,
+  "end": 42.664
+ },
+ {
+  "word": "why",
+  "start": 42.684,
+  "end": 42.744
+ },
+ {
+  "word": "it",
+  "start": 42.764,
+  "end": 42.94
+ },
+ {
+  "word": "started.",
+  "start": 43.024,
+  "end": 43.187
+ },
+ {
+  "word": "So",
+  "start": 43.284,
+  "end": 43.384
+ },
+ {
+  "word": "if",
+  "start": 43.404,
+  "end": 43.544
+ },
+ {
+  "word": "your",
+  "start": 43.564,
+  "end": 43.704
+ },
+ {
+  "word": "foot",
+  "start": 43.724,
+  "end": 43.904
+ },
+ {
+  "word": "starts",
+  "start": 43.924,
+  "end": 44.184
+ },
+ {
+  "word": "tapping",
+  "start": 44.204,
+  "end": 44.544
+ },
+ {
+  "word": "right",
+  "start": 44.564,
+  "end": 44.744
+ },
+ {
+  "word": "now...",
+  "start": 44.764,
+  "end": 44.937
+ },
+ {
+  "word": "don't",
+  "start": 45.124,
+  "end": 45.304
+ },
+ {
+  "word": "let",
+  "start": 45.324,
+  "end": 45.584
+ },
+ {
+  "word": "it.",
+  "start": 45.604,
+  "end": 45.737
+ }
+]

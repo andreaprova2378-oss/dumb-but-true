@@ -5,7 +5,7 @@ S, c = [], []
 for w in json.load(open(ROOT + "/voice/words.json")):
     c.append(w)
     if w["word"][-1] in ".!?": S.append(c); c = []
-at = lambda i, j=0: S[i][j]["start"]; end = lambda i: S[i][-1]["end"]; cut = lambda i: (end(i - 1) + at(i)) / 2 if i else 0
+at = lambda i, j=0: S[i][min(j, len(S[i]) - 1)]["start"]; end = lambda i: S[i][-1]["end"]; cut = lambda i: (end(i - 1) + at(i)) / 2 if i else 0
 DUR = round((end(len(S) - 1) + 0.8) * 30) / 30; N = int(DUR * SR); music, sfx = np.zeros(N), np.zeros(N); BT = 60 / 132
 def surf(m, d=0.4): x = koto(m, d); n = len(x); t = tt(n); return hp(np.tanh(2.2 * x), 200) * (0.75 + 0.25 * np.sin(2 * np.pi * 7 * t)) * 0.6
 def vib(m, d=0.7): n = int(d * SR); t = tt(n); f = m2f(m); return (np.sin(2 * np.pi * f * t) + 0.25 * np.sin(8 * np.pi * f * t) * np.exp(-t * 14)) * np.exp(-t * 4) * (0.8 + 0.2 * np.sin(2 * np.pi * 5 * t)) * env(n, 0.002, 0.05) * 0.6

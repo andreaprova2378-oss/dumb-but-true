@@ -1,0 +1,802 @@
+[
+ {
+  "word": "Extra!",
+  "start": 0.02,
+  "end": 0.42
+ },
+ {
+  "word": "Extra!",
+  "start": 0.44,
+  "end": 0.969
+ },
+ {
+  "word": "Bat",
+  "start": 1.162,
+  "end": 1.3
+ },
+ {
+  "word": "people",
+  "start": 1.32,
+  "end": 1.62
+ },
+ {
+  "word": "found",
+  "start": 1.64,
+  "end": 1.86
+ },
+ {
+  "word": "on",
+  "start": 1.88,
+  "end": 1.98
+ },
+ {
+  "word": "the",
+  "start": 2.0,
+  "end": 2.1
+ },
+ {
+  "word": "Moon!",
+  "start": 2.12,
+  "end": 2.485
+ },
+ {
+  "word": "A",
+  "start": 2.72,
+  "end": 2.77
+ },
+ {
+  "word": "New",
+  "start": 2.72,
+  "end": 2.86
+ },
+ {
+  "word": "York",
+  "start": 2.88,
+  "end": 3.1
+ },
+ {
+  "word": "newspaper",
+  "start": 3.12,
+  "end": 3.62
+ },
+ {
+  "word": "really",
+  "start": 3.64,
+  "end": 3.98
+ },
+ {
+  "word": "printed",
+  "start": 4.0,
+  "end": 4.42
+ },
+ {
+  "word": "that...",
+  "start": 4.44,
+  "end": 4.639
+ },
+ {
+  "word": "and",
+  "start": 4.81,
+  "end": 4.86
+ },
+ {
+  "word": "people",
+  "start": 4.88,
+  "end": 5.22
+ },
+ {
+  "word": "believed",
+  "start": 5.24,
+  "end": 5.7
+ },
+ {
+  "word": "it.",
+  "start": 5.72,
+  "end": 5.89
+ },
+ {
+  "word": "It",
+  "start": 5.92,
+  "end": 6.06
+ },
+ {
+  "word": "said",
+  "start": 6.08,
+  "end": 6.22
+ },
+ {
+  "word": "a",
+  "start": 6.24,
+  "end": 6.3
+ },
+ {
+  "word": "famous",
+  "start": 6.32,
+  "end": 6.62
+ },
+ {
+  "word": "astronomer",
+  "start": 6.64,
+  "end": 7.1
+ },
+ {
+  "word": "had",
+  "start": 7.12,
+  "end": 7.22
+ },
+ {
+  "word": "a",
+  "start": 7.24,
+  "end": 7.34
+ },
+ {
+  "word": "telescope",
+  "start": 7.36,
+  "end": 7.86
+ },
+ {
+  "word": "so",
+  "start": 7.88,
+  "end": 8.06
+ },
+ {
+  "word": "big,",
+  "start": 8.08,
+  "end": 8.38
+ },
+ {
+  "word": "he",
+  "start": 8.4,
+  "end": 8.45
+ },
+ {
+  "word": "could",
+  "start": 8.56,
+  "end": 8.7
+ },
+ {
+  "word": "see",
+  "start": 8.72,
+  "end": 8.96
+ },
+ {
+  "word": "flowers",
+  "start": 9.08,
+  "end": 9.38
+ },
+ {
+  "word": "up",
+  "start": 9.4,
+  "end": 9.543
+ },
+ {
+  "word": "there.",
+  "start": 9.6,
+  "end": 9.706
+ },
+ {
+  "word": "Day",
+  "start": 9.95,
+  "end": 10.1
+ },
+ {
+  "word": "one?",
+  "start": 10.12,
+  "end": 10.23
+ },
+ {
+  "word": "Red",
+  "start": 10.25,
+  "end": 10.59
+ },
+ {
+  "word": "poppies.",
+  "start": 10.61,
+  "end": 10.862
+ },
+ {
+  "word": "Day",
+  "start": 11.297,
+  "end": 11.35
+ },
+ {
+  "word": "two?",
+  "start": 11.37,
+  "end": 11.694
+ },
+ {
+  "word": "Tiny",
+  "start": 11.93,
+  "end": 12.11
+ },
+ {
+  "word": "bison.",
+  "start": 12.13,
+  "end": 12.519
+ },
+ {
+  "word": "And",
+  "start": 12.76,
+  "end": 12.81
+ },
+ {
+  "word": "a",
+  "start": 12.81,
+  "end": 12.87
+ },
+ {
+  "word": "blue",
+  "start": 12.89,
+  "end": 13.18
+ },
+ {
+  "word": "unicorn!",
+  "start": 13.2,
+  "end": 13.696
+ },
+ {
+  "word": "Day",
+  "start": 13.97,
+  "end": 14.23
+ },
+ {
+  "word": "three?",
+  "start": 14.25,
+  "end": 14.641
+ },
+ {
+  "word": "Beavers.",
+  "start": 14.84,
+  "end": 15.234
+ },
+ {
+  "word": "Walking",
+  "start": 15.42,
+  "end": 15.63
+ },
+ {
+  "word": "on",
+  "start": 15.65,
+  "end": 15.79
+ },
+ {
+  "word": "two",
+  "start": 15.81,
+  "end": 15.99
+ },
+ {
+  "word": "legs.",
+  "start": 16.01,
+  "end": 16.202
+ },
+ {
+  "word": "Carrying",
+  "start": 16.525,
+  "end": 16.715
+ },
+ {
+  "word": "their",
+  "start": 16.735,
+  "end": 16.875
+ },
+ {
+  "word": "babies.",
+  "start": 16.895,
+  "end": 17.273
+ },
+ {
+  "word": "And",
+  "start": 17.615,
+  "end": 17.665
+ },
+ {
+  "word": "then...",
+  "start": 17.655,
+  "end": 18.016
+ },
+ {
+  "word": "furry",
+  "start": 18.225,
+  "end": 18.435
+ },
+ {
+  "word": "men,",
+  "start": 18.455,
+  "end": 18.715
+ },
+ {
+  "word": "with",
+  "start": 18.735,
+  "end": 18.935
+ },
+ {
+  "word": "giant",
+  "start": 19.095,
+  "end": 19.345
+ },
+ {
+  "word": "bat",
+  "start": 19.365,
+  "end": 19.595
+ },
+ {
+  "word": "wings,",
+  "start": 19.615,
+  "end": 19.926
+ },
+ {
+  "word": "having",
+  "start": 20.175,
+  "end": 20.235
+ },
+ {
+  "word": "a",
+  "start": 20.255,
+  "end": 20.395
+ },
+ {
+  "word": "picnic.",
+  "start": 20.415,
+  "end": 20.705
+ },
+ {
+  "word": "The",
+  "start": 20.985,
+  "end": 21.035
+ },
+ {
+  "word": "city",
+  "start": 21.055,
+  "end": 21.355
+ },
+ {
+  "word": "went",
+  "start": 21.375,
+  "end": 21.565
+ },
+ {
+  "word": "crazy!",
+  "start": 21.615,
+  "end": 22.238
+ },
+ {
+  "word": "Crowds",
+  "start": 22.445,
+  "end": 22.635
+ },
+ {
+  "word": "fought",
+  "start": 22.655,
+  "end": 22.875
+ },
+ {
+  "word": "over",
+  "start": 22.895,
+  "end": 23.155
+ },
+ {
+  "word": "every",
+  "start": 23.175,
+  "end": 23.475
+ },
+ {
+  "word": "copy!",
+  "start": 23.495,
+  "end": 23.846
+ },
+ {
+  "word": "Then",
+  "start": 24.085,
+  "end": 24.145
+ },
+ {
+  "word": "the",
+  "start": 24.165,
+  "end": 24.385
+ },
+ {
+  "word": "professors",
+  "start": 24.405,
+  "end": 24.805
+ },
+ {
+  "word": "came.",
+  "start": 24.965,
+  "end": 25.165
+ },
+ {
+  "word": "Show",
+  "start": 25.415,
+  "end": 25.465
+ },
+ {
+  "word": "us",
+  "start": 25.445,
+  "end": 25.585
+ },
+ {
+  "word": "the",
+  "start": 25.605,
+  "end": 25.745
+ },
+ {
+  "word": "proof.",
+  "start": 25.765,
+  "end": 25.898
+ },
+ {
+  "word": "Uh...",
+  "start": 26.241,
+  "end": 26.505
+ },
+ {
+  "word": "it's",
+  "start": 26.525,
+  "end": 26.865
+ },
+ {
+  "word": "at",
+  "start": 26.885,
+  "end": 26.985
+ },
+ {
+  "word": "the",
+  "start": 27.005,
+  "end": 27.105
+ },
+ {
+  "word": "printer's!",
+  "start": 27.125,
+  "end": 27.557
+ },
+ {
+  "word": "So",
+  "start": 27.765,
+  "end": 27.815
+ },
+ {
+  "word": "they",
+  "start": 27.765,
+  "end": 27.905
+ },
+ {
+  "word": "ran",
+  "start": 27.925,
+  "end": 28.105
+ },
+ {
+  "word": "to",
+  "start": 28.125,
+  "end": 28.225
+ },
+ {
+  "word": "the",
+  "start": 28.245,
+  "end": 28.339
+ },
+ {
+  "word": "printer's.",
+  "start": 28.359,
+  "end": 28.573
+ },
+ {
+  "word": "Uh...",
+  "start": 28.923,
+  "end": 29.105
+ },
+ {
+  "word": "it's",
+  "start": 29.125,
+  "end": 29.385
+ },
+ {
+  "word": "at",
+  "start": 29.405,
+  "end": 29.505
+ },
+ {
+  "word": "the",
+  "start": 29.525,
+  "end": 29.625
+ },
+ {
+  "word": "office!",
+  "start": 29.645,
+  "end": 30.079
+ },
+ {
+  "word": "Back",
+  "start": 30.255,
+  "end": 30.483
+ },
+ {
+  "word": "and",
+  "start": 30.575,
+  "end": 30.625
+ },
+ {
+  "word": "forth...",
+  "start": 30.645,
+  "end": 31.03
+ },
+ {
+  "word": "until",
+  "start": 31.165,
+  "end": 31.365
+ },
+ {
+  "word": "they",
+  "start": 31.445,
+  "end": 31.585
+ },
+ {
+  "word": "gave",
+  "start": 31.605,
+  "end": 31.785
+ },
+ {
+  "word": "up",
+  "start": 31.805,
+  "end": 31.985
+ },
+ {
+  "word": "and",
+  "start": 32.005,
+  "end": 32.055
+ },
+ {
+  "word": "went",
+  "start": 32.125,
+  "end": 32.345
+ },
+ {
+  "word": "home.",
+  "start": 32.365,
+  "end": 32.545
+ },
+ {
+  "word": "The",
+  "start": 32.565,
+  "end": 32.705
+ },
+ {
+  "word": "truth?",
+  "start": 32.725,
+  "end": 32.907
+ },
+ {
+  "word": "A",
+  "start": 32.927,
+  "end": 32.982
+ },
+ {
+  "word": "reporter",
+  "start": 33.447,
+  "end": 33.627
+ },
+ {
+  "word": "made",
+  "start": 33.647,
+  "end": 33.703
+ },
+ {
+  "word": "it",
+  "start": 33.847,
+  "end": 33.897
+ },
+ {
+  "word": "all",
+  "start": 34.047,
+  "end": 34.181
+ },
+ {
+  "word": "up.",
+  "start": 34.287,
+  "end": 34.487
+ },
+ {
+  "word": "And",
+  "start": 34.607,
+  "end": 34.747
+ },
+ {
+  "word": "the",
+  "start": 34.767,
+  "end": 34.867
+ },
+ {
+  "word": "real",
+  "start": 34.887,
+  "end": 35.107
+ },
+ {
+  "word": "astronomer?",
+  "start": 35.127,
+  "end": 35.667
+ },
+ {
+  "word": "He",
+  "start": 35.687,
+  "end": 35.787
+ },
+ {
+  "word": "was",
+  "start": 35.807,
+  "end": 35.867
+ },
+ {
+  "word": "in",
+  "start": 35.887,
+  "end": 36.027
+ },
+ {
+  "word": "South",
+  "start": 36.047,
+  "end": 36.227
+ },
+ {
+  "word": "Africa.",
+  "start": 36.247,
+  "end": 36.635
+ },
+ {
+  "word": "He",
+  "start": 36.817,
+  "end": 36.867
+ },
+ {
+  "word": "had",
+  "start": 36.887,
+  "end": 37.067
+ },
+ {
+  "word": "no",
+  "start": 37.087,
+  "end": 37.307
+ },
+ {
+  "word": "idea.",
+  "start": 37.327,
+  "end": 37.664
+ },
+ {
+  "word": "Until",
+  "start": 37.947,
+  "end": 38.027
+ },
+ {
+  "word": "people",
+  "start": 38.047,
+  "end": 38.227
+ },
+ {
+  "word": "started",
+  "start": 38.247,
+  "end": 38.587
+ },
+ {
+  "word": "asking...",
+  "start": 38.607,
+  "end": 38.736
+ },
+ {
+  "word": "So...",
+  "start": 39.287,
+  "end": 39.547
+ },
+ {
+  "word": "how",
+  "start": 39.567,
+  "end": 39.764
+ },
+ {
+  "word": "are",
+  "start": 39.784,
+  "end": 39.867
+ },
+ {
+  "word": "the",
+  "start": 39.887,
+  "end": 40.027
+ },
+ {
+  "word": "bat",
+  "start": 40.047,
+  "end": 40.187
+ },
+ {
+  "word": "people?",
+  "start": 40.207,
+  "end": 40.492
+ },
+ {
+  "word": "And",
+  "start": 40.527,
+  "end": 40.627
+ },
+ {
+  "word": "the",
+  "start": 40.647,
+  "end": 40.747
+ },
+ {
+  "word": "newspaper",
+  "start": 40.767,
+  "end": 41.387
+ },
+ {
+  "word": "never",
+  "start": 41.407,
+  "end": 41.707
+ },
+ {
+  "word": "said",
+  "start": 41.727,
+  "end": 41.907
+ },
+ {
+  "word": "sorry.",
+  "start": 41.927,
+  "end": 42.131
+ },
+ {
+  "word": "Why",
+  "start": 42.437,
+  "end": 42.507
+ },
+ {
+  "word": "would",
+  "start": 42.527,
+  "end": 42.747
+ },
+ {
+  "word": "it?",
+  "start": 42.767,
+  "end": 42.84
+ },
+ {
+  "word": "Everyone",
+  "start": 43.035,
+  "end": 43.276
+ },
+ {
+  "word": "was",
+  "start": 43.296,
+  "end": 43.396
+ },
+ {
+  "word": "still",
+  "start": 43.416,
+  "end": 43.596
+ },
+ {
+  "word": "buying",
+  "start": 43.616,
+  "end": 43.916
+ },
+ {
+  "word": "it.",
+  "start": 43.936,
+  "end": 43.986
+ },
+ {
+  "word": "Fake",
+  "start": 44.366,
+  "end": 44.476
+ },
+ {
+  "word": "news.",
+  "start": 44.496,
+  "end": 44.737
+ },
+ {
+  "word": "Eighteen",
+  "start": 45.126,
+  "end": 45.303
+ },
+ {
+  "word": "thirty-five.",
+  "start": 45.323,
+  "end": 45.782
+ }
+]

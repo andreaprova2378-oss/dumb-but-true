@@ -1,0 +1,797 @@
+[
+ {
+  "word": "The",
+  "start": 0.02,
+  "end": 0.25
+ },
+ {
+  "word": "CIA",
+  "start": 0.27,
+  "end": 0.5
+ },
+ {
+  "word": "once",
+  "start": 0.52,
+  "end": 0.78
+ },
+ {
+  "word": "spent",
+  "start": 0.8,
+  "end": 1.02
+ },
+ {
+  "word": "millions",
+  "start": 1.04,
+  "end": 1.5
+ },
+ {
+  "word": "of",
+  "start": 1.52,
+  "end": 1.66
+ },
+ {
+  "word": "dollars...",
+  "start": 1.68,
+  "end": 2.119
+ },
+ {
+  "word": "turning",
+  "start": 2.3,
+  "end": 2.5
+ },
+ {
+  "word": "a",
+  "start": 2.52,
+  "end": 2.66
+ },
+ {
+  "word": "cat",
+  "start": 2.68,
+  "end": 3.02
+ },
+ {
+  "word": "into",
+  "start": 3.04,
+  "end": 3.22
+ },
+ {
+  "word": "a",
+  "start": 3.24,
+  "end": 3.38
+ },
+ {
+  "word": "spy.",
+  "start": 3.4,
+  "end": 3.78
+ },
+ {
+  "word": "The",
+  "start": 3.8,
+  "end": 3.98
+ },
+ {
+  "word": "idea",
+  "start": 4.0,
+  "end": 4.3
+ },
+ {
+  "word": "was",
+  "start": 4.32,
+  "end": 4.5
+ },
+ {
+  "word": "genius.",
+  "start": 4.52,
+  "end": 5.044
+ },
+ {
+  "word": "Nobody",
+  "start": 5.23,
+  "end": 5.42
+ },
+ {
+  "word": "looks",
+  "start": 5.44,
+  "end": 5.66
+ },
+ {
+  "word": "twice",
+  "start": 5.68,
+  "end": 5.9
+ },
+ {
+  "word": "at",
+  "start": 5.92,
+  "end": 6.02
+ },
+ {
+  "word": "a",
+  "start": 6.04,
+  "end": 6.14
+ },
+ {
+  "word": "cat.",
+  "start": 6.16,
+  "end": 6.349
+ },
+ {
+  "word": "So",
+  "start": 6.4,
+  "end": 6.54
+ },
+ {
+  "word": "they",
+  "start": 6.56,
+  "end": 6.693
+ },
+ {
+  "word": "hid",
+  "start": 6.713,
+  "end": 6.82
+ },
+ {
+  "word": "a",
+  "start": 6.84,
+  "end": 6.9
+ },
+ {
+  "word": "microphone",
+  "start": 6.92,
+  "end": 7.34
+ },
+ {
+  "word": "in",
+  "start": 7.36,
+  "end": 7.46
+ },
+ {
+  "word": "its",
+  "start": 7.48,
+  "end": 7.62
+ },
+ {
+  "word": "ear,",
+  "start": 7.64,
+  "end": 7.933
+ },
+ {
+  "word": "a",
+  "start": 8.04,
+  "end": 8.09
+ },
+ {
+  "word": "battery",
+  "start": 8.08,
+  "end": 8.38
+ },
+ {
+  "word": "in",
+  "start": 8.4,
+  "end": 8.5
+ },
+ {
+  "word": "its",
+  "start": 8.52,
+  "end": 8.7
+ },
+ {
+  "word": "chest,",
+  "start": 8.72,
+  "end": 8.94
+ },
+ {
+  "word": "and",
+  "start": 8.96,
+  "end": 9.014
+ },
+ {
+  "word": "an",
+  "start": 9.12,
+  "end": 9.272
+ },
+ {
+  "word": "antenna",
+  "start": 9.292,
+  "end": 9.66
+ },
+ {
+  "word": "in",
+  "start": 9.68,
+  "end": 9.78
+ },
+ {
+  "word": "its",
+  "start": 9.8,
+  "end": 9.98
+ },
+ {
+  "word": "tail!",
+  "start": 10.0,
+  "end": 10.295
+ },
+ {
+  "word": "One",
+  "start": 10.5,
+  "end": 10.62
+ },
+ {
+  "word": "problem.",
+  "start": 10.64,
+  "end": 11.123
+ },
+ {
+  "word": "It",
+  "start": 11.16,
+  "end": 11.26
+ },
+ {
+  "word": "was",
+  "start": 11.28,
+  "end": 11.42
+ },
+ {
+  "word": "a",
+  "start": 11.44,
+  "end": 11.54
+ },
+ {
+  "word": "cat.",
+  "start": 11.56,
+  "end": 11.803
+ },
+ {
+  "word": "Sit!",
+  "start": 12.08,
+  "end": 12.417
+ },
+ {
+  "word": "No.",
+  "start": 12.7,
+  "end": 12.933
+ },
+ {
+  "word": "Go",
+  "start": 13.1,
+  "end": 13.26
+ },
+ {
+  "word": "left!",
+  "start": 13.28,
+  "end": 13.521
+ },
+ {
+  "word": "It",
+  "start": 13.83,
+  "end": 13.88
+ },
+ {
+  "word": "went",
+  "start": 13.84,
+  "end": 14.06
+ },
+ {
+  "word": "right.",
+  "start": 14.08,
+  "end": 14.303
+ },
+ {
+  "word": "It",
+  "start": 14.44,
+  "end": 14.58
+ },
+ {
+  "word": "got",
+  "start": 14.6,
+  "end": 14.82
+ },
+ {
+  "word": "bored.",
+  "start": 14.84,
+  "end": 15.218
+ },
+ {
+  "word": "It",
+  "start": 15.36,
+  "end": 15.41
+ },
+ {
+  "word": "got",
+  "start": 15.4,
+  "end": 15.58
+ },
+ {
+  "word": "hungry.",
+  "start": 15.6,
+  "end": 16.037
+ },
+ {
+  "word": "It",
+  "start": 16.21,
+  "end": 16.26
+ },
+ {
+  "word": "wandered",
+  "start": 16.24,
+  "end": 16.54
+ },
+ {
+  "word": "off",
+  "start": 16.56,
+  "end": 16.7
+ },
+ {
+  "word": "to",
+  "start": 16.72,
+  "end": 16.82
+ },
+ {
+  "word": "find",
+  "start": 16.84,
+  "end": 17.06
+ },
+ {
+  "word": "lunch.",
+  "start": 17.08,
+  "end": 17.58
+ },
+ {
+  "word": "Years",
+  "start": 17.6,
+  "end": 17.9
+ },
+ {
+  "word": "of",
+  "start": 17.92,
+  "end": 18.06
+ },
+ {
+  "word": "training.",
+  "start": 18.08,
+  "end": 18.442
+ },
+ {
+  "word": "Finally...",
+  "start": 18.74,
+  "end": 19.093
+ },
+ {
+  "word": "the",
+  "start": 19.28,
+  "end": 19.33
+ },
+ {
+  "word": "big",
+  "start": 19.32,
+  "end": 19.66
+ },
+ {
+  "word": "day.",
+  "start": 19.68,
+  "end": 19.843
+ },
+ {
+  "word": "Two",
+  "start": 20.019,
+  "end": 20.138
+ },
+ {
+  "word": "men.",
+  "start": 20.158,
+  "end": 20.569
+ },
+ {
+  "word": "One",
+  "start": 20.748,
+  "end": 20.898
+ },
+ {
+  "word": "park",
+  "start": 20.918,
+  "end": 21.138
+ },
+ {
+  "word": "bench.",
+  "start": 21.158,
+  "end": 21.549
+ },
+ {
+  "word": "Very",
+  "start": 21.748,
+  "end": 21.898
+ },
+ {
+  "word": "suspicious.",
+  "start": 21.918,
+  "end": 22.538
+ },
+ {
+  "word": "The",
+  "start": 22.558,
+  "end": 22.699
+ },
+ {
+  "word": "van",
+  "start": 22.719,
+  "end": 22.938
+ },
+ {
+  "word": "door",
+  "start": 22.958,
+  "end": 23.218
+ },
+ {
+  "word": "opens.",
+  "start": 23.239,
+  "end": 23.636
+ },
+ {
+  "word": "Go,",
+  "start": 23.828,
+  "end": 23.898
+ },
+ {
+  "word": "agent.",
+  "start": 23.918,
+  "end": 24.353
+ },
+ {
+  "word": "GO!",
+  "start": 24.438,
+  "end": 24.738
+ },
+ {
+  "word": "The",
+  "start": 24.759,
+  "end": 24.828
+ },
+ {
+  "word": "cat",
+  "start": 24.958,
+  "end": 25.178
+ },
+ {
+  "word": "steps",
+  "start": 25.199,
+  "end": 25.538
+ },
+ {
+  "word": "out...",
+  "start": 25.558,
+  "end": 25.736
+ },
+ {
+  "word": "looks",
+  "start": 25.898,
+  "end": 26.058
+ },
+ {
+  "word": "around...",
+  "start": 26.078,
+  "end": 26.418
+ },
+ {
+  "word": "and",
+  "start": 26.438,
+  "end": 26.618
+ },
+ {
+  "word": "walks",
+  "start": 26.638,
+  "end": 26.938
+ },
+ {
+  "word": "straight",
+  "start": 26.958,
+  "end": 27.258
+ },
+ {
+  "word": "into",
+  "start": 27.278,
+  "end": 27.418
+ },
+ {
+  "word": "the",
+  "start": 27.438,
+  "end": 27.538
+ },
+ {
+  "word": "road.",
+  "start": 27.558,
+  "end": 27.81
+ },
+ {
+  "word": "TAXI!",
+  "start": 27.998,
+  "end": 28.453
+ },
+ {
+  "word": "And",
+  "start": 28.473,
+  "end": 28.562
+ },
+ {
+  "word": "as",
+  "start": 28.763,
+  "end": 28.813
+ },
+ {
+  "word": "the",
+  "start": 28.833,
+  "end": 28.933
+ },
+ {
+  "word": "story",
+  "start": 28.953,
+  "end": 29.253
+ },
+ {
+  "word": "goes...",
+  "start": 29.273,
+  "end": 29.611
+ },
+ {
+  "word": "that",
+  "start": 29.633,
+  "end": 29.773
+ },
+ {
+  "word": "was",
+  "start": 29.793,
+  "end": 29.973
+ },
+ {
+  "word": "the",
+  "start": 29.993,
+  "end": 30.093
+ },
+ {
+  "word": "whole",
+  "start": 30.113,
+  "end": 30.293
+ },
+ {
+  "word": "mission.",
+  "start": 30.313,
+  "end": 30.645
+ },
+ {
+  "word": "Ten",
+  "start": 30.843,
+  "end": 31.013
+ },
+ {
+  "word": "feet.",
+  "start": 31.033,
+  "end": 31.281
+ },
+ {
+  "word": "But",
+  "start": 31.573,
+  "end": 31.623
+ },
+ {
+  "word": "relax!",
+  "start": 31.593,
+  "end": 32.629
+ },
+ {
+  "word": "A",
+  "start": 32.649,
+  "end": 32.699
+ },
+ {
+  "word": "CIA",
+  "start": 32.709,
+  "end": 32.789
+ },
+ {
+  "word": "man",
+  "start": 32.809,
+  "end": 32.933
+ },
+ {
+  "word": "later",
+  "start": 32.953,
+  "end": 33.253
+ },
+ {
+  "word": "swore",
+  "start": 33.273,
+  "end": 33.533
+ },
+ {
+  "word": "the",
+  "start": 33.553,
+  "end": 33.653
+ },
+ {
+  "word": "cat",
+  "start": 33.673,
+  "end": 33.853
+ },
+ {
+  "word": "was",
+  "start": 33.873,
+  "end": 34.029
+ },
+ {
+  "word": "fine.",
+  "start": 34.049,
+  "end": 34.196
+ },
+ {
+  "word": "They",
+  "start": 34.363,
+  "end": 34.413
+ },
+ {
+  "word": "took",
+  "start": 34.393,
+  "end": 34.493
+ },
+ {
+  "word": "the",
+  "start": 34.513,
+  "end": 34.613
+ },
+ {
+  "word": "gadgets",
+  "start": 34.633,
+  "end": 35.013
+ },
+ {
+  "word": "out,",
+  "start": 35.033,
+  "end": 35.173
+ },
+ {
+  "word": "and",
+  "start": 35.193,
+  "end": 35.256
+ },
+ {
+  "word": "it",
+  "start": 35.326,
+  "end": 35.413
+ },
+ {
+  "word": "lived",
+  "start": 35.433,
+  "end": 35.653
+ },
+ {
+  "word": "a",
+  "start": 35.673,
+  "end": 35.813
+ },
+ {
+  "word": "long,",
+  "start": 35.833,
+  "end": 36.093
+ },
+ {
+  "word": "happy",
+  "start": 36.113,
+  "end": 36.453
+ },
+ {
+  "word": "life.",
+  "start": 36.473,
+  "end": 36.64
+ },
+ {
+  "word": "The",
+  "start": 36.753,
+  "end": 36.893
+ },
+ {
+  "word": "final",
+  "start": 36.913,
+  "end": 37.213
+ },
+ {
+  "word": "report?",
+  "start": 37.233,
+  "end": 37.514
+ },
+ {
+  "word": "Cats",
+  "start": 37.534,
+  "end": 38.034
+ },
+ {
+  "word": "can",
+  "start": 38.054,
+  "end": 38.274
+ },
+ {
+  "word": "be",
+  "start": 38.294,
+  "end": 38.434
+ },
+ {
+  "word": "trained...",
+  "start": 38.454,
+  "end": 38.753
+ },
+ {
+  "word": "but",
+  "start": 38.774,
+  "end": 38.874
+ },
+ {
+  "word": "it's",
+  "start": 38.894,
+  "end": 39.114
+ },
+ {
+  "word": "not",
+  "start": 39.134,
+  "end": 39.354
+ },
+ {
+  "word": "practical.",
+  "start": 39.374,
+  "end": 39.889
+ },
+ {
+  "word": "Which",
+  "start": 40.054,
+  "end": 40.104
+ },
+ {
+  "word": "is",
+  "start": 40.094,
+  "end": 40.194
+ },
+ {
+  "word": "exactly",
+  "start": 40.214,
+  "end": 40.714
+ },
+ {
+  "word": "what",
+  "start": 40.734,
+  "end": 40.834
+ },
+ {
+  "word": "a",
+  "start": 40.854,
+  "end": 40.904
+ },
+ {
+  "word": "spy",
+  "start": 40.894,
+  "end": 41.114
+ },
+ {
+  "word": "cat",
+  "start": 41.134,
+  "end": 41.354
+ },
+ {
+  "word": "would",
+  "start": 41.374,
+  "end": 41.514
+ },
+ {
+  "word": "want",
+  "start": 41.534,
+  "end": 41.674
+ },
+ {
+  "word": "you",
+  "start": 41.694,
+  "end": 41.759
+ },
+ {
+  "word": "to",
+  "start": 41.814,
+  "end": 41.954
+ },
+ {
+  "word": "think.",
+  "start": 41.974,
+  "end": 42.174
+ }
+]

@@ -5,7 +5,7 @@ S, c = [], []
 for w in json.load(open(ROOT + "/voice/words.json")):
     c.append(w)
     if w["word"][-1] in ".!?": S.append(c); c = []
-at = lambda i, j=0: S[i][j]["start"]; end = lambda i: S[i][-1]["end"]; cut = lambda i: (end(i - 1) + at(i)) / 2 if i else 0
+at = lambda i, j=0: S[i][min(j, len(S[i]) - 1)]["start"]; end = lambda i: S[i][-1]["end"]; cut = lambda i: (end(i - 1) + at(i)) / 2 if i else 0
 DUR = round((end(len(S) - 1) + 0.8) * 30) / 30; N = int(DUR * SR); music, sfx = np.zeros(N), np.zeros(N); BT = 60 / 118
 def tuba(m, d=0.3): n = int(d * SR); t = tt(n); f = m2f(m); return lp(sum(np.sin(2 * np.pi * f * k * t) / k for k in (1, 2, 3, 4)), 700) * env(n, 0.02, 0.08)
 def fife(m, d): return flute(m, d, 0.45)

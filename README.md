@@ -17,6 +17,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
 | 29/12 ore 19:30 | [He Flew to the Wrong Country. "By Accident." ✈️](#wrongway) |
 | 29/12 ore 22:30 | [The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️](#catspy) |
+| 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -384,6 +385,34 @@ The project (Acoustic Kitty) was real. The taxi part is the story a former CIA o
 Tag
 ```
 acoustic kitty, cia cat, spy cat, cia, cold war, weird history, funny history, history shorts, animation, cats, true story
+```
+
+---
+
+<a name="hippo"></a>
+
+## 30/12 ore 15:30
+### Congress Almost Filled America With Hippos 🦛🥓
+
+<img src="img/hippo.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-hippo.mp4)**
+
+Titolo
+```
+Congress Almost Filled America With Hippos 🦛🥓
+```
+Descrizione
+```
+In 1910 America was short of meat, and a congressman had a plan: fill the rivers with hippos, then eat them. The newspapers called it "lake cow bacon". It never happened... but seventy years later, somebody else tried.
+
+True story: the American Hippo bill of 1910, and the wild hippos of Colombia.
+
+#shorts #history #truestory #hippo #animation
+```
+Tag
+```
+hippo, american hippo bill, lake cow bacon, colombia hippos, weird history, true story, history shorts, funny history, animation, animals
 ```
 
 ---

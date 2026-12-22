@@ -2,9 +2,9 @@
 Voluto da Andrea (22/12 22:39): studiare Rick in ogni aspetto, anche i flop dell'inizio; battute che si somigliano; hook; nicchia; prove a vuoto votate da critico e spettatori; plugin e skill utili; Blender.
 Regole: niente pubblicazioni, niente render completi, niente voci a pagamento, niente domande (dorme). Commit e push a ogni passo. Chi riprende parte dal primo punto non spuntato.
 
-- [ ] 1. Tutti i video di Rick: titolo, data, durata, views -> `rick_video.csv`; quando e' cambiato e perche' i primi floppavano -> `01_la_storia_di_rick.md`
-- [ ] 2. Copioni di Rick (hit e flop) smontati frase per frase: struttura, battute, parole, finali -> `02_copioni.md`
-- [ ] 3. I nostri copioni contro i suoi: quali battute e schemi ripetiamo -> `03_noi_ci_ripetiamo.md`
+- [x] 1. Tutti i video di Rick: titolo, data, durata, views -> `rick_video.csv`; quando e' cambiato e perche' i primi floppavano -> `01_la_storia_di_rick.md`
+- [x] 2. Copioni di Rick (hit e flop) smontati frase per frase: struttura, battute, parole, finali -> `02_copioni.md`
+- [x] 3. I nostri copioni contro i suoi: quali battute e schemi ripetiamo -> `03_noi_ci_ripetiamo.md`
 - [ ] 4. Camera, inquadrature, sfondi, personaggi, luce: misure sui suoi video -> `04_regia_e_mondo.md`
 - [ ] 5. Musica, effetti e voce di Rick -> `05_suono.md`
 - [ ] 6. Come si fanno gli hook: fonti e regole -> `06_hook.md` + aggiornare agents/hook_master.md

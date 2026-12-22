@@ -31,6 +31,9 @@ Also make each video look different from our last one: new sets, new palette, ne
 
 ## Daily cycle (one video)
 1. CREATIVO: take the first story in agents/IDEE.md that is not in REGISTRO.md. If fewer than 3 are left, run agents/creativo.md as a subagent.
+   STORIES (Andrea, 22/12: "even if it is not completely true or half fantasy the story is fine, you can create them yourself, as long as they are engaging"):
+   legends, disputed and half-true stories are fine (e.g. coffee/Gustav III): in the description write "as the story goes" / "legend says".
+   Fully invented stories are fine too, but as open fiction ("What if...", "Imagine...", like Ricks' teleportation video): never tagged #truestory or "True story".
 2. CREATORE:
    - Script ~150-165 words, 45-52 s, following GUIDA_STILE.md, in <name>/script.txt + SCRIPT.md (facts + sources).
    - Voice (Andrea, night of 21/12: "use the free voice you like best until we have ElevenLabs"): `python3 agents/tts.py <name>/script.txt <name>/voice am_fenrir 1.12`.

@@ -28,6 +28,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 31/12 ore 19:30 | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
 | 31/12 ore 22:30 | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
 | 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
+| 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -703,6 +704,34 @@ True story: the Cadaver Synod, the trial of Pope Formosus. (The dialogue is ours
 Tag
 ```
 cadaver synod, pope formosus, dead pope trial, weird history, true story, medieval, rome, history shorts, dark history, funny history, animation
+```
+
+---
+
+<a name="fakeland"></a>
+
+## 1/1 ore 19:30
+### He Sold a Country That Didn't Exist 🏝️💰
+
+<img src="img/fakeland.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-fakeland.mp4)**
+
+Titolo
+```
+He Sold a Country That Didn't Exist 🏝️💰
+```
+Descrizione
+```
+London, 1821. A soldier arrives with a map, a flag and a 350-page guidebook to a wonderful country called Poyais. There was just one small problem.
+
+True story: Gregor MacGregor and the Poyais scheme. (The dialogue is ours.)
+
+#shorts #history #truestory #scam #animation
+```
+Tag
+```
+gregor macgregor, poyais, fake country, biggest scam, con man, weird history, true story, history shorts, funny history, animation
 ```
 
 ---

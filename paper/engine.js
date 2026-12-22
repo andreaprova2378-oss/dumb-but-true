@@ -13,6 +13,8 @@ export const back = (x) => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * (
 export const hh = (i, s = 0) => { const v = Math.sin(i * 127.1 + s * 311.7) * 43758.5453; return v - Math.floor(v); };
 export const mixc = (a, b, t) => "#" + new THREE.Color(a).convertLinearToSRGB().lerp(new THREE.Color(b).convertLinearToSRGB(), t).convertSRGBToLinear().getHexString();
 export const LINE = "#40263a";
+/** clean look (no paper: no grain, no edges, no white sticker border, whip transitions): a video imports ../clean.js before the engine */
+const CLEAN = !!globalThis.CLEAN;
 
 // ---------------- canvas textures ----------------
 const texs = new Map();
@@ -30,6 +32,7 @@ export const tex = (key, w, h, draw, repeat) => {
 const evict = (keep = 26) => { const ks = [...texs.keys()].filter((k) => k[0] === "P"); for (const k of ks.slice(0, Math.max(0, ks.length - keep))) { const t = texs.get(k); t.dispose(); t.image.width = t.image.height = 0; texs.delete(k); } };
 /** gouache-like mottling: soft strokes around a base colour */
 export const gouache = (g, w, h, base, n = 260, amt = 0.1, seed = 1, long = 1) => {
+  if (CLEAN) amt *= 0.3;
   g.fillStyle = base; g.fillRect(0, 0, w, h);
   for (let i = 0; i < n; i++) {
     const x = hh(i, seed) * w, y = hh(i, seed + 1) * h, r = (0.03 + 0.09 * hh(i, seed + 2)) * w, l = hh(i, seed + 3) > 0.5;
@@ -45,7 +48,7 @@ const grainTex = () => tex("grain", 512, 512, (g) => {
 }, true);
 
 // ---------------- paper material ----------------
-const U = { uGrain: { value: null }, uGrainAmt: { value: 0.16 } };
+const U = { uGrain: { value: null }, uGrainAmt: { value: CLEAN ? 0 : 0.16 }, uEdge: { value: CLEAN ? 0 : 1 } };
 export const paper = (opt = {}) => {
   U.uGrain.value ??= grainTex();
   const m = new THREE.MeshLambertMaterial({ vertexColors: true, ...opt, side: opt.side ?? THREE.FrontSide });
@@ -58,13 +61,14 @@ export const paper = (opt = {}) => {
         wp = instanceMatrix * wp; wn = mat3(instanceMatrix) * wn;
         #endif
         vWP = (modelMatrix * wp).xyz; vWN = normalize(mat3(modelMatrix) * wn);`);
-    sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec4 vF; varying vec3 vWP; varying vec3 vWN; uniform sampler2D uGrain; uniform float uGrainAmt;")
+    sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec4 vF; varying vec3 vWP; varying vec3 vWN; uniform sampler2D uGrain; uniform float uGrainAmt, uEdge;")
       .replace("#include <color_fragment>", `#include <color_fragment>
         vec3 an = abs(vWN); vec2 guv = an.y > .6 ? vWP.xz : an.x > an.z ? vWP.zy : vWP.xy;
         float dist = length(vWP - cameraPosition);
         float gs = dist < 6. ? 1.6 : dist < 25. ? .5 : .12;
         diffuseColor.rgb *= 1.0 + (texture2D(uGrain, guv * gs).r - .5) * uGrainAmt * 2.;
-        if (vF.z > 0.) {                                   // cut-paper edge: thin dark outline, pale worn rim inside it
+        if (uEdge < .5) { float fr = 1. - abs(dot(normalize(cameraPosition - vWP), vWN)); diffuseColor.rgb = diffuseColor.rgb * (.86 + .2 * vWN.y) + vec3(.16, .13, .1) * fr * fr * fr; diffuseColor.rgb = pow(diffuseColor.rgb, vec3(1.08)); }
+        if (vF.z > 0. && uEdge > .5) {                                   // cut-paper edge: thin dark outline, pale worn rim inside it
           vec2 q = min(vF.xy, vF.zw - vF.xy); float e = min(q.x, q.y), px = max(fwidth(vF.x), fwidth(vF.y));
           float lw = max(.012, px * 1.1), rim = max(.05, px * 3.2);
           diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.22 + .05, (1. - smoothstep(rim * .5, rim, e)) * .75);
@@ -106,7 +110,7 @@ export const sheet = (pts, h, col, y0 = 0) => {
 
 // ---------------- cards (cut-out drawings) ----------------
 /** white sticker border + paper shading around whatever draw() paints */
-export const sticker = (key, w, h, draw, border = 13, s = 1) => tex(`${key}@${s}`, w * s, h * s, (g) => {
+export const sticker = (key, w, h, draw, border = 13, s = 1) => (CLEAN && (border = 0), tex)(`${key}@${s}`, w * s, h * s, (g) => {
   const a = document.createElement("canvas"); a.width = w * s; a.height = h * s; const q = a.getContext("2d"); q.scale(s, s); q.lineJoin = q.lineCap = "round"; draw(q, w, h);
   q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = "source-atop";
   const gr = q.createLinearGradient(0, 0, w * s, h * s * 0.35); gr.addColorStop(0, "rgba(255,240,205,.14)"); gr.addColorStop(0.45, "rgba(255,255,255,0)"); gr.addColorStop(1, "rgba(60,20,80,.2)"); q.fillStyle = gr; q.fillRect(0, 0, w * s, h * s);
@@ -214,6 +218,8 @@ export const puppet = (g, o, p) => {
   if (o.hair === "wig") { for (const s of [-1, 1]) for (let k = 0; k < 3; k++) { ell(g, 350 + s * (172 + k * 3), 262 + k * 52, 40, 30); ink(g, hc, 7); } g.beginPath(); g.moveTo(180, 262); g.bezierCurveTo(150, 60, 550, 60, 520, 262); g.bezierCurveTo(480, 200, 430, 186, 350, 188); g.bezierCurveTo(270, 186, 220, 200, 180, 262); g.closePath(); ink(g, hc); }
   if (o.hat === "tricorn") { g.beginPath(); g.moveTo(222, 170); g.bezierCurveTo(230, 40, 470, 40, 478, 170); g.closePath(); ink(g, o.hatCol); g.beginPath(); g.moveTo(120, 196); g.quadraticCurveTo(190, 84, 350, 176); g.quadraticCurveTo(510, 84, 580, 196); g.quadraticCurveTo(470, 214, 350, 206); g.quadraticCurveTo(230, 214, 120, 196); g.closePath(); ink(g, o.hatCol); g.beginPath(); g.moveTo(134, 188); g.quadraticCurveTo(200, 104, 350, 188); g.quadraticCurveTo(500, 104, 566, 188); g.strokeStyle = o.hatTrim ?? "#f2c53d"; g.lineWidth = 8; g.stroke(); }
   if (o.hat === "round") { g.beginPath(); g.moveTo(228, 196); g.bezierCurveTo(232, 84, 468, 84, 472, 196); g.closePath(); ink(g, o.hatCol); g.fillStyle = o.hatTrim ?? "#c98a2a"; g.fillRect(232, 162, 236, 26); ell(g, 350, 200, 236, 30); ink(g, o.hatCol); }
+  if (o.hat === "crown") { g.beginPath(); g.moveTo(212, 214); for (const [x, y] of [[188, 70], [262, 138], [306, 40], [350, 126], [394, 40], [438, 138], [512, 70]]) g.lineTo(x, y); g.lineTo(488, 214); g.quadraticCurveTo(350, 176, 212, 214); g.closePath(); ink(g, "#ffc83a"); for (const [x, y] of [[188, 66], [306, 36], [394, 36], [512, 66]]) { ell(g, x, y, 17, 17); ink(g, "#e2483d", 6); } ell(g, 350, 164, 16, 18); ink(g, "#5fb8d8", 6); }
+  if (o.plume) { g.beginPath(); g.moveTo(438, 176); g.bezierCurveTo(470, 30, 610, 10, 640, 96); g.bezierCurveTo(600, 80, 560, 110, 548, 158); g.bezierCurveTo(520, 190, 470, 196, 438, 176); g.closePath(); ink(g, o.plume, 8); }
   if (o.hat === "bonnet") { g.beginPath(); g.moveTo(170, 330); g.bezierCurveTo(130, 50, 570, 50, 530, 330); g.bezierCurveTo(500, 220, 440, 186, 350, 186); g.bezierCurveTo(260, 186, 200, 220, 170, 330); g.closePath(); ink(g, o.hatCol); for (let k = 0; k < 9; k++) { ell(g, 184 + k * 41.5, 262 - 74 * Math.sin((k / 8) * Math.PI), 24, 18); ink(g, "#fffdf5", 5); } }
   if (o.hair === "helmet") { g.beginPath(); g.moveTo(180, 236); g.bezierCurveTo(180, 50, 520, 50, 520, 236); g.closePath(); ink(g, o.hatCol ?? "#f4c23c"); rr(g, 160, 218, 380, 34, 17); ink(g, o.hatCol ?? "#f4c23c"); g.beginPath(); g.moveTo(350, 92); g.lineTo(350, 216); ink(g, null, 8); }
   if (o.hair === "cap") { g.beginPath(); g.moveTo(182, 240); g.bezierCurveTo(180, 74, 520, 74, 518, 240); g.closePath(); ink(g, o.scarf); rr(g, 210, 222, 330, 34, 17); ink(g, mixc(o.scarf, "#301040", 0.25)); }
@@ -319,11 +325,12 @@ export class Film {
       const A = t < a.from + D * 0.5 && i > 0 ? this.acts[i - 1] : a, B = A === a ? n : a, u = clamp((t - (B.from - D * 0.5)) / D), pg = this.prev.getContext("2d");
       const other = A === a ? B : A; this.render(other, t, pg);
       const from = A === a ? g : pg, to = A === a ? pg : g, dirn = i % 2 ? 1 : -1;
+      if (CLEAN) { const e = smooth(u), sh = (e < 0.5 ? -1 : 1) * dirn, d = e < 0.5 ? e * 2 : (1 - e) * 2, src = e < 0.5 ? from : to, k = this.tmp ??= Object.assign(document.createElement("canvas"), { width: W, height: H }), q = k.getContext("2d"), off = d * d * W * 0.55; q.globalCompositeOperation = "source-over"; q.globalAlpha = 1; q.drawImage(src.canvas, 0, 0); const n = 14; for (let j = 0; j < n; j++) { const x = sh * (off + (j / n - 0.5) * off * 0.8), z = 1 + 0.12 * d; g.globalAlpha = 1 / (j + 1); const X = ((x % W) + W) % W; for (const ox of [X - W, X]) g.drawImage(k, ox - (z - 1) * W / 2, -(z - 1) * H / 2, W * z, H * z); } g.globalAlpha = 1; } else {
       const tmp = this.tmp ??= Object.assign(document.createElement("canvas"), { width: W, height: H }), q = tmp.getContext("2d"); q.globalCompositeOperation = "source-over"; q.drawImage(from.canvas, 0, 0);
       g.drawImage(to.canvas, 0, 0);
       const x0 = lerp(-260, W + 260, smooth(u)), X = (x) => dirn > 0 ? x : W - x, edge = (off) => { const r = []; for (let y = -20; y <= H + 20; y += 24) r.push([X(x0 + off + 46 * (hh(y + i * 7, off) - 0.5) + 60 * Math.sin(y * 0.004 + i)), y]); return r; };
       const poly = (c, off) => { const e = edge(off); c.beginPath(); c.moveTo(X(W + 700), -20); e.forEach(([x, y]) => c.lineTo(x, y)); c.lineTo(X(W + 700), H + 20); c.closePath(); };
-      g.save(); g.shadowColor = "rgba(30,10,40,.55)"; g.shadowBlur = 40; poly(g, -34); g.fillStyle = "#fff6e4"; g.fill(); g.restore(); g.save(); poly(g, 12); g.clip(); g.drawImage(tmp, 0, 0); g.restore();
+      g.save(); g.shadowColor = "rgba(30,10,40,.55)"; g.shadowBlur = 40; poly(g, -34); g.fillStyle = "#fff6e4"; g.fill(); g.restore(); g.save(); poly(g, 12); g.clip(); g.drawImage(tmp, 0, 0); g.restore(); }
     }
     const v = this.vig ??= (() => { const c = document.createElement("canvas"); c.width = W; c.height = H; const q = c.getContext("2d"), r = q.createRadialGradient(W / 2, H * 0.47, H * 0.3, W / 2, H * 0.47, H * 0.66); r.addColorStop(0, "rgba(40,10,60,0)"); r.addColorStop(1, "rgba(40,10,60,.42)"); q.fillStyle = r; q.fillRect(0, 0, W, H); return c; })();
     g.drawImage(v, 0, 0);

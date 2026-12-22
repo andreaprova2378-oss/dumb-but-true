@@ -1,4 +1,5 @@
 // "They Drilled One Hole and the Lake Disappeared" (Lake Peigneur, Louisiana, 20 November 1980). Facts: ../../lake/SCRIPT.md
+import "../clean.js";
 import { THREE, Film, V, box, quad, sheet, paper, merged, tex, gouache, sticker, actor, handAt, blinkAt, hh, clamp, lerp, smooth, ramp, back, mixc, LINE, W } from "../engine.js";
 import { timing, talk, scene, groups, G, M, Bag, flat, noEdge, scaleUV, T, puffs, sky, clouds, E, blend, signT, prepCone, gullT } from "../kit.js";
 import WORDS from "../../lake/voice/words.json";

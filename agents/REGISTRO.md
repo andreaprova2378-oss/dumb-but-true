@@ -19,3 +19,4 @@
 | 22/12 | meat — It Rained Meat. Two Guys Tasted It. (Kentucky 1876) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.3 (prima delle correzioni) | 60% |
 | 22/12 | maple — They Stole 18 Million Dollars of Maple Syrup (Quebec 2011-12) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |
 | 22/12 | coffee — The King Who Tried to Prove Coffee Kills (Gustav III) — in lavorazione (bonus) | Kokoro am_fenrir | in lavorazione (bonus) | - | - |
+| 22/12 | ghost — Four Men Lifted a Tank. It Was a Balloon. (Ghost Army 1944-45) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |

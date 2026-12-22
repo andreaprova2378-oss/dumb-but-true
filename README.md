@@ -9,6 +9,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 25/12 ore 13:30 | [Two Armies Stopped a War for Christmas 🎄⚽](#truce) |
 | 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
 | 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
+| 26/12 ore 13:30 | [He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦](#lemon) |
 | 26/12 ore 19:30 | [He Won the Olympic Marathon. By Car. 🚗🏃](#marathon) |
 | 26/12 ore 22:30 | [This Monkey Had a Real Railway Job 🐒🚂](#jack) |
 | 27/12 ore 19:30 | [It Rained Meat. Two Guys Tasted It. 🥩☔](#meat) |
@@ -168,6 +169,34 @@ Based on the true story of the chess automaton, 1770-1854. The Napoleon match is
 Tag
 ```
 true story, chess robot, mechanical turk, napoleon, chess, automaton, ai history, weird history, history shorts, animation
+```
+
+---
+
+<a name="lemon"></a>
+
+## 26/12 ore 13:30
+### He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦
+
+<img src="img/lemon.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-lemon.mp4)**
+
+Titolo
+```
+He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦
+```
+Descrizione
+```
+No mask. No hat. He even smiled at the cameras, because he was sure he was invisible. The reason is so wrong that two scientists studied it.
+
+True story from 1995. (The dialogue is ours.)
+
+#shorts #truestory #funny #psychology #animation
+```
+Tag
+```
+dumbest criminal, lemon juice robber, bank robbery, dunning kruger, i wore the juice, true story, funny story, weird story, psychology, animation
 ```
 
 ---

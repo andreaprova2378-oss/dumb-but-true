@@ -1,0 +1,867 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.1
+ },
+ {
+  "word": "country",
+  "start": 0.12,
+  "end": 0.54
+ },
+ {
+  "word": "deleted",
+  "start": 0.56,
+  "end": 0.98
+ },
+ {
+  "word": "a",
+  "start": 1.0,
+  "end": 1.091
+ },
+ {
+  "word": "Friday.",
+  "start": 1.22,
+  "end": 1.527
+ },
+ {
+  "word": "People",
+  "start": 1.75,
+  "end": 1.9
+ },
+ {
+  "word": "went",
+  "start": 1.92,
+  "end": 2.06
+ },
+ {
+  "word": "to",
+  "start": 2.08,
+  "end": 2.14
+ },
+ {
+  "word": "bed",
+  "start": 2.16,
+  "end": 2.34
+ },
+ {
+  "word": "on",
+  "start": 2.36,
+  "end": 2.557
+ },
+ {
+  "word": "Thursday...",
+  "start": 2.63,
+  "end": 3.1
+ },
+ {
+  "word": "and",
+  "start": 3.12,
+  "end": 3.3
+ },
+ {
+  "word": "woke",
+  "start": 3.32,
+  "end": 3.58
+ },
+ {
+  "word": "up",
+  "start": 3.6,
+  "end": 3.74
+ },
+ {
+  "word": "on",
+  "start": 3.76,
+  "end": 3.9
+ },
+ {
+  "word": "SATURDAY!",
+  "start": 3.92,
+  "end": 4.56
+ },
+ {
+  "word": "It's",
+  "start": 4.74,
+  "end": 5.038
+ },
+ {
+  "word": "2011.",
+  "start": 5.058,
+  "end": 5.538
+ },
+ {
+  "word": "Samoa",
+  "start": 5.73,
+  "end": 6.02
+ },
+ {
+  "word": "is",
+  "start": 6.04,
+  "end": 6.14
+ },
+ {
+  "word": "a",
+  "start": 6.16,
+  "end": 6.26
+ },
+ {
+  "word": "tiny",
+  "start": 6.28,
+  "end": 6.62
+ },
+ {
+  "word": "island,",
+  "start": 6.64,
+  "end": 6.875
+ },
+ {
+  "word": "right",
+  "start": 7.11,
+  "end": 7.22
+ },
+ {
+  "word": "next",
+  "start": 7.24,
+  "end": 7.447
+ },
+ {
+  "word": "to",
+  "start": 7.467,
+  "end": 7.54
+ },
+ {
+  "word": "the",
+  "start": 7.56,
+  "end": 7.62
+ },
+ {
+  "word": "line",
+  "start": 7.64,
+  "end": 7.82
+ },
+ {
+  "word": "where",
+  "start": 7.84,
+  "end": 7.94
+ },
+ {
+  "word": "the",
+  "start": 7.96,
+  "end": 8.06
+ },
+ {
+  "word": "day",
+  "start": 8.08,
+  "end": 8.26
+ },
+ {
+  "word": "changes.",
+  "start": 8.28,
+  "end": 8.423
+ },
+ {
+  "word": "On",
+  "start": 8.607,
+  "end": 8.807
+ },
+ {
+  "word": "the",
+  "start": 8.847,
+  "end": 8.987
+ },
+ {
+  "word": "wrong",
+  "start": 9.007,
+  "end": 9.307
+ },
+ {
+  "word": "side.",
+  "start": 9.327,
+  "end": 9.707
+ },
+ {
+  "word": "So",
+  "start": 9.727,
+  "end": 9.777
+ },
+ {
+  "word": "when",
+  "start": 9.967,
+  "end": 10.067
+ },
+ {
+  "word": "it",
+  "start": 10.087,
+  "end": 10.187
+ },
+ {
+  "word": "was",
+  "start": 10.207,
+  "end": 10.307
+ },
+ {
+  "word": "Friday",
+  "start": 10.327,
+  "end": 10.627
+ },
+ {
+  "word": "in",
+  "start": 10.647,
+  "end": 10.787
+ },
+ {
+  "word": "Samoa,",
+  "start": 10.807,
+  "end": 11.227
+ },
+ {
+  "word": "its",
+  "start": 11.247,
+  "end": 11.467
+ },
+ {
+  "word": "best",
+  "start": 11.487,
+  "end": 11.667
+ },
+ {
+  "word": "customers",
+  "start": 11.687,
+  "end": 12.107
+ },
+ {
+  "word": "were",
+  "start": 12.127,
+  "end": 12.187
+ },
+ {
+  "word": "already",
+  "start": 12.207,
+  "end": 12.507
+ },
+ {
+  "word": "at",
+  "start": 12.527,
+  "end": 12.627
+ },
+ {
+  "word": "the",
+  "start": 12.647,
+  "end": 12.8
+ },
+ {
+  "word": "weekend!",
+  "start": 12.82,
+  "end": 13.087
+ },
+ {
+  "word": "Hello?",
+  "start": 13.267,
+  "end": 13.638
+ },
+ {
+  "word": "Anybody",
+  "start": 13.847,
+  "end": 14.147
+ },
+ {
+  "word": "there?",
+  "start": 14.167,
+  "end": 14.408
+ },
+ {
+  "word": "It's",
+  "start": 14.577,
+  "end": 14.627
+ },
+ {
+  "word": "Saturday,",
+  "start": 14.647,
+  "end": 15.107
+ },
+ {
+  "word": "mate!",
+  "start": 15.127,
+  "end": 15.377
+ },
+ {
+  "word": "We're",
+  "start": 15.487,
+  "end": 15.547
+ },
+ {
+  "word": "at",
+  "start": 15.567,
+  "end": 15.667
+ },
+ {
+  "word": "the",
+  "start": 15.687,
+  "end": 15.827
+ },
+ {
+  "word": "BEACH!",
+  "start": 15.847,
+  "end": 16.188
+ },
+ {
+  "word": "And",
+  "start": 16.208,
+  "end": 16.338
+ },
+ {
+  "word": "when",
+  "start": 16.508,
+  "end": 16.558
+ },
+ {
+  "word": "they",
+  "start": 16.568,
+  "end": 16.668
+ },
+ {
+  "word": "went",
+  "start": 16.688,
+  "end": 16.828
+ },
+ {
+  "word": "back",
+  "start": 16.848,
+  "end": 16.988
+ },
+ {
+  "word": "to",
+  "start": 17.008,
+  "end": 17.104
+ },
+ {
+  "word": "work",
+  "start": 17.128,
+  "end": 17.268
+ },
+ {
+  "word": "on",
+  "start": 17.288,
+  "end": 17.428
+ },
+ {
+  "word": "Monday...",
+  "start": 17.448,
+  "end": 17.978
+ },
+ {
+  "word": "Samoa",
+  "start": 18.238,
+  "end": 18.548
+ },
+ {
+  "word": "was",
+  "start": 18.568,
+  "end": 18.668
+ },
+ {
+  "word": "in",
+  "start": 18.688,
+  "end": 18.828
+ },
+ {
+  "word": "church.",
+  "start": 18.848,
+  "end": 19.228
+ },
+ {
+  "word": "So",
+  "start": 19.248,
+  "end": 19.298
+ },
+ {
+  "word": "the",
+  "start": 19.488,
+  "end": 19.548
+ },
+ {
+  "word": "prime",
+  "start": 19.568,
+  "end": 19.708
+ },
+ {
+  "word": "minister",
+  "start": 19.728,
+  "end": 20.148
+ },
+ {
+  "word": "said,",
+  "start": 20.168,
+  "end": 20.415
+ },
+ {
+  "word": "\"Let's",
+  "start": 20.588,
+  "end": 20.668
+ },
+ {
+  "word": "just",
+  "start": 20.688,
+  "end": 20.828
+ },
+ {
+  "word": "move",
+  "start": 20.848,
+  "end": 21.028
+ },
+ {
+  "word": "the",
+  "start": 21.048,
+  "end": 21.148
+ },
+ {
+  "word": "line!\"",
+  "start": 21.168,
+  "end": 21.431
+ },
+ {
+  "word": "You",
+  "start": 21.648,
+  "end": 21.708
+ },
+ {
+  "word": "can",
+  "start": 21.728,
+  "end": 21.948
+ },
+ {
+  "word": "DO",
+  "start": 21.968,
+  "end": 22.188
+ },
+ {
+  "word": "that?",
+  "start": 22.208,
+  "end": 22.511
+ },
+ {
+  "word": "Apparently!",
+  "start": 22.688,
+  "end": 23.196
+ },
+ {
+  "word": "So",
+  "start": 23.216,
+  "end": 23.516
+ },
+ {
+  "word": "at",
+  "start": 23.536,
+  "end": 23.636
+ },
+ {
+  "word": "midnight,",
+  "start": 23.656,
+  "end": 24.076
+ },
+ {
+  "word": "on",
+  "start": 24.096,
+  "end": 24.196
+ },
+ {
+  "word": "Thursday",
+  "start": 24.216,
+  "end": 24.556
+ },
+ {
+  "word": "the",
+  "start": 24.576,
+  "end": 24.716
+ },
+ {
+  "word": "twenty-ninth,",
+  "start": 24.736,
+  "end": 25.193
+ },
+ {
+  "word": "the",
+  "start": 25.356,
+  "end": 25.406
+ },
+ {
+  "word": "bells",
+  "start": 25.376,
+  "end": 25.676
+ },
+ {
+  "word": "rang,",
+  "start": 25.696,
+  "end": 26.076
+ },
+ {
+  "word": "everybody",
+  "start": 26.096,
+  "end": 26.636
+ },
+ {
+  "word": "cheered...",
+  "start": 26.656,
+  "end": 27.036
+ },
+ {
+  "word": "and",
+  "start": 27.056,
+  "end": 27.106
+ },
+ {
+  "word": "it",
+  "start": 27.216,
+  "end": 27.316
+ },
+ {
+  "word": "was",
+  "start": 27.336,
+  "end": 27.516
+ },
+ {
+  "word": "Saturday",
+  "start": 27.536,
+  "end": 27.916
+ },
+ {
+  "word": "the",
+  "start": 27.936,
+  "end": 28.124
+ },
+ {
+  "word": "thirty-first!",
+  "start": 28.144,
+  "end": 28.844
+ },
+ {
+  "word": "Wait!",
+  "start": 29.057,
+  "end": 29.291
+ },
+ {
+  "word": "My",
+  "start": 29.447,
+  "end": 29.497
+ },
+ {
+  "word": "birthday",
+  "start": 29.487,
+  "end": 29.827
+ },
+ {
+  "word": "is",
+  "start": 29.847,
+  "end": 29.947
+ },
+ {
+  "word": "on",
+  "start": 29.967,
+  "end": 30.107
+ },
+ {
+  "word": "FRIDAY!",
+  "start": 30.127,
+  "end": 30.604
+ },
+ {
+  "word": "Not",
+  "start": 30.837,
+  "end": 30.907
+ },
+ {
+  "word": "this",
+  "start": 30.927,
+  "end": 31.147
+ },
+ {
+  "word": "year.",
+  "start": 31.167,
+  "end": 31.467
+ },
+ {
+  "word": "Do",
+  "start": 31.487,
+  "end": 31.537
+ },
+ {
+  "word": "I",
+  "start": 31.647,
+  "end": 31.747
+ },
+ {
+  "word": "still",
+  "start": 31.767,
+  "end": 31.907
+ },
+ {
+  "word": "get",
+  "start": 31.927,
+  "end": 32.112
+ },
+ {
+  "word": "PAID",
+  "start": 32.247,
+  "end": 32.347
+ },
+ {
+  "word": "for",
+  "start": 32.367,
+  "end": 32.507
+ },
+ {
+  "word": "Friday?",
+  "start": 32.527,
+  "end": 32.938
+ },
+ {
+  "word": "Yes!",
+  "start": 33.087,
+  "end": 33.727
+ },
+ {
+  "word": "Bosses",
+  "start": 33.842,
+  "end": 34.042
+ },
+ {
+  "word": "had",
+  "start": 34.062,
+  "end": 34.187
+ },
+ {
+  "word": "to",
+  "start": 34.207,
+  "end": 34.267
+ },
+ {
+  "word": "pay",
+  "start": 34.287,
+  "end": 34.467
+ },
+ {
+  "word": "for",
+  "start": 34.487,
+  "end": 34.587
+ },
+ {
+  "word": "a",
+  "start": 34.607,
+  "end": 34.707
+ },
+ {
+  "word": "day",
+  "start": 34.727,
+  "end": 34.867
+ },
+ {
+  "word": "that",
+  "start": 34.887,
+  "end": 35.027
+ },
+ {
+  "word": "never",
+  "start": 35.047,
+  "end": 35.347
+ },
+ {
+  "word": "happened!",
+  "start": 35.367,
+  "end": 35.735
+ },
+ {
+  "word": "And",
+  "start": 35.807,
+  "end": 35.947
+ },
+ {
+  "word": "the",
+  "start": 35.967,
+  "end": 36.107
+ },
+ {
+  "word": "last",
+  "start": 36.127,
+  "end": 36.347
+ },
+ {
+  "word": "place",
+  "start": 36.367,
+  "end": 36.547
+ },
+ {
+  "word": "on",
+  "start": 36.567,
+  "end": 36.667
+ },
+ {
+  "word": "Earth",
+  "start": 36.687,
+  "end": 36.867
+ },
+ {
+  "word": "to",
+  "start": 36.887,
+  "end": 36.947
+ },
+ {
+  "word": "see",
+  "start": 36.967,
+  "end": 37.067
+ },
+ {
+  "word": "the",
+  "start": 37.087,
+  "end": 37.187
+ },
+ {
+  "word": "New",
+  "start": 37.207,
+  "end": 37.347
+ },
+ {
+  "word": "Year...",
+  "start": 37.367,
+  "end": 37.664
+ },
+ {
+  "word": "became",
+  "start": 37.757,
+  "end": 38.027
+ },
+ {
+  "word": "one",
+  "start": 38.047,
+  "end": 38.147
+ },
+ {
+  "word": "of",
+  "start": 38.167,
+  "end": 38.267
+ },
+ {
+  "word": "the",
+  "start": 38.287,
+  "end": 38.427
+ },
+ {
+  "word": "FIRST!",
+  "start": 38.487,
+  "end": 38.797
+ },
+ {
+  "word": "But",
+  "start": 38.817,
+  "end": 38.895
+ },
+ {
+  "word": "here's",
+  "start": 39.097,
+  "end": 39.317
+ },
+ {
+  "word": "the",
+  "start": 39.337,
+  "end": 39.437
+ },
+ {
+  "word": "best",
+  "start": 39.457,
+  "end": 39.677
+ },
+ {
+  "word": "part.",
+  "start": 39.697,
+  "end": 39.851
+ },
+ {
+  "word": "In",
+  "start": 40.057,
+  "end": 40.255
+ },
+ {
+  "word": "1892,",
+  "start": 40.275,
+  "end": 40.917
+ },
+ {
+  "word": "Samoa",
+  "start": 40.937,
+  "end": 41.317
+ },
+ {
+  "word": "had",
+  "start": 41.337,
+  "end": 41.437
+ },
+ {
+  "word": "jumped",
+  "start": 41.457,
+  "end": 41.677
+ },
+ {
+  "word": "the",
+  "start": 41.697,
+  "end": 41.837
+ },
+ {
+  "word": "other",
+  "start": 41.857,
+  "end": 42.077
+ },
+ {
+  "word": "way...",
+  "start": 42.097,
+  "end": 42.317
+ },
+ {
+  "word": "and",
+  "start": 42.337,
+  "end": 42.557
+ },
+ {
+  "word": "lived",
+  "start": 42.577,
+  "end": 42.795
+ },
+ {
+  "word": "the",
+  "start": 42.815,
+  "end": 42.957
+ },
+ {
+  "word": "same",
+  "start": 42.977,
+  "end": 43.197
+ },
+ {
+  "word": "day",
+  "start": 43.217,
+  "end": 43.437
+ },
+ {
+  "word": "TWICE!",
+  "start": 43.457,
+  "end": 44.094
+ },
+ {
+  "word": "So",
+  "start": 44.337,
+  "end": 44.387
+ },
+ {
+  "word": "now,",
+  "start": 44.377,
+  "end": 44.629
+ },
+ {
+  "word": "they're",
+  "start": 44.649,
+  "end": 45.037
+ },
+ {
+  "word": "even.",
+  "start": 45.057,
+  "end": 45.241
+ }
+]

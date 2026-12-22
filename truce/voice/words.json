@@ -1,0 +1,757 @@
+[
+ {
+  "word": "In",
+  "start": 0.02,
+  "end": 0.473
+ },
+ {
+  "word": "1914,",
+  "start": 0.493,
+  "end": 1.25
+ },
+ {
+  "word": "two",
+  "start": 1.42,
+  "end": 1.58
+ },
+ {
+  "word": "armies",
+  "start": 1.6,
+  "end": 2.06
+ },
+ {
+  "word": "stopped",
+  "start": 2.08,
+  "end": 2.38
+ },
+ {
+  "word": "a",
+  "start": 2.4,
+  "end": 2.54
+ },
+ {
+  "word": "war...",
+  "start": 2.56,
+  "end": 2.832
+ },
+ {
+  "word": "for",
+  "start": 3.04,
+  "end": 3.09
+ },
+ {
+  "word": "Christmas.",
+  "start": 3.08,
+  "end": 3.71
+ },
+ {
+  "word": "It",
+  "start": 3.88,
+  "end": 3.93
+ },
+ {
+  "word": "was",
+  "start": 3.92,
+  "end": 4.194
+ },
+ {
+  "word": "freezing.",
+  "start": 4.31,
+  "end": 4.791
+ },
+ {
+  "word": "Two",
+  "start": 5.0,
+  "end": 5.06
+ },
+ {
+  "word": "lines",
+  "start": 5.08,
+  "end": 5.34
+ },
+ {
+  "word": "of",
+  "start": 5.36,
+  "end": 5.46
+ },
+ {
+  "word": "soldiers",
+  "start": 5.48,
+  "end": 5.9
+ },
+ {
+  "word": "were",
+  "start": 5.92,
+  "end": 6.02
+ },
+ {
+  "word": "hiding",
+  "start": 6.04,
+  "end": 6.34
+ },
+ {
+  "word": "in",
+  "start": 6.36,
+  "end": 6.42
+ },
+ {
+  "word": "the",
+  "start": 6.44,
+  "end": 6.54
+ },
+ {
+  "word": "mud,",
+  "start": 6.56,
+  "end": 6.821
+ },
+ {
+  "word": "just",
+  "start": 7.0,
+  "end": 7.06
+ },
+ {
+  "word": "a",
+  "start": 7.08,
+  "end": 7.22
+ },
+ {
+  "word": "short",
+  "start": 7.24,
+  "end": 7.5
+ },
+ {
+  "word": "walk",
+  "start": 7.52,
+  "end": 7.7
+ },
+ {
+  "word": "apart.",
+  "start": 7.72,
+  "end": 8.018
+ },
+ {
+  "word": "Then,",
+  "start": 8.24,
+  "end": 8.421
+ },
+ {
+  "word": "one",
+  "start": 8.441,
+  "end": 8.861
+ },
+ {
+  "word": "side",
+  "start": 8.881,
+  "end": 9.141
+ },
+ {
+  "word": "saw",
+  "start": 9.161,
+  "end": 9.381
+ },
+ {
+  "word": "LIGHTS.",
+  "start": 9.401,
+  "end": 9.821
+ },
+ {
+  "word": "Is",
+  "start": 9.841,
+  "end": 9.891
+ },
+ {
+  "word": "that",
+  "start": 10.001,
+  "end": 10.141
+ },
+ {
+  "word": "an",
+  "start": 10.161,
+  "end": 10.301
+ },
+ {
+  "word": "attack?",
+  "start": 10.321,
+  "end": 10.672
+ },
+ {
+  "word": "No.",
+  "start": 10.841,
+  "end": 11.249
+ },
+ {
+  "word": "It's...",
+  "start": 11.411,
+  "end": 11.64
+ },
+ {
+  "word": "Christmas",
+  "start": 11.891,
+  "end": 12.221
+ },
+ {
+  "word": "trees?",
+  "start": 12.241,
+  "end": 12.577
+ },
+ {
+  "word": "The",
+  "start": 12.781,
+  "end": 12.831
+ },
+ {
+  "word": "Germans",
+  "start": 12.801,
+  "end": 13.181
+ },
+ {
+  "word": "had",
+  "start": 13.201,
+  "end": 13.301
+ },
+ {
+  "word": "put",
+  "start": 13.321,
+  "end": 13.501
+ },
+ {
+  "word": "candles",
+  "start": 13.521,
+  "end": 13.941
+ },
+ {
+  "word": "on",
+  "start": 13.961,
+  "end": 14.101
+ },
+ {
+  "word": "tiny",
+  "start": 14.121,
+  "end": 14.501
+ },
+ {
+  "word": "trees.",
+  "start": 14.521,
+  "end": 14.882
+ },
+ {
+  "word": "And",
+  "start": 15.061,
+  "end": 15.111
+ },
+ {
+  "word": "then,",
+  "start": 15.121,
+  "end": 15.381
+ },
+ {
+  "word": "they",
+  "start": 15.401,
+  "end": 15.48
+ },
+ {
+  "word": "started",
+  "start": 15.601,
+  "end": 15.981
+ },
+ {
+  "word": "to",
+  "start": 16.001,
+  "end": 16.101
+ },
+ {
+  "word": "SING.",
+  "start": 16.121,
+  "end": 16.381
+ },
+ {
+  "word": "The",
+  "start": 16.401,
+  "end": 16.541
+ },
+ {
+  "word": "British",
+  "start": 16.561,
+  "end": 16.941
+ },
+ {
+  "word": "listened.",
+  "start": 16.961,
+  "end": 17.163
+ },
+ {
+  "word": "And",
+  "start": 17.183,
+  "end": 17.271
+ },
+ {
+  "word": "then...",
+  "start": 17.463,
+  "end": 17.843
+ },
+ {
+  "word": "they",
+  "start": 17.863,
+  "end": 18.123
+ },
+ {
+  "word": "sang",
+  "start": 18.143,
+  "end": 18.443
+ },
+ {
+  "word": "back.",
+  "start": 18.463,
+  "end": 18.655
+ },
+ {
+  "word": "Merry",
+  "start": 18.783,
+  "end": 19.123
+ },
+ {
+  "word": "Christmas!",
+  "start": 19.143,
+  "end": 19.809
+ },
+ {
+  "word": "Merry...",
+  "start": 20.083,
+  "end": 20.559
+ },
+ {
+  "word": "Christmas?",
+  "start": 20.773,
+  "end": 21.243
+ },
+ {
+  "word": "In",
+  "start": 21.263,
+  "end": 21.403
+ },
+ {
+  "word": "the",
+  "start": 21.423,
+  "end": 21.563
+ },
+ {
+  "word": "morning,",
+  "start": 21.583,
+  "end": 22.04
+ },
+ {
+  "word": "one",
+  "start": 22.063,
+  "end": 22.283
+ },
+ {
+  "word": "man",
+  "start": 22.303,
+  "end": 22.483
+ },
+ {
+  "word": "climbed",
+  "start": 22.503,
+  "end": 22.843
+ },
+ {
+  "word": "out,",
+  "start": 22.863,
+  "end": 23.053
+ },
+ {
+  "word": "with",
+  "start": 23.103,
+  "end": 23.243
+ },
+ {
+  "word": "no",
+  "start": 23.263,
+  "end": 23.523
+ },
+ {
+  "word": "gun.",
+  "start": 23.543,
+  "end": 23.789
+ },
+ {
+  "word": "Don't",
+  "start": 24.013,
+  "end": 24.163
+ },
+ {
+  "word": "shoot!",
+  "start": 24.183,
+  "end": 24.4
+ },
+ {
+  "word": "And",
+  "start": 24.42,
+  "end": 24.493
+ },
+ {
+  "word": "nobody",
+  "start": 24.66,
+  "end": 25.2
+ },
+ {
+  "word": "did.",
+  "start": 25.22,
+  "end": 25.383
+ },
+ {
+  "word": "Soon,",
+  "start": 25.58,
+  "end": 25.957
+ },
+ {
+  "word": "thousands",
+  "start": 26.08,
+  "end": 26.4
+ },
+ {
+  "word": "of",
+  "start": 26.42,
+  "end": 26.52
+ },
+ {
+  "word": "soldiers",
+  "start": 26.54,
+  "end": 26.92
+ },
+ {
+  "word": "were",
+  "start": 26.94,
+  "end": 27.04
+ },
+ {
+  "word": "standing",
+  "start": 27.06,
+  "end": 27.36
+ },
+ {
+  "word": "in",
+  "start": 27.38,
+  "end": 27.48
+ },
+ {
+  "word": "the",
+  "start": 27.5,
+  "end": 27.56
+ },
+ {
+  "word": "middle!",
+  "start": 27.58,
+  "end": 27.919
+ },
+ {
+  "word": "They",
+  "start": 28.09,
+  "end": 28.14
+ },
+ {
+  "word": "swapped",
+  "start": 28.1,
+  "end": 28.44
+ },
+ {
+  "word": "chocolate!",
+  "start": 28.46,
+  "end": 29.006
+ },
+ {
+  "word": "They",
+  "start": 29.09,
+  "end": 29.14
+ },
+ {
+  "word": "swapped",
+  "start": 29.1,
+  "end": 29.4
+ },
+ {
+  "word": "buttons!",
+  "start": 29.42,
+  "end": 30.12
+ },
+ {
+  "word": "One",
+  "start": 30.14,
+  "end": 30.32
+ },
+ {
+  "word": "guy",
+  "start": 30.34,
+  "end": 30.52
+ },
+ {
+  "word": "got",
+  "start": 30.54,
+  "end": 30.64
+ },
+ {
+  "word": "a",
+  "start": 30.66,
+  "end": 30.77
+ },
+ {
+  "word": "HAIRCUT",
+  "start": 30.79,
+  "end": 31.16
+ },
+ {
+  "word": "from",
+  "start": 31.18,
+  "end": 31.28
+ },
+ {
+  "word": "his",
+  "start": 31.3,
+  "end": 31.44
+ },
+ {
+  "word": "enemy!",
+  "start": 31.46,
+  "end": 31.757
+ },
+ {
+  "word": "And",
+  "start": 31.95,
+  "end": 32.0
+ },
+ {
+  "word": "then",
+  "start": 31.98,
+  "end": 32.08
+ },
+ {
+  "word": "somebody",
+  "start": 32.1,
+  "end": 32.48
+ },
+ {
+  "word": "brought",
+  "start": 32.5,
+  "end": 32.72
+ },
+ {
+  "word": "a",
+  "start": 32.74,
+  "end": 32.88
+ },
+ {
+  "word": "BALL!",
+  "start": 32.9,
+  "end": 33.15
+ },
+ {
+  "word": "The",
+  "start": 33.17,
+  "end": 33.265
+ },
+ {
+  "word": "generals",
+  "start": 33.41,
+  "end": 33.95
+ },
+ {
+  "word": "were",
+  "start": 33.97,
+  "end": 34.158
+ },
+ {
+  "word": "furious.",
+  "start": 34.28,
+  "end": 34.729
+ },
+ {
+  "word": "That",
+  "start": 34.94,
+  "end": 34.99
+ },
+ {
+  "word": "is",
+  "start": 34.97,
+  "end": 35.15
+ },
+ {
+  "word": "NOT",
+  "start": 35.17,
+  "end": 35.39
+ },
+ {
+  "word": "how",
+  "start": 35.41,
+  "end": 35.51
+ },
+ {
+  "word": "a",
+  "start": 35.53,
+  "end": 35.63
+ },
+ {
+  "word": "war",
+  "start": 35.65,
+  "end": 35.95
+ },
+ {
+  "word": "works!",
+  "start": 35.97,
+  "end": 36.269
+ },
+ {
+  "word": "So",
+  "start": 36.29,
+  "end": 36.49
+ },
+ {
+  "word": "they",
+  "start": 36.52,
+  "end": 36.59
+ },
+ {
+  "word": "sent",
+  "start": 36.61,
+  "end": 36.83
+ },
+ {
+  "word": "new",
+  "start": 36.85,
+  "end": 37.03
+ },
+ {
+  "word": "orders.",
+  "start": 37.05,
+  "end": 37.434
+ },
+ {
+  "word": "No",
+  "start": 37.65,
+  "end": 37.75
+ },
+ {
+  "word": "more",
+  "start": 37.77,
+  "end": 37.95
+ },
+ {
+  "word": "singing",
+  "start": 37.97,
+  "end": 38.27
+ },
+ {
+  "word": "with",
+  "start": 38.29,
+  "end": 38.35
+ },
+ {
+  "word": "the",
+  "start": 38.37,
+  "end": 38.47
+ },
+ {
+  "word": "enemy.",
+  "start": 38.49,
+  "end": 38.692
+ },
+ {
+  "word": "And",
+  "start": 38.77,
+  "end": 38.83
+ },
+ {
+  "word": "the",
+  "start": 38.85,
+  "end": 38.95
+ },
+ {
+  "word": "war",
+  "start": 38.97,
+  "end": 39.19
+ },
+ {
+  "word": "started",
+  "start": 39.21,
+  "end": 39.55
+ },
+ {
+  "word": "again.",
+  "start": 39.57,
+  "end": 39.735
+ },
+ {
+  "word": "But",
+  "start": 39.89,
+  "end": 39.94
+ },
+ {
+  "word": "for",
+  "start": 39.93,
+  "end": 40.07
+ },
+ {
+  "word": "one",
+  "start": 40.09,
+  "end": 40.27
+ },
+ {
+  "word": "Christmas,",
+  "start": 40.29,
+  "end": 40.79
+ },
+ {
+  "word": "the",
+  "start": 40.81,
+  "end": 40.99
+ },
+ {
+  "word": "men",
+  "start": 41.01,
+  "end": 41.15
+ },
+ {
+  "word": "in",
+  "start": 41.17,
+  "end": 41.27
+ },
+ {
+  "word": "the",
+  "start": 41.29,
+  "end": 41.35
+ },
+ {
+  "word": "mud",
+  "start": 41.37,
+  "end": 41.59
+ },
+ {
+  "word": "decided...",
+  "start": 41.61,
+  "end": 42.07
+ },
+ {
+  "word": "they",
+  "start": 42.09,
+  "end": 42.14
+ },
+ {
+  "word": "would",
+  "start": 42.21,
+  "end": 42.35
+ },
+ {
+  "word": "rather",
+  "start": 42.37,
+  "end": 42.63
+ },
+ {
+  "word": "play",
+  "start": 42.65,
+  "end": 42.83
+ },
+ {
+  "word": "football.",
+  "start": 42.85,
+  "end": 43.23
+ }
+]

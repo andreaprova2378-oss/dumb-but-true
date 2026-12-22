@@ -1,0 +1,817 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.14
+ },
+ {
+  "word": "school",
+  "start": 0.16,
+  "end": 0.5
+ },
+ {
+  "word": "had",
+  "start": 0.52,
+  "end": 0.66
+ },
+ {
+  "word": "a",
+  "start": 0.68,
+  "end": 0.86
+ },
+ {
+  "word": "RIOT...",
+  "start": 0.88,
+  "end": 1.475
+ },
+ {
+  "word": "over",
+  "start": 1.67,
+  "end": 1.812
+ },
+ {
+  "word": "eggnog.",
+  "start": 1.832,
+  "end": 2.198
+ },
+ {
+  "word": "It's",
+  "start": 2.33,
+  "end": 2.42
+ },
+ {
+  "word": "Christmas,",
+  "start": 2.44,
+  "end": 3.329
+ },
+ {
+  "word": "1826.",
+  "start": 3.349,
+  "end": 3.832
+ },
+ {
+  "word": "America's",
+  "start": 4.05,
+  "end": 4.46
+ },
+ {
+  "word": "toughest",
+  "start": 4.48,
+  "end": 4.82
+ },
+ {
+  "word": "army",
+  "start": 4.84,
+  "end": 5.06
+ },
+ {
+  "word": "school",
+  "start": 5.08,
+  "end": 5.3
+ },
+ {
+  "word": "has",
+  "start": 5.32,
+  "end": 5.42
+ },
+ {
+  "word": "a",
+  "start": 5.44,
+  "end": 5.54
+ },
+ {
+  "word": "new",
+  "start": 5.56,
+  "end": 5.74
+ },
+ {
+  "word": "boss.",
+  "start": 5.76,
+  "end": 6.044
+ },
+ {
+  "word": "No",
+  "start": 6.2,
+  "end": 6.42
+ },
+ {
+  "word": "drinking!",
+  "start": 6.44,
+  "end": 6.94
+ },
+ {
+  "word": "But",
+  "start": 7.08,
+  "end": 7.13
+ },
+ {
+  "word": "it's",
+  "start": 7.12,
+  "end": 7.34
+ },
+ {
+  "word": "CHRISTMAS!",
+  "start": 7.36,
+  "end": 7.922
+ },
+ {
+  "word": "No.",
+  "start": 8.165,
+  "end": 8.577
+ },
+ {
+  "word": "DRINKING.",
+  "start": 8.705,
+  "end": 9.165
+ },
+ {
+  "word": "So",
+  "start": 9.185,
+  "end": 9.325
+ },
+ {
+  "word": "a",
+  "start": 9.345,
+  "end": 9.445
+ },
+ {
+  "word": "few",
+  "start": 9.465,
+  "end": 9.645
+ },
+ {
+  "word": "students",
+  "start": 9.665,
+  "end": 10.005
+ },
+ {
+  "word": "snuck",
+  "start": 10.025,
+  "end": 10.245
+ },
+ {
+  "word": "out,",
+  "start": 10.265,
+  "end": 10.521
+ },
+ {
+  "word": "crossed",
+  "start": 10.675,
+  "end": 10.805
+ },
+ {
+  "word": "the",
+  "start": 10.825,
+  "end": 10.925
+ },
+ {
+  "word": "river,",
+  "start": 10.945,
+  "end": 11.285
+ },
+ {
+  "word": "and",
+  "start": 11.305,
+  "end": 11.355
+ },
+ {
+  "word": "came",
+  "start": 11.465,
+  "end": 11.685
+ },
+ {
+  "word": "back",
+  "start": 11.705,
+  "end": 11.845
+ },
+ {
+  "word": "with",
+  "start": 11.865,
+  "end": 12.051
+ },
+ {
+  "word": "four",
+  "start": 12.195,
+  "end": 12.325
+ },
+ {
+  "word": "gallons",
+  "start": 12.345,
+  "end": 12.725
+ },
+ {
+  "word": "of",
+  "start": 12.745,
+  "end": 12.845
+ },
+ {
+  "word": "WHISKEY.",
+  "start": 12.865,
+  "end": 13.111
+ },
+ {
+  "word": "And",
+  "start": 13.225,
+  "end": 13.325
+ },
+ {
+  "word": "the",
+  "start": 13.345,
+  "end": 13.445
+ },
+ {
+  "word": "guard?",
+  "start": 13.465,
+  "end": 13.655
+ },
+ {
+  "word": "He",
+  "start": 13.675,
+  "end": 13.772
+ },
+ {
+  "word": "saw",
+  "start": 13.955,
+  "end": 14.175
+ },
+ {
+  "word": "nothing!",
+  "start": 14.195,
+  "end": 14.606
+ },
+ {
+  "word": "By",
+  "start": 14.785,
+  "end": 14.835
+ },
+ {
+  "word": "midnight,",
+  "start": 14.835,
+  "end": 15.361
+ },
+ {
+  "word": "there",
+  "start": 15.475,
+  "end": 15.525
+ },
+ {
+  "word": "were",
+  "start": 15.515,
+  "end": 15.695
+ },
+ {
+  "word": "seventy",
+  "start": 15.715,
+  "end": 16.135
+ },
+ {
+  "word": "people",
+  "start": 16.155,
+  "end": 16.375
+ },
+ {
+  "word": "at",
+  "start": 16.395,
+  "end": 16.495
+ },
+ {
+  "word": "the",
+  "start": 16.515,
+  "end": 16.615
+ },
+ {
+  "word": "party!",
+  "start": 16.635,
+  "end": 16.857
+ },
+ {
+  "word": "Then,",
+  "start": 17.025,
+  "end": 17.255
+ },
+ {
+  "word": "a",
+  "start": 17.275,
+  "end": 17.325
+ },
+ {
+  "word": "captain",
+  "start": 17.475,
+  "end": 17.815
+ },
+ {
+  "word": "heard",
+  "start": 17.835,
+  "end": 18.015
+ },
+ {
+  "word": "the",
+  "start": 18.035,
+  "end": 18.095
+ },
+ {
+  "word": "singing.",
+  "start": 18.115,
+  "end": 18.389
+ },
+ {
+  "word": "One",
+  "start": 18.475,
+  "end": 18.615
+ },
+ {
+  "word": "student",
+  "start": 18.635,
+  "end": 18.935
+ },
+ {
+  "word": "ran",
+  "start": 18.955,
+  "end": 19.135
+ },
+ {
+  "word": "in,",
+  "start": 19.155,
+  "end": 19.295
+ },
+ {
+  "word": "screaming,",
+  "start": 19.315,
+  "end": 19.695
+ },
+ {
+  "word": "\"Hide",
+  "start": 19.715,
+  "end": 19.935
+ },
+ {
+  "word": "the",
+  "start": 19.955,
+  "end": 20.055
+ },
+ {
+  "word": "drinks!",
+  "start": 20.075,
+  "end": 20.467
+ },
+ {
+  "word": "The",
+  "start": 20.555,
+  "end": 20.605
+ },
+ {
+  "word": "captain",
+  "start": 20.595,
+  "end": 20.935
+ },
+ {
+  "word": "is",
+  "start": 20.955,
+  "end": 21.135
+ },
+ {
+  "word": "COMING!\"",
+  "start": 21.155,
+  "end": 21.332
+ },
+ {
+  "word": "The",
+  "start": 21.352,
+  "end": 21.461
+ },
+ {
+  "word": "captain",
+  "start": 21.662,
+  "end": 21.932
+ },
+ {
+  "word": "was",
+  "start": 21.952,
+  "end": 22.132
+ },
+ {
+  "word": "standing",
+  "start": 22.152,
+  "end": 22.412
+ },
+ {
+  "word": "right",
+  "start": 22.432,
+  "end": 22.612
+ },
+ {
+  "word": "behind",
+  "start": 22.632,
+  "end": 22.795
+ },
+ {
+  "word": "him.",
+  "start": 22.815,
+  "end": 22.931
+ },
+ {
+  "word": "Everybody",
+  "start": 23.052,
+  "end": 23.372
+ },
+ {
+  "word": "go",
+  "start": 23.392,
+  "end": 23.492
+ },
+ {
+  "word": "to",
+  "start": 23.512,
+  "end": 23.612
+ },
+ {
+  "word": "BED!",
+  "start": 23.632,
+  "end": 23.879
+ },
+ {
+  "word": "And",
+  "start": 24.072,
+  "end": 24.122
+ },
+ {
+  "word": "that's",
+  "start": 24.072,
+  "end": 24.332
+ },
+ {
+  "word": "when",
+  "start": 24.352,
+  "end": 24.452
+ },
+ {
+  "word": "it",
+  "start": 24.472,
+  "end": 24.693
+ },
+ {
+  "word": "EXPLODED!",
+  "start": 24.852,
+  "end": 25.257
+ },
+ {
+  "word": "They",
+  "start": 25.432,
+  "end": 25.482
+ },
+ {
+  "word": "smashed",
+  "start": 25.472,
+  "end": 25.852
+ },
+ {
+  "word": "the",
+  "start": 25.872,
+  "end": 25.972
+ },
+ {
+  "word": "windows!",
+  "start": 25.992,
+  "end": 26.394
+ },
+ {
+  "word": "They",
+  "start": 26.512,
+  "end": 26.572
+ },
+ {
+  "word": "threw",
+  "start": 26.592,
+  "end": 26.812
+ },
+ {
+  "word": "the",
+  "start": 26.832,
+  "end": 26.932
+ },
+ {
+  "word": "plates!",
+  "start": 26.952,
+  "end": 27.289
+ },
+ {
+  "word": "They",
+  "start": 27.432,
+  "end": 27.492
+ },
+ {
+  "word": "ripped",
+  "start": 27.512,
+  "end": 27.732
+ },
+ {
+  "word": "the",
+  "start": 27.752,
+  "end": 27.812
+ },
+ {
+  "word": "railings",
+  "start": 27.832,
+  "end": 28.212
+ },
+ {
+  "word": "off",
+  "start": 28.232,
+  "end": 28.332
+ },
+ {
+  "word": "the",
+  "start": 28.352,
+  "end": 28.452
+ },
+ {
+  "word": "STAIRS!",
+  "start": 28.472,
+  "end": 28.799
+ },
+ {
+  "word": "One",
+  "start": 29.002,
+  "end": 29.052
+ },
+ {
+  "word": "guy",
+  "start": 29.072,
+  "end": 29.292
+ },
+ {
+  "word": "pulled",
+  "start": 29.312,
+  "end": 29.532
+ },
+ {
+  "word": "out",
+  "start": 29.552,
+  "end": 29.652
+ },
+ {
+  "word": "a",
+  "start": 29.672,
+  "end": 29.812
+ },
+ {
+  "word": "SWORD!",
+  "start": 29.832,
+  "end": 30.114
+ },
+ {
+  "word": "By",
+  "start": 30.134,
+  "end": 30.434
+ },
+ {
+  "word": "morning,",
+  "start": 30.454,
+  "end": 30.794
+ },
+ {
+  "word": "the",
+  "start": 30.814,
+  "end": 30.926
+ },
+ {
+  "word": "building",
+  "start": 31.054,
+  "end": 31.354
+ },
+ {
+  "word": "looked",
+  "start": 31.374,
+  "end": 31.554
+ },
+ {
+  "word": "like",
+  "start": 31.574,
+  "end": 31.674
+ },
+ {
+  "word": "it",
+  "start": 31.694,
+  "end": 31.754
+ },
+ {
+  "word": "had",
+  "start": 31.774,
+  "end": 31.914
+ },
+ {
+  "word": "lost",
+  "start": 31.934,
+  "end": 32.127
+ },
+ {
+  "word": "a",
+  "start": 32.174,
+  "end": 32.274
+ },
+ {
+  "word": "war.",
+  "start": 32.294,
+  "end": 32.512
+ },
+ {
+  "word": "Nineteen",
+  "start": 32.614,
+  "end": 33.074
+ },
+ {
+  "word": "students",
+  "start": 33.094,
+  "end": 33.474
+ },
+ {
+  "word": "went",
+  "start": 33.494,
+  "end": 33.594
+ },
+ {
+  "word": "on",
+  "start": 33.614,
+  "end": 33.714
+ },
+ {
+  "word": "trial.",
+  "start": 33.734,
+  "end": 33.994
+ },
+ {
+  "word": "And",
+  "start": 34.014,
+  "end": 34.114
+ },
+ {
+  "word": "the",
+  "start": 34.134,
+  "end": 34.194
+ },
+ {
+  "word": "guy",
+  "start": 34.214,
+  "end": 34.394
+ },
+ {
+  "word": "who",
+  "start": 34.414,
+  "end": 34.514
+ },
+ {
+  "word": "ran",
+  "start": 34.534,
+  "end": 34.714
+ },
+ {
+  "word": "in",
+  "start": 34.734,
+  "end": 34.834
+ },
+ {
+  "word": "screaming?",
+  "start": 34.854,
+  "end": 35.274
+ },
+ {
+  "word": "He",
+  "start": 35.294,
+  "end": 35.344
+ },
+ {
+  "word": "went",
+  "start": 35.414,
+  "end": 35.554
+ },
+ {
+  "word": "straight",
+  "start": 35.574,
+  "end": 35.794
+ },
+ {
+  "word": "to",
+  "start": 35.814,
+  "end": 35.914
+ },
+ {
+  "word": "bed.",
+  "start": 35.934,
+  "end": 36.114
+ },
+ {
+  "word": "And",
+  "start": 36.134,
+  "end": 36.184
+ },
+ {
+  "word": "he",
+  "start": 36.294,
+  "end": 36.434
+ },
+ {
+  "word": "got",
+  "start": 36.454,
+  "end": 36.594
+ },
+ {
+  "word": "away",
+  "start": 36.614,
+  "end": 36.874
+ },
+ {
+  "word": "with",
+  "start": 36.894,
+  "end": 37.034
+ },
+ {
+  "word": "it!",
+  "start": 37.054,
+  "end": 37.194
+ },
+ {
+  "word": "So",
+  "start": 37.214,
+  "end": 37.264
+ },
+ {
+  "word": "if",
+  "start": 37.374,
+  "end": 37.474
+ },
+ {
+  "word": "your",
+  "start": 37.494,
+  "end": 37.634
+ },
+ {
+  "word": "Christmas",
+  "start": 37.654,
+  "end": 37.994
+ },
+ {
+  "word": "party",
+  "start": 38.014,
+  "end": 38.194
+ },
+ {
+  "word": "gets",
+  "start": 38.214,
+  "end": 38.394
+ },
+ {
+  "word": "a",
+  "start": 38.414,
+  "end": 38.554
+ },
+ {
+  "word": "little",
+  "start": 38.574,
+  "end": 38.754
+ },
+ {
+  "word": "loud",
+  "start": 38.774,
+  "end": 38.994
+ },
+ {
+  "word": "this",
+  "start": 39.014,
+  "end": 39.154
+ },
+ {
+  "word": "year...",
+  "start": 39.174,
+  "end": 39.394
+ },
+ {
+  "word": "at",
+  "start": 39.414,
+  "end": 39.464
+ },
+ {
+  "word": "least",
+  "start": 39.574,
+  "end": 39.754
+ },
+ {
+  "word": "you",
+  "start": 39.774,
+  "end": 39.874
+ },
+ {
+  "word": "still",
+  "start": 39.894,
+  "end": 40.034
+ },
+ {
+  "word": "have",
+  "start": 40.054,
+  "end": 40.194
+ },
+ {
+  "word": "stairs.",
+  "start": 40.214,
+  "end": 40.538
+ }
+]

@@ -35,3 +35,8 @@
 | 22/12 | bucket — Two Cities Went to War Over a Bucket (Modena-Bologna 1325, leggenda) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
 | 22/12 | fakeland — He Sold a Country That Didn't Exist (Poyais, Gregor MacGregor 1821-23) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
 | 22/12 | icedrink — He Sold Ice to the Tropics (Frederic Tudor 1806-33) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | eggnog — This School Had a Riot Over Eggnog (West Point 1826) — per 24/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | truce — Two Armies Stopped a War for Christmas (tregua di Natale 1914) — per 25/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | lemon — He Robbed Two Banks With Lemon Juice on His Face (Pittsburgh 1995, senza nome) — per 26/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | carrots — Your Mom Lied About Carrots (radar RAF 1940) — per 27/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |
+| 22/12 | samoa — This Country Deleted a Friday (Samoa 2011) — per 30/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | IN LAVORAZIONE | - | - |

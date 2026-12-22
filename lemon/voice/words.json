@@ -1,0 +1,892 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.22
+ },
+ {
+  "word": "man",
+  "start": 0.24,
+  "end": 0.5
+ },
+ {
+  "word": "robbed",
+  "start": 0.52,
+  "end": 0.836
+ },
+ {
+  "word": "two",
+  "start": 0.96,
+  "end": 1.18
+ },
+ {
+  "word": "banks...",
+  "start": 1.2,
+  "end": 1.728
+ },
+ {
+  "word": "with",
+  "start": 1.92,
+  "end": 1.98
+ },
+ {
+  "word": "lemon",
+  "start": 2.0,
+  "end": 2.26
+ },
+ {
+  "word": "juice",
+  "start": 2.28,
+  "end": 2.5
+ },
+ {
+  "word": "on",
+  "start": 2.52,
+  "end": 2.58
+ },
+ {
+  "word": "his",
+  "start": 2.6,
+  "end": 2.78
+ },
+ {
+  "word": "face.",
+  "start": 2.8,
+  "end": 3.038
+ },
+ {
+  "word": "No",
+  "start": 3.21,
+  "end": 3.42
+ },
+ {
+  "word": "mask!",
+  "start": 3.44,
+  "end": 3.828
+ },
+ {
+  "word": "No",
+  "start": 3.99,
+  "end": 4.18
+ },
+ {
+  "word": "hat!",
+  "start": 4.2,
+  "end": 4.636
+ },
+ {
+  "word": "He",
+  "start": 4.68,
+  "end": 4.78
+ },
+ {
+  "word": "even",
+  "start": 4.8,
+  "end": 5.02
+ },
+ {
+  "word": "SMILED",
+  "start": 5.04,
+  "end": 5.46
+ },
+ {
+  "word": "at",
+  "start": 5.48,
+  "end": 5.58
+ },
+ {
+  "word": "the",
+  "start": 5.6,
+  "end": 5.7
+ },
+ {
+  "word": "cameras!",
+  "start": 5.72,
+  "end": 6.116
+ },
+ {
+  "word": "Because",
+  "start": 6.136,
+  "end": 6.476
+ },
+ {
+  "word": "he",
+  "start": 6.496,
+  "end": 6.596
+ },
+ {
+  "word": "thought",
+  "start": 6.616,
+  "end": 6.756
+ },
+ {
+  "word": "he",
+  "start": 6.776,
+  "end": 6.876
+ },
+ {
+  "word": "was",
+  "start": 6.896,
+  "end": 6.996
+ },
+ {
+  "word": "invisible.",
+  "start": 7.016,
+  "end": 7.497
+ },
+ {
+  "word": "It",
+  "start": 7.716,
+  "end": 7.766
+ },
+ {
+  "word": "all",
+  "start": 7.736,
+  "end": 7.916
+ },
+ {
+  "word": "started",
+  "start": 7.936,
+  "end": 8.276
+ },
+ {
+  "word": "with",
+  "start": 8.296,
+  "end": 8.356
+ },
+ {
+  "word": "a",
+  "start": 8.376,
+  "end": 8.476
+ },
+ {
+  "word": "friend.",
+  "start": 8.496,
+  "end": 8.694
+ },
+ {
+  "word": "You",
+  "start": 8.776,
+  "end": 8.916
+ },
+ {
+  "word": "know",
+  "start": 8.936,
+  "end": 8.996
+ },
+ {
+  "word": "how",
+  "start": 9.016,
+  "end": 9.156
+ },
+ {
+  "word": "lemon",
+  "start": 9.176,
+  "end": 9.436
+ },
+ {
+  "word": "juice",
+  "start": 9.456,
+  "end": 9.636
+ },
+ {
+  "word": "makes",
+  "start": 9.656,
+  "end": 9.836
+ },
+ {
+  "word": "invisible",
+  "start": 9.856,
+  "end": 10.276
+ },
+ {
+  "word": "ink?",
+  "start": 10.296,
+  "end": 10.519
+ },
+ {
+  "word": "Yeah?",
+  "start": 10.706,
+  "end": 11.061
+ },
+ {
+  "word": "So,",
+  "start": 11.236,
+  "end": 11.356
+ },
+ {
+  "word": "if",
+  "start": 11.376,
+  "end": 11.441
+ },
+ {
+  "word": "you",
+  "start": 11.536,
+  "end": 11.636
+ },
+ {
+  "word": "put",
+  "start": 11.656,
+  "end": 11.796
+ },
+ {
+  "word": "it",
+  "start": 11.816,
+  "end": 11.916
+ },
+ {
+  "word": "on",
+  "start": 11.936,
+  "end": 12.036
+ },
+ {
+  "word": "your",
+  "start": 12.056,
+  "end": 12.203
+ },
+ {
+  "word": "FACE...",
+  "start": 12.296,
+  "end": 12.796
+ },
+ {
+  "word": "I'm",
+  "start": 12.816,
+  "end": 13.116
+ },
+ {
+  "word": "a",
+  "start": 13.136,
+  "end": 13.316
+ },
+ {
+  "word": "GENIUS!",
+  "start": 13.336,
+  "end": 13.899
+ },
+ {
+  "word": "But",
+  "start": 13.919,
+  "end": 14.023
+ },
+ {
+  "word": "he",
+  "start": 14.159,
+  "end": 14.258
+ },
+ {
+  "word": "was",
+  "start": 14.279,
+  "end": 14.418
+ },
+ {
+  "word": "careful.",
+  "start": 14.439,
+  "end": 14.818
+ },
+ {
+  "word": "He",
+  "start": 14.839,
+  "end": 14.889
+ },
+ {
+  "word": "wanted",
+  "start": 14.999,
+  "end": 15.178
+ },
+ {
+  "word": "to",
+  "start": 15.199,
+  "end": 15.298
+ },
+ {
+  "word": "test",
+  "start": 15.319,
+  "end": 15.538
+ },
+ {
+  "word": "it",
+  "start": 15.559,
+  "end": 15.698
+ },
+ {
+  "word": "first!",
+  "start": 15.719,
+  "end": 15.978
+ },
+ {
+  "word": "So",
+  "start": 15.999,
+  "end": 16.139
+ },
+ {
+  "word": "he",
+  "start": 16.159,
+  "end": 16.298
+ },
+ {
+  "word": "rubbed",
+  "start": 16.319,
+  "end": 16.578
+ },
+ {
+  "word": "lemon",
+  "start": 16.599,
+  "end": 16.899
+ },
+ {
+  "word": "all",
+  "start": 16.919,
+  "end": 17.098
+ },
+ {
+  "word": "over",
+  "start": 17.119,
+  "end": 17.298
+ },
+ {
+  "word": "his",
+  "start": 17.319,
+  "end": 17.458
+ },
+ {
+  "word": "face,",
+  "start": 17.479,
+  "end": 17.742
+ },
+ {
+  "word": "took",
+  "start": 17.919,
+  "end": 17.969
+ },
+ {
+  "word": "a",
+  "start": 17.959,
+  "end": 18.018
+ },
+ {
+  "word": "picture",
+  "start": 18.039,
+  "end": 18.299
+ },
+ {
+  "word": "of",
+  "start": 18.319,
+  "end": 18.418
+ },
+ {
+  "word": "himself,",
+  "start": 18.439,
+  "end": 18.779
+ },
+ {
+  "word": "and...",
+  "start": 18.799,
+  "end": 19.041
+ },
+ {
+  "word": "he",
+  "start": 19.219,
+  "end": 19.269
+ },
+ {
+  "word": "wasn't",
+  "start": 19.239,
+  "end": 19.658
+ },
+ {
+  "word": "THERE!",
+  "start": 19.679,
+  "end": 19.817
+ },
+ {
+  "word": "He",
+  "start": 19.837,
+  "end": 19.956
+ },
+ {
+  "word": "had",
+  "start": 20.137,
+  "end": 20.187
+ },
+ {
+  "word": "probably",
+  "start": 20.157,
+  "end": 20.457
+ },
+ {
+  "word": "just",
+  "start": 20.477,
+  "end": 20.657
+ },
+ {
+  "word": "missed.",
+  "start": 20.677,
+  "end": 20.968
+ },
+ {
+  "word": "So",
+  "start": 20.997,
+  "end": 21.137
+ },
+ {
+  "word": "he",
+  "start": 21.157,
+  "end": 21.337
+ },
+ {
+  "word": "walked",
+  "start": 21.357,
+  "end": 21.537
+ },
+ {
+  "word": "into",
+  "start": 21.557,
+  "end": 21.737
+ },
+ {
+  "word": "a",
+  "start": 21.757,
+  "end": 21.817
+ },
+ {
+  "word": "bank!",
+  "start": 21.837,
+  "end": 22.06
+ },
+ {
+  "word": "His",
+  "start": 22.327,
+  "end": 22.417
+ },
+ {
+  "word": "eyes",
+  "start": 22.437,
+  "end": 22.697
+ },
+ {
+  "word": "were",
+  "start": 22.717,
+  "end": 22.897
+ },
+ {
+  "word": "BURNING!",
+  "start": 22.917,
+  "end": 23.457
+ },
+ {
+  "word": "He",
+  "start": 23.477,
+  "end": 23.527
+ },
+ {
+  "word": "took",
+  "start": 23.677,
+  "end": 23.817
+ },
+ {
+  "word": "the",
+  "start": 23.837,
+  "end": 23.897
+ },
+ {
+  "word": "money,",
+  "start": 23.917,
+  "end": 24.217
+ },
+ {
+  "word": "and",
+  "start": 24.237,
+  "end": 24.29
+ },
+ {
+  "word": "then",
+  "start": 24.357,
+  "end": 24.457
+ },
+ {
+  "word": "he",
+  "start": 24.477,
+  "end": 24.577
+ },
+ {
+  "word": "did",
+  "start": 24.597,
+  "end": 24.737
+ },
+ {
+  "word": "it",
+  "start": 24.757,
+  "end": 24.937
+ },
+ {
+  "word": "AGAIN!",
+  "start": 24.957,
+  "end": 25.414
+ },
+ {
+  "word": "Then,",
+  "start": 25.597,
+  "end": 25.737
+ },
+ {
+  "word": "his",
+  "start": 25.757,
+  "end": 25.915
+ },
+ {
+  "word": "face",
+  "start": 25.957,
+  "end": 26.137
+ },
+ {
+  "word": "was",
+  "start": 26.157,
+  "end": 26.297
+ },
+ {
+  "word": "on",
+  "start": 26.317,
+  "end": 26.377
+ },
+ {
+  "word": "the",
+  "start": 26.397,
+  "end": 26.457
+ },
+ {
+  "word": "evening",
+  "start": 26.477,
+  "end": 27.057
+ },
+ {
+  "word": "news.",
+  "start": 27.227,
+  "end": 27.358
+ },
+ {
+  "word": "One",
+  "start": 27.467,
+  "end": 27.617
+ },
+ {
+  "word": "hour",
+  "start": 27.637,
+  "end": 27.897
+ },
+ {
+  "word": "later,",
+  "start": 27.917,
+  "end": 28.137
+ },
+ {
+  "word": "the",
+  "start": 28.157,
+  "end": 28.297
+ },
+ {
+  "word": "police",
+  "start": 28.317,
+  "end": 28.617
+ },
+ {
+  "word": "were",
+  "start": 28.637,
+  "end": 28.737
+ },
+ {
+  "word": "at",
+  "start": 28.757,
+  "end": 28.857
+ },
+ {
+  "word": "his",
+  "start": 28.877,
+  "end": 29.017
+ },
+ {
+  "word": "door.",
+  "start": 29.037,
+  "end": 29.23
+ },
+ {
+  "word": "But...",
+  "start": 29.387,
+  "end": 29.554
+ },
+ {
+  "word": "I",
+  "start": 29.707,
+  "end": 29.757
+ },
+ {
+  "word": "wore",
+  "start": 29.757,
+  "end": 30.017
+ },
+ {
+  "word": "the",
+  "start": 30.037,
+  "end": 30.257
+ },
+ {
+  "word": "JUICE!",
+  "start": 30.277,
+  "end": 30.651
+ },
+ {
+  "word": "They",
+  "start": 30.671,
+  "end": 30.765
+ },
+ {
+  "word": "showed",
+  "start": 30.941,
+  "end": 31.131
+ },
+ {
+  "word": "him",
+  "start": 31.151,
+  "end": 31.211
+ },
+ {
+  "word": "the",
+  "start": 31.231,
+  "end": 31.411
+ },
+ {
+  "word": "video.",
+  "start": 31.431,
+  "end": 31.677
+ },
+ {
+  "word": "But",
+  "start": 31.841,
+  "end": 31.931
+ },
+ {
+  "word": "I",
+  "start": 31.951,
+  "end": 32.091
+ },
+ {
+  "word": "wore",
+  "start": 32.111,
+  "end": 32.331
+ },
+ {
+  "word": "the",
+  "start": 32.351,
+  "end": 32.638
+ },
+ {
+  "word": "JUICE!",
+  "start": 32.658,
+  "end": 33.131
+ },
+ {
+  "word": "Two",
+  "start": 33.151,
+  "end": 33.371
+ },
+ {
+  "word": "scientists",
+  "start": 33.391,
+  "end": 33.851
+ },
+ {
+  "word": "read",
+  "start": 33.871,
+  "end": 34.011
+ },
+ {
+  "word": "the",
+  "start": 34.031,
+  "end": 34.131
+ },
+ {
+  "word": "story,",
+  "start": 34.151,
+  "end": 34.487
+ },
+ {
+  "word": "and",
+  "start": 34.661,
+  "end": 34.711
+ },
+ {
+  "word": "asked,",
+  "start": 34.711,
+  "end": 35.001
+ },
+ {
+  "word": "how",
+  "start": 35.031,
+  "end": 35.171
+ },
+ {
+  "word": "can",
+  "start": 35.191,
+  "end": 35.331
+ },
+ {
+  "word": "somebody",
+  "start": 35.351,
+  "end": 35.691
+ },
+ {
+  "word": "be",
+  "start": 35.711,
+  "end": 35.931
+ },
+ {
+  "word": "so",
+  "start": 35.951,
+  "end": 36.171
+ },
+ {
+  "word": "WRONG...",
+  "start": 36.191,
+  "end": 36.536
+ },
+ {
+  "word": "and",
+  "start": 36.761,
+  "end": 36.811
+ },
+ {
+  "word": "so",
+  "start": 36.831,
+  "end": 37.051
+ },
+ {
+  "word": "SURE?",
+  "start": 37.071,
+  "end": 37.451
+ },
+ {
+  "word": "And",
+  "start": 37.471,
+  "end": 37.521
+ },
+ {
+  "word": "they",
+  "start": 37.631,
+  "end": 37.771
+ },
+ {
+  "word": "found",
+  "start": 37.791,
+  "end": 37.971
+ },
+ {
+  "word": "something",
+  "start": 37.991,
+  "end": 38.251
+ },
+ {
+  "word": "strange.",
+  "start": 38.271,
+  "end": 38.544
+ },
+ {
+  "word": "The",
+  "start": 38.585,
+  "end": 38.701
+ },
+ {
+  "word": "less",
+  "start": 38.825,
+  "end": 39.125
+ },
+ {
+  "word": "we",
+  "start": 39.145,
+  "end": 39.325
+ },
+ {
+  "word": "know,",
+  "start": 39.345,
+  "end": 39.605
+ },
+ {
+  "word": "the",
+  "start": 39.625,
+  "end": 39.675
+ },
+ {
+  "word": "smarter",
+  "start": 39.785,
+  "end": 40.245
+ },
+ {
+  "word": "we",
+  "start": 40.265,
+  "end": 40.405
+ },
+ {
+  "word": "feel.",
+  "start": 40.425,
+  "end": 40.685
+ },
+ {
+  "word": "So",
+  "start": 40.705,
+  "end": 40.755
+ },
+ {
+  "word": "the",
+  "start": 40.865,
+  "end": 40.965
+ },
+ {
+  "word": "next",
+  "start": 40.985,
+  "end": 41.125
+ },
+ {
+  "word": "time",
+  "start": 41.145,
+  "end": 41.245
+ },
+ {
+  "word": "you",
+  "start": 41.265,
+  "end": 41.365
+ },
+ {
+  "word": "feel",
+  "start": 41.385,
+  "end": 41.485
+ },
+ {
+  "word": "like",
+  "start": 41.505,
+  "end": 41.605
+ },
+ {
+  "word": "a",
+  "start": 41.625,
+  "end": 41.725
+ },
+ {
+  "word": "genius...",
+  "start": 41.745,
+  "end": 42.171
+ },
+ {
+  "word": "check",
+  "start": 42.345,
+  "end": 42.445
+ },
+ {
+  "word": "the",
+  "start": 42.465,
+  "end": 42.565
+ },
+ {
+  "word": "camera.",
+  "start": 42.585,
+  "end": 42.762
+ }
+]

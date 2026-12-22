@@ -1,0 +1,787 @@
+[
+ {
+  "word": "Your",
+  "start": 0.02,
+  "end": 0.142
+ },
+ {
+  "word": "mom",
+  "start": 0.162,
+  "end": 0.26
+ },
+ {
+  "word": "lied",
+  "start": 0.28,
+  "end": 0.46
+ },
+ {
+  "word": "to",
+  "start": 0.48,
+  "end": 0.58
+ },
+ {
+  "word": "you",
+  "start": 0.6,
+  "end": 0.7
+ },
+ {
+  "word": "about",
+  "start": 0.72,
+  "end": 0.98
+ },
+ {
+  "word": "carrots.",
+  "start": 1.0,
+  "end": 1.44
+ },
+ {
+  "word": "And",
+  "start": 1.48,
+  "end": 1.68
+ },
+ {
+  "word": "she",
+  "start": 1.73,
+  "end": 1.82
+ },
+ {
+  "word": "got",
+  "start": 1.84,
+  "end": 2.02
+ },
+ {
+  "word": "it",
+  "start": 2.04,
+  "end": 2.112
+ },
+ {
+  "word": "from",
+  "start": 2.16,
+  "end": 2.26
+ },
+ {
+  "word": "the",
+  "start": 2.28,
+  "end": 2.48
+ },
+ {
+  "word": "ARMY.",
+  "start": 2.607,
+  "end": 2.657
+ },
+ {
+  "word": "It's",
+  "start": 2.84,
+  "end": 3.217
+ },
+ {
+  "word": "1940.",
+  "start": 3.237,
+  "end": 3.693
+ },
+ {
+  "word": "Every",
+  "start": 3.94,
+  "end": 4.14
+ },
+ {
+  "word": "night,",
+  "start": 4.16,
+  "end": 4.439
+ },
+ {
+  "word": "bombers",
+  "start": 4.48,
+  "end": 4.82
+ },
+ {
+  "word": "fly",
+  "start": 4.84,
+  "end": 4.98
+ },
+ {
+  "word": "to",
+  "start": 5.0,
+  "end": 5.14
+ },
+ {
+  "word": "London",
+  "start": 5.16,
+  "end": 5.42
+ },
+ {
+  "word": "in",
+  "start": 5.44,
+  "end": 5.54
+ },
+ {
+  "word": "the",
+  "start": 5.56,
+  "end": 5.66
+ },
+ {
+  "word": "dark,",
+  "start": 5.68,
+  "end": 5.94
+ },
+ {
+  "word": "and",
+  "start": 5.96,
+  "end": 6.01
+ },
+ {
+  "word": "the",
+  "start": 6.18,
+  "end": 6.23
+ },
+ {
+  "word": "British",
+  "start": 6.2,
+  "end": 6.5
+ },
+ {
+  "word": "pilots",
+  "start": 6.52,
+  "end": 6.86
+ },
+ {
+  "word": "can't",
+  "start": 6.88,
+  "end": 7.1
+ },
+ {
+  "word": "see",
+  "start": 7.12,
+  "end": 7.26
+ },
+ {
+  "word": "a",
+  "start": 7.28,
+  "end": 7.387
+ },
+ {
+  "word": "THING.",
+  "start": 7.44,
+  "end": 7.63
+ },
+ {
+  "word": "Then,",
+  "start": 7.76,
+  "end": 8.179
+ },
+ {
+  "word": "suddenly,",
+  "start": 8.25,
+  "end": 8.66
+ },
+ {
+  "word": "they",
+  "start": 8.68,
+  "end": 8.785
+ },
+ {
+  "word": "start",
+  "start": 8.84,
+  "end": 9.1
+ },
+ {
+  "word": "hitting",
+  "start": 9.12,
+  "end": 9.42
+ },
+ {
+  "word": "them!",
+  "start": 9.44,
+  "end": 9.59
+ },
+ {
+  "word": "In",
+  "start": 9.74,
+  "end": 9.79
+ },
+ {
+  "word": "total",
+  "start": 9.8,
+  "end": 10.22
+ },
+ {
+  "word": "DARKNESS!",
+  "start": 10.24,
+  "end": 10.802
+ },
+ {
+  "word": "One",
+  "start": 10.943,
+  "end": 11.083
+ },
+ {
+  "word": "pilot",
+  "start": 11.103,
+  "end": 11.483
+ },
+ {
+  "word": "got",
+  "start": 11.503,
+  "end": 11.723
+ },
+ {
+  "word": "nineteen",
+  "start": 11.743,
+  "end": 12.283
+ },
+ {
+  "word": "planes",
+  "start": 12.303,
+  "end": 12.723
+ },
+ {
+  "word": "at",
+  "start": 12.743,
+  "end": 12.883
+ },
+ {
+  "word": "night!",
+  "start": 12.903,
+  "end": 13.275
+ },
+ {
+  "word": "How",
+  "start": 13.483,
+  "end": 13.533
+ },
+ {
+  "word": "are",
+  "start": 13.503,
+  "end": 13.603
+ },
+ {
+  "word": "they",
+  "start": 13.623,
+  "end": 13.803
+ },
+ {
+  "word": "DOING",
+  "start": 13.823,
+  "end": 14.083
+ },
+ {
+  "word": "that?",
+  "start": 14.103,
+  "end": 14.259
+ },
+ {
+  "word": "The",
+  "start": 14.343,
+  "end": 14.543
+ },
+ {
+  "word": "answer",
+  "start": 14.603,
+  "end": 14.803
+ },
+ {
+  "word": "was",
+  "start": 14.823,
+  "end": 14.873
+ },
+ {
+  "word": "a",
+  "start": 14.983,
+  "end": 15.083
+ },
+ {
+  "word": "secret",
+  "start": 15.103,
+  "end": 15.403
+ },
+ {
+  "word": "little",
+  "start": 15.423,
+  "end": 15.623
+ },
+ {
+  "word": "box",
+  "start": 15.683,
+  "end": 15.843
+ },
+ {
+  "word": "inside",
+  "start": 15.863,
+  "end": 16.163
+ },
+ {
+  "word": "the",
+  "start": 16.183,
+  "end": 16.233
+ },
+ {
+  "word": "plane.",
+  "start": 16.672,
+  "end": 16.732
+ },
+ {
+  "word": "Radar.",
+  "start": 16.752,
+  "end": 17.014
+ },
+ {
+  "word": "Quick!",
+  "start": 17.173,
+  "end": 17.443
+ },
+ {
+  "word": "What",
+  "start": 17.463,
+  "end": 17.513
+ },
+ {
+  "word": "do",
+  "start": 17.623,
+  "end": 17.683
+ },
+ {
+  "word": "we",
+  "start": 17.703,
+  "end": 17.803
+ },
+ {
+  "word": "tell",
+  "start": 17.823,
+  "end": 17.923
+ },
+ {
+  "word": "the",
+  "start": 17.943,
+  "end": 18.043
+ },
+ {
+  "word": "newspapers?",
+  "start": 18.063,
+  "end": 18.523
+ },
+ {
+  "word": "Um...",
+  "start": 18.543,
+  "end": 19.443
+ },
+ {
+  "word": "carrots.",
+  "start": 19.663,
+  "end": 20.087
+ },
+ {
+  "word": "CARROTS?",
+  "start": 20.263,
+  "end": 20.747
+ },
+ {
+  "word": "They",
+  "start": 20.773,
+  "end": 20.9
+ },
+ {
+  "word": "eat",
+  "start": 21.053,
+  "end": 21.193
+ },
+ {
+  "word": "a",
+  "start": 21.213,
+  "end": 21.313
+ },
+ {
+  "word": "lot",
+  "start": 21.333,
+  "end": 21.473
+ },
+ {
+  "word": "of",
+  "start": 21.493,
+  "end": 21.593
+ },
+ {
+  "word": "carrots!",
+  "start": 21.613,
+  "end": 21.993
+ },
+ {
+  "word": "And",
+  "start": 22.013,
+  "end": 22.063
+ },
+ {
+  "word": "the",
+  "start": 22.133,
+  "end": 22.273
+ },
+ {
+  "word": "newspapers",
+  "start": 22.293,
+  "end": 22.873
+ },
+ {
+  "word": "PRINTED",
+  "start": 22.893,
+  "end": 23.313
+ },
+ {
+  "word": "it!",
+  "start": 23.333,
+  "end": 23.433
+ },
+ {
+  "word": "Soon,",
+  "start": 23.573,
+  "end": 24.033
+ },
+ {
+  "word": "all",
+  "start": 24.053,
+  "end": 24.273
+ },
+ {
+  "word": "of",
+  "start": 24.293,
+  "end": 24.393
+ },
+ {
+  "word": "Britain",
+  "start": 24.413,
+  "end": 24.673
+ },
+ {
+  "word": "was",
+  "start": 24.693,
+  "end": 24.793
+ },
+ {
+  "word": "eating",
+  "start": 24.813,
+  "end": 25.073
+ },
+ {
+  "word": "carrots!",
+  "start": 25.093,
+  "end": 25.565
+ },
+ {
+  "word": "Carrot",
+  "start": 25.692,
+  "end": 25.953
+ },
+ {
+  "word": "jam!",
+  "start": 25.973,
+  "end": 26.353
+ },
+ {
+  "word": "Carrot",
+  "start": 26.373,
+  "end": 26.753
+ },
+ {
+  "word": "cake!",
+  "start": 26.773,
+  "end": 26.952
+ },
+ {
+  "word": "Carrots",
+  "start": 26.972,
+  "end": 27.512
+ },
+ {
+  "word": "on",
+  "start": 27.532,
+  "end": 27.632
+ },
+ {
+  "word": "a",
+  "start": 27.652,
+  "end": 27.752
+ },
+ {
+  "word": "STICK,",
+  "start": 27.772,
+  "end": 28.192
+ },
+ {
+  "word": "instead",
+  "start": 28.212,
+  "end": 28.512
+ },
+ {
+  "word": "of",
+  "start": 28.532,
+  "end": 28.632
+ },
+ {
+  "word": "ice",
+  "start": 28.652,
+  "end": 28.912
+ },
+ {
+  "word": "cream!",
+  "start": 28.932,
+  "end": 29.157
+ },
+ {
+  "word": "And",
+  "start": 29.212,
+  "end": 29.312
+ },
+ {
+  "word": "the",
+  "start": 29.332,
+  "end": 29.472
+ },
+ {
+  "word": "enemy?",
+  "start": 29.492,
+  "end": 29.887
+ },
+ {
+  "word": "As",
+  "start": 30.082,
+  "end": 30.132
+ },
+ {
+  "word": "the",
+  "start": 30.092,
+  "end": 30.192
+ },
+ {
+  "word": "story",
+  "start": 30.212,
+  "end": 30.552
+ },
+ {
+  "word": "goes,",
+  "start": 30.572,
+  "end": 30.872
+ },
+ {
+  "word": "they",
+  "start": 30.892,
+  "end": 30.944
+ },
+ {
+  "word": "started",
+  "start": 31.052,
+  "end": 31.352
+ },
+ {
+  "word": "feeding",
+  "start": 31.372,
+  "end": 31.672
+ },
+ {
+  "word": "carrots",
+  "start": 31.692,
+  "end": 31.992
+ },
+ {
+  "word": "to",
+  "start": 32.012,
+  "end": 32.112
+ },
+ {
+  "word": "their",
+  "start": 32.132,
+  "end": 32.272
+ },
+ {
+  "word": "OWN",
+  "start": 32.292,
+  "end": 32.552
+ },
+ {
+  "word": "pilots!",
+  "start": 32.572,
+  "end": 33.097
+ },
+ {
+  "word": "It",
+  "start": 33.299,
+  "end": 33.349
+ },
+ {
+  "word": "did",
+  "start": 33.339,
+  "end": 33.518
+ },
+ {
+  "word": "not",
+  "start": 33.539,
+  "end": 33.798
+ },
+ {
+  "word": "help.",
+  "start": 33.819,
+  "end": 33.981
+ },
+ {
+  "word": "But",
+  "start": 34.269,
+  "end": 34.319
+ },
+ {
+  "word": "parents",
+  "start": 34.299,
+  "end": 34.638
+ },
+ {
+  "word": "believed",
+  "start": 34.659,
+  "end": 34.958
+ },
+ {
+  "word": "it.",
+  "start": 34.979,
+  "end": 35.101
+ },
+ {
+  "word": "And",
+  "start": 35.139,
+  "end": 35.279
+ },
+ {
+  "word": "they",
+  "start": 35.299,
+  "end": 35.398
+ },
+ {
+  "word": "told",
+  "start": 35.419,
+  "end": 35.598
+ },
+ {
+  "word": "their",
+  "start": 35.619,
+  "end": 35.758
+ },
+ {
+  "word": "kids.",
+  "start": 35.779,
+  "end": 36.118
+ },
+ {
+  "word": "And",
+  "start": 36.139,
+  "end": 36.319
+ },
+ {
+  "word": "they",
+  "start": 36.339,
+  "end": 36.438
+ },
+ {
+  "word": "told",
+  "start": 36.459,
+  "end": 36.719
+ },
+ {
+  "word": "THEIR",
+  "start": 36.739,
+  "end": 36.998
+ },
+ {
+  "word": "kids.",
+  "start": 37.019,
+  "end": 37.202
+ },
+ {
+  "word": "Eat",
+  "start": 37.559,
+  "end": 37.609
+ },
+ {
+  "word": "your",
+  "start": 37.619,
+  "end": 37.758
+ },
+ {
+  "word": "carrots!",
+  "start": 37.779,
+  "end": 38.193
+ },
+ {
+  "word": "You'll",
+  "start": 38.219,
+  "end": 38.439
+ },
+ {
+  "word": "see",
+  "start": 38.459,
+  "end": 38.558
+ },
+ {
+  "word": "in",
+  "start": 38.579,
+  "end": 38.678
+ },
+ {
+  "word": "the",
+  "start": 38.699,
+  "end": 38.838
+ },
+ {
+  "word": "dark!",
+  "start": 38.859,
+  "end": 39.091
+ },
+ {
+  "word": "No.",
+  "start": 39.359,
+  "end": 39.555
+ },
+ {
+  "word": "You",
+  "start": 39.769,
+  "end": 39.819
+ },
+ {
+  "word": "won't.",
+  "start": 39.779,
+  "end": 39.998
+ },
+ {
+  "word": "But",
+  "start": 40.139,
+  "end": 40.339
+ },
+ {
+  "word": "thank",
+  "start": 40.479,
+  "end": 40.558
+ },
+ {
+  "word": "you,",
+  "start": 40.579,
+  "end": 40.69
+ },
+ {
+  "word": "mom...",
+  "start": 40.86,
+  "end": 40.91
+ },
+ {
+  "word": "for",
+  "start": 40.979,
+  "end": 41.179
+ },
+ {
+  "word": "keeping",
+  "start": 41.299,
+  "end": 41.398
+ },
+ {
+  "word": "the",
+  "start": 41.419,
+  "end": 41.558
+ },
+ {
+  "word": "secret.",
+  "start": 41.579,
+  "end": 41.675
+ }
+]

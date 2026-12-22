@@ -9,3 +9,6 @@ Facts and sources
 - 600-word telegram; 14-day suspension that ended the day his ship reached New York, 4 August; ticker-tape parade with more people than Lindbergh's (Wikipedia).
 - New York Post, 5 August 1938: headline printed backwards (Wikiwand picture caption).
 - Never admitted it until his death in 1995 = 57 years later (Wikipedia).
+
+## Voice prompt (eleven_v4, Sebastian)
+[excited, fast storyteller] This pilot took off for California... [shocked] and landed in IRELAND! / [deadpan] He swore it was an accident. [sly] Nobody believed him. / ... [stern official] "No." / [annoyed official] "No!" / [shouting] "NO!" / [whispers] and turns the wrong way. / [panicking] The cabin is filling up with gasoline! / [innocent, cheerful] "Just got in from New York. Where am I?" / [confused Irishman] "...Ireland!" / [fake shock] "IRELAND?! [innocent] My compass must be broken." / [whispers, innocent] "Honest mistake."

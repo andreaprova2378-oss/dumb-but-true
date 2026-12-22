@@ -205,3 +205,11 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Il colore del protagonista va controllato in ogni set: con la luce o i "vestiti bruciati" il berretto rosso diventava marrone = sembra un altro.
 - Sopra la spalla di un personaggio (cabina): la nuca al bordo del quadro, mai al centro (copre tutto).
 - Tecnica: `rod(a, b, r, col)` per corde/fili/gambe 3D; `putRig()` con palloncini nascosti uno per uno per gli spari; Larry seduto = carta con `noLegs` + gambe 3D sul sedile. Per rifare un pezzo: cancellare parts/<k>.mp4 (6-7 = ultimi 12 s) e rilanciare: 3,5 min.
+
+## Aggiornamento 15 (Wrong Way 7.3 / 56% sui fermi, prima delle 8 correzioni; chat 22/12, prima voce ElevenLabs a pagamento)
+- Voce recitata: battute corte fra virgolette ("No." / "No!" / "NO!") danno al film tre inquadrature diverse e una scala di rabbia. Scrivere il copione pensando a chi parla, non solo al narratore.
+- OGGETTO-FIRMA con finestra: l'aereo 3D ha il finestrino laterale con la faccia dentro (`inPlane`), cosi' ogni volo ha una faccia. Nascondere i pezzi che passano davanti (`strut`, `far`).
+- Due stanze che tornano = luce diversa ogni volta (`env` come funzione del tempo: ufficio verde -> tramonto -> inverno per "tre anni").
+- Cartelli e testi: larghezza visibile = circa 0,55 x distanza (fov 56). Controllarli SEMPRE al primo e all'ultimo fotogramma dell'inquadratura, perche' la camera si avvicina.
+- Prati e strade vuoti = "manca dettaglio" per il critico: 150 fiori, quadri e orologio alle pareti, folla su tre file costano una riga ciascuno.
+- La nebbia grigia e' un punto di uscita: alba viola/arancio + luci di pista.

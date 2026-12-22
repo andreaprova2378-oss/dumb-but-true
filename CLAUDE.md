@@ -36,9 +36,12 @@ Also make each video look different from our last one: new sets, new palette, ne
    Fully invented stories are fine too, but as open fiction ("What if...", "Imagine...", like Ricks' teleportation video): never tagged #truestory or "True story".
 2. CREATORE:
    - Script ~150-165 words, 45-52 s, following GUIDA_STILE.md, in <name>/script.txt + SCRIPT.md (facts + sources).
-   - Voice (Andrea, night of 21/12: "use the free voice you like best until we have ElevenLabs"): `python3 agents/tts.py <name>/script.txt <name>/voice am_fenrir 1.12`.
-     Fenrir is the free voice closest to the old ElevenLabs one (measured: 139 Hz / 10.1 semitones / sd 4.1 against 142 / 10.2 / 4.0). Do not use liam, adam or michael any more.
-     ElevenLabs is still the OLD account (free plan, 774 credits left on 21/12: not enough for one video, and the free plan is not for commercial use): do not spend it. When Andrea has a paid plan this line will change.
+   - **Voice (22/12, PAID ElevenLabs Starter: 30,000 credits a month, about 750 per video = up to ~40 videos):** every NEW video uses ElevenLabs model `eleven_v4`,
+     voice **Sebastian, voice_id `CPs397O3uFoJBBgEwAcs`** (it IS the old voice of Nobel, Pig War and Wojtek: voiceprint match 0.82, next best 0.50).
+     1. `creative_generate_speech` with generations_count 1 and an ACTED prompt: audio tags on every line ([shocked], [deadpan], [panicking], [whispers], [innocent]...), CAPITALS on the punch words, short dialogue lines in quotes. Never call it twice to retry: it charges again (it can stay "pending" for several minutes).
+     2. `creative_get_flow_run_status`: download `fallback_download_url` (storage.googleapis.com works, elevenlabsusercontent.com is blocked) to <name>/voice/raw.mp3.
+     3. Write <name>/script.txt = the same words WITHOUT tags, then `python3 agents/eleven.py <name>/script.txt <name>/voice 1.18 0.26` (caps pauses, speeds up, free word times). "..." ends a sentence in words.json.
+     No Scribe transcription (costs ~275 credits). Example: wrongway/SCRIPT.md. If ElevenLabs fails or credits run out: free voice `python3 agents/tts.py <name>/script.txt <name>/voice am_fenrir 1.12`.
    - Andrea, 22/12 13:33: the videos in `scorta` will be published AS THEY ARE, with the free voice: do NOT revoice them. Only NEW videos use ElevenLabs, once he has the paid plan.
    - NO SCHEDULING for now (Andrea, 21/12: "just make the videos, do not lose time scheduling them"): finished videos go to `scorta` (mp4 + txt) and in REGISTRO as "in scorta". Skip step 6.
      All times follow words.json, so changing the voice later is only a new mix and a new render.

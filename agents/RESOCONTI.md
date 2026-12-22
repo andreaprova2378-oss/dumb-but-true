@@ -31,3 +31,10 @@
 - CREATORE: Andrea non voleva lo stile carta. Confronto diretto con i fotogrammi di Ricks, poi finitura nuova nel motore (`clean.js`): contorno d'inchiostro, sfocatura, teste sfumate, colori. Tutti i film della notte sono cambiati senza rifare le scene. Difficolta': didascalia sulle bocche (camera troppo alta), si corregge abbassando il punto guardato di 0,3 m.
 - CRITICO + SPETTATORE: vasa 7.1 / 58%, meat 7.3 / 60% sui fermi, prima delle correzioni. Critica ripetuta: stessa inquadratura e stesso sfondo per troppi secondi. Risposta: un set nuovo o uno sfondo spostato (`off`) ogni 5-6 s.
 - PUBBLICATORE: marathon (versione carta) e vasa in scorta. Nessuna programmazione, come chiesto.
+
+## Ciclo bonus 22/12/2026 — coffee (inizio 09:09, fine ~10:00)
+- CREATIVO: IDEE aveva 3 storie libere (sedia, caffe', aereo): saltata la prima (riservata al giornaliero), presa il re del caffe' e prenotata subito su main. Difficolta': la storia e' "presunta" (Wikipedia); risolto dicendolo nella descrizione e in SCRIPT.md. Feedback: servono idee nuove, dopo questa ne restano 2 libere (sedia, aereo).
+- CREATORE: copione 165 parole, voce am_fenrir 1.12 (48,3 s), stickman + stile liscio. Tutto nuovo: sala del trono viola/oro, prigione blu con torce e sbarre, celle in sezione arancio/verde, cimitero al tramonto, ballo in maschera, caffe' svedese con la neve. 3 giri di fermi (20 + 40 + 48) e 2 giri di correzioni. Render 10 min. Meglio di prima: storia a sorpresa piu' forte, un luogo nuovo ogni ~6 s. Feedback: primo piano grande su ogni morte/colpo di scena.
+- CRITICO: stills 7.0 (bloccato per "x3" tagliato) -> finale 7.3 APPROVATO, alla pari col migliore (whale 7.3). Prossima volta: comparse dietro le teste fuori quadro.
+- SPETTATORE: 57% -> 57-59%. Swipe a 21-25 s (regola ripetuta caffe'/te'). Prossima volta: ripetizione in 1 s.
+- PUBBLICATORE: programmazione in pausa (CLAUDE.md) -> mp4 (52 MB) + txt su branch scorta (scorta/2026-12-22-coffee).

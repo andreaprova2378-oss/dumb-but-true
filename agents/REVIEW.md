@@ -216,3 +216,11 @@ Facts: none blocking.
 ## R9 SPETTATORE (final render): 55-59% (Soda Jet 52-57%, Bat Bomb 51-56%, Umbrella 57%, Wall 60%)
 Stays at 1 s (just) and 3 s ("ALL OF SWEDEN" + endless queue). Would swipe at 12.6-14.5 s: third road shot from the same angle, the danger arrives after the word "poking". Best: overhead creep 33-35 s; then 83% + NO! + lever; Svensson stage; grandma on a bike; BONK -> FINALLY! payoff.
 Next: conflict on screen and in the voice within 1 s; never the same set+angle > 4 s; data moments made physical (a wreck counter emptying, not a static chart).
+
+## R10 coffee (bonus 22/12) — CRITICO stills 7.0 -> final 7.3 APPROVED; SPETTATORE stills 57% -> final 57-59%
+Scores (final): Hook 7.5, Story 8, Clarity 7.5, Acting 7, Sets 7.5, Lighting 7, Camera 7, Transitions 7, Text 7.5, Ending 7.5.
+Fixed after the stills: king fully in frame at 0 s + skull on "coffee", "x3" not clipped, cut inside the doctors shot, flying calendars on "waited", Sweden push-in, graveyard framing.
+Still open: the king's fall at the ball is small/at the edge; twin heads peeking behind the doctors; payoff "outlived every single one" in a wide shot.
+SPETTATORE: stays at 1 s (skull cloud) and 3 s; swipe risk 21-25 s (rule said twice: coffee room / tea room) and doctors 26-29 s; best 33-40 s (doctor, other doctor, king BANG!).
+Next: frame 0 already moving; say a repeated rule once; every death/punchline in a big centred close-up.
+Facts: none blocking (experiment "purported": description says "as the story goes").

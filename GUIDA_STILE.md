@@ -178,3 +178,11 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Tecnica: `pgrep -f nome` dentro uno script trova se stesso: usare il numero del processo.
 - (22/12 08:27) Andrea: lo stile "carta" non gli piace, vuole la finitura di Rick. Confronto con i fotogrammi: a noi mancavano contorno nero spesso, sfondo sfocato, testa sfumata a palla, colori saturi. Tutto risolto nel motore con `clean.js` (nessuna scena da rifare): prima di cambiare i contenuti, guardare la FINITURA.
 - Vasa 7.1 / 58% sui fermi (prima delle 10 correzioni e del nuovo stile): il test con 30 uomini parte gia' in movimento; niente due inquadrature uguali (nave da dietro) di fila.
+
+## Aggiornamento 12 (Coffee 7.3, spettatore 57-59%: bonus 22/12, stickman, stile liscio)
+- Funziona (tenere): set in sezione "casa delle bambole" (due stanze a colori opposti, arancio caffe' / verde te', muro in mezzo) con la camera che scivola da una all'altra; la lista di morti a sorpresa (dottore, l'altro dottore, il re) con lapidi che spuntano; il fantasma col cerchio nel finale "coffee, or tea?" (domanda al pubblico). Calendari che volano + orologio che gira + mucchio di caffettiere = "aspettarono anni" senza parole.
+- Una morte/caduta (o il colpo di scena) va in primo piano, al centro, grande almeno meta' quadro, sottotitolo NON sopra il corpo. Il re che cade piccolo in un campo largo perde la risata.
+- Nei due-personaggi niente comparse che spuntano dietro le teste: fuori quadro o sfocate.
+- Una regola detta due volte (caffe' 3 caffettiere / te' 3 caffettiere) e' un punto di swipe: la seconda volta in <= 1 s (split-screen o whip), non una scena intera.
+- Fotogramma 0: gia' in movimento (versare, lanciare), mai un due-personaggi fermo.
+- Tecnica: un fotogramma sfocato in un foglio a intervalli fissi spesso e' solo il whip di 5 fotogrammi: controllare i fotogrammi vicini prima di "correggere".

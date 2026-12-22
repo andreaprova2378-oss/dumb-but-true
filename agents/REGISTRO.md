@@ -22,3 +22,4 @@
 | 22/12 | ghost — Four Men Lifted a Tank. It Was a Balloon. (Ghost Army 1944-45) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.2 (prima delle correzioni) | 59% |
 | 22/12 | jack — This Monkey Had a Real Railway Job (Jack the baboon, Uitenhage 1881-90) — STICKMAN, stile liscio | Kokoro am_fenrir | in render (chat) | 6.9 (prima delle 8 correzioni) | 52% |
 | 22/12 | robot — This Robot Beat Napoleon at Chess. In 1809. (l'automa scacchista, 1770-1854) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.3 (prima delle 8 correzioni) | 52% |
+| 22/12 | rats — This Rat Sold His Tail for One Cent (taglia sulle code, Hanoi 1902) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |

@@ -149,8 +149,8 @@ def paper_rip(d=0.24):
 def gull():
     n = int(0.32 * SR); t = tt(n); f = 1500 - 700 * t / 0.32 + 120 * np.sin(2 * np.pi * 22 * t); return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)), 3500) * env(n, 0.03, 0.14)
 
-def master(root, music, sfx, music_db=0.0, out="mix.wav"):
-    """voice + ducked music + effects -> root/audio/<out>, two-pass loudness to -14 LUFS, true peak -1.2"""
+def master(root, music, sfx, music_db=-4.0, out="mix.wav"):
+    """voice + ducked music + effects -> root/audio/<out>, two-pass loudness to -14 LUFS, true peak -1.2. No compressor on the sum: with loud music it made the voice sound dirty (Andrea, 22/12)"""
     N = len(music); sr, v = wavfile.read(os.path.join(root, "voice", "voice.wav")); v = v.astype(np.float64) / 32768; voice = np.zeros(N); voice[: min(N, len(v))] = v[:N]
     duck = np.zeros(N)
     for w in json.load(open(os.path.join(root, "voice", "words.json"))): duck[int(w["start"] * SR): int((w["end"] + 0.12) * SR)] = 1
@@ -158,5 +158,5 @@ def master(root, music, sfx, music_db=0.0, out="mix.wav"):
     music = hp(music, 60); music = (music - 0.35 * bp(music, 300, 700)) * 0.18 / rms(music); sfx = sfx * 0.2 / max(rms(sfx), 1e-6)
     x = voice / rms(voice) * 0.25 + music * 10 ** (music_db / 20) * 0.5 * (1 - 0.4 * duck) + sfx * 0.6 * (1 - 0.25 * duck); x *= 0.95 / np.max(np.abs(x))
     d = os.path.join(root, "audio"); os.makedirs(d, exist_ok=True); raw = os.path.join(d, "mix_raw.wav"); wavfile.write(raw, SR, (x * 32767).astype(np.int16))
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
-    I = float(r.rsplit("I:", 1)[1].split("LUFS")[0]); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,volume={-13.8 - I}dB,aresample=192000,alimiter=limit=0.82:level=false", "-ar", "48000", os.path.join(d, out)], check=True)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    I = float(r.rsplit("I:", 1)[1].split("LUFS")[0]); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"volume={-13.8 - I}dB,aresample=192000,alimiter=limit=0.82:attack=2:release=80:level=false", "-ar", "48000", os.path.join(d, out)], check=True)

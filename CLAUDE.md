@@ -30,6 +30,7 @@ Also make each video look different from our last one: new sets, new palette, ne
 - Looking towards +z flips x on the screen. The frame is narrow: at 4 m and fov 60 only about 2.6 m are visible across.
 
 ## Daily cycle (one video)
+0. ANALISTA (since 22/12): if agents/NICCHIA.md has no block with today's date, follow agents/analista.md first. CREATIVO and CREATORE read the newest block.
 1. CREATIVO: take the first story in agents/IDEE.md that is not in REGISTRO.md. If fewer than 3 are left, run agents/creativo.md as a subagent.
    STORIES (Andrea, 22/12: "even if it is not completely true or half fantasy the story is fine, you can create them yourself, as long as they are engaging"):
    legends, disputed and half-true stories are fine (e.g. coffee/Gustav III): in the description write "as the story goes" / "legend says".
@@ -42,6 +43,7 @@ Also make each video look different from our last one: new sets, new palette, ne
      2. `creative_get_flow_run_status`: download `fallback_download_url` (storage.googleapis.com works, elevenlabsusercontent.com is blocked) to <name>/voice/raw.mp3.
      3. Write <name>/script.txt = the same words WITHOUT tags, then `python3 agents/eleven.py <name>/script.txt <name>/voice 1.18 0.26` (caps pauses, speeds up, free word times). "..." ends a sentence in words.json.
      No Scribe transcription (costs ~275 credits). Example: wrongway/SCRIPT.md. If ElevenLabs fails or credits run out: free voice `python3 agents/tts.py <name>/script.txt <name>/voice am_fenrir 1.12`.
+   - Sound (Andrea, 22/12: "not 100% clean"): no compressor on the final mix, music 4 dB lower, light one on the voice only (already in sound.py and eleven.py). Do not add others.
    - Andrea, 22/12 13:33: the videos in `scorta` will be published AS THEY ARE, with the free voice: do NOT revoice them. Only NEW videos use ElevenLabs, once he has the paid plan.
    - NO SCHEDULING for now (Andrea, 21/12: "just make the videos, do not lose time scheduling them"): finished videos go to `scorta` (mp4 + txt) and in REGISTRO as "in scorta". Skip step 6.
      All times follow words.json, so changing the voice later is only a new mix and a new render.

@@ -21,7 +21,7 @@ x = keep[0]; f = int(0.004 * SR); r = np.linspace(0, 1, f)
 for k in keep[1:]: # 4 ms crossfade at every join: no clicks
     if len(k) > f and len(x) > f: x = np.concatenate([x[:-f], x[-f:] * (1 - r) + k[:f] * r, k[f:]])
     else: x = np.concatenate([x, k])
-sf.write(P("cut.wav"), x, SR); ff("-i", P("cut.wav"), "-af", f"atempo={speed},highpass=f=70,acompressor=threshold=-28dB:ratio=2.5:attack=5:release=150:makeup=2.5", "-ar", str(SR), P("voice.wav"))
+sf.write(P("cut.wav"), x, SR); ff("-i", P("cut.wav"), "-af", f"atempo={speed},highpass=f=70,acompressor=threshold=-26dB:ratio=1.6:attack=12:release=200:makeup=1.4", "-ar", str(SR), P("voice.wav"))
 v, _ = sf.read(P("voice.wav")); ff("-i", P("voice.wav"), "-ar", "16000", P("v16.wav")); w16, _ = sf.read(P("v16.wav"), dtype="float32")
 d = os.path.join(os.environ.get("KOKORO_DIR", "/home/claude/tts"), "sherpa-onnx-zipformer-small-en-2023-06-26"); g = lambda q: sorted(glob.glob(os.path.join(d, q + "-*.onnx")), key=lambda y: "int8" in y)[0]
 R = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=g("encoder"), decoder=g("decoder"), joiner=g("joiner"), tokens=os.path.join(d, "tokens.txt"))

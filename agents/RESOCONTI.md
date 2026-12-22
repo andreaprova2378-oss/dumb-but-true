@@ -69,3 +69,4 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - SPETTATORE: non usato in questo giro.
 - PUBBLICATORE: niente caricamenti, programma Andrea; file sul branch scorta e in chat.
 - Per la prossima volta: critico su truce/samoa finiti, per sapere se la telecamera che viaggia vale davvero di piu'.
+- Misure: carrots luce 43, samoa luce 62,6 e ombre 14,8 (Rick 49,6 e 32,6): samoa troppo chiara. Prossimo film al sole: nuvole, palme o un porticato che facciano ombra.

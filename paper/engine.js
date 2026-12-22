@@ -158,7 +158,8 @@ export const puppet = (g, o, p) => {
   // legs
   if (st) [[-46, L[0], sx], [46, L[1], -sx]].forEach(([x, up, dx]) => { g.beginPath(); g.moveTo(350 + x * 0.7, 700); g.quadraticCurveTo(350 + x + dx * 0.3 + Math.sign(x) * 8, 820 - up * 0.6, 350 + x + dx, 938 - up); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, 350 + x + dx + Math.sign(x) * 14, 942 - up, 34, 17); ink(g, LINE, 0); });
   else if (!o.robe) [[-58, L[0], sx], [58, L[1], -sx]].forEach(([x, up, dx]) => {
-    g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x + dx, 925 - up); g.strokeStyle = LINE; g.lineWidth = 86; g.stroke(); g.strokeStyle = o.pants; g.lineWidth = 68; g.stroke();
+    g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x + dx, 925 - up); g.strokeStyle = LINE; g.lineWidth = 86; g.stroke(); g.strokeStyle = o.shorts ? skin : o.pants; g.lineWidth = 68; g.stroke();
+    if (o.shorts) { g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x * 0.88 + dx * 0.45, 822 - up * 0.45); g.strokeStyle = LINE; g.lineWidth = 104; g.stroke(); g.strokeStyle = o.shorts; g.lineWidth = 86; g.stroke(); }
     ell(g, 350 + x + dx + Math.sign(x) * 12, 940 - up, 56, 28); ink(g, o.shoes ?? "#3a2a3c");
   });
   g.save(); g.translate(350, 760); g.rotate(lean + bow); g.translate(-350, -760);
@@ -190,6 +191,7 @@ export const puppet = (g, o, p) => {
     g.beginPath(); g.moveTo(280, 425); g.lineTo(392, 640); g.moveTo(420, 425); g.lineTo(300, 640); g.strokeStyle = LINE; g.lineWidth = 46; g.stroke(); g.strokeStyle = o.trim ?? "#fff1d6"; g.lineWidth = 32; g.stroke();
     g.fillStyle = o.belt ?? "#3a3560"; g.fillRect(150, 640, 400, 58); g.strokeStyle = LINE; g.lineWidth = 7; g.strokeRect(150, 640, 400, 58);
   } else if (o.top === "apron") { rr(g, 262, 560, 176, 260, 26); ink(g, o.trim ?? "#fff1d6", 7); rr(g, 300, 640, 100, 66, 14); ink(g, null, 6); }
+  else if (o.bib) { rr(g, 268, 520, 164, 128, 12); ink(g, "#fffdf5", 7); g.fillStyle = LINE; g.font = '112px "Lilita One"'; g.textAlign = "center"; g.fillText(o.bib, 350, 624); }
   else { for (let k = 0; k < 6; k++) { g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(150, 470 + k * 62, 400, 24); } }
   g.restore();
   // head

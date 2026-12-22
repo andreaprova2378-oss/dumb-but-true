@@ -1,0 +1,992 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.171
+ },
+ {
+  "word": "guy",
+  "start": 0.191,
+  "end": 0.3
+ },
+ {
+  "word": "won",
+  "start": 0.32,
+  "end": 0.46
+ },
+ {
+  "word": "the",
+  "start": 0.48,
+  "end": 0.58
+ },
+ {
+  "word": "Olympic",
+  "start": 0.6,
+  "end": 1.02
+ },
+ {
+  "word": "marathon,",
+  "start": 1.04,
+  "end": 1.62
+ },
+ {
+  "word": "by",
+  "start": 1.64,
+  "end": 1.9
+ },
+ {
+  "word": "car.",
+  "start": 1.92,
+  "end": 2.219
+ },
+ {
+  "word": "And",
+  "start": 2.419,
+  "end": 2.469
+ },
+ {
+  "word": "he",
+  "start": 2.419,
+  "end": 2.499
+ },
+ {
+  "word": "wasn't",
+  "start": 2.519,
+  "end": 2.779
+ },
+ {
+  "word": "even",
+  "start": 2.799,
+  "end": 2.939
+ },
+ {
+  "word": "the",
+  "start": 2.959,
+  "end": 3.059
+ },
+ {
+  "word": "craziest",
+  "start": 3.079,
+  "end": 3.659
+ },
+ {
+  "word": "guy",
+  "start": 3.679,
+  "end": 3.939
+ },
+ {
+  "word": "in",
+  "start": 3.959,
+  "end": 4.059
+ },
+ {
+  "word": "the",
+  "start": 4.079,
+  "end": 4.219
+ },
+ {
+  "word": "race.",
+  "start": 4.239,
+  "end": 4.601
+ },
+ {
+  "word": "It",
+  "start": 4.801,
+  "end": 4.851
+ },
+ {
+  "word": "was",
+  "start": 4.801,
+  "end": 4.881
+ },
+ {
+  "word": "nineteen",
+  "start": 4.901,
+  "end": 5.393
+ },
+ {
+  "word": "oh",
+  "start": 5.413,
+  "end": 5.521
+ },
+ {
+  "word": "four.",
+  "start": 5.541,
+  "end": 5.892
+ },
+ {
+  "word": "Ninety",
+  "start": 6.092,
+  "end": 6.332
+ },
+ {
+  "word": "degrees.",
+  "start": 6.352,
+  "end": 6.914
+ },
+ {
+  "word": "And",
+  "start": 7.114,
+  "end": 7.164
+ },
+ {
+  "word": "almost",
+  "start": 7.134,
+  "end": 7.394
+ },
+ {
+  "word": "no",
+  "start": 7.414,
+  "end": 7.594
+ },
+ {
+  "word": "water,",
+  "start": 7.614,
+  "end": 7.954
+ },
+ {
+  "word": "on",
+  "start": 7.974,
+  "end": 8.114
+ },
+ {
+  "word": "purpose.",
+  "start": 8.134,
+  "end": 8.663
+ },
+ {
+  "word": "The",
+  "start": 8.863,
+  "end": 8.913
+ },
+ {
+  "word": "boss",
+  "start": 8.863,
+  "end": 9.143
+ },
+ {
+  "word": "wanted",
+  "start": 9.163,
+  "end": 9.383
+ },
+ {
+  "word": "to",
+  "start": 9.403,
+  "end": 9.463
+ },
+ {
+  "word": "see",
+  "start": 9.483,
+  "end": 9.663
+ },
+ {
+  "word": "what",
+  "start": 9.683,
+  "end": 9.863
+ },
+ {
+  "word": "happens.",
+  "start": 9.883,
+  "end": 10.399
+ },
+ {
+  "word": "Runner",
+  "start": 10.599,
+  "end": 10.839
+ },
+ {
+  "word": "one",
+  "start": 10.859,
+  "end": 11.039
+ },
+ {
+  "word": "got",
+  "start": 11.059,
+  "end": 11.226
+ },
+ {
+  "word": "chased",
+  "start": 11.246,
+  "end": 11.599
+ },
+ {
+  "word": "a",
+  "start": 11.619,
+  "end": 11.679
+ },
+ {
+  "word": "mile",
+  "start": 11.699,
+  "end": 11.959
+ },
+ {
+  "word": "off",
+  "start": 11.979,
+  "end": 12.159
+ },
+ {
+  "word": "the",
+  "start": 12.179,
+  "end": 12.319
+ },
+ {
+  "word": "road,",
+  "start": 12.339,
+  "end": 12.679
+ },
+ {
+  "word": "by",
+  "start": 12.699,
+  "end": 12.879
+ },
+ {
+  "word": "a",
+  "start": 12.899,
+  "end": 13.039
+ },
+ {
+  "word": "wild",
+  "start": 13.059,
+  "end": 13.479
+ },
+ {
+  "word": "dog.",
+  "start": 13.499,
+  "end": 13.864
+ },
+ {
+  "word": "Runner",
+  "start": 14.064,
+  "end": 14.184
+ },
+ {
+  "word": "two",
+  "start": 14.204,
+  "end": 14.344
+ },
+ {
+  "word": "was",
+  "start": 14.364,
+  "end": 14.464
+ },
+ {
+  "word": "a",
+  "start": 14.484,
+  "end": 14.544
+ },
+ {
+  "word": "mailman.",
+  "start": 14.564,
+  "end": 15.051
+ },
+ {
+  "word": "He",
+  "start": 15.251,
+  "end": 15.301
+ },
+ {
+  "word": "ran",
+  "start": 15.251,
+  "end": 15.411
+ },
+ {
+  "word": "in",
+  "start": 15.431,
+  "end": 15.571
+ },
+ {
+  "word": "street",
+  "start": 15.591,
+  "end": 15.851
+ },
+ {
+  "word": "shoes,",
+  "start": 15.871,
+  "end": 16.171
+ },
+ {
+  "word": "and",
+  "start": 16.191,
+  "end": 16.371
+ },
+ {
+  "word": "long",
+  "start": 16.391,
+  "end": 16.611
+ },
+ {
+  "word": "pants.",
+  "start": 16.631,
+  "end": 17.101
+ },
+ {
+  "word": "He",
+  "start": 17.301,
+  "end": 17.351
+ },
+ {
+  "word": "got",
+  "start": 17.321,
+  "end": 17.501
+ },
+ {
+  "word": "hungry,",
+  "start": 17.521,
+  "end": 17.861
+ },
+ {
+  "word": "so",
+  "start": 17.881,
+  "end": 18.061
+ },
+ {
+  "word": "he",
+  "start": 18.081,
+  "end": 18.261
+ },
+ {
+  "word": "stopped,",
+  "start": 18.281,
+  "end": 18.581
+ },
+ {
+  "word": "and",
+  "start": 18.601,
+  "end": 18.741
+ },
+ {
+  "word": "ate",
+  "start": 18.761,
+  "end": 19.021
+ },
+ {
+  "word": "some",
+  "start": 19.041,
+  "end": 19.221
+ },
+ {
+  "word": "apples.",
+  "start": 19.241,
+  "end": 19.694
+ },
+ {
+  "word": "They",
+  "start": 19.894,
+  "end": 19.944
+ },
+ {
+  "word": "were",
+  "start": 19.914,
+  "end": 20.054
+ },
+ {
+  "word": "rotten.",
+  "start": 20.074,
+  "end": 20.567
+ },
+ {
+  "word": "So",
+  "start": 20.767,
+  "end": 20.837
+ },
+ {
+  "word": "he",
+  "start": 20.857,
+  "end": 20.927
+ },
+ {
+  "word": "lay",
+  "start": 20.947,
+  "end": 21.167
+ },
+ {
+  "word": "down,",
+  "start": 21.187,
+  "end": 21.407
+ },
+ {
+  "word": "and",
+  "start": 21.427,
+  "end": 21.567
+ },
+ {
+  "word": "took",
+  "start": 21.587,
+  "end": 21.767
+ },
+ {
+  "word": "a",
+  "start": 21.787,
+  "end": 21.927
+ },
+ {
+  "word": "nap.",
+  "start": 21.947,
+  "end": 22.215
+ },
+ {
+  "word": "Runner",
+  "start": 22.415,
+  "end": 22.575
+ },
+ {
+  "word": "three",
+  "start": 22.595,
+  "end": 22.775
+ },
+ {
+  "word": "got",
+  "start": 22.795,
+  "end": 22.935
+ },
+ {
+  "word": "a",
+  "start": 22.955,
+  "end": 23.015
+ },
+ {
+  "word": "cramp,",
+  "start": 23.035,
+  "end": 23.295
+ },
+ {
+  "word": "and",
+  "start": 23.315,
+  "end": 23.495
+ },
+ {
+  "word": "quit.",
+  "start": 23.515,
+  "end": 23.846
+ },
+ {
+  "word": "He",
+  "start": 24.046,
+  "end": 24.096
+ },
+ {
+  "word": "jumped",
+  "start": 24.046,
+  "end": 24.286
+ },
+ {
+  "word": "in",
+  "start": 24.306,
+  "end": 24.406
+ },
+ {
+  "word": "a",
+  "start": 24.426,
+  "end": 24.526
+ },
+ {
+  "word": "car,",
+  "start": 24.546,
+  "end": 24.806
+ },
+ {
+  "word": "and",
+  "start": 24.826,
+  "end": 25.046
+ },
+ {
+  "word": "waved",
+  "start": 25.066,
+  "end": 25.406
+ },
+ {
+  "word": "at",
+  "start": 25.426,
+  "end": 25.566
+ },
+ {
+  "word": "everybody.",
+  "start": 25.586,
+  "end": 26.208
+ },
+ {
+  "word": "But",
+  "start": 26.408,
+  "end": 26.458
+ },
+ {
+  "word": "then,",
+  "start": 26.408,
+  "end": 26.568
+ },
+ {
+  "word": "the",
+  "start": 26.588,
+  "end": 26.688
+ },
+ {
+  "word": "car",
+  "start": 26.708,
+  "end": 26.928
+ },
+ {
+  "word": "broke",
+  "start": 26.948,
+  "end": 27.288
+ },
+ {
+  "word": "down!",
+  "start": 27.308,
+  "end": 27.616
+ },
+ {
+  "word": "So",
+  "start": 27.816,
+  "end": 27.866
+ },
+ {
+  "word": "he",
+  "start": 27.876,
+  "end": 27.976
+ },
+ {
+  "word": "just",
+  "start": 27.996,
+  "end": 28.176
+ },
+ {
+  "word": "got",
+  "start": 28.196,
+  "end": 28.416
+ },
+ {
+  "word": "out,",
+  "start": 28.436,
+  "end": 28.616
+ },
+ {
+  "word": "and",
+  "start": 28.636,
+  "end": 28.776
+ },
+ {
+  "word": "ran",
+  "start": 28.796,
+  "end": 29.016
+ },
+ {
+  "word": "to",
+  "start": 29.036,
+  "end": 29.136
+ },
+ {
+  "word": "the",
+  "start": 29.156,
+  "end": 29.296
+ },
+ {
+  "word": "finish",
+  "start": 29.316,
+  "end": 29.616
+ },
+ {
+  "word": "line.",
+  "start": 29.636,
+  "end": 29.956
+ },
+ {
+  "word": "First",
+  "start": 30.156,
+  "end": 30.436
+ },
+ {
+  "word": "place!",
+  "start": 30.456,
+  "end": 30.844
+ },
+ {
+  "word": "The",
+  "start": 31.044,
+  "end": 31.094
+ },
+ {
+  "word": "crowd",
+  "start": 31.064,
+  "end": 31.284
+ },
+ {
+  "word": "went",
+  "start": 31.304,
+  "end": 31.484
+ },
+ {
+  "word": "crazy.",
+  "start": 31.504,
+  "end": 32.019
+ },
+ {
+  "word": "Until",
+  "start": 32.219,
+  "end": 32.339
+ },
+ {
+  "word": "somebody",
+  "start": 32.359,
+  "end": 32.779
+ },
+ {
+  "word": "said,",
+  "start": 32.799,
+  "end": 33.019
+ },
+ {
+  "word": "wait.",
+  "start": 33.039,
+  "end": 33.372
+ },
+ {
+  "word": "Wasn't",
+  "start": 33.572,
+  "end": 33.732
+ },
+ {
+  "word": "that",
+  "start": 33.752,
+  "end": 33.892
+ },
+ {
+  "word": "guy",
+  "start": 33.912,
+  "end": 34.092
+ },
+ {
+  "word": "in",
+  "start": 34.112,
+  "end": 34.212
+ },
+ {
+  "word": "a",
+  "start": 34.232,
+  "end": 34.372
+ },
+ {
+  "word": "car?",
+  "start": 34.392,
+  "end": 34.718
+ },
+ {
+  "word": "So",
+  "start": 34.918,
+  "end": 34.968
+ },
+ {
+  "word": "the",
+  "start": 34.978,
+  "end": 35.078
+ },
+ {
+  "word": "gold",
+  "start": 35.098,
+  "end": 35.318
+ },
+ {
+  "word": "went",
+  "start": 35.338,
+  "end": 35.478
+ },
+ {
+  "word": "to",
+  "start": 35.498,
+  "end": 35.6
+ },
+ {
+  "word": "runner",
+  "start": 35.62,
+  "end": 35.967
+ },
+ {
+  "word": "four.",
+  "start": 35.987,
+  "end": 36.273
+ },
+ {
+  "word": "And",
+  "start": 36.473,
+  "end": 36.523
+ },
+ {
+  "word": "he",
+  "start": 36.473,
+  "end": 36.553
+ },
+ {
+  "word": "was",
+  "start": 36.573,
+  "end": 36.673
+ },
+ {
+  "word": "barely",
+  "start": 36.693,
+  "end": 37.073
+ },
+ {
+  "word": "alive.",
+  "start": 37.093,
+  "end": 37.552
+ },
+ {
+  "word": "His",
+  "start": 37.752,
+  "end": 37.832
+ },
+ {
+  "word": "own",
+  "start": 37.852,
+  "end": 37.992
+ },
+ {
+  "word": "team",
+  "start": 38.012,
+  "end": 38.272
+ },
+ {
+  "word": "kept",
+  "start": 38.292,
+  "end": 38.552
+ },
+ {
+  "word": "giving",
+  "start": 38.572,
+  "end": 38.832
+ },
+ {
+  "word": "him",
+  "start": 38.852,
+  "end": 38.992
+ },
+ {
+  "word": "rat",
+  "start": 39.012,
+  "end": 39.272
+ },
+ {
+  "word": "poison,",
+  "start": 39.292,
+  "end": 39.792
+ },
+ {
+  "word": "with",
+  "start": 39.812,
+  "end": 39.992
+ },
+ {
+  "word": "brandy.",
+  "start": 40.012,
+  "end": 40.492
+ },
+ {
+  "word": "They",
+  "start": 40.692,
+  "end": 40.742
+ },
+ {
+  "word": "thought",
+  "start": 40.752,
+  "end": 40.892
+ },
+ {
+  "word": "it",
+  "start": 40.912,
+  "end": 41.012
+ },
+ {
+  "word": "made",
+  "start": 41.032,
+  "end": 41.172
+ },
+ {
+  "word": "you",
+  "start": 41.192,
+  "end": 41.372
+ },
+ {
+  "word": "faster.",
+  "start": 41.392,
+  "end": 41.902
+ },
+ {
+  "word": "They",
+  "start": 42.102,
+  "end": 42.152
+ },
+ {
+  "word": "had",
+  "start": 42.162,
+  "end": 42.262
+ },
+ {
+  "word": "to",
+  "start": 42.282,
+  "end": 42.422
+ },
+ {
+  "word": "carry",
+  "start": 42.442,
+  "end": 42.702
+ },
+ {
+  "word": "him",
+  "start": 42.722,
+  "end": 42.862
+ },
+ {
+  "word": "over",
+  "start": 42.882,
+  "end": 43.062
+ },
+ {
+  "word": "the",
+  "start": 43.082,
+  "end": 43.222
+ },
+ {
+  "word": "line,",
+  "start": 43.242,
+  "end": 43.542
+ },
+ {
+  "word": "with",
+  "start": 43.562,
+  "end": 43.702
+ },
+ {
+  "word": "his",
+  "start": 43.722,
+  "end": 43.902
+ },
+ {
+  "word": "feet",
+  "start": 43.922,
+  "end": 44.182
+ },
+ {
+  "word": "still",
+  "start": 44.202,
+  "end": 44.462
+ },
+ {
+  "word": "running",
+  "start": 44.482,
+  "end": 44.822
+ },
+ {
+  "word": "in",
+  "start": 44.842,
+  "end": 44.942
+ },
+ {
+  "word": "the",
+  "start": 44.962,
+  "end": 45.142
+ },
+ {
+  "word": "air.",
+  "start": 45.162,
+  "end": 45.425
+ },
+ {
+  "word": "And",
+  "start": 45.625,
+  "end": 45.675
+ },
+ {
+  "word": "the",
+  "start": 45.644,
+  "end": 45.704
+ },
+ {
+  "word": "mailman?",
+  "start": 45.724,
+  "end": 46.298
+ },
+ {
+  "word": "The",
+  "start": 46.498,
+  "end": 46.548
+ },
+ {
+  "word": "one",
+  "start": 46.498,
+  "end": 46.618
+ },
+ {
+  "word": "who",
+  "start": 46.638,
+  "end": 46.818
+ },
+ {
+  "word": "took",
+  "start": 46.838,
+  "end": 46.978
+ },
+ {
+  "word": "a",
+  "start": 46.998,
+  "end": 47.098
+ },
+ {
+  "word": "nap?",
+  "start": 47.118,
+  "end": 47.448
+ },
+ {
+  "word": "He",
+  "start": 47.648,
+  "end": 47.698
+ },
+ {
+  "word": "woke",
+  "start": 47.668,
+  "end": 48.008
+ },
+ {
+  "word": "up.",
+  "start": 48.028,
+  "end": 48.267
+ },
+ {
+  "word": "He",
+  "start": 48.467,
+  "end": 48.517
+ },
+ {
+  "word": "kept",
+  "start": 48.487,
+  "end": 48.747
+ },
+ {
+  "word": "running.",
+  "start": 48.767,
+  "end": 49.237
+ },
+ {
+  "word": "And",
+  "start": 49.437,
+  "end": 49.487
+ },
+ {
+  "word": "he",
+  "start": 49.457,
+  "end": 49.597
+ },
+ {
+  "word": "came",
+  "start": 49.617,
+  "end": 49.757
+ },
+ {
+  "word": "in",
+  "start": 49.777,
+  "end": 49.902
+ },
+ {
+  "word": "fourth.",
+  "start": 49.922,
+  "end": 50.408
+ }
+]

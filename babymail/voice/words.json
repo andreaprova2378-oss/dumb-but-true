@@ -1,0 +1,947 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.167
+ },
+ {
+  "word": "mailman",
+  "start": 0.187,
+  "end": 0.46
+ },
+ {
+  "word": "is",
+  "start": 0.48,
+  "end": 0.62
+ },
+ {
+  "word": "delivering",
+  "start": 0.64,
+  "end": 1.06
+ },
+ {
+  "word": "a",
+  "start": 1.08,
+  "end": 1.18
+ },
+ {
+  "word": "baby.",
+  "start": 1.2,
+  "end": 1.583
+ },
+ {
+  "word": "No,",
+  "start": 1.783,
+  "end": 1.903
+ },
+ {
+  "word": "really.",
+  "start": 1.923,
+  "end": 2.443
+ },
+ {
+  "word": "The",
+  "start": 2.643,
+  "end": 2.693
+ },
+ {
+  "word": "baby",
+  "start": 2.643,
+  "end": 2.963
+ },
+ {
+  "word": "has",
+  "start": 2.983,
+  "end": 3.123
+ },
+ {
+  "word": "a",
+  "start": 3.143,
+  "end": 3.203
+ },
+ {
+  "word": "stamp",
+  "start": 3.223,
+  "end": 3.563
+ },
+ {
+  "word": "on",
+  "start": 3.583,
+  "end": 3.723
+ },
+ {
+  "word": "him.",
+  "start": 3.743,
+  "end": 3.947
+ },
+ {
+  "word": "His",
+  "start": 4.147,
+  "end": 4.227
+ },
+ {
+  "word": "own",
+  "start": 4.247,
+  "end": 4.387
+ },
+ {
+  "word": "parents",
+  "start": 4.407,
+  "end": 4.827
+ },
+ {
+  "word": "mailed",
+  "start": 4.847,
+  "end": 5.187
+ },
+ {
+  "word": "him.",
+  "start": 5.207,
+  "end": 5.371
+ },
+ {
+  "word": "It",
+  "start": 5.571,
+  "end": 5.621
+ },
+ {
+  "word": "was",
+  "start": 5.591,
+  "end": 5.731
+ },
+ {
+  "word": "nineteen",
+  "start": 5.751,
+  "end": 6.251
+ },
+ {
+  "word": "thirteen,",
+  "start": 6.271,
+  "end": 6.771
+ },
+ {
+  "word": "and",
+  "start": 6.791,
+  "end": 6.931
+ },
+ {
+  "word": "the",
+  "start": 6.951,
+  "end": 7.091
+ },
+ {
+  "word": "post",
+  "start": 7.111,
+  "end": 7.411
+ },
+ {
+  "word": "office",
+  "start": 7.431,
+  "end": 7.771
+ },
+ {
+  "word": "had",
+  "start": 7.791,
+  "end": 7.931
+ },
+ {
+  "word": "just",
+  "start": 7.951,
+  "end": 8.131
+ },
+ {
+  "word": "started",
+  "start": 8.151,
+  "end": 8.571
+ },
+ {
+  "word": "shipping",
+  "start": 8.591,
+  "end": 8.971
+ },
+ {
+  "word": "packages.",
+  "start": 8.991,
+  "end": 9.637
+ },
+ {
+  "word": "The",
+  "start": 9.837,
+  "end": 9.887
+ },
+ {
+  "word": "rule",
+  "start": 9.857,
+  "end": 10.077
+ },
+ {
+  "word": "was",
+  "start": 10.097,
+  "end": 10.237
+ },
+ {
+  "word": "simple.",
+  "start": 10.257,
+  "end": 10.648
+ },
+ {
+  "word": "Nothing",
+  "start": 10.848,
+  "end": 11.048
+ },
+ {
+  "word": "over",
+  "start": 11.068,
+  "end": 11.248
+ },
+ {
+  "word": "eleven",
+  "start": 11.268,
+  "end": 11.648
+ },
+ {
+  "word": "pounds.",
+  "start": 11.668,
+  "end": 12.149
+ },
+ {
+  "word": "So",
+  "start": 12.349,
+  "end": 12.399
+ },
+ {
+  "word": "a",
+  "start": 12.369,
+  "end": 12.469
+ },
+ {
+  "word": "couple",
+  "start": 12.489,
+  "end": 12.709
+ },
+ {
+  "word": "in",
+  "start": 12.729,
+  "end": 12.829
+ },
+ {
+  "word": "Ohio",
+  "start": 12.849,
+  "end": 13.349
+ },
+ {
+  "word": "looked",
+  "start": 13.369,
+  "end": 13.549
+ },
+ {
+  "word": "at",
+  "start": 13.569,
+  "end": 13.669
+ },
+ {
+  "word": "the",
+  "start": 13.689,
+  "end": 13.789
+ },
+ {
+  "word": "rule.",
+  "start": 13.809,
+  "end": 14.075
+ },
+ {
+  "word": "Then",
+  "start": 14.275,
+  "end": 14.325
+ },
+ {
+  "word": "they",
+  "start": 14.295,
+  "end": 14.435
+ },
+ {
+  "word": "looked",
+  "start": 14.455,
+  "end": 14.595
+ },
+ {
+  "word": "at",
+  "start": 14.615,
+  "end": 14.715
+ },
+ {
+  "word": "the",
+  "start": 14.735,
+  "end": 14.835
+ },
+ {
+  "word": "baby.",
+  "start": 14.855,
+  "end": 15.321
+ },
+ {
+  "word": "Just",
+  "start": 15.521,
+  "end": 15.641
+ },
+ {
+  "word": "under",
+  "start": 15.661,
+  "end": 15.841
+ },
+ {
+  "word": "eleven",
+  "start": 15.861,
+  "end": 16.281
+ },
+ {
+  "word": "pounds.",
+  "start": 16.301,
+  "end": 16.78
+ },
+ {
+  "word": "So",
+  "start": 16.98,
+  "end": 17.03
+ },
+ {
+  "word": "they",
+  "start": 17.04,
+  "end": 17.18
+ },
+ {
+  "word": "paid",
+  "start": 17.2,
+  "end": 17.42
+ },
+ {
+  "word": "fifteen",
+  "start": 17.44,
+  "end": 17.9
+ },
+ {
+  "word": "cents,",
+  "start": 17.92,
+  "end": 18.26
+ },
+ {
+  "word": "and",
+  "start": 18.28,
+  "end": 18.38
+ },
+ {
+  "word": "they",
+  "start": 18.4,
+  "end": 18.613
+ },
+ {
+  "word": "insured",
+  "start": 18.633,
+  "end": 19.02
+ },
+ {
+  "word": "him,",
+  "start": 19.04,
+  "end": 19.18
+ },
+ {
+  "word": "for",
+  "start": 19.2,
+  "end": 19.38
+ },
+ {
+  "word": "fifty",
+  "start": 19.4,
+  "end": 19.78
+ },
+ {
+  "word": "dollars.",
+  "start": 19.8,
+  "end": 20.307
+ },
+ {
+  "word": "And",
+  "start": 20.507,
+  "end": 20.557
+ },
+ {
+  "word": "the",
+  "start": 20.507,
+  "end": 20.557
+ },
+ {
+  "word": "mailman",
+  "start": 20.527,
+  "end": 20.987
+ },
+ {
+  "word": "carried",
+  "start": 21.007,
+  "end": 21.307
+ },
+ {
+  "word": "him",
+  "start": 21.327,
+  "end": 21.467
+ },
+ {
+  "word": "to",
+  "start": 21.487,
+  "end": 21.627
+ },
+ {
+  "word": "grandma's",
+  "start": 21.647,
+  "end": 22.347
+ },
+ {
+  "word": "house.",
+  "start": 22.367,
+  "end": 22.663
+ },
+ {
+  "word": "Grandma",
+  "start": 22.863,
+  "end": 23.143
+ },
+ {
+  "word": "was",
+  "start": 23.163,
+  "end": 23.303
+ },
+ {
+  "word": "thrilled!",
+  "start": 23.323,
+  "end": 23.74
+ },
+ {
+  "word": "But",
+  "start": 23.94,
+  "end": 23.99
+ },
+ {
+  "word": "then,",
+  "start": 24.0,
+  "end": 24.14
+ },
+ {
+  "word": "other",
+  "start": 24.16,
+  "end": 24.42
+ },
+ {
+  "word": "parents",
+  "start": 24.44,
+  "end": 24.86
+ },
+ {
+  "word": "heard",
+  "start": 24.88,
+  "end": 25.14
+ },
+ {
+  "word": "about",
+  "start": 25.16,
+  "end": 25.42
+ },
+ {
+  "word": "it.",
+  "start": 25.44,
+  "end": 25.559
+ },
+ {
+  "word": "One",
+  "start": 25.759,
+  "end": 25.919
+ },
+ {
+  "word": "family",
+  "start": 25.939,
+  "end": 26.319
+ },
+ {
+  "word": "wanted",
+  "start": 26.339,
+  "end": 26.559
+ },
+ {
+  "word": "to",
+  "start": 26.579,
+  "end": 26.719
+ },
+ {
+  "word": "send",
+  "start": 26.739,
+  "end": 26.919
+ },
+ {
+  "word": "their",
+  "start": 26.939,
+  "end": 27.119
+ },
+ {
+  "word": "little",
+  "start": 27.139,
+  "end": 27.359
+ },
+ {
+  "word": "girl",
+  "start": 27.379,
+  "end": 27.599
+ },
+ {
+  "word": "to",
+  "start": 27.619,
+  "end": 27.759
+ },
+ {
+  "word": "her",
+  "start": 27.779,
+  "end": 27.959
+ },
+ {
+  "word": "grandparents.",
+  "start": 27.979,
+  "end": 28.717
+ },
+ {
+  "word": "But",
+  "start": 28.917,
+  "end": 28.967
+ },
+ {
+  "word": "the",
+  "start": 28.917,
+  "end": 28.997
+ },
+ {
+  "word": "train",
+  "start": 29.017,
+  "end": 29.277
+ },
+ {
+  "word": "ticket",
+  "start": 29.297,
+  "end": 29.557
+ },
+ {
+  "word": "cost",
+  "start": 29.577,
+  "end": 29.877
+ },
+ {
+  "word": "too",
+  "start": 29.897,
+  "end": 30.117
+ },
+ {
+  "word": "much.",
+  "start": 30.137,
+  "end": 30.426
+ },
+ {
+  "word": "And",
+  "start": 30.626,
+  "end": 30.676
+ },
+ {
+  "word": "stamps",
+  "start": 30.646,
+  "end": 30.946
+ },
+ {
+  "word": "were",
+  "start": 30.966,
+  "end": 31.106
+ },
+ {
+  "word": "cheaper.",
+  "start": 31.126,
+  "end": 31.635
+ },
+ {
+  "word": "So",
+  "start": 31.835,
+  "end": 31.885
+ },
+ {
+  "word": "they",
+  "start": 31.895,
+  "end": 31.995
+ },
+ {
+  "word": "stuck",
+  "start": 32.015,
+  "end": 32.315
+ },
+ {
+  "word": "fifty",
+  "start": 32.335,
+  "end": 32.635
+ },
+ {
+  "word": "three",
+  "start": 32.655,
+  "end": 32.875
+ },
+ {
+  "word": "cents",
+  "start": 32.895,
+  "end": 33.195
+ },
+ {
+  "word": "of",
+  "start": 33.215,
+  "end": 33.315
+ },
+ {
+  "word": "stamps",
+  "start": 33.335,
+  "end": 33.755
+ },
+ {
+  "word": "on",
+  "start": 33.775,
+  "end": 33.835
+ },
+ {
+  "word": "her",
+  "start": 33.855,
+  "end": 34.035
+ },
+ {
+  "word": "coat,",
+  "start": 34.055,
+  "end": 34.355
+ },
+ {
+  "word": "and",
+  "start": 34.375,
+  "end": 34.515
+ },
+ {
+  "word": "she",
+  "start": 34.535,
+  "end": 34.675
+ },
+ {
+  "word": "rode",
+  "start": 34.695,
+  "end": 35.035
+ },
+ {
+  "word": "seventy",
+  "start": 35.055,
+  "end": 35.475
+ },
+ {
+  "word": "three",
+  "start": 35.495,
+  "end": 35.715
+ },
+ {
+  "word": "miles,",
+  "start": 35.735,
+  "end": 36.155
+ },
+ {
+  "word": "in",
+  "start": 36.175,
+  "end": 36.275
+ },
+ {
+  "word": "the",
+  "start": 36.295,
+  "end": 36.395
+ },
+ {
+  "word": "mail",
+  "start": 36.415,
+  "end": 36.715
+ },
+ {
+  "word": "car,",
+  "start": 36.735,
+  "end": 37.035
+ },
+ {
+  "word": "next",
+  "start": 37.055,
+  "end": 37.355
+ },
+ {
+  "word": "to",
+  "start": 37.375,
+  "end": 37.435
+ },
+ {
+  "word": "the",
+  "start": 37.455,
+  "end": 37.555
+ },
+ {
+  "word": "packages.",
+  "start": 37.575,
+  "end": 38.259
+ },
+ {
+  "word": "Now",
+  "start": 38.459,
+  "end": 38.579
+ },
+ {
+  "word": "the",
+  "start": 38.599,
+  "end": 38.659
+ },
+ {
+  "word": "boss",
+  "start": 38.679,
+  "end": 38.939
+ },
+ {
+  "word": "of",
+  "start": 38.959,
+  "end": 39.019
+ },
+ {
+  "word": "the",
+  "start": 39.039,
+  "end": 39.139
+ },
+ {
+  "word": "post",
+  "start": 39.159,
+  "end": 39.419
+ },
+ {
+  "word": "office",
+  "start": 39.439,
+  "end": 39.859
+ },
+ {
+  "word": "found",
+  "start": 39.879,
+  "end": 40.179
+ },
+ {
+  "word": "out.",
+  "start": 40.199,
+  "end": 40.318
+ },
+ {
+  "word": "And",
+  "start": 40.518,
+  "end": 40.568
+ },
+ {
+  "word": "he",
+  "start": 40.538,
+  "end": 40.647
+ },
+ {
+  "word": "banned",
+  "start": 40.667,
+  "end": 41.031
+ },
+ {
+  "word": "it!",
+  "start": 41.051,
+  "end": 41.223
+ },
+ {
+  "word": "Did",
+  "start": 41.423,
+  "end": 41.473
+ },
+ {
+  "word": "people",
+  "start": 41.423,
+  "end": 41.823
+ },
+ {
+  "word": "stop?",
+  "start": 41.843,
+  "end": 42.321
+ },
+ {
+  "word": "Nope.",
+  "start": 42.521,
+  "end": 42.953
+ },
+ {
+  "word": "One",
+  "start": 43.153,
+  "end": 43.203
+ },
+ {
+  "word": "mom",
+  "start": 43.223,
+  "end": 43.273
+ },
+ {
+  "word": "mailed",
+  "start": 43.293,
+  "end": 43.873
+ },
+ {
+  "word": "her",
+  "start": 43.893,
+  "end": 44.033
+ },
+ {
+  "word": "daughter",
+  "start": 44.053,
+  "end": 44.313
+ },
+ {
+  "word": "seven",
+  "start": 44.333,
+  "end": 44.713
+ },
+ {
+  "word": "hundred",
+  "start": 44.733,
+  "end": 45.113
+ },
+ {
+  "word": "and",
+  "start": 45.133,
+  "end": 45.273
+ },
+ {
+  "word": "twenty",
+  "start": 45.293,
+  "end": 45.713
+ },
+ {
+  "word": "miles.",
+  "start": 45.733,
+  "end": 46.19
+ },
+ {
+  "word": "So",
+  "start": 46.39,
+  "end": 46.44
+ },
+ {
+  "word": "the",
+  "start": 46.41,
+  "end": 46.51
+ },
+ {
+  "word": "post",
+  "start": 46.53,
+  "end": 46.79
+ },
+ {
+  "word": "office",
+  "start": 46.81,
+  "end": 47.15
+ },
+ {
+  "word": "had",
+  "start": 47.17,
+  "end": 47.27
+ },
+ {
+  "word": "to",
+  "start": 47.29,
+  "end": 47.43
+ },
+ {
+  "word": "explain",
+  "start": 47.45,
+  "end": 47.99
+ },
+ {
+  "word": "it,",
+  "start": 48.01,
+  "end": 48.19
+ },
+ {
+  "word": "one",
+  "start": 48.21,
+  "end": 48.43
+ },
+ {
+  "word": "last",
+  "start": 48.45,
+  "end": 48.83
+ },
+ {
+  "word": "time.",
+  "start": 48.85,
+  "end": 49.148
+ },
+ {
+  "word": "You",
+  "start": 49.348,
+  "end": 49.398
+ },
+ {
+  "word": "can",
+  "start": 49.348,
+  "end": 49.468
+ },
+ {
+  "word": "only",
+  "start": 49.488,
+  "end": 49.708
+ },
+ {
+  "word": "mail",
+  "start": 49.728,
+  "end": 50.028
+ },
+ {
+  "word": "harmless",
+  "start": 50.048,
+  "end": 50.508
+ },
+ {
+  "word": "live",
+  "start": 50.528,
+  "end": 50.788
+ },
+ {
+  "word": "animals.",
+  "start": 50.808,
+  "end": 51.336
+ },
+ {
+  "word": "And",
+  "start": 51.536,
+  "end": 51.586
+ },
+ {
+  "word": "children,",
+  "start": 51.536,
+  "end": 51.976
+ },
+ {
+  "word": "they",
+  "start": 51.996,
+  "end": 52.136
+ },
+ {
+  "word": "decided,",
+  "start": 52.156,
+  "end": 52.656
+ },
+ {
+  "word": "are",
+  "start": 52.676,
+  "end": 52.816
+ },
+ {
+  "word": "not",
+  "start": 52.836,
+  "end": 53.056
+ },
+ {
+  "word": "harmless.",
+  "start": 53.076,
+  "end": 53.682
+ }
+]

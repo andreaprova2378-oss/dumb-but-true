@@ -176,7 +176,7 @@ const acts = [
       const p = { armR: 2.75, foreR: 0.15 }, [hx, hy] = handAt(p, 2), up = back((t - at(30, 3) + 0.1) / 0.25); [[WK(1), -0.75, -1.9, 2], [WK(2), 0.6, -1.9, 3], [WK(0), -1.2, -0.4, 0], [ENG, 1.0, -0.4, 1]].forEach(([w, x, z, i]) => { const q = up > 0 ? p : { armR: 0.4, foreR: 0.2 }; actor(S, w, [x, 0, z], { ...q, eyes: w === ENG ? "half" : "happy", mouth: w === ENG ? "frown" : "smile", look: w === ENG ? -0.8 : 0, armL: 0.3 }); if (up > 0) S.card(sh, [x + hx * 0.98, hy + 0.1 + 0.05 * Math.sin(t * 9 + i), z - 0.04], 0.4, 1.8, { mid: true, rot: PI + 0.12 * Math.sin(t * 9 + i) }); });
       actor(S, HERO_O, [0, 0, 0.5], { eyes: t > at(30, 4) ? "happy" : "half", mouth: "smile", armL: 2.5, foreL: 0.5, armR: 2.5, foreR: 0.5, look: t < at(30, 4) ? 0.8 : 0 }); S.card(signT("nody", 640, 440, ["NO", "DYNAMITE!"], "#fffaf0", "#e2483d"), [0, 2.2, 0.42], 1.3, 0.9, { mid: true, rot: 0.03 * Math.sin(t * 6) }); } },
 ];
-acts.forEach((a, i) => { a.to = acts[i + 1]?.from ?? c.end; const run = a.run; a.run = (S, t, u) => { hideChunks(); run(S, t, u); }; });
+acts.forEach((a, i) => { a.to = acts[i + 1]?.from ?? c.end; const run = a.run; a.run = (S, t, u) => { eyeM.map = deadEye(); mthM.map = mouthT(); hideChunks(); run(S, t, u); }; });
 
 const shake = (t) => { const q = (a, d, k) => t > a && t < a + d ? k * (1 - (t - a) / d) : 0; return q(c.boom, 1.1, 0.75) + q(HIT, 0.6, 0.22) + q(at(5) + 0.2, 0.9, 0.05) + q(c.rain, 3.2, 0.05); };
 const pop = (t, t0, t1) => t < t0 || t > t1 ? 0 : back((t - t0) / 0.18) * (1 - ramp(t, t1 - 0.12, t1));

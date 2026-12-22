@@ -16,6 +16,8 @@ export const tiles = () => T("tiles", 512, 512, (g, w, h) => { gouache(g, w, h, 
 export const scene = new THREE.Scene(), groups = {}, G = (n) => (groups[n] = new THREE.Group(), scene.add(groups[n]), groups[n]);
 export class Bag { constructor() { this.b = new Map(); } add(m, ...g) { if (!this.b.has(m)) this.b.set(m, []); this.b.get(m).push(...g); } to(group) { for (const [m, l] of this.b) group.add(merged(l, m)); } }
 export const spin = (g, ry, x, y, z) => { g.rotateY(ry); g.translate(x, y, z); return g; };
+/** paper cone standing on y */
+export const prepCone = (r, h, n, col, x, y, z) => prep(new THREE.ConeGeometry(r, h, n).translate(x, y + h / 2, z), col);
 export const M = { wall: paper({ map: concrete() }), grass: paper({ map: grass() }), sand: paper({ map: sandT() }), wood: paper({ map: wood() }), roof: paper({ map: tiles(), side: THREE.DoubleSide }), plain: paper({}), two: paper({ side: THREE.DoubleSide }) };
 export const treeInst = (list, scale = 1) => { // three stacked paper cones per tree, instanced
   const g = new THREE.Group(), cones = [0, 1, 2].map((k) => { const c = new THREE.ConeGeometry(1.9 - k * 0.45, 2.3, 7); c.translate(0, 2 + k * 1.25, 0); return prep(c, ["#2f7a62", "#3c9270", "#5bb07c"][k]); }), tr = prep(new THREE.CylinderGeometry(0.22, 0.3, 1.6, 6).translate(0, 0.6, 0), "#7a4a44");

@@ -7,7 +7,7 @@ SR = 48000
 rng = np.random.default_rng(1996)
 def tt(n): return np.arange(n) / SR
 def env(n, a=0.005, r=0.2):
-    e = np.ones(n); na, nr = max(1, int(a * SR)), max(1, int(r * SR))
+    e = np.ones(n); na, nr = min(n, max(1, int(a * SR))), min(n, max(1, int(r * SR)))
     e[:na] = np.linspace(0, 1, na); e[-nr:] *= np.linspace(1, 0, nr); return e
 def place(buf, x, t0, g=1.0):
     i = int(t0 * SR); j = min(len(buf), i + len(x))

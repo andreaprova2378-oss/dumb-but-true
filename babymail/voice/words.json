@@ -450,498 +450,448 @@
   "end": 25.559
  },
  {
-  "word": "One",
+  "word": "For",
   "start": 25.759,
-  "end": 25.919
- },
- {
-  "word": "family",
-  "start": 25.939,
-  "end": 26.319
- },
- {
-  "word": "wanted",
-  "start": 26.339,
-  "end": 26.559
- },
- {
-  "word": "to",
-  "start": 26.579,
-  "end": 26.719
- },
- {
-  "word": "send",
-  "start": 26.739,
-  "end": 26.919
- },
- {
-  "word": "their",
-  "start": 26.939,
-  "end": 27.119
- },
- {
-  "word": "little",
-  "start": 27.139,
-  "end": 27.359
- },
- {
-  "word": "girl",
-  "start": 27.379,
-  "end": 27.599
- },
- {
-  "word": "to",
-  "start": 27.619,
-  "end": 27.759
- },
- {
-  "word": "her",
-  "start": 27.779,
-  "end": 27.959
- },
- {
-  "word": "grandparents.",
-  "start": 27.979,
-  "end": 28.717
- },
- {
-  "word": "But",
-  "start": 28.917,
-  "end": 28.967
- },
- {
-  "word": "the",
-  "start": 28.917,
-  "end": 28.997
- },
- {
-  "word": "train",
-  "start": 29.017,
-  "end": 29.277
- },
- {
-  "word": "ticket",
-  "start": 29.297,
-  "end": 29.557
- },
- {
-  "word": "cost",
-  "start": 29.577,
-  "end": 29.877
- },
- {
-  "word": "too",
-  "start": 29.897,
-  "end": 30.117
- },
- {
-  "word": "much.",
-  "start": 30.137,
-  "end": 30.426
- },
- {
-  "word": "And",
-  "start": 30.626,
-  "end": 30.676
- },
- {
-  "word": "stamps",
-  "start": 30.646,
-  "end": 30.946
- },
- {
-  "word": "were",
-  "start": 30.966,
-  "end": 31.106
- },
- {
-  "word": "cheaper.",
-  "start": 31.126,
-  "end": 31.635
- },
- {
-  "word": "So",
-  "start": 31.835,
-  "end": 31.885
- },
- {
-  "word": "they",
-  "start": 31.895,
-  "end": 31.995
- },
- {
-  "word": "stuck",
-  "start": 32.015,
-  "end": 32.315
- },
- {
-  "word": "fifty",
-  "start": 32.335,
-  "end": 32.635
- },
- {
-  "word": "three",
-  "start": 32.655,
-  "end": 32.875
- },
- {
-  "word": "cents",
-  "start": 32.895,
-  "end": 33.195
- },
- {
-  "word": "of",
-  "start": 33.215,
-  "end": 33.315
- },
- {
-  "word": "stamps",
-  "start": 33.335,
-  "end": 33.755
- },
- {
-  "word": "on",
-  "start": 33.775,
-  "end": 33.835
- },
- {
-  "word": "her",
-  "start": 33.855,
-  "end": 34.035
- },
- {
-  "word": "coat,",
-  "start": 34.055,
-  "end": 34.355
- },
- {
-  "word": "and",
-  "start": 34.375,
-  "end": 34.515
- },
- {
-  "word": "she",
-  "start": 34.535,
-  "end": 34.675
- },
- {
-  "word": "rode",
-  "start": 34.695,
-  "end": 35.035
- },
- {
-  "word": "seventy",
-  "start": 35.055,
-  "end": 35.475
- },
- {
-  "word": "three",
-  "start": 35.495,
-  "end": 35.715
- },
- {
-  "word": "miles,",
-  "start": 35.735,
-  "end": 36.155
- },
- {
-  "word": "in",
-  "start": 36.175,
-  "end": 36.275
- },
- {
-  "word": "the",
-  "start": 36.295,
-  "end": 36.395
- },
- {
-  "word": "mail",
-  "start": 36.415,
-  "end": 36.715
- },
- {
-  "word": "car,",
-  "start": 36.735,
-  "end": 37.035
- },
- {
-  "word": "next",
-  "start": 37.055,
-  "end": 37.355
- },
- {
-  "word": "to",
-  "start": 37.375,
-  "end": 37.435
- },
- {
-  "word": "the",
-  "start": 37.455,
-  "end": 37.555
- },
- {
-  "word": "packages.",
-  "start": 37.575,
-  "end": 38.259
- },
- {
-  "word": "Now",
-  "start": 38.459,
-  "end": 38.579
- },
- {
-  "word": "the",
-  "start": 38.599,
-  "end": 38.659
- },
- {
-  "word": "boss",
-  "start": 38.679,
-  "end": 38.939
- },
- {
-  "word": "of",
-  "start": 38.959,
-  "end": 39.019
- },
- {
-  "word": "the",
-  "start": 39.039,
-  "end": 39.139
- },
- {
-  "word": "post",
-  "start": 39.159,
-  "end": 39.419
- },
- {
-  "word": "office",
-  "start": 39.439,
-  "end": 39.859
- },
- {
-  "word": "found",
-  "start": 39.879,
-  "end": 40.179
- },
- {
-  "word": "out.",
-  "start": 40.199,
-  "end": 40.318
- },
- {
-  "word": "And",
-  "start": 40.518,
-  "end": 40.568
- },
- {
-  "word": "he",
-  "start": 40.538,
-  "end": 40.647
- },
- {
-  "word": "banned",
-  "start": 40.667,
-  "end": 41.031
- },
- {
-  "word": "it!",
-  "start": 41.051,
-  "end": 41.223
- },
- {
-  "word": "Did",
-  "start": 41.423,
-  "end": 41.473
- },
- {
-  "word": "people",
-  "start": 41.423,
-  "end": 41.823
- },
- {
-  "word": "stop?",
-  "start": 41.843,
-  "end": 42.321
- },
- {
-  "word": "Nope.",
-  "start": 42.521,
-  "end": 42.953
- },
- {
-  "word": "One",
-  "start": 43.153,
-  "end": 43.203
- },
- {
-  "word": "mom",
-  "start": 43.223,
-  "end": 43.273
- },
- {
-  "word": "mailed",
-  "start": 43.293,
-  "end": 43.873
- },
- {
-  "word": "her",
-  "start": 43.893,
-  "end": 44.033
- },
- {
-  "word": "daughter",
-  "start": 44.053,
-  "end": 44.313
- },
- {
-  "word": "seven",
-  "start": 44.333,
-  "end": 44.713
- },
- {
-  "word": "hundred",
-  "start": 44.733,
-  "end": 45.113
- },
- {
-  "word": "and",
-  "start": 45.133,
-  "end": 45.273
- },
- {
-  "word": "twenty",
-  "start": 45.293,
-  "end": 45.713
- },
- {
-  "word": "miles.",
-  "start": 45.733,
-  "end": 46.19
- },
- {
-  "word": "So",
-  "start": 46.39,
-  "end": 46.44
- },
- {
-  "word": "the",
-  "start": 46.41,
-  "end": 46.51
- },
- {
-  "word": "post",
-  "start": 46.53,
-  "end": 46.79
- },
- {
-  "word": "office",
-  "start": 46.81,
-  "end": 47.15
- },
- {
-  "word": "had",
-  "start": 47.17,
-  "end": 47.27
- },
- {
-  "word": "to",
-  "start": 47.29,
-  "end": 47.43
- },
- {
-  "word": "explain",
-  "start": 47.45,
-  "end": 47.99
- },
- {
-  "word": "it,",
-  "start": 48.01,
-  "end": 48.19
+  "end": 25.809
  },
  {
   "word": "one",
-  "start": 48.21,
-  "end": 48.43
+  "start": 25.779,
+  "end": 25.999
  },
  {
-  "word": "last",
-  "start": 48.45,
-  "end": 48.83
+  "word": "family,",
+  "start": 26.019,
+  "end": 26.439
  },
  {
-  "word": "time.",
-  "start": 48.85,
-  "end": 49.148
+  "word": "the",
+  "start": 26.459,
+  "end": 26.559
  },
  {
-  "word": "You",
-  "start": 49.348,
-  "end": 49.398
+  "word": "train",
+  "start": 26.579,
+  "end": 26.879
  },
  {
-  "word": "can",
-  "start": 49.348,
-  "end": 49.468
+  "word": "ticket",
+  "start": 26.899,
+  "end": 27.199
  },
  {
-  "word": "only",
-  "start": 49.488,
-  "end": 49.708
+  "word": "to",
+  "start": 27.219,
+  "end": 27.319
  },
  {
-  "word": "mail",
-  "start": 49.728,
-  "end": 50.028
+  "word": "grandma",
+  "start": 27.339,
+  "end": 27.799
  },
  {
-  "word": "harmless",
-  "start": 50.048,
-  "end": 50.508
+  "word": "cost",
+  "start": 27.819,
+  "end": 28.119
  },
  {
-  "word": "live",
-  "start": 50.528,
-  "end": 50.788
+  "word": "too",
+  "start": 28.139,
+  "end": 28.359
  },
  {
-  "word": "animals.",
-  "start": 50.808,
-  "end": 51.336
+  "word": "much.",
+  "start": 28.379,
+  "end": 28.686
  },
  {
-  "word": "And",
-  "start": 51.536,
-  "end": 51.586
- },
- {
-  "word": "children,",
-  "start": 51.536,
-  "end": 51.976
+  "word": "So",
+  "start": 28.886,
+  "end": 28.936
  },
  {
   "word": "they",
-  "start": 51.996,
-  "end": 52.136
+  "start": 28.946,
+  "end": 29.046
+ },
+ {
+  "word": "stuck",
+  "start": 29.066,
+  "end": 29.366
+ },
+ {
+  "word": "fifty",
+  "start": 29.386,
+  "end": 29.686
+ },
+ {
+  "word": "three",
+  "start": 29.706,
+  "end": 29.926
+ },
+ {
+  "word": "cents",
+  "start": 29.946,
+  "end": 30.246
+ },
+ {
+  "word": "of",
+  "start": 30.266,
+  "end": 30.366
+ },
+ {
+  "word": "stamps",
+  "start": 30.386,
+  "end": 30.806
+ },
+ {
+  "word": "on",
+  "start": 30.826,
+  "end": 30.886
+ },
+ {
+  "word": "their",
+  "start": 30.906,
+  "end": 31.086
+ },
+ {
+  "word": "little",
+  "start": 31.106,
+  "end": 31.366
+ },
+ {
+  "word": "girl,",
+  "start": 31.386,
+  "end": 31.646
+ },
+ {
+  "word": "and",
+  "start": 31.666,
+  "end": 31.766
+ },
+ {
+  "word": "she",
+  "start": 31.786,
+  "end": 31.966
+ },
+ {
+  "word": "rode",
+  "start": 31.986,
+  "end": 32.286
+ },
+ {
+  "word": "seventy",
+  "start": 32.306,
+  "end": 32.726
+ },
+ {
+  "word": "three",
+  "start": 32.746,
+  "end": 33.006
+ },
+ {
+  "word": "miles,",
+  "start": 33.026,
+  "end": 33.446
+ },
+ {
+  "word": "in",
+  "start": 33.466,
+  "end": 33.526
+ },
+ {
+  "word": "the",
+  "start": 33.546,
+  "end": 33.686
+ },
+ {
+  "word": "mail",
+  "start": 33.706,
+  "end": 34.006
+ },
+ {
+  "word": "car,",
+  "start": 34.026,
+  "end": 34.326
+ },
+ {
+  "word": "next",
+  "start": 34.346,
+  "end": 34.646
+ },
+ {
+  "word": "to",
+  "start": 34.666,
+  "end": 34.726
+ },
+ {
+  "word": "the",
+  "start": 34.746,
+  "end": 34.846
+ },
+ {
+  "word": "packages.",
+  "start": 34.866,
+  "end": 35.53
+ },
+ {
+  "word": "Now",
+  "start": 35.73,
+  "end": 35.85
+ },
+ {
+  "word": "the",
+  "start": 35.87,
+  "end": 35.93
+ },
+ {
+  "word": "boss",
+  "start": 35.95,
+  "end": 36.21
+ },
+ {
+  "word": "of",
+  "start": 36.23,
+  "end": 36.29
+ },
+ {
+  "word": "the",
+  "start": 36.31,
+  "end": 36.41
+ },
+ {
+  "word": "post",
+  "start": 36.43,
+  "end": 36.69
+ },
+ {
+  "word": "office",
+  "start": 36.71,
+  "end": 37.13
+ },
+ {
+  "word": "found",
+  "start": 37.15,
+  "end": 37.45
+ },
+ {
+  "word": "out.",
+  "start": 37.47,
+  "end": 37.589
+ },
+ {
+  "word": "And",
+  "start": 37.789,
+  "end": 37.839
+ },
+ {
+  "word": "he",
+  "start": 37.809,
+  "end": 37.917
+ },
+ {
+  "word": "banned",
+  "start": 37.937,
+  "end": 38.302
+ },
+ {
+  "word": "it!",
+  "start": 38.322,
+  "end": 38.494
+ },
+ {
+  "word": "Did",
+  "start": 38.694,
+  "end": 38.744
+ },
+ {
+  "word": "people",
+  "start": 38.694,
+  "end": 39.094
+ },
+ {
+  "word": "stop?",
+  "start": 39.114,
+  "end": 39.592
+ },
+ {
+  "word": "Nope.",
+  "start": 39.792,
+  "end": 40.224
+ },
+ {
+  "word": "One",
+  "start": 40.424,
+  "end": 40.474
+ },
+ {
+  "word": "mom",
+  "start": 40.494,
+  "end": 40.544
+ },
+ {
+  "word": "mailed",
+  "start": 40.564,
+  "end": 41.144
+ },
+ {
+  "word": "her",
+  "start": 41.164,
+  "end": 41.304
+ },
+ {
+  "word": "daughter",
+  "start": 41.324,
+  "end": 41.584
+ },
+ {
+  "word": "seven",
+  "start": 41.604,
+  "end": 41.984
+ },
+ {
+  "word": "hundred",
+  "start": 42.004,
+  "end": 42.384
+ },
+ {
+  "word": "and",
+  "start": 42.404,
+  "end": 42.544
+ },
+ {
+  "word": "twenty",
+  "start": 42.564,
+  "end": 42.984
+ },
+ {
+  "word": "miles.",
+  "start": 43.004,
+  "end": 43.461
+ },
+ {
+  "word": "So",
+  "start": 43.661,
+  "end": 43.711
+ },
+ {
+  "word": "the",
+  "start": 43.681,
+  "end": 43.781
+ },
+ {
+  "word": "post",
+  "start": 43.801,
+  "end": 44.061
+ },
+ {
+  "word": "office",
+  "start": 44.081,
+  "end": 44.421
+ },
+ {
+  "word": "had",
+  "start": 44.441,
+  "end": 44.541
+ },
+ {
+  "word": "to",
+  "start": 44.561,
+  "end": 44.701
+ },
+ {
+  "word": "explain",
+  "start": 44.721,
+  "end": 45.261
+ },
+ {
+  "word": "it,",
+  "start": 45.281,
+  "end": 45.461
+ },
+ {
+  "word": "one",
+  "start": 45.481,
+  "end": 45.701
+ },
+ {
+  "word": "last",
+  "start": 45.721,
+  "end": 46.101
+ },
+ {
+  "word": "time.",
+  "start": 46.121,
+  "end": 46.419
+ },
+ {
+  "word": "You",
+  "start": 46.619,
+  "end": 46.669
+ },
+ {
+  "word": "can",
+  "start": 46.619,
+  "end": 46.739
+ },
+ {
+  "word": "only",
+  "start": 46.759,
+  "end": 46.979
+ },
+ {
+  "word": "mail",
+  "start": 46.999,
+  "end": 47.299
+ },
+ {
+  "word": "harmless",
+  "start": 47.319,
+  "end": 47.779
+ },
+ {
+  "word": "live",
+  "start": 47.799,
+  "end": 48.059
+ },
+ {
+  "word": "animals.",
+  "start": 48.079,
+  "end": 48.607
+ },
+ {
+  "word": "And",
+  "start": 48.807,
+  "end": 48.857
+ },
+ {
+  "word": "children,",
+  "start": 48.807,
+  "end": 49.247
+ },
+ {
+  "word": "they",
+  "start": 49.267,
+  "end": 49.407
  },
  {
   "word": "decided,",
-  "start": 52.156,
-  "end": 52.656
+  "start": 49.427,
+  "end": 49.927
  },
  {
   "word": "are",
-  "start": 52.676,
-  "end": 52.816
+  "start": 49.947,
+  "end": 50.087
  },
  {
   "word": "not",
-  "start": 52.836,
-  "end": 53.056
+  "start": 50.107,
+  "end": 50.327
  },
  {
   "word": "harmless.",
-  "start": 53.076,
-  "end": 53.682
+  "start": 50.347,
+  "end": 50.953
  }
 ]

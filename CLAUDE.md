@@ -68,6 +68,11 @@ PERMANENT GOAL: every video must be better than the one before, until we match a
 - vidIQ free limit: 3 YouTube uploads a day (reset at midnight Pacific = 09:00 Italy). Andrea's manual uploads through vidIQ count too.
 - containsSyntheticMedia: always false (non-realistic cartoon, Andrea's answer).
 
+- **Stock week (Andrea, 22/12 13:37: 3 videos a day this week):** scheduled through vidIQ: whale 22/12 22:30, lake 23/12 22:30, maple 24/12 19:30.
+  Andrea schedules the other ten HIMSELF in YouTube Studio: ghost 24/12 22:30, babymail 25/12 19:30, robot 25/12 22:30, marathon 26/12 19:30, jack 26/12 22:30, meat 27/12 19:30, vasa 27/12 22:30, dagenh 28/12 15:30, coffee 28/12 19:30, umbrella 28/12 22:30.
+  vidIQ drafts for these ten exist: do NOT publish them unless he asks (duplicates).
+- **rats is a DUPLICATE story**: "Why Paying for Rat Tails Made More Rats" is on the channel since 21/12. Do not schedule it. Before choosing a story ALWAYS check the titles on the channel too (vidiq_user_videos), not only REGISTRO and IDEE.
+
 ## Backlog (20/12)
 All backlog videos are already scheduled: Napoleon 23/12, Emu War 24/12 (done by vidIQ 21/12); Great Stink 25/12, Eiffel 26/12, Clock 27/12 are being scheduled by Andrea himself in YouTube Studio. Do NOT upload any of them.
 

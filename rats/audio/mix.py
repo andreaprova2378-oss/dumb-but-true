@@ -1,211 +1,44 @@
-"""Rat Tail Bounty short sound: original synthesized score + SFX, ducked under the voice, mastered to about -14 LUFS.
-usage: python mix.py  (reads ../voice/voice.wav + words.json, writes mix.wav next to this file)"""
-import json, os, subprocess
-import numpy as np
-from scipy.io import wavfile
-from scipy.signal import butter, sosfilt
-
-SR = 48000
-HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-DUR = 1350 / 30
-N = int(DUR * SR)
-rng = np.random.default_rng(1902)
-
-def tt(n): return np.arange(n) / SR
-def env(n, a=0.005, r=0.2):
-    e = np.ones(n); na, nr = max(1, int(a * SR)), max(1, int(r * SR))
-    e[:na] = np.linspace(0, 1, na); e[-nr:] *= np.linspace(1, 0, nr); return e
-def place(buf, x, t0, g=1.0):
-    i = int(t0 * SR); j = min(len(buf), i + len(x))
-    if i < len(buf): buf[i:j] += g * x[: j - i]
-def lp(x, f): return sosfilt(butter(2, f, "low", fs=SR, output="sos"), x)
-def hp(x, f): return sosfilt(butter(2, f, "high", fs=SR, output="sos"), x)
-def bp(x, a, b): return sosfilt(butter(2, [a, b], "band", fs=SR, output="sos"), x)
-def m2f(m): return 440 * 2 ** ((m - 69) / 12)
-
-# ---------------- instruments ----------------
-def pluck(m, d=0.35, bright=1.0):
-    n = int(d * SR); t = tt(n); f = m2f(m)
-    x = sum(np.sin(2 * np.pi * f * k * t) * (0.6 ** (k - 1)) * bright ** (k - 1) for k in range(1, 6))
-    return x * np.exp(-t * 9) * env(n, 0.002, 0.05)
-def glock(m, d=0.6):
-    n = int(d * SR); t = tt(n); f = m2f(m)
-    x = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 12)
-    return x * np.exp(-t * 5) * env(n, 0.001, 0.05)
-def bass(m, d=0.3):
-    n = int(d * SR); t = tt(n); f = m2f(m)
-    x = np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)
-    return x * np.exp(-t * 4) * env(n, 0.004, 0.06)
-def pad(ms, d):
-    n = int(d * SR); t = tt(n)
-    x = sum(np.sin(2 * np.pi * m2f(m) * t + np.sin(2 * np.pi * 0.3 * t + i)) for i, m in enumerate(ms))
-    return lp(x, 1800) * env(n, 0.4, 0.6) / len(ms)
-def kick():
-    n = int(0.25 * SR); t = tt(n); f = 120 * np.exp(-t * 30) + 45
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 14)
-def snare():
-    n = int(0.18 * SR); t = tt(n)
-    return (bp(rng.standard_normal(n), 900, 6000) * 0.8 + 0.3 * np.sin(2 * np.pi * 190 * t)) * np.exp(-t * 22)
-def hat():
-    n = int(0.05 * SR); t = tt(n); return hp(rng.standard_normal(n), 7000) * np.exp(-t * 80)
-
-# ---------------- score: sections by story time ----------------
-music = np.zeros(N)
-BPM = 116; beat = 60 / BPM
-PROG_BRIGHT = [(48, [60, 64, 67]), (45, [57, 60, 64]), (41, [57, 60, 65]), (43, [59, 62, 67])]   # C Am F G
-PROG_TENSE = [(45, [57, 60, 64]), (44, [56, 59, 64]), (41, [57, 60, 65]), (40, [56, 59, 64])]    # Am E/G# F E
-MEL = [72, 74, 76, 79, 76, 74, 72, 67]
-def section(t0, t1, prog, mode):
-    t = t0; bar = 0
-    while t < t1:
-        root, ch = prog[bar % len(prog)]
-        place(music, pad([m + 12 for m in ch], 4 * beat + 0.3), t, 0.18 if mode != "tense" else 0.26)
-        for b in range(4):
-            tb = t + b * beat
-            if tb >= t1: break
-            if mode in ("bright", "hope"):
-                place(music, bass(root if b % 2 == 0 else root + 7, beat * 0.9), tb, 0.55)
-                place(music, pluck(ch[b % 3] + 12), tb + beat / 2, 0.22)
-                place(music, hat(), tb + beat / 2, 0.12)
-                if b % 2 == 0: place(music, kick(), tb, 0.5)
-                else: place(music, snare(), tb, 0.25)
-                if mode == "hope" or bar % 2 == 1: place(music, glock(MEL[(bar * 4 + b) % 8]), tb, 0.16)
-            elif mode == "tense":
-                place(music, bass(root - 12, beat * 1.8), tb, 0.6 if b % 2 == 0 else 0)
-                place(music, pluck(ch[(b * 2) % 3] + 12, 0.25, 0.6), tb + beat * 0.75, 0.15)
-                place(music, hat(), tb, 0.08)
-            elif mode == "light":
-                place(music, pluck(ch[b % 3] + 12, 0.4), tb, 0.2)
-                place(music, pluck(ch[(b + 1) % 3] + 24, 0.3), tb + beat / 2, 0.12)
-                if b == 0: place(music, bass(root, beat * 2), tb, 0.45)
-        t += 4 * beat; bar += 1
-
-section(0.0, 4.4, PROG_BRIGHT, "bright")
-section(4.4, 11.9, PROG_TENSE, "tense")
-section(11.9, 18.7, PROG_BRIGHT, "bright")
-section(18.7, 32.5, PROG_TENSE, "light")
-section(32.5, 39.1, PROG_TENSE, "tense")
-section(39.1, 41.3, PROG_BRIGHT, "light")
-section(41.3, DUR, PROG_BRIGHT, "hope")
-place(music, pad([60, 64, 67, 72], 3.0), 42.0, 0.35)
-# ---------------- SFX ----------------
-sfx = np.zeros(N)
-def whoosh(d=0.6, f0=400, f1=3000):
-    n = int(d * SR); x = rng.standard_normal(n); out = np.zeros(n); seg = n // 16
-    for k in range(16):
-        f = f0 + (f1 - f0) * (k / 15); s = slice(k * seg, (k + 1) * seg); out[s] = bp(x, f * 0.7, min(f * 1.4, 20000))[s]
-    return out * np.sin(np.linspace(0, np.pi, n)) ** 2
-def pop():
-    n = int(0.12 * SR); t = tt(n); f = 600 + 900 * np.exp(-t * 40)
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 30)
-def beep(f=1250, d=0.12):
-    n = int(d * SR); t = tt(n); return np.sign(np.sin(2 * np.pi * f * t)) * 0.5 * env(n, 0.003, 0.01)
-def spindown(d=2.2):
-    n = int(d * SR); t = tt(n); f = 900 * np.exp(-t * 1.4) + 60
-    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.3 * np.sin(2 * np.pi * np.cumsum(f * 2.01) / SR)
-    roar = lp(rng.standard_normal(n), 1500) * np.exp(-t * 2.2)
-    return (0.5 * tone + roar) * np.exp(-t * 1.1)
-def thump():
-    n = int(0.5 * SR); t = tt(n); f = 70 * np.exp(-t * 6) + 35
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7) + 0.4 * lp(rng.standard_normal(n), 400) * np.exp(-t * 10)
-def scrape(d):
-    n = int(d * SR); t = tt(n)
-    x = bp(rng.standard_normal(n), 1800, 7000) * (0.6 + 0.4 * np.sin(2 * np.pi * 13 * t) ** 2)
-    return x * env(n, 0.02, 0.6) * np.linspace(1, 0.3, n)
-def crowd(d):
-    n = int(d * SR); x = bp(rng.standard_normal(n), 300, 3000)
-    for k in range(8): x += 0.3 * np.sin(2 * np.pi * (220 + 40 * k) * tt(n) * (1 + 0.02 * np.sin(tt(n) * 3 + k)))
-    return x * env(n, 0.25, 0.4)
-def tick():
-    n = int(0.25 * SR); t = tt(n); return (glock(84, 0.25)[:n] + 0.7 * glock(88, 0.25)[:n])
-
-T_SHOT = 13.8
-def splash():
-    n = int(0.6 * SR); t = tt(n); return lp(rng.standard_normal(n), 2500) * np.exp(-t * 7) + 0.5 * np.sin(2 * np.pi * np.cumsum(500 + 900 * np.exp(-t * 20)) / SR) * np.exp(-t * 18)
-def buzz():
-    n = int(0.3 * SR); t = tt(n); return np.sign(np.sin(2 * np.pi * 140 * t)) * 0.4 * env(n, 0.005, 0.05)
-def bubbles(d):
-    out = np.zeros(int(d * SR))
-    for k in range(int(d * 9)): place(out, pop() * 0.5, rng.uniform(0, d - 0.15), 0.6)
-    return out
-def sea(d, storm=0.0):
-    n = int(d * SR); t = tt(n); x = lp(rng.standard_normal(n), 600 + 900 * storm)
-    return x * (0.6 + 0.4 * np.sin(2 * np.pi * 0.25 * t)) * env(n, 0.3, 0.3)
-def hiss(d):
-    n = int(d * SR); return hp(rng.standard_normal(n), 3000) * env(n, 0.05, 0.3)
-def thunder():
-    n = int(1.6 * SR); t = tt(n); return lp(rng.standard_normal(n), 300) * np.exp(-t * 2.2) * 1.5
-def bang():
-    n = int(0.9 * SR); t = tt(n)
-    return np.tanh(3 * (lp(rng.standard_normal(n), 3000) * np.exp(-t * 9) + 0.8 * np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 8) + 40) / SR) * np.exp(-t * 6)))
-def ding():
-    return glock(88, 0.8) + 0.6 * glock(95, 0.8)
-def horn(d=1.4):
-    n = int(d * SR); t = tt(n); x = sum(np.sin(2 * np.pi * f * t) * a for f, a in [(98, 1), (196, 0.5), (147, 0.4)])
-    return lp(x, 900) * env(n, 0.15, 0.4)
-def snare_roll(d):
-    out = np.zeros(int(d * SR))
-    for k in range(int(d / 0.25)): place(out, snare(), k * 0.25, 0.6 if k % 4 == 0 else 0.35)
-    return out
-def oink():
-    n = int(0.35 * SR); t = tt(n); f = 260 + 120 * np.sin(np.pi * t / 0.35)
-    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.5 + bp(rng.standard_normal(n), 300, 1500) * 0.6
-    return lp(x, 1800) * env(n, 0.01, 0.1)
-def chomp():
-    n = int(0.1 * SR); t = tt(n); return bp(rng.standard_normal(n), 400, 2500) * np.exp(-t * 40)
-def growl(d=0.6):
-    n = int(d * SR); t = tt(n); f = 90 + 30 * np.sin(2 * np.pi * 3 * t)
-    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.4 + lp(rng.standard_normal(n), 600)
-    return lp(x, 900) * env(n, 0.05, 0.2)
-def boom(d=1.2):
-    n = int(d * SR); t = tt(n); return lp(rng.standard_normal(n), 250) * np.exp(-t * 3) * 1.4
-def stamp():
-    n = int(0.15 * SR); t = tt(n); return lp(rng.standard_normal(n), 1500) * np.exp(-t * 35)
-def gag_snd(d=0.35):
-    n = int(d * SR); t = tt(n); f = 180 + 60 * np.sin(2 * np.pi * 9 * t)
-    return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.4 + bp(rng.standard_normal(n), 300, 1800), 1600) * env(n, 0.02, 0.1)
-def flush(d=1.6):
-    n = int(d * SR); t = tt(n); x = bp(rng.standard_normal(n), 300, 2500) * (0.5 + 0.5 * np.sin(2 * np.pi * 3 * t) ** 2)
-    return x * env(n, 0.05, 0.6) * np.linspace(1, 0.2, n)
-def flies(d):
-    n = int(d * SR); t = tt(n); return np.sign(np.sin(2 * np.pi * (230 + 30 * np.sin(2 * np.pi * 7 * t)) * t)) * 0.3 * env(n, 0.1, 0.3)
-def squeak():
-    n = int(0.12 * SR); t = tt(n); f = 2400 + 900 * np.sin(np.pi * t / 0.12)
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.005, 0.04)
-def snip():
-    n = int(0.08 * SR); t = tt(n); return hp(rng.standard_normal(n), 4000) * np.exp(-t * 60)
-for t0 in [4.4, 11.9, 18.7, 23.9, 32.5, 39.1, 41.3]: place(sfx, whoosh(0.35, 400, 4500), t0 - 0.15, 0.55)
-for k in range(30): place(sfx, squeak(), 0.1 + k * 0.14 + rng.uniform(0, 0.08), 0.12)
-for t0 in [0.6, 1.3, 2.0]: place(sfx, ding(), t0, 0.2)
-for t0 in [3.0, 10.4, 10.9, 15.1, 17.7, 22.9, 31.3, 35.4, 43.2]: place(sfx, pop(), t0, 0.45)
-for k in range(24): place(sfx, squeak(), 4.6 + k * 0.25, 0.1)
-for k in range(16): place(sfx, stamp(), 4.6 + k * 0.3, 0.2)
-for k in range(14): place(sfx, tick(), 8.7 + k * 0.14, 0.15)
-for k in range(5): place(sfx, ding(), 15.8 + k * 0.85, 0.25)
-for k in range(10): place(sfx, squeak(), 20.8 + k * 0.2, 0.15)
-place(sfx, snip(), 25.3, 0.6); place(sfx, squeak(), 25.35, 0.4)
-for k in range(6): place(sfx, squeak(), 30.0 + k * 0.12, 0.2)
-for k in range(20): place(sfx, squeak(), 35.0 + k * 0.18, 0.1)
-place(sfx, thump(), 40.0, 0.7)
-place(sfx, glock(96, 1.2), 43.1, 0.25); place(sfx, squeak(), 43.6, 0.4)
-
-# ---------------- voice, duck, mix ----------------
-sr, v = wavfile.read(os.path.join(ROOT, "voice", "voice.wav"))
-v = v.astype(np.float64) / 32768.0
-voice = np.zeros(N); voice[: min(N, len(v))] = v[:N]
-words = json.load(open(os.path.join(ROOT, "voice", "words.json")))
-duck = np.zeros(N)
-for w in words: duck[int(w["start"] * SR): int((w["end"] + 0.15) * SR)] = 1
-k = int(0.12 * SR); duck = np.convolve(duck, np.ones(k) / k, mode="same")
-mus_g = 10 ** (-3 / 20) * (1 - 0.35 * duck)  # music dips ~3.7 dB under speech
-
-def rms(x): return np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2) + 1e-12)
-music = hp(music, 140); music = music - 0.35 * bp(music, 250, 600); music *= 0.18 / rms(music)  # clear room for the voice
-sfx *= 0.2 / max(rms(sfx), 1e-6)
-mix = voice / rms(voice) * 0.25 + music * mus_g * 0.55 + sfx * 0.6
-mix *= 0.95 / np.max(np.abs(mix))
-tmp = os.path.join(HERE, "mix_raw.wav")
-wavfile.write(tmp, SR, (mix * 32767).astype(np.int16))
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", "loudnorm=I=-14:LRA=7:TP=-1.0", "-ar", "48000", os.path.join(HERE, "mix.wav")], check=True)
-print("mix.wav", DUR, "s")
+"""Rat tails: ska (organ skank, walking bass, trombones), squeaks, toilets, coins, pops."""
+import os, sys, json; HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, os.path.join(ROOT, "..", "paper"))
+from sound import *
+S, c = [], []
+for w in json.load(open(ROOT + "/voice/words.json")):
+    c.append(w)
+    if w["word"][-1] in ".!?": S.append(c); c = []
+at = lambda i, j=0: S[i][j]["start"]; end = lambda i: S[i][-1]["end"]; cut = lambda i: (end(i - 1) + at(i)) / 2
+DUR = round((end(29) + 0.9) * 30) / 30; N = int(DUR * SR); music, sfx = np.zeros(N), np.zeros(N); BT = 60 / 148
+def ubass(m, d=0.3): n = int(d * SR); t = tt(n); f = m2f(m); return np.tanh(1.3 * np.sin(2 * np.pi * f * t) + 0.5 * np.sin(4 * np.pi * f * t) * np.exp(-t * 9)) * np.exp(-t * 4) * env(n, 0.004, 0.05)
+def organ(ms, d=0.1): n = int(d * SR); t = tt(n); return sum(sum(a * np.sin(2 * np.pi * m2f(m) * h * t) for h, a in ((1, 1), (2, 0.7), (3, 0.5), (4, 0.3), (6, 0.18))) for m in ms) / len(ms) * env(n, 0.004, 0.025) * 0.75
+def bone(m, d, sl=0): n = int(d * SR); t = tt(n); f = m2f(m + sl * np.clip(1 - t / 0.09, 0, 1)) * (1 + 0.004 * np.sin(2 * np.pi * 5.5 * t)); return lp(2 * ((np.cumsum(f) / SR) % 1) - 1, 1900) * env(n, 0.015, 0.05) * 0.9
+CH = [(40, [59, 64, 67, 71]), (40, [59, 64, 67, 71]), (45, [57, 60, 64, 69]), (47, [59, 63, 66, 69])]; RIFF = [76, None, 79, 76, None, 74, 71, None, 76, None, 79, 83, None, 81, 79, None, 81, None, 84, 81, None, 79, 76, None, 75, None, 78, 81, 83, None, 71, None]
+def ska(a, b, sp=1.0, g=0.3, up=0, dr=0.5, og=0.4):
+    t, k, q = a, 0, BT / sp / 2
+    while t < b - 0.03:
+        root, c = CH[(k // 8) % 4]; r = root + (0, 0, 3, 3, 7, 7, 10, 7)[k % 8]
+        if k % 2 == 0: place(music, ubass(r + up, q * 1.9), t, 0.8); place(music, hat(), t, dr * 0.4)
+        else: place(music, organ([m + up for m in c]), t, og); place(music, hat(), t, dr * 0.6)
+        if k % 4 == 2: place(music, kick(), t, dr * 1.5); place(music, snare(), t, dr * 0.9)
+        n = RIFF[k % 32]
+        if g and n: place(music, bone(n - 12 + up, q * 1.3, -2 if k % 8 == 0 else 0), t, g); place(music, bone(n + up - 5, q * 1.2), t, g * 0.45)
+        t += q; k += 1
+hit = lambda t, ms=(52, 59, 64, 67, 71), g=0.6: [[place(music, bone(m, 0.3), t, g * 0.45) for m in ms], place(music, organ(list(ms), 0.35), t, g * 0.6), place(music, ubass(ms[0] - 12, 0.5), t, 0.9), place(music, kick(), t, 1.0), place(music, snare(), t, 0.6)]
+step = lambda a, b, ms, r=0.27, g=0.8: [place(music, ubass(ms[k % len(ms)], 0.26), a + r * k, g) for k in range(max(0, int((b - a) / r)))]
+ska(0, cut(3), 1.0, 0.3); ska(cut(3), cut(4), 0.92, 0.0, 0, 0.35); hit(at(3, 7)); ska(cut(4), cut(5), 1.15, 0.34, 3, 0.6); ska(cut(5), at(6, 3) - 0.1, 1.15, 0.0, 3, 0.5); hit(at(6, 3), (52, 58, 64, 67, 73)); ska(at(6, 3) + 0.35, cut(7), 1.2, 0.34, 3, 0.6)
+step(cut(7), cut(8), (40, 43, 46, 45), 0.26); [place(music, snare(), cut(7) + 0.13 * k, 0.3 if k % 4 else 0.5) for k in range(int((cut(8) - cut(7)) / 0.13))]; ska(cut(8), at(9), 1.1, 0.32, 0, 0.55); hit(at(8, 5), g=0.45); step(at(9), at(10), (52, 47), 0.3, 0.6); hit(at(10), (40, 46, 52, 55, 58), 0.6); step(at(11), at(12), (40, 39, 38), 0.3); ska(at(12), cut(13), 1.35, 0.34, 0, 0.6)
+ska(cut(13), at(14), 0.95, 0.0, 0, 0.35); hit(at(14), g=0.5); ska(at(14) + 0.3, cut(16), 1.2, 0.36, 5, 0.6); step(cut(16), at(17), (52, 51, 50, 49, 48, 47), 0.3, 0.7); hit(at(16, 7), (46, 52, 58, 61), 0.4); hit(at(17, 1), (47, 53, 59, 62), 0.4); hit(at(18, 1), (48, 54, 60, 63, 66), 0.65)
+ska(cut(19), at(20, 4) - 0.1, 0.95, 0.0, 0, 0.35); hit(at(20, 4), g=0.4); ska(at(20, 4) + 0.3, cut(21), 1.2, 0.34, 0, 0.55); place(music, pad([52, 59, 64, 68], 1.0), cut(21), 0.7); [place(music, glock(m, 0.7), cut(21) + 0.16 * k, 0.26) for k, m in enumerate((76, 80, 83, 88))]; ska(at(21, 4), cut(23), 1.35, 0.36, 3, 0.62); step(cut(23), at(24, 1), (40, 41, 40, 41), 0.26); hit(at(24, 2), g=0.75); ska(at(24, 2) + 0.32, cut(26), 1.2, 0.36, 5, 0.6)
+step(cut(26), at(26, 5), (52, 50, 48, 47), 0.32); [place(music, bone(m, 0.42, 0), at(26, 5) + 0.3 * k, 0.45) for k, m in enumerate((55, 54, 53, 52))]; step(cut(27), at(28), (40, 43), 0.3); ska(at(28), cut(29), 1.1, 0.34, 0, 0.5); step(cut(29), at(29, 4), (52, 47, 48, 47), 0.27, 0.6); hit(at(29, 5), g=0.6); ska(at(29, 5) + 0.35, DUR - 0.12, 1.2, 0.34)
+# effects
+def eek(f=1900, d=0.12): n = int(d * SR); t = tt(n); return np.sin(2 * np.pi * np.cumsum(f * (1 + 0.35 * np.sin(np.pi * t / d))) / SR) * np.sin(np.pi * t / d) * 0.4
+def eeks(t, n=3, g=0.4, r=0.1): [place(sfx, eek(1600 + 900 * float(rng.random())), t + r * k + 0.04 * float(rng.random()), g) for k in range(n)]
+def patter(a, b, r=0.06, g=0.22): [place(sfx, tick(), a + r * k, g * (0.6 + 0.6 * float(rng.random()))) for k in range(max(0, int((b - a) / r)))]
+def coin(t, g=0.6): place(sfx, ding(), t, g); place(sfx, glock(100, 0.4), t + 0.07, g * 0.6)
+skip = (1, 9, 10, 12, 14, 17, 18, 24, 28); [place(sfx, whoosh(0.2, 700, 2600), cut(i) - 0.12, 0.3) for i in range(2, 30) if i not in skip]
+eeks(0.1, 2, 0.4); place(sfx, whoosh(0.2, 900, 1900), at(0, 5), 0.4); coin(at(1, 1), 0.8); patter(cut(2), cut(3)); eeks(cut(2) + 0.1, 6, 0.3, 0.2); place(sfx, crowd(cut(4) - cut(3)), cut(3), 0.2); place(sfx, snip(), at(3, 7) - 0.03, 1.0); place(sfx, crowd(0.8), at(3, 7), 0.4); eeks(cut(4), 7, 0.4, 0.11); [place(sfx, splash(), cut(4) + 0.33 * k, 0.25) for k in range(3)]
+[place(sfx, pop(), cut(5) + 0.16 * k, 0.4) for k in range(6)]; eeks(cut(5) + 0.05, 5, 0.3, 0.17); place(sfx, bubbles(0.7), cut(6), 0.6); place(sfx, splash(), at(6, 3), 1.0); eeks(at(6, 3), 5, 0.45); place(sfx, crowd(0.6), at(6, 4), 0.4); [place(sfx, splash(), cut(7) + 0.35 * k, 0.4) for k in range(6)]; [place(sfx, whoosh(0.15, 700, 1800), cut(7) + 0.35 * k, 0.3) for k in range(6)]
+[place(sfx, tick(), at(8, 1) + (at(8, 5) - at(8, 1)) * k / 20, 0.45) for k in range(20)]; coin(at(8, 5), 0.6); eeks(at(8, 6), 4, 0.25); patter(at(10), at(11), 0.045, 0.3); eeks(at(10), 5, 0.4); patter(at(12), cut(13), 0.05, 0.35); place(sfx, crowd(cut(13) - at(12)), at(12), 0.45)
+place(sfx, pop(), at(13, 3), 0.6); coin(at(13, 7), 0.8); [coin(at(14) + 0.2 * k, 0.3) for k in range(3)]; [place(sfx, stamp() * 0.6, cut(15) + 0.12 * k, 0.4) for k in range(11)]; [place(sfx, eek(900, 0.05), cut(15) + 0.12 * k, 0.15) for k in range(11)]; patter(cut(16), at(16, 5), 0.1, 0.35); place(sfx, buzz(), at(16, 7), 0.35); place(sfx, pop(), at(17, 1) - 0.1, 0.7); eeks(at(18), 7, 0.45, 0.08); place(sfx, bang(), at(18, 1), 0.4)
+place(sfx, ding(), at(19, 4), 0.4); place(sfx, buzz(), at(19, 4), 0.3); place(sfx, squeak(), cut(20) + 0.1, 0.25); place(sfx, pop(), at(20, 4), 1.4); eeks(at(20, 4) + 0.03, 1, 0.7); eeks(at(20, 7), 3, 0.4); [place(sfx, pop(), at(21, 3) + 0.06 * k, 0.35) for k in range(16)]; eeks(at(21, 3), 12, 0.35, 0.09); [place(sfx, pop(), cut(22) + 0.143 * k, 0.4) for k in range(9)]
+patter(at(24), cut(25), 0.05, 0.25); eeks(at(24), 12, 0.42, 0.1); place(sfx, crowd(0.6), at(24, 2), 0.25); [place(sfx, chomp(), cut(25) + 0.3 * k, 0.4) for k in range(6)]; eeks(at(25, 1), 7, 0.25, 0.2); place(sfx, stamp(), at(26, 6), 1.4); place(sfx, buzz(), at(26, 6), 0.35); eeks(at(26, 6) + 0.25, 1, 0.5); [place(sfx, splash(), cut(27) + 0.3 * k, 0.2) for k in range(2)]
+place(sfx, bubbles(0.5), at(28), 0.5); place(sfx, splash(), at(28, 1), 0.8); eeks(at(28, 2), 4, 0.35); [place(sfx, stamp(), cut(29) + 0.28 * k, 0.35) for k in range(3)]; place(sfx, pop(), at(29, 4) + 0.1, 0.8); place(sfx, splash(), at(29, 4) + 0.12, 0.8); eeks(at(29, 5), 3, 0.5); place(sfx, flush(min(1.2, DUR - at(29, 5) - 0.3)), at(29, 5) + 0.25, 0.4)
+master(ROOT, music, sfx)

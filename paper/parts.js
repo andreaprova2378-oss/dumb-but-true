@@ -1,5 +1,5 @@
 // Parts shared by the films: 3D shapes, effects, rooms, streets, crowds. import * from here; the engine and kit stay separate.
-import { THREE, V, box, quad, prep, merged, tex, sticker, actor, hh, clamp, lerp, ramp, back, mixc, LINE } from "./engine.js";
+import { THREE, V, box, quad, prep, merged, tex, sticker, actor, hh, clamp, lerp, ramp, back, mixc, LINE, fillInk } from "./engine.js";
 import { scene, G, M, Bag, flat, noEdge, cloudT } from "./kit.js";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 export const PI = Math.PI;
@@ -12,7 +12,7 @@ export const one = (list, parent = scene) => { const m = merged(list.map(noEdge)
 export const props = [], prop = (list) => { const m = one(list); m.visible = false; props.push(m); return m; };
 export const put = (m, x, y, z, ry = 0, s = 1, rz = 0) => { m.visible = true; m.position.set(x, y, z); m.rotation.set(0, ry, rz); m.scale.setScalar(s); };
 export const D = (key, w, h, f) => sticker(key, w, h, (g) => { g.strokeStyle = LINE; g.lineWidth = 14; g.lineCap = g.lineJoin = "round"; f(g); }, 0);
-export const fs = (g, c) => { if (c) { g.fillStyle = c; g.fill(); } g.stroke(); };
+export const fs = (g, c) => { if (c) fillInk(g, c, g.lineWidth >= 9 ? g.lineWidth * 0.8 : 0); g.stroke(); };
 export const boom = (S, t, t0, [x, y, z], s = 1, life = 0.45) => { const u = (t - t0) / life; if (u < 0 || u > 1) return; [["#ffd23c", 1], ["#fffaf0", 0.55]].forEach(([c, q], i) => { const g = back(clamp(u * 4)) * (1 - ramp(u, 0.55, 1)); if (g > 0.02) S.card(starT(i, c, 9), [x, y, z + 0.03 * i], s * q * g, s * q * g, { mid: true, rot: u * 0.8 + i, shadow: false, lit: true }); }); };
 export const slam = (S, t, img, pos, w, h, t0, o = {}) => { if (t < t0 - 0.05) return; const k = 1 + 1.4 * (1 - clamp((t - t0 + 0.05) / 0.12)); S.card(img, pos, w * k, h * k, { mid: true, ...o }); };
 /** clouds rushing past; v = metres per second to the right (+x) */

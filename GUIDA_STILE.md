@@ -213,3 +213,5 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Cartelli e testi: larghezza visibile = circa 0,55 x distanza (fov 56). Controllarli SEMPRE al primo e all'ultimo fotogramma dell'inquadratura, perche' la camera si avvicina.
 - Prati e strade vuoti = "manca dettaglio" per il critico: 150 fiori, quadri e orologio alle pareti, folla su tre file costano una riga ciascuno.
 - La nebbia grigia e' un punto di uscita: alba viola/arancio + luci di pista.
+
+- 22/12 (video "Version 6"): misurare, non chiedere pareri. Numeri e regia nuova in agents/RICK_MISURE.md. Difetto numero uno: troppi stacchi (33-35 contro 1-3).

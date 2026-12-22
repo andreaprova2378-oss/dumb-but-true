@@ -29,6 +29,9 @@ Also make each video look different from our last one: new sets, new palette, ne
 - `node film.mjs <name> stills 0,30,95 DIR` (1-2 s per frame), `node film.mjs <name> all out/<name>_v.mp4` (about 20 min, 2 workers, resumes finished parts).
 - Looking towards +z flips x on the screen. The frame is narrow: at 4 m and fov 60 only about 2.6 m are visible across.
 
+**MEASURE AGAINST RICK (Andrea, 22/12, "Version 6" video): read agents/RICK_MISURE.md before writing a film.** Biggest gap: we make 33-35 hard cuts per video, Rick 1-3. New films: 10-14 scenes of about 4 s with a travelling camera.
+Copy HOW he does it (light, camera, pace, line), never WHAT (characters, sets, stories, shots). Run `python3 agents/misura.py film.mp4` on every finished film.
+
 ## Daily cycle (one video)
 0. ANALISTA (since 22/12): if agents/NICCHIA.md has no block with today's date, follow agents/analista.md first. CREATIVO and CREATORE read the newest block.
 1. CREATIVO: take the first story in agents/IDEE.md that is not in REGISTRO.md. If fewer than 3 are left, run agents/creativo.md as a subagent.

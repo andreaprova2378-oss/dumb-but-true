@@ -150,7 +150,9 @@ export class Stage {
 // ---------------- puppets ----------------
 const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
 const ell = (g, x, y, a, b, rot = 0, s = 0, e = 7) => { g.beginPath(); g.ellipse(x, y, a, b, rot, s, e); };
-const ink = (g, fill, lw = 9) => { if (fill) { g.fillStyle = fill; g.fill(); } if (lw) { g.strokeStyle = LINE; g.lineWidth = lw; g.stroke(); } };
+/** fill with a hard shadow down-right: together with the stroke the line is thin top-left and thick bottom-right, like a brush */
+export const fillInk = (g, fill, k) => { g.fillStyle = fill; if (CLEAN && k) { const m = g.getTransform(); g.shadowColor = LINE; g.shadowOffsetX = k * Math.hypot(m.a, m.b); g.shadowOffsetY = k * 1.35 * Math.hypot(m.a, m.b); } g.fill(); g.shadowColor = "transparent"; g.shadowOffsetX = g.shadowOffsetY = 0; };
+const ink = (g, fill, lw = 9) => { if (fill) fillInk(g, fill, lw >= 7 ? lw * 1.05 : 0); if (lw) { g.strokeStyle = LINE; g.lineWidth = lw; g.stroke(); } };
 let STICK = false;
 /** "puppet" (our paper people) or "stick" (stickman: round white head, line limbs). Call once at the top of a video. */
 export const setCast = (style) => { STICK = style === "stick"; };
@@ -205,7 +207,7 @@ export const puppet = (g, o, p) => {
   if (!st) for (const s of [-1, 1]) { ell(g, 350 + s * 166, 318, 34, 40); ink(g, skin); }
   g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(190, 120, 510, 120, 510, 280); g.bezierCurveTo(522, 400, 460, 462, 350, 462); g.bezierCurveTo(240, 462, 178, 400, 190, 280); g.closePath(); if (st) ell(g, 350, 290, 170, 168); ink(g, skin, st ? 12 : 9);
   g.save(); g.clip();
-  if (CLEAN) { const q = g.createRadialGradient(290, 220, 60, 340, 290, 200); q.addColorStop(0, "rgba(255,255,255,.35)"); q.addColorStop(0.55, "rgba(120,110,170,0)"); q.addColorStop(1, "rgba(80,70,130,.42)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else { g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); } g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
+  if (CLEAN) { const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createRadialGradient(350 + sx0 * 62, 290 - sy0 * 62, 70, 350 + sx0 * 26, 284 - sy0 * 26, 206); q.addColorStop(0, "rgba(255,255,255,.3)"); q.addColorStop(0.58, "rgba(150,128,116,0)"); q.addColorStop(1, "rgba(108,84,76,.68)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else { g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); } g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
   g.restore();
   g.fillStyle = `rgba(235,95,90,${st ? 0 : 0.38})`; for (const s of [-1, 1]) { ell(g, 350 + s * 108 + look * 6, 372, 34, 24); g.fill(); }
   // hair + hats
@@ -251,7 +253,7 @@ export const puppet = (g, o, p) => {
       if (eyes === "half" || eyes === "angry") { g.save(); ell(g, x, ey, 38, 42); g.clip(); g.translate(x, ey - 6); g.rotate(eyes === "angry" ? s * -0.32 : 0); g.fillStyle = dark; g.fillRect(-60, -70, 120, 66); g.fillStyle = LINE; g.fillRect(-60, -8, 120, 9); g.restore(); }
       }
     }
-    g.save(); g.translate(x, ey - (eyes === "wide" ? 72 : 58) - Math.abs(brow) * 4); g.rotate(s * -brow * 0.42); rr(g, -32, -8, 64, st ? 12 : 17, 6); g.fillStyle = st ? LINE : o.browCol ?? (o.hairCol === "#ffffff" ? "#cfc8d6" : o.hairCol ?? LINE); g.fill(); g.strokeStyle = LINE; g.lineWidth = 4; g.stroke(); g.restore();
+    g.save(); g.translate(x, ey - (eyes === "wide" ? 72 : 58) - Math.abs(brow) * 4); g.rotate(s * -brow * 0.42); if (CLEAN) { g.beginPath(); g.moveTo(-s * 36, -13); g.quadraticCurveTo(s * 6, -14, s * 40, 2); g.quadraticCurveTo(s * 4, 7, -s * 36, 11); g.closePath(); } else rr(g, -32, -8, 64, st ? 12 : 17, 6); g.fillStyle = st ? LINE : o.browCol ?? (o.hairCol === "#ffffff" ? "#cfc8d6" : o.hairCol ?? LINE); g.fill(); g.strokeStyle = LINE; g.lineWidth = 4; g.stroke(); g.restore();
   }
   if (o.glasses) { for (const s of [-1, 1]) { rr(g, 350 + s * ex + look * 8 - 50, ey - 46, 100, 92, 34); g.strokeStyle = o.glasses; g.lineWidth = 11; g.stroke(); } g.beginPath(); g.moveTo(336 + look * 8, ey - 8); g.lineTo(364 + look * 8, ey - 8); g.stroke(); }
   const nx = 350 + look * 16; if (!st) { g.beginPath(); g.moveTo(nx - 13, 352); g.quadraticCurveTo(nx + 26 * (look < 0 ? -1 : 1), 350, nx + 2, 372); g.strokeStyle = dark; g.lineWidth = 9; g.stroke(); }
@@ -279,6 +281,7 @@ const q12 = (v) => typeof v === "number" ? Math.round(v * 24) / 24 : v;
 /** put a puppet in the scene; poses are quantised so redraws stay cheap. size = height in metres of the 1000-unit card */
 export const actor = (S, who, pos, pose = {}, o = {}) => {
   const p = {}; for (const k in pose) p[k] = q12(pose[k]);
+  if (CLEAN && S.sunXY) p.sun = [(o.flip ? -1 : 1) * S.sunXY[0], S.sunXY[1]]; // face shade follows the sun, in steps so the redraws stay few
   const size = o.size ?? 2, d = S.cam.position.distanceTo(V(pos[0], pos[1] + size * 0.6, pos[2])), s = d < size * 2.2 ? 2 : d < size * 6 ? 1 : 0.5;
   const t = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? ""), 700, 1000, (g) => puppet(g, who, p), 12, s);
   S.blob(pos[0], o.ground ?? pos[1], pos[2], size * 0.3, 0.45);
@@ -315,12 +318,12 @@ export class Film {
     this.hemi.color.set(env.sky2); this.hemi.groundColor.set(env.bounce); this.hemi.intensity = env.hemi; this.sun.color.set(env.sunCol); this.sun.intensity = env.sun;
     const R = a.shadow ?? 60, c = V(...(a.center ?? l)), dir = V(...env.dir).normalize(); this.sun.target.position.copy(c); this.sun.position.copy(c).addScaledVector(dir, 300); this.sun.target.updateMatrixWorld();
     const sc = this.sun.shadow.camera; sc.left = sc.bottom = -R; sc.right = sc.top = R; sc.near = 10; sc.far = 700; sc.updateProjectionMatrix(); this.sun.shadow.normalBias = R * 0.0016;
-    this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff");
+    this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff"); { const v = dir.clone().transformDirection(this.cam.matrixWorldInverse), A = Math.round(Math.atan2(Math.max(0.25, v.y), v.x) * 4 / Math.PI) * Math.PI / 4; this.S.sunXY = [+Math.cos(A).toFixed(2), +Math.sin(A).toFixed(2)]; }
     this.sky(env, this.cam, t); this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
     if (CLEAN) this.post(a.focus ?? V(...p).distanceTo(V(...l)), V(...p).distanceTo(V(...l))); else this.r.render(this.scene, this.cam);
     g.globalCompositeOperation = "source-over"; g.filter = "none"; g.drawImage(this.r.domElement, 0, 0);
     // bloom: a small, contrast-boosted, blurred copy added back
-    const s = this.small.getContext("2d"); s.globalCompositeOperation = "source-over"; s.filter = "brightness(.82) contrast(2.6) blur(9px)"; s.drawImage(g.canvas, 0, 0, W / 4, H / 4); s.filter = "none";
+    const s = this.small.getContext("2d"); s.globalCompositeOperation = "source-over"; s.filter = "brightness(.78) contrast(3.4) blur(9px)"; s.drawImage(g.canvas, 0, 0, W / 4, H / 4); s.filter = "none";
     g.globalCompositeOperation = "screen"; g.globalAlpha = env.bloom ?? 0.2; g.imageSmoothingQuality = "high"; g.drawImage(this.small, 0, 0, W, H); g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
   }
   /** clean look: ink lines where depth jumps, far background out of focus, richer colour */
@@ -334,7 +337,7 @@ export class Film {
           if (k > .03) { vec3 s = col; float w = 1.; for (int i = 1; i < 25; i++) { float a = float(i) * 2.39996, r = sqrt(float(i) / 24.) * 11. * k; vec2 p = u + vec2(cos(a), sin(a)) * r * px; float q = coc(D(p)); q = q * q + .001; s += min(texture2D(c, p).rgb, vec3(1.6)) * q; w += q; } col = s / w; }
           float w0 = 1. / d, o = clamp(16. / d, 1., 2.6), e = 0.; for (int i = 0; i < 4; i++) { vec2 v = (i == 0 ? vec2(1., 0.) : i == 1 ? vec2(0., 1.) : i == 2 ? vec2(.7, .7) : vec2(.7, -.7)) * o * px; e = max(e, (2. * w0 - 1. / D(u + v) - 1. / D(u - v)) / w0); }
           col = mix(col, vec3(.012, .006, .014), smoothstep(.05, .13, e) * .92 * (1. - k) * smoothstep(75., 30., d));
-          col = pow(max(col, 0.), vec3(1. / 2.2)); float g = dot(col, vec3(.3, .59, .11)); col = mix(vec3(g), col, 1.16); col = mix(col, col * col * (3. - 2. * col), .32); gl_FragColor = vec4(col, 1.); }` });
+          col = pow(max(col, 0.), vec3(1. / 2.2)); float g = dot(col, vec3(.3, .59, .11)); col = mix(vec3(g), col, 1.1); col = mix(col, col * col * (3. - 2. * col), .32); col *= mix(.7, 1., smoothstep(-.02, .4, u.y)); float m = max(col.r, max(col.g, col.b)); if (m > .82) col *= (.82 + .15 * (1. - exp(-(m - .82) / .15))) / m; gl_FragColor = vec4(col, 1.); }` });
       const q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; const s = new THREE.Scene(); s.add(q); return { rt, m, s }; })();
     P.m.uniforms.foc.value = focus; P.m.uniforms.nr.value = near; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); this.r.setRenderTarget(null); this.r.render(P.s, this.cam);
   }

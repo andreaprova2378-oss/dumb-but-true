@@ -86,6 +86,7 @@ All backlog videos are already scheduled: Napoleon 23/12, Emu War 24/12 (done by
 - The "bonus" cycle makes an extra video with the same full process (reviews included, PERMANENT GOAL included) and (while scheduling is paused, always) puts the mp4 + txt (title/description/tags) on the `scorta` branch of this repo (`scorta/<date>-<name>.mp4` + `.txt`) and records it in REGISTRO as "in scorta".
 - If the daily cycle cannot finish its own video (errors, usage limit, render failed), it takes the oldest video in `scorta`, schedules it in its place and marks it as used in REGISTRO.
 - Andrea can also take videos from the stock and schedule them himself.
+- After adding a video to `scorta` run `python3 indice.py` on that branch (update the dates in QUANDO) and push: it rebuilds the README page Andrea uses, https://github.com/andreaprova2378-oss/dumb-but-true/tree/scorta
 
 ## Calendar
 - 19:30 Europe/Rome: the daily video from the cycle (scheduled for the next day).

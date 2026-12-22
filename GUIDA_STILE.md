@@ -162,3 +162,17 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Cartelli in scena: controlla l'ULTIMO fotogramma di ogni avvicinamento (si tagliano a fine push-in). Scritte d'impatto (BONK!) meglio come pop a schermo, mai cartelli 3D durante una panoramica.
 - Numeri/dati: fisici (un mucchio che cala, un contatore), non un grafico fermo.
 - Render motore di carta: 1503 frame in ~11 min con 2 worker; per correggere un pezzo basta cancellare out/<name>_v.mp4.parts/<k>.mp4 e rilanciare (riprende il resto).
+
+## Aggiornamento 11 (notte 21-22/12: Whale 7.3 / 61%, Marathon 7.2 / 59%, Mailed Kids 7.2 / 61%, Lake 7.3 / 61%)
+- Voce: Kokoro am_fenrir 1.12, la gratuita piu' vicina alla vecchia ElevenLabs. Scelta sui numeri, non a orecchio.
+- La storia conta piu' del disegno: forma vincente = "uno avvisa -> nessuno ascolta -> conseguenza che torna su di lui" (balena), oppure lista di matti con un filo che ritorna alla fine (maratona: il postino che dorme arriva quarto), oppure disastro con attesa (lago: 55 minatori ce la fanno?).
+- Oggetto protagonista in 3D di carta (balena, macchina, treno, vortice) + personaggi 2D: e' il nostro stile, tenerlo. Sagoma riconoscibile SUBITO (coda alzata, bocca, occhio a X).
+- Fotogramma 0 = faccia umana grande + disastro dietro. Mai personaggi sospesi senza terreno sotto i piedi.
+- Secondi 4-13: niente anno + spiegazione con figure ferme. Se serve la data, qualcosa cade/si rompe gia' sulla prima parola.
+- Dopo la battuta migliore restano al massimo 2 colpi brevi (balena: tolti sepoltura e una frase sui gabbiani = 3 s in meno).
+- Oggetti davanti alle facce: errore piu' frequente (cartelli sul bancone, mappa, neonato, bottiglie, nastro del traguardo). Cartelli tenuti SOPRA la testa, oggetti sotto il mento.
+- L'etichetta grande in alto non deve coprire striscioni/cartelli della scena; il sottotitolo sta a y 1360: niente testo importante li'.
+- Una mano deve toccare l'oggetto che versa/tiene.
+- Musica diversa per ogni film: surf-funk (balena), ragtime (maratona), banda con tuba e clarinetto (bambini), zydeco (lago).
+- Tecnica: il render parte da 8 pezzi separati. Le texture dei materiali vanno impostate a OGNI fotogramma (whale: occhio diventato un quadrato bianco nei pezzi 4-5). Guardare sempre <name>_sheet.jpg del film finito, non solo i fermi immagine.
+- Tecnica: `pgrep -f nome` dentro uno script trova se stesso: usare il numero del processo.

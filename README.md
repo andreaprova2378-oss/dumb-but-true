@@ -21,6 +21,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
 | 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
 | 31/12 ore 15:30 | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
+| 31/12 ore 19:30 | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -500,6 +501,34 @@ True story: the Great Moon Hoax. (The professors running back and forth is how t
 Tag
 ```
 great moon hoax, bat people, moon, fake news, new york 1835, weird history, true story, history shorts, funny history, animation
+```
+
+---
+
+<a name="norton"></a>
+
+## 31/12 ore 19:30
+### He Declared Himself Emperor of America. They Let Him. 👑🇺🇸
+
+<img src="img/norton.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-norton.mp4)**
+
+Titolo
+```
+He Declared Himself Emperor of America. They Let Him. 👑🇺🇸
+```
+Descrizione
+```
+In 1859 a bankrupt man told a San Francisco newspaper that he was now the Emperor of the United States. They printed it, and the whole city played along: restaurants took his homemade money and the police saluted him.
+
+True story: Emperor Norton I. About 10,000 people came to his funeral.
+
+#shorts #history #truestory #sanfrancisco #animation
+```
+Tag
+```
+emperor norton, emperor of the united states, san francisco, weird history, true story, history shorts, funny history, wholesome, animation
 ```
 
 ---

@@ -25,3 +25,8 @@
 | 22/12 | rats — This Rat Sold His Tail for One Cent (taglia sulle code, Hanoi 1902) — STICKMAN, stile liscio | Kokoro am_fenrir | DOPPIONE del video gia' uscito il 21/12: non programmare | 7.4 (prima delle 8 correzioni) | 58% |
 | 22/12 | lawnchair — He Tied Balloons to a Lawn Chair (Los Angeles 1982) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, IN SCORTA (scorta/2026-12-22-lawnchair, programmazione in pausa) | 7.4 (stills 7.2) | 58-60% |
 | 22/12 | wrongway — He Flew to Ireland. By Accident. (Corrigan 1938) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (la voce vecchia) | FINITO, in scorta (2026-12-22-wrongway), proposto 29/12 19:30 | 7.3 (prima delle 8 correzioni) | 56% |
+| 22/12 | catspy — The CIA Turned a Cat Into a Spy (Acoustic Kitty, anni '60, 'as the story goes') — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian | IN LAVORAZIONE | - | - |
+| 22/12 | potato — The King Who Guarded His Potatoes (Federico il Grande, leggenda) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian | IN LAVORAZIONE | - | - |
+| 22/12 | dance — A Whole City Couldn't Stop Dancing (Strasburgo 1518) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian | IN LAVORAZIONE | - | - |
+| 22/12 | moon — A Newspaper Found Bat-People on the Moon (New York 1835) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian | IN LAVORAZIONE | - | - |
+| 22/12 | hippo — Congress Almost Filled America With Hippos (1910) — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian | IN LAVORAZIONE | - | - |

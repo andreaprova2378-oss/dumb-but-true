@@ -20,6 +20,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
 | 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
 | 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
+| 31/12 ore 15:30 | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -471,6 +472,34 @@ True story: the Dancing Plague of 1518. Some accounts say up to 400 people joine
 Tag
 ```
 dancing plague, strasbourg 1518, weird history, true story, history shorts, funny history, mystery, animation, medieval, unsolved
+```
+
+---
+
+<a name="moon"></a>
+
+## 31/12 ore 15:30
+### This Newspaper Found Bat People on the Moon 🦇🌙
+
+<img src="img/moon.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-moon.mp4)**
+
+Titolo
+```
+This Newspaper Found Bat People on the Moon 🦇🌙
+```
+Descrizione
+```
+In 1835 a New York newspaper announced that an astronomer had found life on the Moon: poppies, tiny bison, walking beavers... and people with bat wings. And readers believed it.
+
+True story: the Great Moon Hoax. (The professors running back and forth is how the story goes.)
+
+#shorts #history #truestory #moon #fakenews #animation
+```
+Tag
+```
+great moon hoax, bat people, moon, fake news, new york 1835, weird history, true story, history shorts, funny history, animation
 ```
 
 ---

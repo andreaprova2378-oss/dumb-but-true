@@ -149,6 +149,11 @@ def paper_rip(d=0.24):
 def gull():
     n = int(0.32 * SR); t = tt(n); f = 1500 - 700 * t / 0.32 + 120 * np.sin(2 * np.pi * 22 * t); return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)), 3500) * env(n, 0.03, 0.14)
 
+def pizz(m, d=0.3): n = int(d * SR); t = tt(n); f = m2f(m); return (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 14) * env(n, 0.002, 0.05)
+def wind(d, g=1.0): n = int(d * SR); x = bp(rng.standard_normal(n), 300, 1600); return x * (0.6 + 0.4 * np.sin(2 * np.pi * 0.7 * tt(n))) * env(n, min(0.2, d / 4), min(0.3, d / 3)) * g
+def chimes(fs, step, k, d): out = np.zeros(int(d * SR)); [place(out, np.sin(2 * np.pi * f * tt(int(0.3 * SR))) * np.exp(-tt(int(0.3 * SR)) * k), step * i, 0.35) for i, f in enumerate(fs)]; return out
+def coins(): return chimes([2637, 3520, 2960, 3951, 3136, 4186], 0.055, 22, 0.7)
+def sparkle(): return chimes([1568, 2093, 2637, 3136, 4186], 0.06, 10, 0.7)
 def master(root, music, sfx, music_db=-4.0, out="mix.wav"):
     """voice + ducked music + effects -> root/audio/<out>, two-pass loudness to -14 LUFS, true peak -1.2. No compressor on the sum: with loud music it made the voice sound dirty (Andrea, 22/12)"""
     N = len(music); sr, v = wavfile.read(os.path.join(root, "voice", "voice.wav")); v = v.astype(np.float64) / 32768; voice = np.zeros(N); voice[: min(N, len(v))] = v[:N]

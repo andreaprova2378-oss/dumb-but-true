@@ -314,26 +314,26 @@ export class Film {
     const sc = this.sun.shadow.camera; sc.left = sc.bottom = -R; sc.right = sc.top = R; sc.near = 10; sc.far = 700; sc.updateProjectionMatrix(); this.sun.shadow.normalBias = R * 0.0016;
     this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff");
     this.sky(env, this.cam, t); this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
-    if (CLEAN) this.post(a.focus ?? V(...p).distanceTo(V(...l))); else this.r.render(this.scene, this.cam);
+    if (CLEAN) this.post(a.focus ?? V(...p).distanceTo(V(...l)), V(...p).distanceTo(V(...l))); else this.r.render(this.scene, this.cam);
     g.globalCompositeOperation = "source-over"; g.filter = "none"; g.drawImage(this.r.domElement, 0, 0);
     // bloom: a small, contrast-boosted, blurred copy added back
     const s = this.small.getContext("2d"); s.globalCompositeOperation = "source-over"; s.filter = "brightness(.82) contrast(2.6) blur(9px)"; s.drawImage(g.canvas, 0, 0, W / 4, H / 4); s.filter = "none";
     g.globalCompositeOperation = "screen"; g.globalAlpha = env.bloom ?? 0.2; g.imageSmoothingQuality = "high"; g.drawImage(this.small, 0, 0, W, H); g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
   }
   /** clean look: ink lines where depth jumps, far background out of focus, richer colour */
-  post(focus) {
+  post(focus, near) {
     const P = this.pp ??= (() => { const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType) });
-      const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { c: { value: rt.texture }, z: { value: rt.depthTexture }, n: { value: 0.1 }, f: { value: 1600 }, foc: { value: 5 } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `
-        uniform sampler2D c, z; uniform float n, f, foc; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.);
+      const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { c: { value: rt.texture }, z: { value: rt.depthTexture }, n: { value: 0.1 }, f: { value: 1600 }, foc: { value: 5 }, nr: { value: 3 } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `
+        uniform sampler2D c, z; uniform float n, f, foc, nr; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.);
         float D(vec2 p){ float q = texture2D(z, p).r * 2. - 1.; return 2. * n * f / (f + n - q * (f - n)); }
-        float coc(float d){ return smoothstep(foc * 1.8, foc * 4.5, d); }
+        float coc(float d){ return max(smoothstep(foc * 1.8, foc * 4.5, d), .8 * (1. - smoothstep(nr * .30, nr * .46, d))); }
         void main(){ float d = D(u), k = coc(d); vec3 col = texture2D(c, u).rgb;
           if (k > .03) { vec3 s = col; float w = 1.; for (int i = 1; i < 25; i++) { float a = float(i) * 2.39996, r = sqrt(float(i) / 24.) * 11. * k; vec2 p = u + vec2(cos(a), sin(a)) * r * px; float q = coc(D(p)); q = q * q + .001; s += min(texture2D(c, p).rgb, vec3(1.6)) * q; w += q; } col = s / w; }
           float w0 = 1. / d, o = clamp(16. / d, 1., 2.6), e = 0.; for (int i = 0; i < 4; i++) { vec2 v = (i == 0 ? vec2(1., 0.) : i == 1 ? vec2(0., 1.) : i == 2 ? vec2(.7, .7) : vec2(.7, -.7)) * o * px; e = max(e, (2. * w0 - 1. / D(u + v) - 1. / D(u - v)) / w0); }
           col = mix(col, vec3(.012, .006, .014), smoothstep(.05, .13, e) * .92 * (1. - k) * smoothstep(75., 30., d));
           col = pow(max(col, 0.), vec3(1. / 2.2)); float g = dot(col, vec3(.3, .59, .11)); col = mix(vec3(g), col, 1.16); col = mix(col, col * col * (3. - 2. * col), .32); gl_FragColor = vec4(col, 1.); }` });
       const q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; const s = new THREE.Scene(); s.add(q); return { rt, m, s }; })();
-    P.m.uniforms.foc.value = focus; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); this.r.setRenderTarget(null); this.r.render(P.s, this.cam);
+    P.m.uniforms.foc.value = focus; P.m.uniforms.nr.value = near; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); this.r.setRenderTarget(null); this.r.render(P.s, this.cam);
   }
   frame(f) {
     evict();

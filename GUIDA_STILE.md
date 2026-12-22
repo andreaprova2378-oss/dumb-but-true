@@ -176,3 +176,5 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Musica diversa per ogni film: surf-funk (balena), ragtime (maratona), banda con tuba e clarinetto (bambini), zydeco (lago).
 - Tecnica: il render parte da 8 pezzi separati. Le texture dei materiali vanno impostate a OGNI fotogramma (whale: occhio diventato un quadrato bianco nei pezzi 4-5). Guardare sempre <name>_sheet.jpg del film finito, non solo i fermi immagine.
 - Tecnica: `pgrep -f nome` dentro uno script trova se stesso: usare il numero del processo.
+- (22/12 08:27) Andrea: lo stile "carta" non gli piace, vuole la finitura di Rick. Confronto con i fotogrammi: a noi mancavano contorno nero spesso, sfondo sfocato, testa sfumata a palla, colori saturi. Tutto risolto nel motore con `clean.js` (nessuna scena da rifare): prima di cambiare i contenuti, guardare la FINITURA.
+- Vasa 7.1 / 58% sui fermi (prima delle 10 correzioni e del nuovo stile): il test con 30 uomini parte gia' in movimento; niente due inquadrature uguali (nave da dietro) di fila.

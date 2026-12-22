@@ -1,4 +1,5 @@
 // "People Mailed Their Kids" (USA, 1913-1920). Facts: ../../babymail/SCRIPT.md
+import "../clean.js";
 import { setCast, THREE, Film, V, box, quad, sheet, paper, merged, tex, gouache, sticker, actor, handAt, blinkAt, hh, clamp, lerp, smooth, ramp, back, mixc, LINE, W } from "../engine.js";
 import { timing, talk, scene, groups, G, M, Bag, flat, noEdge, scaleUV, T, puffs, sky, clouds, E, blend, laughP, signT, prepCone } from "../kit.js";
 import WORDS from "../../babymail/voice/words.json";

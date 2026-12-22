@@ -15,4 +15,5 @@
 | 22/12 | babymail — People Mailed Their Kids (USA 1913) — STICKMAN | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.2 (prima delle correzioni) | 61% |
 | 22/12 | dagenh — The Day a Whole Country Switched Sides of the Road (Dagen H, Svezia 1967, bonus) — PUPAZZI | Kokoro am_fenrir | APPROVATO, IN SCORTA (programmazione in pausa per CLAUDE.md; voce gratuita). mp4+txt su branch scorta (scorta/2026-12-22-dagenh), inviato ad Andrea; primo slot libero 24/12 19:30 | 7.0 | 55-59% |
 | 22/12 | lake — They Drilled One Hole and the Lake Disappeared (Lake Peigneur 1980) — PUPAZZI | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.3 (prima delle correzioni) | 61% |
-| 22/12 | vasa — The Warship That Sank on Its First Trip (Vasa 1628) — STICKMAN | Kokoro am_fenrir | in lavorazione (chat) | - | - |
+| 22/12 | vasa — The Warship That Sank on Its First Trip (Vasa 1628) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.1 (prima delle correzioni) | 58% |
+| 22/12 | meat — The Day It Rained Meat (Kentucky 1876) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |

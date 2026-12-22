@@ -1,4 +1,5 @@
 // "He Won the Olympic Marathon. By Car." (St. Louis, 30 August 1904). Facts: ../../marathon/SCRIPT.md
+import "../clean.js";
 import { THREE, Film, V, box, quad, sheet, paper, merged, tex, gouache, sticker, actor, handAt, blinkAt, hh, clamp, lerp, smooth, ramp, back, mixc, LINE, W } from "../engine.js";
 import { timing, talk, scene, groups, G, M, Bag, flat, noEdge, scaleUV, T, puffs, sky, clouds, discT, E, blend, laughP, signT, treeInst, hills } from "../kit.js";
 import WORDS from "../../marathon/voice/words.json";

@@ -1,4 +1,5 @@
 // "They Blew Up a Whale" (Florence, Oregon, 12 November 1970). Facts: ../../whale/SCRIPT.md
+import "../clean.js";
 import { setCast, THREE, Film, V, box, quad, sheet, paper, prep, merged, tex, gouache, sticker, actor, handAt, blinkAt, hh, clamp, lerp, smooth, ramp, back, mixc, LINE, W } from "../engine.js";
 import { timing, talk, scene, groups, G, M, Bag, flat, noEdge, scaleUV, T, puffs, sky, clouds, discT, E, blend, laughP, signT, gullT, treeInst } from "../kit.js";
 import WORDS from "../../whale/voice/words.json";

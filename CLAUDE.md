@@ -15,7 +15,11 @@ Read first: agents/OBIETTIVI.md (goals), agents/CASA_AGENT.md (roles), GUIDA_STI
 Our own style, NOT a copy of Ricks Clips: a pop-up paper diorama with cut-out puppets (coloured skin, white sticker border, brass pins), Lilita One captions, torn-paper transitions.
 Why: YouTube can demonetise a whole channel whose videos look mass produced or copied. Keep from Ricks only what makes it work (pace, story shape,
 one-word captions, a camera that never stops); world, colours, font and music are ours (Andrea loves the sound and the settings, 21/12).
-CAST (Andrea, 21/12: not convinced by the puppets): alternate, half and half. One video with stickmen (`setCast("stick")` at the top, as in videos/umbrella.js), the next with puppets (default, videos/wall.js).
+**CLEAN LOOK (Andrea, 22/12 08:27: "I preferred the style just like Rick, this looks drawn on paper"): EVERY new video starts with `import "../clean.js";` as its FIRST import.**
+It removes grain, white sticker borders and torn paper, and adds thick black ink lines, round head shading, out-of-focus background, richer colour and whip transitions
+(all in `engine.js`, `post()`). `focus: <metres>` on an act moves the blur further back (default: distance camera -> look point; blur starts at 1.8x). Reference: `paper/videos/vasa.js`.
+New videos use STICKMEN (`setCast("stick")`) until Andrea decides otherwise. Worlds, characters and stories stay ours: never copy a Ricks character, set or shot.
+CAST, older rule (Andrea, 21/12: not convinced by the puppets): alternate, half and half. One video with stickmen (`setCast("stick")` at the top, as in videos/umbrella.js), the next with puppets (default, videos/wall.js).
 Write the cast in REGISTRO; after about 6 videos compare the retention and keep the better one.
 Also make each video look different from our last one: new sets, new palette, new cast, a different camera idea.
 - `paper/engine.js`: materials, box/quad/sheet geometry, stickers, `puppet` (outfits, poses, faces), `Film` (camera paths, light, captions, transitions).

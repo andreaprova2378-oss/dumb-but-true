@@ -12,9 +12,9 @@ export const ramp = (t, a, b) => smooth((t - a) / (b - a));
 export const back = (x) => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; }; // overshoot pop
 export const hh = (i, s = 0) => { const v = Math.sin(i * 127.1 + s * 311.7) * 43758.5453; return v - Math.floor(v); };
 export const mixc = (a, b, t) => "#" + new THREE.Color(a).convertLinearToSRGB().lerp(new THREE.Color(b).convertLinearToSRGB(), t).convertSRGBToLinear().getHexString();
-export const LINE = "#40263a";
 /** clean look (no paper: no grain, no edges, no white sticker border, whip transitions): a video imports ../clean.js before the engine */
 const CLEAN = !!globalThis.CLEAN;
+export const LINE = CLEAN ? "#1c1220" : "#40263a";
 
 // ---------------- canvas textures ----------------
 const texs = new Map();
@@ -67,7 +67,7 @@ export const paper = (opt = {}) => {
         float dist = length(vWP - cameraPosition);
         float gs = dist < 6. ? 1.6 : dist < 25. ? .5 : .12;
         diffuseColor.rgb *= 1.0 + (texture2D(uGrain, guv * gs).r - .5) * uGrainAmt * 2.;
-        if (uEdge < .5) { float fr = 1. - abs(dot(normalize(cameraPosition - vWP), vWN)); diffuseColor.rgb = diffuseColor.rgb * (.86 + .2 * vWN.y) + vec3(.16, .13, .1) * fr * fr * fr; diffuseColor.rgb = pow(diffuseColor.rgb, vec3(1.08)); }
+        if (uEdge < .5) { float fr = 1. - abs(dot(normalize(cameraPosition - vWP), vWN)); diffuseColor.rgb = diffuseColor.rgb * (.86 + .2 * vWN.y) + vec3(.16, .13, .1) * fr * fr * fr; diffuseColor.rgb = pow(diffuseColor.rgb, vec3(1.08)); if (vF.z > 0.) { vec2 q = min(vF.xy, vF.zw - vF.xy); float e = min(q.x, q.y), px = max(fwidth(vF.x), fwidth(vF.y)), lw = clamp(px * 1.7, .012, .07); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.012, .006, .014), (1. - smoothstep(lw * .55, lw, e)) * .8 * smoothstep(70., 22., dist)); } }
         if (vF.z > 0. && uEdge > .5) {                                   // cut-paper edge: thin dark outline, pale worn rim inside it
           vec2 q = min(vF.xy, vF.zw - vF.xy); float e = min(q.x, q.y), px = max(fwidth(vF.x), fwidth(vF.y));
           float lw = max(.012, px * 1.1), rim = max(.05, px * 3.2);
@@ -157,6 +157,7 @@ export const setCast = (style) => { STICK = style === "stick"; };
 /** o = who (skin, top, topCol, pants, hair, hairCol, glasses, moustache, old, scarf...), p = pose. 700 x 1000 units, soles at y 965. */
 export const puppet = (g, o, p) => {
   const { armL = 0.18, armR = 0.18, foreL = 0.1, foreR = 0.1, tilt = 0, lean = 0, eyes = "open", brow = 0, mouth = "flat", look = 0, lookY = 0, step = null, bow = 0, hold = null } = p;
+  if (CLEAN && !Object.hasOwn(g, "lineWidth")) { const d = Object.getOwnPropertyDescriptor(CanvasRenderingContext2D.prototype, "lineWidth"); Object.defineProperty(g, "lineWidth", { set(v) { d.set.call(this, v * 1.32); }, get() { return d.get.call(this) / 1.32; } }); }
   const st = o.stick ?? STICK, top = o.topCol, skin = st ? "#fffaf0" : o.skin, dark = mixc(skin, "#7a2a3a", 0.35);
   const L = step === null ? [0, 0] : [Math.max(0, Math.sin(step)) * 46, Math.max(0, -Math.sin(step)) * 46], sx = step === null ? 0 : Math.cos(step) * 34;
   // legs
@@ -204,7 +205,7 @@ export const puppet = (g, o, p) => {
   if (!st) for (const s of [-1, 1]) { ell(g, 350 + s * 166, 318, 34, 40); ink(g, skin); }
   g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(190, 120, 510, 120, 510, 280); g.bezierCurveTo(522, 400, 460, 462, 350, 462); g.bezierCurveTo(240, 462, 178, 400, 190, 280); g.closePath(); if (st) ell(g, 350, 290, 170, 168); ink(g, skin, st ? 12 : 9);
   g.save(); g.clip();
-  g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
+  if (CLEAN) { const q = g.createRadialGradient(290, 220, 60, 340, 290, 200); q.addColorStop(0, "rgba(255,255,255,.35)"); q.addColorStop(0.55, "rgba(120,110,170,0)"); q.addColorStop(1, "rgba(80,70,130,.42)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else { g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); } g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
   g.restore();
   g.fillStyle = `rgba(235,95,90,${st ? 0 : 0.38})`; for (const s of [-1, 1]) { ell(g, 350 + s * 108 + look * 6, 372, 34, 24); g.fill(); }
   // hair + hats
@@ -310,15 +311,30 @@ export class Film {
     const sc = this.sun.shadow.camera; sc.left = sc.bottom = -R; sc.right = sc.top = R; sc.near = 10; sc.far = 700; sc.updateProjectionMatrix(); this.sun.shadow.normalBias = R * 0.0016;
     this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff");
     this.sky(env, this.cam, t); this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
-    this.r.render(this.scene, this.cam);
+    if (CLEAN) this.post(a.focus ?? V(...p).distanceTo(V(...l))); else this.r.render(this.scene, this.cam);
     g.globalCompositeOperation = "source-over"; g.filter = "none"; g.drawImage(this.r.domElement, 0, 0);
     // bloom: a small, contrast-boosted, blurred copy added back
     const s = this.small.getContext("2d"); s.globalCompositeOperation = "source-over"; s.filter = "brightness(.82) contrast(2.6) blur(9px)"; s.drawImage(g.canvas, 0, 0, W / 4, H / 4); s.filter = "none";
     g.globalCompositeOperation = "screen"; g.globalAlpha = env.bloom ?? 0.2; g.imageSmoothingQuality = "high"; g.drawImage(this.small, 0, 0, W, H); g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
   }
+  /** clean look: ink lines where depth jumps, far background out of focus, richer colour */
+  post(focus) {
+    const P = this.pp ??= (() => { const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType) });
+      const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { c: { value: rt.texture }, z: { value: rt.depthTexture }, n: { value: 0.1 }, f: { value: 1600 }, foc: { value: 5 } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `
+        uniform sampler2D c, z; uniform float n, f, foc; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.);
+        float D(vec2 p){ float q = texture2D(z, p).r * 2. - 1.; return 2. * n * f / (f + n - q * (f - n)); }
+        float coc(float d){ return smoothstep(foc * 1.8, foc * 4.5, d); }
+        void main(){ float d = D(u), k = coc(d); vec3 col = texture2D(c, u).rgb;
+          if (k > .03) { vec3 s = col; float w = 1.; for (int i = 1; i < 25; i++) { float a = float(i) * 2.39996, r = sqrt(float(i) / 24.) * 11. * k; vec2 p = u + vec2(cos(a), sin(a)) * r * px; float q = coc(D(p)); q = q * q + .001; s += min(texture2D(c, p).rgb, vec3(1.6)) * q; w += q; } col = s / w; }
+          float w0 = 1. / d, o = clamp(16. / d, 1., 2.6), e = 0.; for (int i = 0; i < 4; i++) { vec2 v = (i == 0 ? vec2(1., 0.) : i == 1 ? vec2(0., 1.) : i == 2 ? vec2(.7, .7) : vec2(.7, -.7)) * o * px; e = max(e, (2. * w0 - 1. / D(u + v) - 1. / D(u - v)) / w0); }
+          col = mix(col, vec3(.012, .006, .014), smoothstep(.05, .13, e) * .92 * (1. - k) * smoothstep(75., 30., d));
+          col = pow(max(col, 0.), vec3(1. / 2.2)); float g = dot(col, vec3(.3, .59, .11)); col = mix(vec3(g), col, 1.16); col = mix(col, col * col * (3. - 2. * col), .32); gl_FragColor = vec4(col, 1.); }` });
+      const q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; const s = new THREE.Scene(); s.add(q); return { rt, m, s }; })();
+    P.m.uniforms.foc.value = focus; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); this.r.setRenderTarget(null); this.r.render(P.s, this.cam);
+  }
   frame(f) {
     evict();
-    const t = f / FPS, a = this.actAt(t), i = this.acts.indexOf(a), g = this.g, D = 7 / FPS;
+    const t = f / FPS, a = this.actAt(t), i = this.acts.indexOf(a), g = this.g, D = (CLEAN ? 5 : 7) / FPS;
     this.render(a, t, g);
     const n = this.acts[i + 1];
     if (n && n.from - t <= D * 0.5 + 1e-6 || i > 0 && t - a.from < D * 0.5) { // torn-paper wipe centred on the act change

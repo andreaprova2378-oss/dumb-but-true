@@ -1,4 +1,5 @@
 // "They Threw Trash at Him for Using an Umbrella" (Jonas Hanway, London, from about 1750). Facts: ../../umbrella/SCRIPT.md
+import "../clean.js";
 import { setCast, THREE, Film, V, box, quad, paper, prep, merged, tex, gouache, sticker, actor, handAt, blinkAt, hh, clamp, lerp, smooth, ramp, back, mixc, LINE, W, H } from "../engine.js";
 import { timing, talk, scene, groups, G, M, Bag, spin, flat, noEdge, T, puffs, sky, clouds, discT, E, blend, laughP, signT } from "../kit.js";
 import WORDS from "../../umbrella/voice/words.json";

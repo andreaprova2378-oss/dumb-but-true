@@ -21,6 +21,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
 | 29/12 ore 19:30 | [He Flew to the Wrong Country. "By Accident." ✈️](#wrongway) |
 | 29/12 ore 22:30 | [The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️](#catspy) |
+| 30/12 ore 13:30 | [This Country Deleted a Friday 📅🌴](#samoa) |
 | 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
 | 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
 | 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
@@ -509,6 +510,34 @@ The project (Acoustic Kitty) was real. The taxi part is the story a former CIA o
 Tag
 ```
 acoustic kitty, cia cat, spy cat, cia, cold war, weird history, funny history, history shorts, animation, cats, true story
+```
+
+---
+
+<a name="samoa"></a>
+
+## 30/12 ore 13:30
+### This Country Deleted a Friday 📅🌴
+
+<img src="img/samoa.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-samoa.mp4)**
+
+Titolo
+```
+This Country Deleted a Friday 📅🌴
+```
+Descrizione
+```
+They went to bed on Thursday and woke up on Saturday. A whole country skipped a day, and the bosses still had to pay for it.
+
+True story: Samoa, 30 December 2011. (The dialogue is ours.)
+
+#shorts #truestory #funny #geography #animation
+```
+Tag
+```
+samoa, date line, country skipped a day, deleted a day, time zones, 2011, true story, funny story, weird story, geography, animation
 ```
 
 ---

@@ -19,6 +19,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 29/12 ore 22:30 | [The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️](#catspy) |
 | 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
 | 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
+| 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -442,6 +443,34 @@ The legend may not be 100% true. But people really do leave potatoes on his grav
 Tag
 ```
 frederick the great, potato king, potatoes, reverse psychology, legend, funny history, weird history, history shorts, animation, prussia, king
+```
+
+---
+
+<a name="dance"></a>
+
+## 30/12 ore 22:30
+### This Whole City Couldn't Stop Dancing 💃😭
+
+<img src="img/dance.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-dance.mp4)**
+
+Titolo
+```
+This Whole City Couldn't Stop Dancing 💃😭
+```
+Descrizione
+```
+In 1518 a woman in Strasbourg started dancing in the street... and couldn't stop. Within a week, thirty people were dancing with her. The doctors had a cure: more dancing.
+
+True story: the Dancing Plague of 1518. Some accounts say up to 400 people joined in, and nobody knows for sure why it started.
+
+#shorts #history #truestory #dancingplague #animation
+```
+Tag
+```
+dancing plague, strasbourg 1518, weird history, true story, history shorts, funny history, mystery, animation, medieval, unsolved
 ```
 
 ---

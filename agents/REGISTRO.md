@@ -16,10 +16,10 @@
 | 22/12 | dagenh — The Day a Whole Country Switched Sides of the Road (Dagen H, Svezia 1967, bonus) — PUPAZZI | Kokoro am_fenrir | APPROVATO, IN SCORTA (programmazione in pausa per CLAUDE.md; voce gratuita). mp4+txt su branch scorta (scorta/2026-12-22-dagenh), inviato ad Andrea; primo slot libero 24/12 19:30 | 7.0 | 55-59% |
 | 22/12 | lake — They Drilled One Hole and the Lake Disappeared (Lake Peigneur 1980) — PUPAZZI | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.3 (prima delle correzioni) | 61% |
 | 22/12 | vasa — The King's Warship Sank on Day 1 (Vasa 1628) — STICKMAN, stile liscio | Kokoro am_fenrir | FINITO, in scorta (2026-12-22-vasa) | 7.1 (prima delle correzioni) | 58% |
-| 22/12 | meat — It Rained Meat. Two Guys Tasted It. (Kentucky 1876) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.3 (prima delle correzioni) | 60% |
-| 22/12 | maple — They Stole 18 Million Dollars of Maple Syrup (Quebec 2011-12) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.2 (prima delle correzioni) | 59% |
+| 22/12 | meat — It Rained Meat. Two Guys Tasted It. (Kentucky 1876) — STICKMAN, stile liscio | Kokoro am_fenrir | FINITO, in scorta (2026-12-22-meat) | 7.3 (prima delle correzioni) | 60% |
+| 22/12 | maple — They Stole 18 Million Dollars of Maple Syrup (Quebec 2011-12) — STICKMAN, stile liscio | Kokoro am_fenrir | FINITO, in scorta (2026-12-22-maple) | 7.2 (prima delle correzioni) | 59% |
 | 22/12 | coffee — The King Who Tried to Prove Coffee Kills (Gustav III, bonus) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, IN SCORTA (scorta/2026-12-22-coffee, programmazione in pausa). Andrea 22/12: ok pubblicarla anche se e' leggenda | 7.3 (stills 7.0) | 57-59% |
 | 22/12 | ghost — Four Men Lifted a Tank. It Was a Balloon. (Ghost Army 1944-45) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.2 (prima delle correzioni) | 59% |
 | 22/12 | jack — This Monkey Had a Real Railway Job (Jack the baboon, Uitenhage 1881-90) — STICKMAN, stile liscio | Kokoro am_fenrir | in render (chat) | 6.9 (prima delle 8 correzioni) | 52% |
 | 22/12 | robot — This Robot Beat Napoleon at Chess. In 1809. (l'automa scacchista, 1770-1854) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.3 (prima delle 8 correzioni) | 52% |
-| 22/12 | rats — This Rat Sold His Tail for One Cent (taglia sulle code, Hanoi 1902) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |
+| 22/12 | rats — This Rat Sold His Tail for One Cent (taglia sulle code, Hanoi 1902) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO dopo le correzioni, in render (chat) | 7.4 (prima delle 8 correzioni) | 58% |

@@ -70,7 +70,7 @@ Debolezze da correggere (REVIEW R7-R8, GUIDA_STILE agg. 8-10): mai > 3 s senza u
 
 # IDEE PRECEDENTI (20/12)
 
-## 1. La taglia sulle code dei topi (Hanoi 1902) — "Why Cutting Off Rat Tails Made More Rats"
+## 1. [FATTO 22/12: rats] La taglia sulle code dei topi (Hanoi 1902) — "Why Cutting Off Rat Tails Made More Rats"
 - **Hook:** The government paid people for every rat tail… and the city ended up with MORE rats.
 - **Escalation:**
   1. Plague scare: the city hires crews to hunt rats in the new sewers — tens of thousands a day (20,114 in one single day).

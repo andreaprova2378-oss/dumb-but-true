@@ -54,3 +54,9 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - SPETTATORE: 56-59% -> 58-60%. Swipe a 40-42 s (blackout lontano), poi corretto. Migliore: 21-29 s (corda che si spezza, 15.000 piedi, faccia gelata, jet).
 - PUBBLICATORE: programmazione in pausa (CLAUDE.md) -> mp4 (56 MB) + txt su branch scorta (scorta/2026-12-22-lawnchair).
 - Tempi: inizio 13:37, render completo 16 min + 3,5 min per i 2 pezzi rifatti, fine ~14:45.
+
+## 22/12 pomeriggio (chat, 16:12-17:00) - wrongway, video di misura consumi
+- CREATIVO: scelta la prima idea nuova (scappatoia + "NO" ripetuto); titoli del canale controllati, nessun doppione.
+- CREATORE: prima voce ElevenLabs a pagamento (752 crediti), 46 inquadrature in 8 luoghi; circa 45 min in tutto, render 14 min. Fatica: la generazione voce e' rimasta in coda alcuni minuti; il riconoscitore si perdeva dopo le urla (risolto in agents/eleven.py).
+- CRITICO 7.3 / SPETTATORE 56% sui fermi, prima delle correzioni: scritte tagliate, faccia piccola nella svolta, nebbia grigia, sfilata vuota. Tutti e 8 i punti corretti; il film finito non e' stato rivotato.
+- Per la prossima volta: controllare i cartelli al primo e all'ultimo fotogramma dell'inquadratura PRIMA della revisione.

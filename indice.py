@@ -1,0 +1,22 @@
+"""Rebuilds README.md (the page Andrea opens): python3 indice.py, then commit. Dates live in QUANDO."""
+import os, re, subprocess
+QUANDO = {  # name: (order, text)
+ "ghost": (1, "24/12 ore 22:30"), "babymail": (2, "25/12 ore 19:30"), "robot": (3, "25/12 ore 22:30"), "marathon": (4, "26/12 ore 19:30"),
+ "jack": (5, "26/12 ore 22:30"), "meat": (6, "27/12 ore 19:30"), "vasa": (7, "27/12 ore 22:30"), "dagenh": (8, "28/12 ore 15:30"),
+ "coffee": (9, "28/12 ore 19:30"), "umbrella": (10, "28/12 ore 22:30"), "lawnchair": (11, "29/12 ore 15:30"),
+ "whale": (91, "GIÀ PROGRAMMATO 22/12 ore 22:30"), "lake": (92, "GIÀ PROGRAMMATO 23/12 ore 22:30"), "maple": (93, "GIÀ PROGRAMMATO 24/12 ore 19:30"),
+ "bats": (95, "RISERVA, non programmare"), "rats": (99, "NON CARICARE: storia già uscita il 21/12")}
+URL = "https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/"
+def parse(t):
+    p = re.split(r"(?m)^(?:TITOLO|TITLE|DESCRIZIONE|DESCRIPTION|TAGS?)\s*:?[ \t]*\n?", t); assert len(p) == 4, t[:80]
+    return [x.strip() for x in p[1:]]
+os.makedirs("img", exist_ok=True); rows = []
+for f in sorted(os.listdir("scorta")):
+    if not f.endswith(".mp4"): continue
+    b = f[:-4]; n = b[11:]; o, q = QUANDO.get(n, (50, "DA DECIDERE")); im = f"img/{n}.jpg"
+    if not os.path.exists(im): subprocess.run(["ffmpeg", "-v", "error", "-ss", "1.2", "-i", "scorta/" + f, "-frames:v", "1", "-vf", "scale=240:-1", "-q:v", "4", im], check=True)
+    rows.append((o, n, q, f, im, *parse(open(f"scorta/{b}.txt").read())))
+rows.sort(); out = ["# Video pronti", "", "Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel riquadro. Contenuti alterati o sintetici: **No**.", "", "| Quando | Video |", "|---|---|"]
+out += [f"| {q} | [{t}](#{n}) |" for _, n, q, _, _, t, _, _ in rows]
+for _, n, q, f, im, t, d, g in rows: out += ["", "---", "", f'<a name="{n}"></a>', "", f"## {q}", f"### {t}", "", f'<img src="{im}" width="180">', "", f"**[⬇️ Scarica il video]({URL}{f})**", "", "Titolo", "```", t, "```", "Descrizione", "```", d, "```", "Tag", "```", g, "```"]
+open("README.md", "w").write("\n".join(out) + "\n"); print(len(rows), "video")

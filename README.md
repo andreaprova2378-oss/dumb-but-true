@@ -1,0 +1,469 @@
+# Video pronti
+
+Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel riquadro. Contenuti alterati o sintetici: **No**.
+
+| Quando | Video |
+|---|---|
+| 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
+| 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
+| 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
+| 26/12 ore 19:30 | [He Won the Olympic Marathon. By Car. 🚗🏃](#marathon) |
+| 26/12 ore 22:30 | [This Monkey Had a Real Railway Job 🐒🚂](#jack) |
+| 27/12 ore 19:30 | [It Rained Meat. Two Guys Tasted It. 🥩☔](#meat) |
+| 27/12 ore 22:30 | [The King's Warship Sank on Day 1 🚢👑](#vasa) |
+| 28/12 ore 15:30 | [The Day a Whole Country Switched Sides of the Road](#dagenh) |
+| 28/12 ore 19:30 | [The King Who Tried to Prove Coffee Kills](#coffee) |
+| 28/12 ore 22:30 | [They Threw Trash at Him for Using an Umbrella](#umbrella) |
+| 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
+| GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
+| GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
+| GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
+| RISERVA, non programmare | [The Bat Bomb That Burned Its Own Base](#bats) |
+| NON CARICARE: storia già uscita il 21/12 | [This Rat Sold His Tail for One Cent 🐀💰](#rats) |
+
+---
+
+<a name="ghost"></a>
+
+## 24/12 ore 22:30
+### How Did 4 Men Lift a 40-Ton Tank? 🎈
+
+<img src="img/ghost.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-ghost.mp4)**
+
+Titolo
+```
+How Did 4 Men Lift a 40-Ton Tank? 🎈
+```
+Descrizione
+```
+Four soldiers pick up a tank with their hands. Two guys on bikes see everything. The tank had a secret, and so did the whole army around it.
+
+True story: the 23rd Headquarters Special Troops, the "Ghost Army", 1944-45. Secret until the 1990s. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, ghost army, ww2, inflatable tank, fake army, secret mission, weird history, funny history, history shorts, animation
+```
+
+---
+
+<a name="babymail"></a>
+
+## 25/12 ore 19:30
+### People Actually Mailed Their Kids 📮👶
+
+<img src="img/babymail.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-babymail.mp4)**
+
+Titolo
+```
+People Actually Mailed Their Kids 📮👶
+```
+Descrizione
+```
+In 1913 the post office started shipping packages up to eleven pounds. One couple looked at the rule. Then they looked at the baby.
+
+True story: a handful of children really travelled by US mail between 1913 and 1915. Dialogue and some scenes are dramatized. Please do not mail your kids.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, mailed children, post office, 1913, parcel post, baby in the mail, weird history, funny history, history shorts, animation
+```
+
+---
+
+<a name="robot"></a>
+
+## 25/12 ore 22:30
+### This Robot Beat Napoleon at Chess. In 1809. 🤖♟️
+
+<img src="img/robot.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-robot.mp4)**
+
+Titolo
+```
+This Robot Beat Napoleon at Chess. In 1809. 🤖♟️
+```
+Descrizione
+```
+Before phones and light bulbs, a robot was beating almost everyone at chess. Napoleon tried to cheat three times. So how did it work? Two boys on a roof found out.
+
+Based on the true story of the chess automaton, 1770-1854. The Napoleon match is told as the story goes: old accounts differ. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, chess robot, mechanical turk, napoleon, chess, automaton, ai history, weird history, history shorts, animation
+```
+
+---
+
+<a name="marathon"></a>
+
+## 26/12 ore 19:30
+### He Won the Olympic Marathon. By Car. 🚗🏃
+
+<img src="img/marathon.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-marathon.mp4)**
+
+Titolo
+```
+He Won the Olympic Marathon. By Car. 🚗🏃
+```
+Descrizione
+```
+St. Louis, 1904: the craziest Olympic marathon ever. One runner got chased off the road by a dog. One ate rotten apples and took a nap. One rode in a car. And the winner was running on rat poison.
+
+True story: Olympic Games, St. Louis, 1904. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, 1904 olympics, olympic marathon, st louis 1904, marathon, weird history, funny history, animation, history shorts, sports history
+```
+
+---
+
+<a name="jack"></a>
+
+## 26/12 ore 22:30
+### This Monkey Had a Real Railway Job 🐒🚂
+
+<img src="img/jack.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-jack.mp4)**
+
+Titolo
+```
+This Monkey Had a Real Railway Job 🐒🚂
+```
+Descrizione
+```
+South Africa, 1881. A signalman who lost his legs buys a baboon at the market. The baboon starts watching him work. Then he takes over the levers, and the bosses find out.
+
+Based on the true story of Jack, the baboon signalman of Uitenhage. His pay and his perfect record are told as the story goes. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, jack the baboon, monkey, railway, south africa, trains, animals with jobs, weird history, history shorts, animation
+```
+
+---
+
+<a name="meat"></a>
+
+## 27/12 ore 19:30
+### It Rained Meat. Two Guys Tasted It. 🥩☔
+
+<img src="img/meat.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-meat.mp4)**
+
+Titolo
+```
+It Rained Meat. Two Guys Tasted It. 🥩☔
+```
+Descrizione
+```
+Kentucky, 1876. Clear blue sky, no clouds, and chunks of meat start falling on a farm. Two neighbors decided to taste it. Then somebody figured out where it probably came from. Look up.
+
+True story: the Kentucky meat shower, 3 March 1876. The vulture explanation is the most accepted one, not a proven fact. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, kentucky meat shower, raining meat, 1876, vultures, weird history, funny history, unexplained, history shorts, animation
+```
+
+---
+
+<a name="vasa"></a>
+
+## 27/12 ore 22:30
+### The King's Warship Sank on Day 1 🚢👑
+
+<img src="img/vasa.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-vasa.mp4)**
+
+Titolo
+```
+The King's Warship Sank on Day 1 🚢👑
+```
+Descrizione
+```
+1628: the king wanted the most powerful warship around. Then more cannons. Then hundreds of statues. Thirty men ran across the deck to test it, and it almost tipped over at the dock. Nobody told the king. It sailed anyway, for less than a mile.
+
+True story: the warship Vasa, Stockholm, 10 August 1628. Thirty people lost their lives. The ship was raised in 1961 and is now in a museum in Stockholm. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, vasa, vasa ship, warship, sweden, stockholm, shipwreck, 1628, history shorts, weird history, funny history, animation
+```
+
+---
+
+<a name="dagenh"></a>
+
+## 28/12 ore 15:30
+### The Day a Whole Country Switched Sides of the Road
+
+<img src="img/dagenh.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-dagenh.mp4)**
+
+Titolo
+```
+The Day a Whole Country Switched Sides of the Road
+```
+Descrizione
+```
+At ten to five in the morning, every car in a whole country stopped in the middle of the road... and slowly crept across to the other side. 83% of people had voted NO. The government did it anyway. Everyone expected total chaos. Instead, crashes went DOWN.
+
+True story: Dagen H ("H Day"), Sweden, Sunday 3 September 1967. At 04:50 all traffic stopped, changed to the right-hand side, and at 05:00 drove on. About 350,000 signs were changed, thousands of buses got new doors, and there was even a hit song, "Keep to the right, Svensson". Accidents dropped for a while and only returned to the old level about two years later. Sources: Wikipedia "Dagen H", 99% Invisible "H-Day", Mental Floss.
+
+#shorts #truestory #funnyhistory #animation #sweden
+```
+Tag
+```
+dagen h, sweden, driving on the right, true story, funny history, animation, history shorts, traffic
+```
+
+---
+
+<a name="coffee"></a>
+
+## 28/12 ore 19:30
+### The King Who Tried to Prove Coffee Kills
+
+<img src="img/coffee.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-coffee.mp4)**
+
+Titolo
+```
+The King Who Tried to Prove Coffee Kills
+```
+Descrizione
+```
+A king was so sure coffee was poison, he made a prisoner drink three pots of it. Every single day. For the rest of his life. His twin brother got tea. Two royal doctors waited to see who would die first... and nobody expected the answer.
+
+True story (as the story goes): King Gustav III of Sweden, 1700s. Sweden banned coffee several times, and the king wanted proof. Two identical twins sentenced to death were spared on one condition: one drinks coffee, one drinks tea, three pots a day, for life. The two doctors died first. The king was shot at a masked ball in 1792. The tea twin died at 83. The coffee twin outlived them all. Historians say the experiment is poorly documented. Today Sweden drinks more coffee than almost any country on Earth. Sources: Wikipedia "Gustav III of Sweden's coffee experiment", Popular Science, The Week.
+
+#shorts #truestory #funnyhistory #animation #coffee
+```
+Tag
+```
+coffee, gustav III, sweden, coffee experiment, tea, true story, funny history, animation, history shorts
+```
+
+---
+
+<a name="umbrella"></a>
+
+## 28/12 ore 22:30
+### They Threw Trash at Him for Using an Umbrella
+
+<img src="img/umbrella.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-umbrella.mp4)**
+
+Titolo
+```
+They Threw Trash at Him for Using an Umbrella
+```
+Descrizione
+```
+In 1750s London, real men got wet. Then one man started walking around with an umbrella, every single day, for thirty years. People laughed, threw trash at him, and the coach drivers hated him most of all, because rain was how they made their money.
+
+True story: Jonas Hanway, London. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, history, jonas hanway, umbrella, london, 18th century, animation, history shorts, he was right, weird history
+```
+
+---
+
+<a name="lawnchair"></a>
+
+## 29/12 ore 15:30
+### He Tied 45 Balloons to a Lawn Chair 🎈
+
+<img src="img/lawnchair.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-lawnchair.mp4)**
+
+Titolo
+```
+He Tied 45 Balloons to a Lawn Chair 🎈
+```
+Descrizione
+```
+He wanted to float 30 feet over his backyard. He ended up three miles up, next to the jets. 🎈✈️
+In 1982, a man in Los Angeles tied 45 weather balloons to a lawn chair, packed sandwiches and a pellet gun... and the rope snapped. Pilots reported a guy in a lawn chair at 16,000 feet. He came down in the power lines, blacked out a neighbourhood and got a $1,500 fine. The chair is now in the Smithsonian collection.
+Some details are dramatized for the cartoon. Don't try this!
+#shorts #history #truestory #funnyhistory #animation
+```
+Tag
+```
+lawn chair balloons, lawnchair larry, weather balloons, 1982, los angeles, funny history, true story, history shorts, animation, aviation history
+```
+
+---
+
+<a name="whale"></a>
+
+## GIÀ PROGRAMMATO 22/12 ore 22:30
+### They Blew Up a Whale. Then It Rained Whale. 🐋💥
+
+<img src="img/whale.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-whale.mp4)**
+
+Titolo
+```
+They Blew Up a Whale. Then It Rained Whale. 🐋💥
+```
+Descrizione
+```
+November 1970: an eight-ton dead whale is rotting on a beach in Oregon. The plan? Half a ton of dynamite. One man with explosives training warned them it was way too much. Nobody listened. Guess whose brand new car got hit.
+
+True story: Florence, Oregon, 1970. Nobody was hurt. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, exploding whale, oregon whale, 1970, florence oregon, dynamite, animation, history shorts, weird history, funny history
+```
+
+---
+
+<a name="lake"></a>
+
+## GIÀ PROGRAMMATO 23/12 ore 22:30
+### They Drilled One Hole. The Whole Lake Disappeared. 🌀
+
+<img src="img/lake.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-lake.mp4)**
+
+Titolo
+```
+They Drilled One Hole. The Whole Lake Disappeared. 🌀
+```
+Descrizione
+```
+They were drilling for oil in ten feet of water. Their map was wrong. Right under them was a giant salt mine, with fifty-five people inside.
+
+True story: Lake Peigneur, Louisiana, 20 November 1980. Everyone got out alive. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, lake peigneur, whirlpool, salt mine, oil rig, louisiana, disaster, weird history, history shorts, animation
+```
+
+---
+
+<a name="maple"></a>
+
+## GIÀ PROGRAMMATO 24/12 ore 19:30
+### They Stole $18 Million of Pancake Syrup 🥞
+
+<img src="img/maple.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-maple.mp4)**
+
+Titolo
+```
+They Stole $18 Million of Pancake Syrup 🥞
+```
+Descrizione
+```
+Canada keeps a giant emergency stash of maple syrup. A gang drained it barrel by barrel, for almost a year, and filled the barrels with water. Then one man climbed to the top of the stack.
+
+True story: the Quebec maple syrup heist, 2011-2012. About 9,570 barrels, 18.7 million Canadian dollars. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, maple syrup heist, canada, quebec, heist, pancakes, weird crime, funny history, history shorts, animation
+```
+
+---
+
+<a name="bats"></a>
+
+## RISERVA, non programmare
+### The Bat Bomb That Burned Its Own Base
+
+<img src="img/bats.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-21-bats.mp4)**
+
+Titolo
+```
+The Bat Bomb That Burned Its Own Base
+```
+Descrizione
+```
+A dentist had a wild idea to win a war: strap tiny timed firebombs to bats, drop a thousand of them in one bomb, and let them hide in the roofs of wooden cities. The President wrote "This man is not a nut." The army kept the bats asleep in the fridge... until someone left a door open at the test base.
+
+True story: the WWII bat bomb (Project X-Ray). In May 1943 escaped armed bats set fire to the Carlsbad auxiliary air base, including a general's car. About $2 million later, the project was cancelled. Sources: Wikipedia "Bat bomb", Air & Space Forces Magazine, U.S. Army.
+
+#shorts #truestory #funnyhistory #animation #ww2
+```
+Tag
+```
+bat bomb, project x-ray, ww2, true story, funny history, animation, bats, history shorts
+```
+
+---
+
+<a name="rats"></a>
+
+## NON CARICARE: storia già uscita il 21/12
+### This Rat Sold His Tail for One Cent 🐀💰
+
+<img src="img/rats.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-rats.mp4)**
+
+Titolo
+```
+This Rat Sold His Tail for One Cent 🐀💰
+```
+Descrizione
+```
+Hanoi, 1902. The government pays one cent for every rat tail. Tails arrive by the thousands. Then an officer sees a rat with no tail. Then ten.
+
+True story: the Great Hanoi Rat Hunt, 1902. Dialogue and some scenes are dramatized (the rat did not really wear sunglasses).
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, rats, hanoi, 1902, cobra effect, bounty, funny history, weird history, history shorts, animation
+```

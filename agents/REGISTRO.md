@@ -17,3 +17,4 @@
 | 22/12 | lake — They Drilled One Hole and the Lake Disappeared (Lake Peigneur 1980) — PUPAZZI | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.3 (prima delle correzioni) | 61% |
 | 22/12 | vasa — The Warship That Sank on Its First Trip (Vasa 1628) — STICKMAN, stile liscio | Kokoro am_fenrir | APPROVATO, in render (chat) | 7.1 (prima delle correzioni) | 58% |
 | 22/12 | meat — The Day It Rained Meat (Kentucky 1876) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |
+| 22/12 | maple — They Stole 18 Million Dollars of Maple Syrup (Quebec 2011-12) — STICKMAN, stile liscio | Kokoro am_fenrir | in lavorazione (chat) | - | - |

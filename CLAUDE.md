@@ -55,7 +55,7 @@ PERMANENT GOAL: every video must be better than the one before, until we match a
 
 ## Pending (updated 21/12)
 - The old Napoleon draft 27e70054-... must NOT be published: Andrea uploaded Napoleon himself (scheduled 23/12 15:30) and Emu War (24/12 15:30). Publishing the old draft would make a duplicate.
-- 8-soda-jet (cycle 21/12, APPROVED 6.8) is on the `pronti` branch: it was NOT scheduled because this scheduled task's repo set does not include andreaprova2378-oss/dumb-but-true-media (push denied). It was sent to Andrea for 22/12 19:30. Andrea is scheduling it himself (21/12): check with vidiq_user_videos and, only if it is not on the channel, schedule it in the first free slot.
+- 8-soda-jet (cycle 21/12, APPROVED 6.8) is on the `pronti` branch: it was NOT scheduled because this scheduled task's repo set does not include andreaprova2378-oss/dumb-but-true-media (push denied). It was sent to Andrea for 22/12 19:30. Checked 22/12 07:50 with vidiq_user_videos: it IS on the channel, scheduled 22/12 19:30 (done).
 - bats (bonus 21/12, "The Bat Bomb That Burned Its Own Base", APPROVED 6.5, old Remotion engine, Kokoro am_michael) is IN SCORTA (branch scorta, scorta/2026-12-21-bats): vidIQ limit reached, and by the new rule a free-voice video is NOT scheduled ("pronto, aspetta la voce"). A vidIQ draft 2b15aa78-5fc9-479f-aad7-bd33a1ca323b is saved but must NOT be published unless Andrea asks (duplicate risk). Andrea may take it from scorta himself.
 - vidIQ free limit: 3 YouTube uploads a day (reset at midnight Pacific = 09:00 Italy). Andrea's manual uploads through vidIQ count too.
 - containsSyntheticMedia: always false (non-realistic cartoon, Andrea's answer).

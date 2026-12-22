@@ -152,3 +152,13 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Funziona (tenere): oggetto buffo + faccia + pop a frame 0; il frigo pieno di pipistrelli addormentati; porta buia con occhi gialli + "OOPS."; lettera in scena al posto di una persona reale.
 - Tecnica nuova: se si rigenera la voce dopo aver fatto le scene, warp.json + warpF in Bats.tsx rimappa i tempi frase per frase (nessun ritocco ai tempi delle scene).
 - Render: 14 min per blocco da 200 frame con 2 worker (~70 min per 57 s): lasciare tempo.
+
+## Aggiornamento 11 (Dagen H 7.0, spettatore 55-59%: bonus 22/12, pupazzi)
+- Funziona (tenere): la ripresa dall'alto con tutte le auto che strisciano insieme + gente che si tiene la testa (il momento migliore); un personaggio-cornice che apre e chiude il finale (carro attrezzi annoiato "MONDAY" -> BONK -> "FINALLY!"); folla con cartelli NO! + leva gigante "anyway".
+- Auto senza tetto (cabrio anni '60): il guidatore si vede sempre. Inquadratura verticale stretta: per due auto muso a muso riprendi dall'alto-dietro lungo la strada, mai di lato (di lato i guidatori escono dal quadro).
+- Il conflitto (cosa succede di assurdo) va detto e mostrato entro 1 s, non a 4,5 s.
+- Mai lo stesso set con lo stesso asse di camera per piu' di ~4 s (6,8-15,6 s sulla stessa strada = punto di swipe).
+- Il pericolo si vede SULLA parola ("poking" = auto che arriva in faccia), non dopo.
+- Cartelli in scena: controlla l'ULTIMO fotogramma di ogni avvicinamento (si tagliano a fine push-in). Scritte d'impatto (BONK!) meglio come pop a schermo, mai cartelli 3D durante una panoramica.
+- Numeri/dati: fisici (un mucchio che cala, un contatore), non un grafico fermo.
+- Render motore di carta: 1503 frame in ~11 min con 2 worker; per correggere un pezzo basta cancellare out/<name>_v.mp4.parts/<k>.mp4 e rilanciare (riprende il resto).

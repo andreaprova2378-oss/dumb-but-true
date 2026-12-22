@@ -187,3 +187,32 @@ Facts: nothing blocking ("door left open" = dramatized, noted in SCRIPT.md).
 ## R8 SPETTATORE (final render): 51-56% (Soda Jet 52-57%)
 Stays at 1 s and 3 s (strong hook). Would swipe at ~19 s: grey bomb in an empty night sky, third explanation in a row after the roofs. Small dips: dark cave with dot-sized bats (4-7 s), tank filling the frame (40-43 s). Best: fridge + "zZ", then "OOPS." door with eyes; ending "OWN BASE".
 Next: a reacting character in every explanation shot; never > 2 s on a static wide shot; big bright bats filling the frame for "huge number" moments.
+
+## R9 CRITICO (stills): "dagenh" (Dagen H, bonus 22/12) 6.7/10, APPROVED with fix #1 required
+| Hook | Story | Clarity | Acting | Sets | Lighting | Camera | Transitions | Text | Ending |
+|---|---|---|---|---|---|---|---|---|---|
+| 7 | 7.5 | 6 | 6.5 | 7 | 6.5 | 6.5 | 6.5 | 6 | 6 |
+Most varied sets so far (country road, border, square, depot, TV studio, city street, office). Fixes asked (and what was done):
+1. "MONDAY" calendar clipped by the push-in; tow man covering his face -> calendar framed, no push; bored arms crossed, then surprised smile on "fewer". DONE.
+2. Punchline without a face: grandma gag and final crash not visible -> camera from the bike side (grandma overtakes, waves), slower pass; visible BONK fender-bender held 0.45 s, then "FINALLY!" on the tow man; aim lowered so the caption is under his mouth. DONE.
+3. 4-15 s calm road explainer; oncoming car never close -> border shot from above-behind (both drivers' faces), oncoming car rushes in to 3 m, hero swerves back with a scream face. DONE (LEFT/RIGHT pops already there).
+4. Bagged signs read as shovels; bus side with no face -> blue sign edge + arrow under each bag; mechanic moved into frame. DONE.
+5. Overhead crossing: cars intersecting -> lanes spaced 9.6 m and staggered, no overlap. DONE (no cut to the hero mid-crossing).
+Smaller: "4:50 AM" before the voice -> "ALL OF SWEDEN" (4:50 stays at 30 s); chart cut at the left -> reframed; 29.5-31 s no face -> drivers in the moving cars under the clock. DONE.
+Facts: nothing blocking (83% = 82.9%; 350,000 signs; "like grandmas" dramatized).
+
+## R9 SPETTATORE (stills): 53-58% (Soda Jet 52-57%, Whale 61%)
+Stays at 1 s (just) and 3 s (queue + pop). Would swipe at 12.6-15 s (truck shot: no danger shown). Best: 33.5-35 s overhead creep with people holding their heads; runner-up 83% + NO! signs. Asked: face on every cut (frame 105 -> hero beside the H sign, DONE), real near-miss with the truck (DONE), grandma gag + visible fender-bender for "FINALLY!" (DONE). Not done: "SWITCH SIDES!" at 0.5 s (the voice says it at 4.5 s).
+
+## R9 CRITICO (final render): "dagenh" 7.0/10, APPROVED (Bat Bomb 6.5, Soda Jet 6.8: better; Umbrella 7.2, Wall 7.15: just under)
+| Hook | Story | Clarity | Acting | Sets | Lighting | Camera | Transitions | Text | Ending |
+|---|---|---|---|---|---|---|---|---|---|
+| 7 | 7.5 | 7 | 7 | 7.5 | 7 | 7 | 6.5 | 6.5 | 7 |
+Works: big worried face at frame 0 -> pull-back over a country of stopped cars + "ALL OF SWEDEN"; most varied film so far; 83% NO! -> lever "anyway"; overhead creep (32-35 s, best shot); tow man brackets the ending (bored MONDAY -> BONK -> FINALLY!); the near-miss with the truck.
+Sloppy (fixed after the review, parts 2 and 7 re-rendered): "2 YEARS LATER" with no face -> both drivers in frame; "LEFT OR RIGHT?" banner clipped at the end of the push -> push shortened; BONK small -> big screen pop "BONK!". Not fixed: bagged signs still read a bit like lollipops; switch promised only at 4.5 s.
+Lessons: 1) time cards ("2 YEARS LATER") go over a reacting face, never over props; 2) check the LAST frame of every push-in for clipped signs; 3) the closing impact mid-frame, 1/3 of the screen, then the face.
+Facts: none blocking.
+
+## R9 SPETTATORE (final render): 55-59% (Soda Jet 52-57%, Bat Bomb 51-56%, Umbrella 57%, Wall 60%)
+Stays at 1 s (just) and 3 s ("ALL OF SWEDEN" + endless queue). Would swipe at 12.6-14.5 s: third road shot from the same angle, the danger arrives after the word "poking". Best: overhead creep 33-35 s; then 83% + NO! + lever; Svensson stage; grandma on a bike; BONK -> FINALLY! payoff.
+Next: conflict on screen and in the voice within 1 s; never the same set+angle > 4 s; data moments made physical (a wreck counter emptying, not a static chart).

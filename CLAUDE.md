@@ -39,6 +39,7 @@ Also make each video look different from our last one: new sets, new palette, ne
    - Voice (Andrea, night of 21/12: "use the free voice you like best until we have ElevenLabs"): `python3 agents/tts.py <name>/script.txt <name>/voice am_fenrir 1.12`.
      Fenrir is the free voice closest to the old ElevenLabs one (measured: 139 Hz / 10.1 semitones / sd 4.1 against 142 / 10.2 / 4.0). Do not use liam, adam or michael any more.
      ElevenLabs is still the OLD account (free plan, 774 credits left on 21/12: not enough for one video, and the free plan is not for commercial use): do not spend it. When Andrea has a paid plan this line will change.
+   - Andrea, 22/12 13:33: the videos in `scorta` will be published AS THEY ARE, with the free voice: do NOT revoice them. Only NEW videos use ElevenLabs, once he has the paid plan.
    - NO SCHEDULING for now (Andrea, 21/12: "just make the videos, do not lose time scheduling them"): finished videos go to `scorta` (mp4 + txt) and in REGISTRO as "in scorta". Skip step 6.
      All times follow words.json, so changing the voice later is only a new mix and a new render.
    - Video with the paper engine: at least 40 stills over the whole film, looked at in a sheet, fixed and redrawn until every one is right.

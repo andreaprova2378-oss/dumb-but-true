@@ -25,3 +25,9 @@
 - CRITICO: stills 6.7 -> finale 7.0 APPROVATO (Bat Bomb 6.5, Soda Jet 6.8: meglio; Umbrella 7.2 e Wall 7.15: appena sotto). Prossima volta: cartelli controllati sull'ultimo fotogramma di ogni avvicinamento; impatto finale grande e al centro.
 - SPETTATORE: stills 53-58% -> finale 55-59%. Swipe a 12,6-14,5 s (terza ripresa della stessa strada). Prossima volta: mai stesso set+angolo > 4 s; dati resi fisici.
 - PUBBLICATORE: programmazione in pausa (CLAUDE.md, regola di Andrea del 21/12) -> mp4+txt su branch scorta (scorta/2026-12-22-dagenh) e inviati ad Andrea. Primo slot libero da vidiq_user_videos: 24/12 19:30. Controllato: Soda Jet e' sul canale (22/12 19:30). Nota: l'mp4 e' 52 MB (GitHub avvisa sopra i 50 MB, limite vidIQ 95 MB ok).
+
+## 22/12 mattina (chat con Andrea, 07:16 in poi)
+- CREATIVO: vasa e meat dalla lista; aggiunta una storia nuova, il furto di sciroppo d'acero ("come funzionava il trucco", il formato piu' forte di Ricks). Evitato il re del caffe' (forse leggenda) e l'uomo che mangia l'aereo (rischio di imitazione).
+- CREATORE: Andrea non voleva lo stile carta. Confronto diretto con i fotogrammi di Ricks, poi finitura nuova nel motore (`clean.js`): contorno d'inchiostro, sfocatura, teste sfumate, colori. Tutti i film della notte sono cambiati senza rifare le scene. Difficolta': didascalia sulle bocche (camera troppo alta), si corregge abbassando il punto guardato di 0,3 m.
+- CRITICO + SPETTATORE: vasa 7.1 / 58%, meat 7.3 / 60% sui fermi, prima delle correzioni. Critica ripetuta: stessa inquadratura e stesso sfondo per troppi secondi. Risposta: un set nuovo o uno sfondo spostato (`off`) ogni 5-6 s.
+- PUBBLICATORE: marathon (versione carta) e vasa in scorta. Nessuna programmazione, come chiesto.

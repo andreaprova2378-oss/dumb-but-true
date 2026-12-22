@@ -230,15 +230,17 @@ export const puppet = (g, o, p) => {
     g.restore(); if (armL > 1.2) arm(-1, armL, foreL); if (armR > 1.2) arm(1, armR, foreR); g.restore(); return;
   }
   // face
+  if (o.mask) { g.beginPath(); g.moveTo(184, 282); g.quadraticCurveTo(350, 252, 516, 282); g.lineTo(516, 336); g.quadraticCurveTo(430, 366, 350, 334); g.quadraticCurveTo(270, 366, 184, 336); g.closePath(); g.fillStyle = LINE; g.fill(); }
+  const eyeInk = o.mask ? "#fffaf0" : LINE;
   const ex = 64, ey = 312, lx = look * 17, ly = lookY * 12;
   for (const s of [-1, 1]) {
     const x = 350 + s * ex + look * 8;
-    if (eyes === "happy") { g.beginPath(); g.arc(x, ey + 12, 28, 3.5, 5.92); g.strokeStyle = LINE; g.lineWidth = 12; g.stroke(); }
-    else if (eyes === "closed") { g.beginPath(); g.arc(x, ey - 8, 28, 0.45, 2.7); g.strokeStyle = LINE; g.lineWidth = 11; g.stroke(); }
-    else if (eyes === "squeeze") { g.beginPath(); g.moveTo(x + s * 26, ey - 20); g.lineTo(x - s * 18, ey); g.lineTo(x + s * 26, ey + 20); g.strokeStyle = LINE; g.lineWidth = 12; g.stroke(); }
+    if (eyes === "happy") { g.beginPath(); g.arc(x, ey + 12, 28, 3.5, 5.92); g.strokeStyle = eyeInk; g.lineWidth = 12; g.stroke(); }
+    else if (eyes === "closed") { g.beginPath(); g.arc(x, ey - 8, 28, 0.45, 2.7); g.strokeStyle = eyeInk; g.lineWidth = 11; g.stroke(); }
+    else if (eyes === "squeeze") { g.beginPath(); g.moveTo(x + s * 26, ey - 20); g.lineTo(x - s * 18, ey); g.lineTo(x + s * 26, ey + 20); g.strokeStyle = eyeInk; g.lineWidth = 12; g.stroke(); }
     else {
       const wide = eyes === "wide";
-      if (st && !wide) { ell(g, x + lx * 0.7, ey + ly * 0.7, 21, 28); g.fillStyle = LINE; g.fill(); if (eyes === "half" || eyes === "angry") { g.save(); g.translate(x + lx * 0.7, ey - 6); g.rotate(eyes === "angry" ? s * -0.32 : 0); g.fillStyle = skin; g.fillRect(-34, -40, 68, 38); g.fillStyle = LINE; g.fillRect(-32, -7, 64, 10); g.restore(); } }
+      if (st && !wide && !o.mask) { ell(g, x + lx * 0.7, ey + ly * 0.7, 21, 28); g.fillStyle = LINE; g.fill(); if (eyes === "half" || eyes === "angry") { g.save(); g.translate(x + lx * 0.7, ey - 6); g.rotate(eyes === "angry" ? s * -0.32 : 0); g.fillStyle = skin; g.fillRect(-34, -40, 68, 38); g.fillStyle = LINE; g.fillRect(-32, -7, 64, 10); g.restore(); } }
       else {
       ell(g, x, ey, wide ? 42 : 34, wide ? 46 : 38); ink(g, "#fffdf5", 8);
       ell(g, x + lx, ey + ly, wide ? 12 : 18, wide ? 13 : 20); g.fillStyle = LINE; g.fill(); if (!wide) { ell(g, x + lx - 6, ey + ly - 7, 6, 6); g.fillStyle = "#fff"; g.fill(); }

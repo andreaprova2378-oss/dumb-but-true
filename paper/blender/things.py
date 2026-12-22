@@ -45,8 +45,8 @@ def clubhouse():
     box((2.4, 0.9, 5.0), (0.7, 0.7, 1.7), st, bevel=0.05); box((2.4, 0.9, 5.9), (0.9, 0.9, 0.16), st); box((0, -0.55, 4.3), (1.5, 1.0, 0.9), wall); roof(0, -0.55, 1.3, 0.9, 4.75, 0.7); rod((0, -1.06, 4.35), (0, -1.12, 4.35), 0.36, wd, n=24); rod((0, -1.1, 4.35), (0, -1.15, 4.35), 0.3, W("face", "#fffaf0"), n=24); box((0, -1.17, 4.45), (0.03, 0.02, 0.2), tr, bevel=0); box((0.08, -1.17, 4.35), (0.16, 0.02, 0.03), tr, bevel=0)
 def shed():
     """a cutaway workshop: back wall with tools, side walls, bench, window; open to -y"""
-    wl, bn, i, dk = W("boards", "#6a4632", "#9a6a48", planks=0.32, axis="x", noise=9, scale=(1, 1, 0.15)), W("bench", "#a06a3c", "#cf9558", scale=(0.12, 1, 1), noise=20), W("iron", "#4c5568", "#7d8aa0", noise=9), W("dark", "#3a2a34")
-    box((0, 1.7, 1.6), (6, 0.16, 3.6), wl); [box((s * 3, 0, 1.6), (0.16, 3.5, 3.6), W("side", "#5c3c2e", "#85583e", planks=0.32, axis="y", noise=9)) for s in (-1, 1)]; box((0, 0, -0.08), (6.2, 3.8, 0.16), W("floor", "#7a5238", "#a87850", planks=0.4, axis="y", noise=12))
+    wl, bn, i, dk = W("boards", "#8a5638", "#b07a50", planks=0.32, axis="x", noise=9, scale=(1, 1, 0.15)), W("bench", "#a06a3c", "#cf9558", scale=(0.12, 1, 1), noise=20), W("iron", "#4c5568", "#7d8aa0", noise=9), W("dark", "#3a2a34")
+    box((0, 1.7, 1.6), (6, 0.16, 3.6), wl); [box((s * 3, 0, 1.6), (0.16, 3.5, 3.6), W("side", "#5c3c2e", "#85583e", planks=0.32, axis="y", noise=9)) for s in (-1, 1)]; box((0, 0, -0.08), (6.2, 3.8, 0.16), W("floor", "#5a5a90", "#7474aa", planks=0.4, axis="y", noise=12))
     for x in (-2, 0, 2): box((x, 0, 3.3), (0.2, 3.5, 0.24), bn)
     box((0, 0.9, 0.98), (3.8, 1.2, 0.16), bn, bevel=0.03); box((0, 1.35, 0.3), (3.6, 0.3, 0.08), bn); [box((x, y, 0.45), (0.2, 0.2, 0.9), bn) for x in (-1.7, 1.7) for y in (0.45, 1.35)]
     box((-1.45, 0.45, 1.2), (0.5, 0.34, 0.26), i); box((-1.45, 0.3, 1.38), (0.6, 0.12, 0.2), i); box((-1.45, 0.62, 1.38), (0.6, 0.12, 0.2), i); rod((-1.45, 0.0, 1.22), (-1.45, 0.3, 1.22), 0.035, i); rod((-1.68, 0.02, 1.22), (-1.22, 0.02, 1.22), 0.022, i)
@@ -89,12 +89,12 @@ def crate():
         for z in (0.06, 0.94): rod((x, -0.53, z), (x, -0.5, z), 0.03, i)
 def warehouse():
     """long hall seen from -y: trusses, brick, big door at the back, windows with light, shelves; floor empty"""
-    br, ti, fl, st, gl = W("brick", "#8a4438", "#b5614c", planks=0.16, noise=10, gap="#5a2c2c"), W("timber", "#7a5236", "#a87850", noise=14, scale=(1, 0.2, 1)), W("floor", "#8a7a72", "#aea096", planks=1.2, axis="y", noise=3, gap="#5a4a4c"), W("stone", "#7f7a86", "#a8a4ac", noise=4), W("glow", "#ffe2a0", "#fff4cf", noise=1)
+    br, ti, fl, st, gl = W("brick", "#c2583c", "#dc7450", planks=0.16, noise=10, gap="#5a2c2c"), W("timber", "#7a5236", "#a87850", noise=14, scale=(1, 0.2, 1)), W("floor", "#6f78b0", "#8a94c6", planks=1.2, axis="y", noise=3, gap="#5a4a4c"), W("stone", "#7f7a86", "#a8a4ac", noise=4), W("glow", "#ffe2a0", "#fff4cf", noise=1)
     box((0, 0, -0.1), (10, 16, 0.2), fl); box((0, 8, 3), (10, 0.3, 6), br); [box((s * 5, 0, 3), (0.3, 16, 6), br) for s in (-1, 1)]
     for y in range(-6, 8, 3):
         for s in (-1, 1): box((s * 4.7, y, 2.6), (0.35, 0.4, 5.2), ti); rod((s * 4.6, y, 3.6), (s * 2.6, y, 5.2), 0.12, ti, n=6); box((s * 4.75, y + 1.5, 3.6), (0.2, 1.5, 1.7), ti); box((s * 4.66, y + 1.5, 3.6), (0.1, 1.25, 1.45), gl); box((s * 4.6, y + 1.5, 3.6), (0.06, 0.07, 1.45), ti, bevel=0); box((s * 4.6, y + 1.5, 3.6), (0.06, 1.25, 0.07), ti, bevel=0)
         box((0, y, 5.25), (9.6, 0.35, 0.4), ti); rod((0, y, 5.3), (0, y, 7.2), 0.14, ti, n=6); [rod((s * 4.8, y, 5.4), (0, y, 7.3), 0.15, ti, n=6) for s in (-1, 1)]
-    mesh("rf", [(-5.2, -8, 5.5), (0, -8, 7.5), (5.2, -8, 5.5), (-5.2, 8.2, 5.5), (0, 8.2, 7.5), (5.2, 8.2, 5.5)], [(0, 1, 4, 3), (1, 2, 5, 4)], W("rf", "#4a3a44", "#6a5460", planks=0.5, axis="y", noise=6), smooth=False)
+    mesh("rf", [(-5.2, -8, 5.5), (0, -8, 7.5), (5.2, -8, 5.5), (-5.2, 8.2, 5.5), (0, 8.2, 7.5), (5.2, 8.2, 5.5)], [(0, 1, 4, 3), (1, 2, 5, 4)], W("rf", "#5a4a86", "#7464a0", planks=0.5, axis="y", noise=6), smooth=False)
     box((0, 7.8, 2.0), (3.6, 0.2, 4.0), ti); [box((s * 0.85, 7.68, 1.9), (1.6, 0.12, 3.7), W("door", "#2f6a68", "#439088", planks=0.4, axis="x", noise=8)) for s in (-1, 1)]; [rod((s * 0.85 - 0.7, 7.58, 0.4), (s * 0.85 + 0.7, 7.58, 3.4), 0.08, ti, n=6) for s in (-1, 1)]
     for s, y in ((-1, 1.5), (1, -1.5), (-1, 4.5)):
         for z in (0.1, 1.2, 2.3): box((s * 4.1, y, z), (0.9, 2.2, 0.1), ti)
@@ -102,7 +102,7 @@ def warehouse():
     for y in (-3, 3): rope([(0, y, 5.1), (0, y, 4.3)], 0.02, st); rod((0, y, 4.0), (0, y, 4.3), 0.42, W("lamp", "#2f6a58"), 0.1, 18)
 def quay():
     """harbour front: stone quay, sheds, crane, bollards, ropes; water towards -y"""
-    st, ti, i, rf = W("st", "#8c8698", "#b4aeb8", planks=0.5, noise=4, gap="#5a5468"), W("timber", "#7a5236", "#a87850", noise=14), W("iron", "#3f4a60", "#66748c", noise=9), W("roof", "#a83c36", "#d05a48", planks=0.24, noise=6, gap="#6a2428")
+    st, ti, i, rf = W("st", "#8c90c0", "#a8acd6", planks=0.5, noise=4, gap="#5a5468"), W("timber", "#7a5236", "#a87850", noise=14), W("iron", "#3f4a60", "#66748c", noise=9), W("roof", "#a83c36", "#d05a48", planks=0.24, noise=6, gap="#6a2428")
     box((0, 5, -0.8), (30, 10, 1.6), st); box((0, 0.1, 0.06), (30, 0.6, 0.14), W("lip", "#c2bcc4", "#d8d2d4", noise=5), bevel=0.04)
     R = random.Random(4); H = [("#d8a050", "#eebf74"), ("#4f8f9a", "#78b4b4"), ("#d87a68", "#f0a088"), ("#e8d8b0", "#fff0cf"), ("#7a9a5a", "#a0be78")]
     x = -14.5
@@ -119,8 +119,8 @@ def quay():
     for lx in (-3, 11): rod((lx, 1.2, 0), (lx, 1.2, 3.3), 0.07, i, 0.05); box((lx, 1.2, 3.5), (0.34, 0.34, 0.5), W("lampg", "#ffe6a0")); box((lx, 1.2, 3.8), (0.46, 0.46, 0.08), i)
 def auction():
     """sale room seen from the back: panelled wall, tall windows, curtains, podium"""
-    pn, pl, ti, cu, go, wn = W("panel", "#5c3428", "#86503a", noise=12, scale=(1, 1, 0.25)), W("plaster", "#3a8478", "#43927f", noise=3), W("trim", "#8a5438", "#b8784c", noise=14), W("curtain", "#8a2436", "#bb3c4a", noise=5), W("gold", "#c98a2a", "#f0c050", noise=8), W("win", "#ffe6b0", "#bfe4f0", noise=0.8)
-    box((0, 0, 6.5), (11, 12, 0.2), W("ceil", "#f0dcb8", "#fff0d4", noise=4)); box((0, 0, -0.1), (11, 12, 0.2), W("parquet", "#8a5232", "#bb7c4c", planks=0.35, axis="x", noise=10)); box((0, 5, 3.2), (11, 0.3, 6.4), pl); [box((s * 5.4, 0, 3.2), (0.3, 12, 6.4), pl) for s in (-1, 1)]; box((0, 4.8, 0.75), (10.6, 0.16, 1.5), pn); [box((s * 5.2, 0, 0.75), (0.16, 10, 1.5), pn) for s in (-1, 1)]; box((0, 4.7, 1.54), (10.6, 0.24, 0.12), ti)
+    pn, pl, ti, cu, go, wn = W("panel", "#8a5038", "#a86848", noise=12, scale=(1, 1, 0.25)), W("plaster", "#3fa39a", "#4db3a8", noise=3), W("trim", "#8a5438", "#b8784c", noise=14), W("curtain", "#8a2436", "#bb3c4a", noise=5), W("gold", "#c98a2a", "#f0c050", noise=8), W("win", "#ffe6b0", "#bfe4f0", noise=0.8)
+    box((0, 0, 6.5), (11, 12, 0.2), W("ceil", "#f0dcb8", "#fff0d4", noise=4)); box((0, 0, -0.1), (11, 12, 0.2), W("carpet", "#a8344a", "#bd4458", noise=6)); box((0, 5, 3.2), (11, 0.3, 6.4), pl); [box((s * 5.4, 0, 3.2), (0.3, 12, 6.4), pl) for s in (-1, 1)]; box((0, 4.8, 0.75), (10.6, 0.16, 1.5), pn); [box((s * 5.2, 0, 0.75), (0.16, 10, 1.5), pn) for s in (-1, 1)]; box((0, 4.7, 1.54), (10.6, 0.24, 0.12), ti)
     for k in range(9): box((-4.4 + 1.1 * k, 4.7, 0.78), (0.85, 0.08, 1.05), ti); box((-4.4 + 1.1 * k, 4.66, 0.78), (0.68, 0.06, 0.88), pn)
     for x in (-3.3, 3.3):
         box((x, 4.8, 3.7), (2.1, 0.16, 3.4), ti); box((x, 4.72, 3.7), (1.8, 0.1, 3.1), wn); [box((x + d, 4.66, 3.7), (0.07, 0.06, 3.1), ti, bevel=0) for d in (-0.45, 0, 0.45)]; [box((x, 4.66, z), (1.8, 0.06, 0.07), ti, bevel=0) for z in (3.0, 4.2)]
@@ -167,7 +167,7 @@ def printer():
     rod((0.42, 0.1, 0.95), (0.42, 0.1, 1.25), 0.025, d); rod((0.42, 0.1, 1.2), (0.42, 0.1, 1.36), 0.09, W("bulb", "#ff8a5a", "#ffc08a"), 0.07, 14)
 def store():
     """corner shop, 7 x 8 m, open to -y: counter, full shelves, fridge, door"""
-    wl, fl, ti = W("wall", "#e8b45c", "#f0c474", noise=3), W("tile", "#c25a48", "#d47058", planks=0.7, axis="y", noise=4), W("trim", "#7a4a34", "#a06a48", noise=12)
+    wl, fl, ti = W("wall", "#e8b45c", "#f0c474", noise=3), W("tile", "#3f6cb0", "#5583c4", planks=0.7, axis="y", noise=4), W("trim", "#7a4a34", "#a06a48", noise=12)
     box((0, 0, -0.1), (7.4, 8.4, 0.2), fl); box((0, 4.1, 1.9), (7.4, 0.2, 3.8), wl); [box((s * 3.7, 0, 1.9), (0.2, 8.4, 3.8), wl) for s in (-1, 1)]; box((0, 3.98, 0.12), (7.3, 0.1, 0.24), ti); box((0, 3.95, 3.4), (7.3, 0.14, 0.16), ti)
     box((0, 0, 3.9), (7.4, 8.4, 0.2), W("ceil", "#f6e6c4", "#fff3da", planks=0.6, axis="y", noise=4)); [box((0, y, 3.72), (7.3, 0.22, 0.2), ti) for y in (-2.5, 0, 2.5)]
     R = random.Random(8); C = [("#c9413a", "#e86a52"), ("#2f8a8a", "#4fb8ae"), ("#4a6ac0", "#7a94e0"), ("#3f8a4a", "#6ab86a"), ("#fff1d6", "#f0dcb4"), ("#a85a9a", "#cc80bc")]

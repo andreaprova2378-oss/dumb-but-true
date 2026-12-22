@@ -10,11 +10,11 @@ def mat(name, a, b=None, scale=(1, 1, 1), noise=6, planks=0, axis="z", gap="#2a1
     m = bpy.data.materials.new(name); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; p = next(x for x in n if x.type == "BSDF_PRINCIPLED"); p.inputs["Roughness"].default_value = 1
     g = n.new("ShaderNodeNewGeometry"); mp = n.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = scale; l.new(g.outputs["Position"], mp.inputs["Vector"])
     t = n.new("ShaderNodeTexNoise"); t.inputs["Scale"].default_value = noise; t.inputs["Detail"].default_value = 5; l.new(mp.outputs["Vector"], t.inputs["Vector"])
-    r = n.new("ShaderNodeValToRGB"); r.color_ramp.elements[0].position, r.color_ramp.elements[1].position = 0.38, 0.62; r.color_ramp.elements[0].color, r.color_ramp.elements[1].color = srgb(a), srgb(b or a); l.new(t.outputs[0], r.inputs[0]); out = r.outputs[0]
+    r = n.new("ShaderNodeValToRGB"); r.color_ramp.elements[0].position, r.color_ramp.elements[1].position = 0.2, 0.8; r.color_ramp.elements[0].color, r.color_ramp.elements[1].color = srgb(a), srgb(b or a); l.new(t.outputs[0], r.inputs[0]); out = r.outputs[0]
     if planks:
         s = n.new("ShaderNodeSeparateXYZ"); l.new(g.outputs["Position"], s.inputs[0]); d = n.new("ShaderNodeMath"); d.operation = "DIVIDE"; d.inputs[1].default_value = planks; l.new(s.outputs[axis.upper()], d.inputs[0])
         f = n.new("ShaderNodeMath"); f.operation = "FLOOR"; l.new(d.outputs[0], f.inputs[0]); w = n.new("ShaderNodeTexWhiteNoise"); w.noise_dimensions = "1D"; l.new(f.outputs[0], w.inputs["W"])
-        h = n.new("ShaderNodeHueSaturation"); mr = n.new("ShaderNodeMapRange"); mr.inputs["To Min"].default_value, mr.inputs["To Max"].default_value = 0.72, 1.2; l.new(w.outputs["Value"], mr.inputs["Value"]); l.new(mr.outputs[0], h.inputs["Value"]); l.new(out, h.inputs["Color"])
+        h = n.new("ShaderNodeHueSaturation"); mr = n.new("ShaderNodeMapRange"); mr.inputs["To Min"].default_value, mr.inputs["To Max"].default_value = 0.84, 1.13; l.new(w.outputs["Value"], mr.inputs["Value"]); l.new(mr.outputs[0], h.inputs["Value"]); l.new(out, h.inputs["Color"])
         q = n.new("ShaderNodeMath"); q.operation = "FRACT"; l.new(d.outputs[0], q.inputs[0]); c = n.new("ShaderNodeMath"); c.operation = "LESS_THAN"; c.inputs[1].default_value = 0.13; l.new(q.outputs[0], c.inputs[0])
         x = n.new("ShaderNodeMix"); x.data_type = "RGBA"; l.new(c.outputs[0], x.inputs["Factor"]); l.new(h.outputs[0], x.inputs["A"]); x.inputs["B"].default_value = srgb(gap); out = x.outputs["Result"]
         x.inputs[6].default_value = (1, 1, 1, 1); l.new(h.outputs[0], x.inputs[6]); x.inputs[7].default_value = srgb(gap); out = x.outputs[2]

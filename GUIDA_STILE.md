@@ -186,3 +186,13 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Una regola detta due volte (caffe' 3 caffettiere / te' 3 caffettiere) e' un punto di swipe: la seconda volta in <= 1 s (split-screen o whip), non una scena intera.
 - Fotogramma 0: gia' in movimento (versare, lanciare), mai un due-personaggi fermo.
 - Tecnica: un fotogramma sfocato in un foglio a intervalli fissi spesso e' solo il whip di 5 fotogrammi: controllare i fotogrammi vicini prima di "correggere".
+
+## Aggiornamento 13 (Jack 6.9 / 52%, Robot 7.3 / 52% sui fermi, prima delle correzioni; chat 22/12)
+- Oggetto e parola devono coincidere: se la voce dice "ha perso le gambe", nessun piede in vista (`noLegs: 1` nel personaggio). E' un errore di fatto, non di stile.
+- Chi usa una leva la deve TENERE: braccio verso la leva + mano disegnata davanti (`paw()` in jack.js).
+- La prima inquadratura di una sorpresa (babbuino che guida il carro) parte dal soggetto in primo piano, poi si allarga. Mai il contrario.
+- Stanze: orologio, mappa, lampada, pianta (vedi `office()` in jack.js) prima della revisione, non dopo.
+- Film con un solo oggetto al centro (robot): ogni azione ripetuta (tre imbrogli) da un lato diverso, con luce diversa; una tappa fuori (piazza) rompe la stanza unica.
+- "Butta tutto a terra": 24 pezzi che restano sul pavimento + uno verso l'obiettivo.
+- Mai fumo o biglietti davanti a una faccia o a una scritta.
+- Tecnica: una texture con la stessa chiave deve avere sempre lo stesso disegno (ogni pezzo di render riparte da zero).

@@ -26,6 +26,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
 | 31/12 ore 15:30 | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
 | 31/12 ore 19:30 | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
+| 31/12 ore 22:30 | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
 | GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
@@ -645,6 +646,34 @@ True story: Emperor Norton I. About 10,000 people came to his funeral.
 Tag
 ```
 emperor norton, emperor of the united states, san francisco, weird history, true story, history shorts, funny history, wholesome, animation
+```
+
+---
+
+<a name="bucket"></a>
+
+## 31/12 ore 22:30
+### Two Cities Went to War Over a Bucket 🪣⚔️
+
+<img src="img/bucket.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-bucket.mp4)**
+
+Titolo
+```
+Two Cities Went to War Over a Bucket 🪣⚔️
+```
+Descrizione
+```
+Italy, 1325. As the legend goes, soldiers from Modena stole a bucket from a well in Bologna. Bologna wanted it back... and sent 32,000 men.
+
+The battle of Zappolino really happened, and the bucket is still in Modena. The real reasons for the war were older and more complicated (popes, emperors, castles), and many historians think the bucket was taken after the battle.
+
+#shorts #history #italy #medieval #animation
+```
+Tag
+```
+war of the bucket, modena, bologna, zappolino 1325, medieval history, weird history, funny history, history shorts, italy, legend, animation
 ```
 
 ---

@@ -38,3 +38,11 @@
 - CRITICO: stills 7.0 (bloccato per "x3" tagliato) -> finale 7.3 APPROVATO, alla pari col migliore (whale 7.3). Prossima volta: comparse dietro le teste fuori quadro.
 - SPETTATORE: 57% -> 57-59%. Swipe a 21-25 s (regola ripetuta caffe'/te'). Prossima volta: ripetizione in 1 s.
 - PUBBLICATORE: programmazione in pausa (CLAUDE.md) -> mp4 (52 MB) + txt su branch scorta (scorta/2026-12-22-coffee).
+
+## 22/12 giorno (chat, 08:30-13:30)
+Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), lake, babymail; rifatti dalla versione carta: whale, marathon, umbrella.
+- CREATORE: difficolta' = memoria piena nel film dei topi (disegni con chiave che non inizia per "P" non vengono liberati: usare sempre chiavi "P..." per i personaggi nuovi). Meglio: ogni film ha un protagonista disegnato da noi (babbuino, robot, topo).
+- CRITICO: Rats 7.4, Robot 7.3, Jack 6.9 sui fermi, prima delle correzioni. Divario con Ricks: pochi luoghi diversi, sfondi frontali.
+- SPETTATORE: Rats 58%, Robot 52%, Jack 52%. Punto di uscita comune: due inquadrature simili di fila nello stesso luogo.
+- PUBBLICATORE: niente programmato (pausa chiesta da Andrea), tutto in scorta con titolo, descrizione e tag.
+- Tempi: un render da solo dura 13-19 minuti; con i fermi immagine in parallelo piu' del doppio. Prima finire i render, poi disegnare.

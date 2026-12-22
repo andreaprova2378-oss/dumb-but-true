@@ -4,6 +4,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 
 | Quando | Video |
 |---|---|
+| 24/12 ore 13:30 | [This Army School Had a RIOT Over Eggnog 🥛🎄](#eggnog) |
 | 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
 | 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
 | 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
@@ -27,6 +28,34 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
 | RISERVA, non programmare | [The Bat Bomb That Burned Its Own Base](#bats) |
 | NON CARICARE: storia già uscita il 21/12 | [This Rat Sold His Tail for One Cent 🐀💰](#rats) |
+
+---
+
+<a name="eggnog"></a>
+
+## 24/12 ore 13:30
+### This Army School Had a RIOT Over Eggnog 🥛🎄
+
+<img src="img/eggnog.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-eggnog.mp4)**
+
+Titolo
+```
+This Army School Had a RIOT Over Eggnog 🥛🎄
+```
+Descrizione
+```
+Christmas 1826. The boss of America's toughest army school bans drinking. Seventy students have a better idea. By morning the building looks like it lost a war.
+
+True story: the Eggnog Riot at West Point. (The dialogue is ours.)
+
+#shorts #history #truestory #christmas #animation
+```
+Tag
+```
+eggnog riot, west point, christmas history, weird history, true story, history shorts, christmas story, funny history, 1826, animation
+```
 
 ---
 

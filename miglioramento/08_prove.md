@@ -57,3 +57,9 @@ Golf 8,1 · paracadute 8,0 · guanti 7,8 · lotteria 7,0 · muro 6,6. Testi poi 
 - Difetti veri trovati grazie a loro: lo shopping non si capiva (ora un quadro per oggetto, che cade sulla parola), il martello dall'alto era illeggibile (ora di lato, ad altezza banco), 13 secondi di schema senza personaggi (ora i due uomini stanno IN PIEDI sulle palle), finale senza vittima (ora il ricco paga il dollaro).
 - **Regole:** ogni nome della frase = un oggetto grande nel quadro proprio su quella parola; mai piu' di 3 secondi di schema senza una faccia che reagisce; un colpo si riprende di lato.
 - Tagli netti: 9 nel film, contro 1-3 di Rick. Scelta voluta per lo shopping e il finale; da verificare con la ritenzione.
+
+## Film paracadute a fotogrammi (06:10-06:30)
+- STESSO giudice per i due film: golf 5,8 -> 6,3 dopo le correzioni; paracadute 6,6 al primo giro (spiegazione dell'aria 8, luce 8). Le ultime correzioni del paracadute non sono state rigiudicate.
+- Corretti dopo il giudizio: taglio che si vede dal fotogramma 0, dondolio molto piu' ampio, teste che girano davvero, cartello EXIT con faccia visibile, finale col rivale verde che dondola sopra l'ombrello.
+- Restano: espressioni ancora un po' addormentate, specchio del golf, capanno del golf (torcia).
+- Il paracadute regge meglio del golf: dentro l'aria c'e' gia' il movimento. Proposta: farlo uscire per PRIMO.

@@ -22,5 +22,5 @@ Regole: niente pubblicazioni, niente render completi, niente voci a pagamento, n
 - [x] 16. Interni piu' chiari (hemi 2,2+), acqua mossa nel laghetto, pali mai davanti alle facce.
 - [x] 18. Film golf completo in `paper/videos/golf.js` seguendo la scaletta di 11_idee_e_scaletta.md, tempi presi da una voce gratuita provvisoria (Kokoro): solo fotogrammi, niente render intero, niente ElevenLabs. Quando arriva la voce vera i tempi si aggiustano da soli.
 - [x] 19. Critico + spettatore sui fotogrammi del golf, correzioni.
-- [ ] 20. (facoltativo) Stesso lavoro per il paracadute: `paper/videos/chute.js` dalla prova `zz_chute.js`.
+- [x] 20. (facoltativo) Stesso lavoro per il paracadute: `paper/videos/chute.js` dalla prova `zz_chute.js`.
 - [ ] 17. Rapporto del mattino ad Andrea (entro le 08:40).

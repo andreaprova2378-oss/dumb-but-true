@@ -12,3 +12,7 @@ Reply with: the table, the 5 most important fixes in order of impact on retentio
 - Votare sempre accanto a due short di Rick con nomi mescolati, stesse 9 voci (personaggi, mondo, luce, veicoli, inquadrature, luoghi, gag, finitura, gancio), 40 fotogrammi piu' i primi 3 secondi.
 - Contare i luoghi veri e la quota di fotogrammi nello stesso posto (massimo 40%). Guardare a piena risoluzione gli oggetti in mano: bordi tagliati = da rifare.
 - Leggere anche `misura_vita.py` (scatti e vita) e guardare 2 secondi a 12 fotogrammi al secondo: con i soli fermi immagine la recitazione non si puo' votare.
+
+## Dal 23/12 notte
+- Rispondere con le 3 correzioni che cambiano di piu', ognuna con il numero del fotogramma. I difetti piccoli li cerca `agents/cacciatore_bug.md`.
+- Controllare che tre persone nello stesso quadro abbiano vestiti e teste diverse, e che chi non e' il soggetto stia quasi fermo.

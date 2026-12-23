@@ -64,3 +64,6 @@ Testo pronto: `prove/FINALE_aquila.txt`.
 | Balena, Jet Pepsi, Topi, Maiale, Orso, Gimli | 19-22/12 | fra 1.100 e 1.500 |
 | Nobel | 20/12 | 3.900 |
 Quasi tutti si fermano fra 1.100 e 1.500: e' il gruppo di prova che YouTube da' a ogni short. Per capire se il paracadute lo supera servono "restano" e "visto in media" da YouTube Studio (li deve mandare Andrea: vidIQ ha finito i crediti, ne restano 3).
+
+## Opinione di Andrea su `roof` muto (23/12, 23:00)
+Gli piace, si va avanti con la voce. Difetti visti da lui: qualche scatto, strade con sfondo vuoto, omini che traballano anche quando non serve. Richieste: gambe piu' lunghe, personaggi piu' caratteristici, storie anche non storiche.

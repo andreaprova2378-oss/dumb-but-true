@@ -93,3 +93,11 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO: 7,3 sui fermi, 7,6 sul film (harbour 7,1 con lo stesso metro). PUBBLICO: 7, poi 7,5; se ne andrebbe sul divano (corretto) e sul dialogo in strada.
 - Misure: vita 3,8% (harbour 2,2), scatti 15 al minuto (obiettivo 8: quasi tutti nella scena del preside, flash dei fotografi e fuoco), luce 41,6 (Rick 49,6).
 - Per la prossima volta: agenti A e B PRIMA di disegnare; foglio di harbour accanto al primo foglio; copione a 165 parole (questo e' 187, circa 55-59 s); togliere gli scatti dalle scene con fuoco e flash.
+
+## 23/12 23:00-23:50: roof con la voce, e studio
+- ANDREA: gli omini a volte tremano, sfondi vuoti, qualche scatto; vuole personaggi piu' riconoscibili, gambe piu' lunghe, storie anche non storiche, agent davvero utili.
+- CREATORE: voce (592 crediti), 187 parole; gambe 26% -> 35%, corpo piu' calmo, 7 vestiti e 3 cappelli nuovi, strade chiuse da case, luci dell'auto e finiture. Kit di oggetti con spigoli consumati.
+- CACCIATORE DI BUG (nuovo): trovati salti, tremori, macchie verdi (curva del contrasto oltre 1), due dissolvenze con due cartelli insieme.
+- CRITICO 7,9 (era 7,6). PUBBLICO 7,8 (era 7,5). Corretti dopo il voto: tagli netti su "hours" e "champagne", auto grande dietro la folla, canottieri visti da sotto l'auto appesa. Non rivotati.
+- Restano: 187 parole (58 s), secondo 13-15 un po' fermo, scena del preside con tre fermi simili, tratteggio della strada poco chiaro.
+- Per la prossima volta: storia non storica; agenti A e B prima di disegnare; bugs e foglio di fermi PRIMA del rendering completo (qui un rendering interrotto e rifatto); 165 parole al massimo; usare almeno 4 oggetti del kit.

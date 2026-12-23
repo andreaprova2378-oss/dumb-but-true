@@ -194,3 +194,11 @@ Da controllare su YouTube Shorts prima di scrivere (effetto vero + storia nostra
 5. I treni che partono un minuto dopo l'orario scritto, apposta.
 6. **FATTO 23/12 (harbour):** il mago che sposta un porto con le lampadine (leggenda, Alessandria 1941). Bozza, inquadrature e controllo copie in `miglioramento/prove/porto_bozza.md`. Solo 3 short in giro.
 Bruciate anche (23/12 19:50): faro spostato sul sapone (15 copie), finte citta' in fiamme (15 copie).
+
+# IDEE 23/12 notte: NON storiche (Andrea: "anche cose non legate alla storia", tipo furbate e trucchi di tutti i giorni)
+Mai fatte da noi (controllati gli elenchi del repo). Copie su Shorts da controllare prima di scrivere. Effetto vero o raccontato, personaggi e trama nostri.
+1. **L'aeroporto che ha fatto camminare la gente di piu'.** Tutti si lamentano dei bagagli lenti; il direttore non sposta i bagagli, sposta i passeggeri: porta piu' lontana, camminata lunga, zero reclami. Segreto in piena vista, un oggetto enorme (l'aeroporto), tutti l'hanno vissuto. LA PIU' FORTE. Raccontata su Houston: cercare la fonte prima di dire "true".
+2. **Lo specchio dell'ascensore.** Palazzo in rivolta per l'ascensore lento; lo riparano con uno specchio. Attenzione: c'e' gia' in giro, controllare le copie.
+3. **La tazza media che nessuno compra** (effetto esca): il barista la mette apposta. Storia di uno che scopre il trucco e prova a batterlo.
+4. **Il bottone del semaforo che non e' collegato a niente**: un uomo lo preme ogni giorno da anni, un tecnico apre la scatola. Da verificare citta' per citta'.
+5. **Raddoppia il prezzo per sbaglio e vende tutto** (gia' in lista, vale ancora).

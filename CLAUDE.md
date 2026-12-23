@@ -9,7 +9,7 @@ Goals: 500-1,000 subscribers and one video with 10k views by year end; every vid
 - **He schedules everything himself** in YouTube Studio. Never publish or schedule. Propose a day and time.
 - **Look:** as in `paper/videos/harbour.js`, which he called "molto bello" (23/12). Stick people are 2D; EVERYTHING else, animals included, is 3D low-poly from Blender.
 - **Voice:** ElevenLabs "Mark - Normal" `WTUK291rZZ9CLPCiFTfh`, model `eleven_v4`.
-- **Stories:** true, legend or invented, as long as they are gripping. A legend is "as the story goes", invented is open fiction, never "true story". `containsSyntheticMedia`: No.
+- **Stories:** true, legend or invented, as long as they are gripping, and NOT only history (Andrea, 23/12 23:00): everyday scams, tricks and psychology too, always with our own plot. "Already done" means done by US: `ls` of the repo and `scorta`. A legend is "as the story goes", invented is open fiction, never "true story". `containsSyntheticMedia`: No.
 - **Rick is the level, not the source:** never his characters, sets, shots, stories or voice. No material of his in this public repo.
 - He types his passwords himself, never in chat. No mp4/wav/mp3/bin on `main`.
 
@@ -19,7 +19,8 @@ Separate subagents, so that nobody marks his own work. Each gets its own file, t
 - **B. HOOK MASTER** (`agents/hook_master.md`), on the script before the voice is paid, then on the stills of the first 3 seconds. He has a veto: no voice and no render until he says yes.
 - **C. CRITICO** (`agents/critico.md`), on two contact sheets of stills next to the harbour sheet, then on the finished film.
 - **D. PUBBLICO** (`agents/spettatore.md`), same sheets, without seeing the critic's answer: where he swipes away and why.
-Fix what B, C, D find before the final render; if the finished film scores below harbour (7.1), one more round.
+- **E. CACCIATORE DI BUG** (`agents/cacciatore_bug.md`), before the render and on the finished film: `node film.mjs <name> bugs` plus five yes/no questions per shot. Andrea sees jerks, trembling and empty backgrounds first.
+Fix what B, C, D, E find before the final render; if the finished film scores below harbour (7.1), one more round.
 **Improvement loop, every film:** start by reading the last block of `agents/RESOCONTI.md` and doing its "per la prossima volta"; ask nothing, but if Andrea gave numbers or an opinion write them in `miglioramento/12_i_nostri_dati.md` first. End with step 12: the film is not finished until the new lessons are pushed, because the next chat knows only what is written here.
 
 **See the previous film too:** the newest mp4 is on branch `scorta` (`curl -sL https://raw.githubusercontent.com/andreaprova2378-oss/dumb-but-true/scorta/scorta/<date>-<name>.mp4`): make one contact sheet of it and look at it before writing.
@@ -29,7 +30,7 @@ Fix what B, C, D find before the final render; if the finished film scores below
 1. **Story.** Next ideas: last block of `agents/IDEE.md` (`tail -20`). Already done: `ls` of this repo, `agents/REGISTRO.md`, and the titles on the channel. Search it on YouTube Shorts: more than 5 copies in the last month = change story. Best shapes: a secret in plain sight (the viewer knows, the others do not); an everyday psychology effect with our own story; one BIG object that is built, broken or moved. No device used in the last 5 films. (agent A)
 2. **Script.** 160-175 words, about 50 s, models `harbour/script.txt` and `window/script.txt`. The danger or the question is inside the first sentence AND visible in frame 0. Plain, amused narrator; one everyday comparison; a last line that turns the story and leads back to the start. Write down 11-20 shots, 6-8 different places, day/dusk/night mixed, and one silent gag that the voice never mentions. Agent B approves before step 3.
 3. **Silent film first** (Andrea, 23/12: no ElevenLabs credits before he has seen the pictures): `python3 agents/prova_tempi.py <name>` writes a words.json with Mark's pace, 0 credits; do steps 4-7, 9 and 10 with it (`anullsrc` as mix), send him the mute mp4 and wait. After his yes: **Voice.** `creative_generate_speech` ONCE (never repeat: it charges again), prompt = script with [casual, fast-paced] at the start of paragraphs and [deadpan] on the dry lines. Get `fallback_download_url` from `creative_get_flow_run_status` -> `<name>/voice/raw.mp3`. Then `python3 agents/eleven.py <name>/script.txt <name>/voice 1 0.24` -> `words.json` with exact times. About 530 credits.
-4. **Models.** New places and objects in ONE file `paper/city/<name>.py` (example `port.py`); add it to the list in `setup.sh`. Animals: `beast(S, "cat", [x,y,z], {yaw, size})` from `paper/beasts.js` (cat, dog, rabbit, gull, pigeon, sheep), new ones in `animals.py`. Existing sets: city street, cars, rooms, garage, port, bomber, cockpit, corridor with bathroom.
+4. **Models.** Prop kit with worn edges: `paper/city/kitp.py` (`wb()` instead of `Geo.box`; crate, barrel, safe, street lamp, bench, phone box, armchair). New places and objects in ONE file `paper/city/<name>.py` (example `port.py`); add it to the list in `setup.sh`. Animals: `beast(S, "cat", [x,y,z], {yaw, size})` from `paper/beasts.js` (cat, dog, rabbit, gull, pigeon, sheep), new ones in `animals.py`. Existing sets: city street, cars, rooms, garage, port, bomber, cockpit, corridor with bathroom.
 5. **Film.** Copy `paper/videos/harbour.js` to `paper/videos/<name>.js`, write it whole in one go. `at(sentence, word)` gives the times.
 6. **Look.** `paper/fermi.sh <name> 4,30,60,... out.jpg 8` = many stills in one image. 3-5 images in all; all fixes of a round in one script.
 7. **Agents B, C, D** on the stills, together. Fix. C and D once more on the finished film.
@@ -40,6 +41,11 @@ Fix what B, C, D find before the final render; if the finished film scores below
 12. **Write down.** One line in REGISTRO, one per agent plus "per la prossima volta" in RESOCONTI, new lessons HERE (replace old lines, keep this page short). Commit and push `main`.
 
 ## Lessons that count most
+- **Characters** (study 18): `setCast("stick", "long")` = longer legs, like Rick, and a calm body. Costumes in `engine.js`: shirt, vest, overalls, uniform, blazer, gown, knit, hats bobby/square/beanie, `wrap`, `freckles`, `beard` (sheet: `videos/zz_cast.js`). A new hero every film; three people in a shot = three outfits and three heads.
+- **Still is fine.** Hold the pose, move eyes and one clear gesture. Who is not the subject hardly moves. Fast sines (over 3 a second) look like trembling. `kick: 1` only for who really kicks.
+- **No street into nothing:** rows of houses at the ends, then hills and trees (`far()` in `city/roof.py`).
+- Two signs or two people must never melt into each other: `a.cut` on every change of sign and on the last joke. If the big thing looks small in a wide shot, scale it up x1.9: nobody notices, everybody sees it.
+- When people stare at something, one shot from ITS side, looking down at their faces.
 - Frame 0 already shows the danger, with a face or a clear action. The big thing happens within 1.5 s.
 - If the voice lists three things, three close-ups, one per word. Two similar places = signs on both from the start, each on its own place.
 - Height, danger and size must be visible in frame 0, not told: look down past the hero with the street tiny below; a wall behind him kills the height.
@@ -54,9 +60,9 @@ Fix what B, C, D find before the final render; if the finished film scores below
 - No second of black before the last joke: it looks like the end. The last picture stays about 1.3 s.
 - Same person in two shots = same clothes and hair.
 
-## State on 23/12, 23:00
-- `roof` (car on the roof): MUTE film delivered, critic 7.6, audience 7.5. Waiting for Andrea's yes, then voice, new full render (20-25 min), sound, `scorta`. See `roof/SCRIPT.md`. Proposed 26/12 16:30.
+## State on 23/12, 23:50
+- `roof` (car on the roof): FINISHED with voice, delivered, proposed 26/12 16:30. Critic 7.9, audience 7.8 (before the last fixes). Next idea ready: the airport that made people walk more (last block of `agents/IDEE.md`), source to be checked.
 - Delivered: `window` (3D animals, proposed 24/12 16:30), `harbour` (proposed 25/12 16:30, agents 7.1). Calendar of the others: `indice.py` on branch `scorta`.
-- Waiting for the numbers of `chute`, `window`, `harbour` (views, average % watched, "restano"): `miglioramento/12_i_nostri_dati.md` has the older ones.
+- Waiting for the numbers of `chute`, `window`, `harbour`, `roof` (views, average % watched, "restano"): `miglioramento/12_i_nostri_dati.md` has the older ones.
 - Cost of the evening of 23/12 (one film + one remade + new tools): about 2% of his weekly plan. ElevenLabs: 30,000 credits a month.
 - Do not upload `rats` (duplicate) or old vidIQ drafts. The scheduled tasks are paused. vidIQ has almost no credits.

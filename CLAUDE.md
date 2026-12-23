@@ -9,7 +9,7 @@ Goals: 500-1,000 subscribers and one video with 10k views by year end; every vid
 - **He schedules everything himself** in YouTube Studio. Never publish or schedule. Propose a day and time.
 - **Look:** as in `paper/videos/harbour.js`, which he called "molto bello" (23/12). Stick people are 2D; EVERYTHING else, animals included, is 3D low-poly from Blender.
 - **Voice:** ElevenLabs "Mark - Normal" `WTUK291rZZ9CLPCiFTfh`, model `eleven_v4`.
-- **Stories:** true, legend or invented, as long as they are gripping, and NOT only history (Andrea, 23/12 23:00): everyday scams, tricks and psychology too, always with our own plot. "Already done" means done by US: `ls` of the repo and `scorta`. A legend is "as the story goes", invented is open fiction, never "true story". `containsSyntheticMedia`: No.
+- **Stories:** true, legend or invented, as long as they are gripping, and NOT only history (Andrea, 23/12 23:00): everyday scams, tricks and psychology too, always with our own plot. "Already done" means done by US: `ls` of the repo and `scorta`. True or invented does not matter (Andrea, 23/12 23:56): the only test is whether it keeps the viewer glued. No "as the story goes" in the voice: just tell it. Only limit: never write "true story" when it is not. `containsSyntheticMedia`: No.
 - **Rick is the level, not the source:** never his characters, sets, shots, stories or voice. No material of his in this public repo.
 - He types his passwords himself, never in chat. No mp4/wav/mp3/bin on `main`.
 
@@ -61,7 +61,7 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - Same person in two shots = same clothes and hair.
 
 ## State on 23/12, 23:50
-- `roof` (car on the roof): FINISHED with voice, delivered, proposed 26/12 16:30. Critic 7.9, audience 7.8 (before the last fixes). Next idea ready: the airport that made people walk more (last block of `agents/IDEE.md`), source to be checked.
+- `roof` (car on the roof): FINISHED with voice, delivered, proposed 26/12 16:30. Critic 7.9, audience 7.8 (before the last fixes). The airport idea is REJECTED by Andrea (he does not like the story; the 3D set stays usable). Next session: agent A brings 3 new candidates, chosen for tension, closer to a trickster with a plan than to a curious fact.
 - Delivered: `window` (3D animals, proposed 24/12 16:30), `harbour` (proposed 25/12 16:30, agents 7.1). Calendar of the others: `indice.py` on branch `scorta`.
 - Waiting for the numbers of `chute`, `window`, `harbour`, `roof` (views, average % watched, "restano"): `miglioramento/12_i_nostri_dati.md` has the older ones.
 - Cost of the evening of 23/12 (one film + one remade + new tools): about 2% of his weekly plan. ElevenLabs: 30,000 credits a month.

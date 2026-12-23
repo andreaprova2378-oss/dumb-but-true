@@ -1,0 +1,6 @@
+// Readable things that tell a joke: signs, boxes, posters, labels. sign(S, ["TOP", "SECRET"], [x, y, z], w, h, { bg, fg, yaw, pitch, rot, style })
+import { tex, LINE } from "./engine.js";
+export const sign = (S, lines, pos, w, h, { bg = "#fff3d8", fg = LINE, yaw = 0, pitch = 0, rot = 0, border = 14, pic, size = 1, shadow = true, lit = false } = {}) => {
+  const W = 512, H = Math.round(512 * h / w), t = tex("sg" + lines.join("|") + bg + fg + W + "x" + H + (pic?.name ?? ""), W, H, (q) => { q.fillStyle = bg; q.fillRect(0, 0, W, H); if (border) { q.strokeStyle = LINE; q.lineWidth = border; q.strokeRect(border / 2, border / 2, W - border, H - border); } const top = pic ? H * 0.52 : 0; if (pic) { q.save(); q.translate(W / 2, H * 0.29); pic(q, Math.min(W, H * 0.6) / 200); q.restore(); }
+    q.fillStyle = fg; q.textAlign = "center"; q.textBaseline = "middle"; const row = (H - top - border * 2) / lines.length; lines.forEach((l, i) => { let s = Math.min(row * 0.86, 150) * size; q.font = `${s}px "Lilita One"`; const m = q.measureText(l).width, k = Math.min(1, (W - border * 4) / m); q.font = `${s * k}px "Lilita One"`; q.fillText(l, W / 2, top + border + row * (i + 0.53)); }); });
+  return S.card(t, pos, w, h, { yaw, pitch, rot, mid: true, shadow, lit }); };

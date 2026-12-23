@@ -139,7 +139,7 @@ export class Stage {
     let m = this.pool[this.n];
     if (!m) { m = new THREE.Mesh(cardGeo, cardMat(this.lit)); m.receiveShadow = true; m.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, alphaTest: 0.5, side: THREE.DoubleSide }); this.pool.push(m); this.scene.add(m); }
     this.n++;
-    m.visible = true; m.geometry = o.mid ? midGeo : cardGeo; m.material.map = t; m.customDepthMaterial.map = t; m.material.alphaTest = o.soft ? 0.004 : 0.35; m.material.depthWrite = !o.soft;
+    m.receiveShadow = !(o.who && this.clean); m.visible = true; m.geometry = o.mid ? midGeo : cardGeo; m.material.map = t; m.customDepthMaterial.map = t; m.material.alphaTest = o.soft ? 0.004 : 0.35; m.material.depthWrite = !o.soft;
     m.material.userData.k.value = o.lit || o.soft || o.mid ? 0 : 1; m.material.opacity = o.opacity ?? 1; m.material.fog = o.fog ?? true; m.castShadow = !o.soft && o.shadow !== false; m.renderOrder = o.order ?? (o.soft ? 5 : 0);
     m.material.color.copy(o.lit ? new THREE.Color("#ffffff") : this.tint); if (o.color) m.material.color.multiply(new THREE.Color(o.color));
     m.position.set(x, y, z); m.scale.set(o.flip ? -w : w, h, 1); m.rotation.set(0, 0, 0);
@@ -180,7 +180,7 @@ export const puppet = (g, o, p) => {
   g.save(); g.translate(350, 760); g.rotate(lean + bow); g.translate(-350, -760);
   const arm = (side, a, f) => {
     const x0 = 350 + side * 112, y0 = 505, a1 = side * a, x1 = x0 + Math.sin(a1) * 112, y1 = y0 + Math.cos(a1) * 112, a2 = side * (a + f), x2 = x1 + Math.sin(a2) * 112, y2 = y1 + Math.cos(a2) * 112;
-    if (st) { const xs = 350 + side * 84; g.beginPath(); g.moveTo(xs, y0); g.quadraticCurveTo(x1, y1, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24); if (p.rim) { g.strokeStyle = p.rim; g.lineWidth = 27; g.stroke(); } g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 19, 19); ink(g, LINE, 0); return [x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24]; }
+    if (st) { const xs = 350 + side * 84; g.beginPath(); g.moveTo(xs, y0); g.quadraticCurveTo(x1, y1, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24); if (p.rim) { g.strokeStyle = p.rim; g.lineWidth = 23; g.stroke(); } g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 19, 19); ink(g, LINE, 0); return [x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24]; }
     ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 36, 34); ink(g, skin);
     for (const [c, w] of [[LINE, 84], [mixc(top, "#5a2a6a", 0.1), 66]]) { g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.lineTo(x2, y2); g.strokeStyle = c; g.lineWidth = w; g.stroke(); }
     ell(g, x0, y0, 11, 11); ink(g, "#e9b94a", 5); // brass puppet pin
@@ -308,7 +308,7 @@ export const actor = (S, who, pos, pose = {}, o = {}) => {
   const s = d < size * 2.2 ? 2 : d < size * 6 ? 1 : 0.5;
   const t = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? ""), 700, 1000, (g) => puppet(g, who, p), 12, s);
   S.blob(pos[0], o.ground ?? pos[1], pos[2], size * 0.3, 0.45);
-  return S.card(t, [pos[0], pos[1] - size * 0.035 + (L?.dy ?? 0), pos[2]], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, color: o.color });
+  return S.card(t, [pos[0], pos[1] - size * 0.035 + (L?.dy ?? 0), pos[2]], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { who: 1, flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, color: o.color ?? S.face });
 };
 /** world offset of the right hand for a pose with the default lean (to attach props) */
 export const handAt = ({ armR = 0.18, foreR = 0.1 }, size = 2, back = false) => { const a = armR + foreR; return [((112 + Math.sin(armR) * 112 + Math.sin(a) * 136) / 1000) * size, ((965 - 505 - Math.cos(armR) * 112 - Math.cos(a) * 136) / 1000 - 0.035 + 0.035) * size]; };
@@ -323,7 +323,7 @@ export class Film {
     this.r.shadowMap.enabled = true; this.r.shadowMap.type = THREE.PCFSoftShadowMap; this.r.toneMapping = THREE.NoToneMapping;
     this.cam = new THREE.PerspectiveCamera(50, W / H, 0.1, 1600);
     this.hemi = new THREE.HemisphereLight("#fff", "#888", 1); this.sun = new THREE.DirectionalLight("#fff", 2); this.sun.castShadow = true; this.sun.shadow.mapSize.set(2048, 2048); this.sun.shadow.bias = -0.0006; this.sun.shadow.normalBias = 0.06; this.sun.shadow.radius = 3;
-    scene.add(this.hemi, this.sun, this.sun.target); this.S = new Stage(scene); this.S.cam = this.cam; scene.fog = new THREE.Fog("#fff", 10, 100);
+    this.lamps = [0, 1].map(() => { const l = new THREE.PointLight("#fff", 0, 8, 1.6); scene.add(l); return l; }); scene.add(this.hemi, this.sun, this.sun.target); this.S = new Stage(scene); this.S.cam = this.cam; scene.fog = new THREE.Fog("#fff", 10, 100);
     const cv = (w, h) => { const c = document.createElement("canvas"); c.width = w; c.height = h; return c; };
     this.out = cv(W, H); this.g = this.out.getContext("2d"); this.prev = cv(W, H); this.small = cv(W / 4, H / 4);
   }
@@ -343,7 +343,7 @@ export class Film {
     const R = a.shadow ?? 60, c = V(...(a.center ?? l)), dir = V(...env.dir).normalize(); this.S.lit.sun.value.copy(dir); this.S.lit.shade.value.set(env.shade ?? "#8f86b8"); this.sun.target.position.copy(c); this.sun.position.copy(c).addScaledVector(dir, 300); this.sun.target.updateMatrixWorld();
     const sc = this.sun.shadow.camera; sc.left = sc.bottom = -R; sc.right = sc.top = R; sc.near = 10; sc.far = 700; sc.updateProjectionMatrix(); this.sun.shadow.normalBias = R * 0.0016;
     this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff"); { const v = dir.clone().transformDirection(this.cam.matrixWorldInverse), A = Math.round(Math.atan2(Math.max(0.25, v.y), v.x) * 4 / Math.PI) * Math.PI / 4; this.S.sunXY = [+Math.cos(A).toFixed(2), +Math.sin(A).toFixed(2)]; }
-    this.sky(env, this.cam, t); if (globalThis.LIVE && a.run) { this.S.live = record(this.S, a, t, dummy); this.S.cnt = new Map(); this.S.t = t; } this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
+    this.sky(env, this.cam, t); if (globalThis.LIVE && a.run) { this.S.live = record(this.S, a, t, dummy); this.S.cnt = new Map(); this.S.t = t; } this.lift = env.lift; this.S.face = env.face; this.S.clean = false; this.lamps.forEach((l) => (l.intensity = 0)); this.S.lamps = this.lamps; this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
     if (CLEAN) this.post(a.focus ?? V(...p).distanceTo(V(...l)), a.near ?? V(...p).distanceTo(V(...l))); else this.r.render(this.scene, this.cam);
     g.globalCompositeOperation = "source-over"; g.filter = "none"; g.drawImage(this.r.domElement, 0, 0);
     // bloom: a small, contrast-boosted, blurred copy added back
@@ -353,17 +353,17 @@ export class Film {
   /** clean look: ink lines where depth jumps, far background out of focus, richer colour */
   post(focus, near) {
     const P = this.pp ??= (() => { const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType) });
-      const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { c: { value: rt.texture }, z: { value: rt.depthTexture }, n: { value: 0.1 }, f: { value: 1600 }, foc: { value: 5 }, nr: { value: 3 }, wd: { value: globalThis.WIDE ? 1 : 0 } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `
-        uniform sampler2D c, z; uniform float n, f, foc, nr, wd; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.);
+      const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { c: { value: rt.texture }, z: { value: rt.depthTexture }, n: { value: 0.1 }, f: { value: 1600 }, foc: { value: 5 }, nr: { value: 3 }, wd: { value: globalThis.WIDE ? 1 : 0 }, lf: { value: new THREE.Vector3(0.024, 0.018, 0.092) } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `
+        uniform sampler2D c, z; uniform float n, f, foc, nr, wd; uniform vec3 lf; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.);
         float D(vec2 p){ float q = texture2D(z, p).r * 2. - 1.; return 2. * n * f / (f + n - q * (f - n)); }
         float coc(float d){ return max(smoothstep(foc * 1.8, foc * 4.5, d), .8 * (1. - smoothstep(nr * .30, nr * .46, d))); }
         void main(){ float d = D(u), k = coc(d); vec3 col = texture2D(c, u).rgb;
           if (k > .03) { vec3 s = col; float w = 1.; for (int i = 1; i < 25; i++) { float a = float(i) * 2.39996, r = sqrt(float(i) / 24.) * 11. * k; vec2 p = u + vec2(cos(a), sin(a)) * r * px; float q = coc(D(p)); q = q * q + .001; s += min(texture2D(c, p).rgb, vec3(1.6)) * q; w += q; } col = s / w; }
-          { float y = dot(col, vec3(.3, .59, .11)); col += vec3(.024, .018, .092) * smoothstep(.003, .02, y) * (1. - smoothstep(.03, .2, y)); } float w0 = 1. / d, o = clamp(16. / d, 1., 2.6), e = 0.; for (int i = 0; i < 4; i++) { vec2 v = (i == 0 ? vec2(1., 0.) : i == 1 ? vec2(0., 1.) : i == 2 ? vec2(.7, .7) : vec2(.7, -.7)) * o * px; e = max(e, (2. * w0 - 1. / D(u + v) - 1. / D(u - v)) / w0); }
+          { float y = dot(col, vec3(.3, .59, .11)); col += lf * smoothstep(.003, .02, y) * (1. - smoothstep(.03, .2, y)); } float w0 = 1. / d, o = clamp(16. / d, 1., 2.6), e = 0.; for (int i = 0; i < 4; i++) { vec2 v = (i == 0 ? vec2(1., 0.) : i == 1 ? vec2(0., 1.) : i == 2 ? vec2(.7, .7) : vec2(.7, -.7)) * o * px; e = max(e, (2. * w0 - 1. / D(u + v) - 1. / D(u - v)) / w0); }
           col = mix(col, vec3(.012, .006, .014), smoothstep(mix(.05, .035, wd), mix(.13, .10, wd), e) * .92 * (1. - k) * smoothstep(mix(75., 170., wd), mix(30., 50., wd), d));
           col = pow(max(col, 0.), vec3(1. / 2.2)); float g = dot(col, vec3(.3, .59, .11)); col = mix(vec3(g), col, 1.1); col = mix(col, col * col * (3. - 2. * col), .32); col *= mix(mix(.84, .95, wd), 1., smoothstep(-.02, .4, u.y)); float m = max(col.r, max(col.g, col.b)); if (m > .82) col *= (.82 + .15 * (1. - exp(-(m - .82) / .15))) / m; gl_FragColor = vec4(col, 1.); }` });
       const q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; const s = new THREE.Scene(); s.add(q); return { rt, m, s }; })();
-    P.m.uniforms.foc.value = focus; P.m.uniforms.nr.value = near; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); this.r.setRenderTarget(null); this.r.render(P.s, this.cam);
+    P.m.uniforms.foc.value = focus; P.m.uniforms.lf.value.set(...(this.lift ?? [0.024, 0.018, 0.092])); P.m.uniforms.nr.value = near; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); this.r.setRenderTarget(null); this.r.render(P.s, this.cam);
   }
   frame(f) {
     evict();
@@ -398,3 +398,5 @@ export class Film {
     g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round"; g.strokeStyle = "#2a1638"; g.lineWidth = size * 0.2; g.shadowColor = "rgba(20,5,30,.45)"; g.shadowOffsetY = size * 0.07; g.strokeText(s, 0, 0); g.shadowColor = "transparent"; g.fillStyle = col; g.fillText(s, 0, 0); g.restore();
   }
 }
+/** a real lamp: lights sets and people near it. lamp(S, 0 or 1, [x, y, z], colour, strength, reach) in run; two at most, off by themselves at the next act */
+export const lamp = (S, i, [x, y, z], col, k = 6, d = 6) => { const l = S.lamps?.[i]; if (!l) return; l.position.set(x, y, z); l.color.set(col); l.intensity = k; l.distance = d; };

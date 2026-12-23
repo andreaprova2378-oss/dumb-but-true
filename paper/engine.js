@@ -180,7 +180,7 @@ export const puppet = (g, o, p) => {
   g.save(); g.translate(350, 760); g.rotate(lean + bow); g.translate(-350, -760);
   const arm = (side, a, f) => {
     const x0 = 350 + side * 112, y0 = 505, a1 = side * a, x1 = x0 + Math.sin(a1) * 112, y1 = y0 + Math.cos(a1) * 112, a2 = side * (a + f), x2 = x1 + Math.sin(a2) * 112, y2 = y1 + Math.cos(a2) * 112;
-    if (st) { const xs = 350 + side * 84; g.beginPath(); g.moveTo(xs, y0); g.quadraticCurveTo(x1, y1, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 19, 19); ink(g, LINE, 0); return [x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24]; }
+    if (st) { const xs = 350 + side * 84; g.beginPath(); g.moveTo(xs, y0); g.quadraticCurveTo(x1, y1, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24); if (p.rim) { g.strokeStyle = p.rim; g.lineWidth = 27; g.stroke(); } g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 19, 19); ink(g, LINE, 0); return [x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24]; }
     ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 36, 34); ink(g, skin);
     for (const [c, w] of [[LINE, 84], [mixc(top, "#5a2a6a", 0.1), 66]]) { g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.lineTo(x2, y2); g.strokeStyle = c; g.lineWidth = w; g.stroke(); }
     ell(g, x0, y0, 11, 11); ink(g, "#e9b94a", 5); // brass puppet pin
@@ -207,7 +207,10 @@ export const puppet = (g, o, p) => {
     g.fillStyle = o.belt ?? "#3a3560"; g.fillRect(150, 640, 400, 58); g.strokeStyle = LINE; g.lineWidth = 7; g.strokeRect(150, 640, 400, 58);
   } else if (o.top === "apron") { rr(g, 262, 560, 176, 260, 26); ink(g, o.trim ?? "#fff1d6", 7); rr(g, 300, 640, 100, 66, 14); ink(g, null, 6); }
   else if (o.bib) { rr(g, 268, 520, 164, 128, 12); ink(g, "#fffdf5", 7); g.fillStyle = LINE; g.font = '112px "Lilita One"'; g.textAlign = "center"; g.fillText(o.bib, 350, 624); }
-  else { for (let k = 0; k < 6; k++) { g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(150, 470 + k * 62, 400, 24); } }
+  else { for (let k = 0; k < 6; k++) { g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(150, 470 + k * 62, 400, 24); } if (CLEAN) { g.beginPath(); g.moveTo(284, 436); g.quadraticCurveTo(350, 500, 416, 436); g.strokeStyle = LINE; g.lineWidth = 26; g.stroke(); g.strokeStyle = mixc(top, "#ffffff", 0.45); g.lineWidth = 13; g.stroke(); } }
+  if (CLEAN && !p.back) { // volume: light side, dark side, shadow of the head on the chest
+    const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createLinearGradient(350 + sx0 * 130, 0, 350 - sx0 * 130, 0); q.addColorStop(0, "rgba(255,246,220,.22)"); q.addColorStop(0.45, "rgba(40,16,60,0)"); q.addColorStop(1, "rgba(40,16,60,.46)"); g.fillStyle = q; g.fillRect(130, 420, 440, 540);
+    g.fillStyle = "rgba(40,16,60,.34)"; ell(g, 350 - sx0 * 24, 440, 128, 46); g.fill(); }
   g.restore();
   // head
   g.save(); g.translate(350, 440); g.rotate(tilt); g.translate(-350, -440);
@@ -239,6 +242,7 @@ export const puppet = (g, o, p) => {
   if (o.hat === "bonnet") { g.beginPath(); g.moveTo(170, 330); g.bezierCurveTo(130, 50, 570, 50, 530, 330); g.bezierCurveTo(500, 220, 440, 186, 350, 186); g.bezierCurveTo(260, 186, 200, 220, 170, 330); g.closePath(); ink(g, o.hatCol); for (let k = 0; k < 9; k++) { ell(g, 184 + k * 41.5, 262 - 74 * Math.sin((k / 8) * Math.PI), 24, 18); ink(g, "#fffdf5", 5); } }
   if (o.hair === "helmet") { g.beginPath(); g.moveTo(180, 236); g.bezierCurveTo(180, 50, 520, 50, 520, 236); g.closePath(); ink(g, o.hatCol ?? "#f4c23c"); rr(g, 160, 218, 380, 34, 17); ink(g, o.hatCol ?? "#f4c23c"); g.beginPath(); g.moveTo(350, 92); g.lineTo(350, 216); ink(g, null, 8); }
   if (o.hair === "cap") { g.beginPath(); g.moveTo(182, 240); g.bezierCurveTo(180, 74, 520, 74, 518, 240); g.closePath(); ink(g, o.scarf); rr(g, 210, 222, 330, 34, 17); ink(g, mixc(o.scarf, "#301040", 0.25)); }
+  if (o.phones) { g.beginPath(); g.arc(350, 268, 186, Math.PI * 1.02, Math.PI * 1.98); g.strokeStyle = LINE; g.lineWidth = 40; g.stroke(); g.strokeStyle = o.phones; g.lineWidth = 22; g.stroke(); for (const s of [-1, 1]) { rr(g, 350 + s * 184 - 34, 246, 68, 118, 28); ink(g, o.phones); } }
   g.restore();
   if (p.back) { // seen from behind: hair (or hat) covers the head, no face
     if (st && o.hair !== "bald") { ell(g, 350, 290, 172, 170); ink(g, o.hairCol); }

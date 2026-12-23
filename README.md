@@ -8,6 +8,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 24/12 ore 16:30 | [The Empty Window That Stopped a City](#window) |
 | 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
 | 25/12 ore 13:30 | [Two Armies Stopped a War for Christmas 🎄⚽](#truce) |
+| 25/12 ore 16:30 | [He Moved a Harbour With Light Bulbs](#harbour) |
 | 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
 | 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
 | 26/12 ore 13:30 | [He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦](#lemon) |
@@ -147,6 +148,36 @@ True story: the Christmas truce of 1914, on parts of the Western Front. (The dia
 Tag
 ```
 christmas truce, 1914, world war 1, christmas story, true story, history shorts, football, silent night, weird history, animation
+```
+
+---
+
+<a name="harbour"></a>
+
+## 25/12 ore 16:30
+### He Moved a Harbour With Light Bulbs
+
+<img src="img/harbour.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-23-harbour.mp4)**
+
+Titolo
+```
+He Moved a Harbour With Light Bulbs
+```
+Descrizione
+```
+He couldn't hide the harbour... so he built another one. Out of cardboard and laundry. 💡
+As the story goes, in 1941 a stage magician working for the British army hid the port of Alexandria by lighting up a fake one a few miles down the coast. Historians doubt he ever did it that way, but decoy lights were real, and they really were bombed. Our version is told with a lot of imagination.
+Did you spot the rabbit in every trick? 🐇
+#shorts #animation #history
+```
+Tag
+```
+magician, misdirection, history legend, ww2 decoy, alexandria harbour, jasper maskelyne, animated story, funny animation, cartoon history, dumb but true
+
+FIRST COMMENT (pin it)
+The rabbit is in almost every scene 🐇 How many times did you find it?
 ```
 
 ---

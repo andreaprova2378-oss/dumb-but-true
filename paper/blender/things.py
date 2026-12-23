@@ -195,5 +195,71 @@ def kitchen():
     box((-0.1, 2.98, 2.35), (1.5, 0.08, 1.2), ti); box((-0.1, 2.93, 2.35), (1.3, 0.06, 1.0), W("sky", "#8fd0f0", "#d8f0f8", noise=1)); box((-0.1, 2.89, 2.35), (0.05, 0.04, 1.0), ti, bevel=0); box((-0.1, 2.89, 2.35), (1.3, 0.04, 0.05), ti, bevel=0)
     kk("shelf_B_large_decorated", (2.0, 2.8, 2.0), 0, h=0.7); kk("pictureframe_large_A", (-3.05, 0.6, 1.8), 1.571, h=0.9); kk("lamp_standing", (2.6, 0.8, 0), h=1.9); kk("cactus_medium_B", (-2.6, 0.9, 0), h=0.8)
     rope([(1.6, 0.4, 3.4), (1.6, 0.4, 2.9)], 0.02, ti); rod((1.6, 0.4, 2.62), (1.6, 0.4, 2.92), 0.42, W("lamp", "#c9513f", "#e07058"), 0.08, 20)
+def _gores(cols, n, r, rings, hole=0.0, solid=0.02):
+    """striped cloth of revolution: rings(v) -> (radius, height), n gores bulging between the seams"""
+    for k in range(n):
+        m = W("cl%d" % (k % len(cols)), *cols[k % len(cols)], noise=5)
+        def f(u, v, k=k): q, z = rings(hole + (1 - hole) * v); a = 6.2832 * (k + u) / n; b = 1 + 0.06 * math.sin(math.pi * u); return (r * q * b * math.cos(a), r * q * b * math.sin(a), z)
+        grid("gore", f, 6, 22, m, solid=solid)
+def _basket(z, m, r):
+    grid("bk", lambda u, v: ((0.42 + 0.1 * v) * math.cos(6.2832 * u), (0.42 + 0.1 * v) * math.sin(6.2832 * u), z + 0.62 * v), 20, 5, m, solid=0.05); rod((0, 0, z), (0, 0, z + 0.05), 0.42, m, n=20); rope([(0.53 * math.cos(k * 0.314), 0.53 * math.sin(k * 0.314), z + 0.64) for k in range(21)], 0.045, r)
+def _balloon(cols):
+    """hot-air balloon 6.4 m tall, basket floor at z 0"""
+    _gores(cols, 14, 2.05, lambda v: (math.sin(math.pi * (0.02 + 0.83 * v)) ** 0.85 * (1 - 0.18 * v), 6.4 - 4.2 * v ** 1.12)); w, r = W("wick", "#a06a3c", "#cf9558", planks=0.09, noise=18, gap="#6a4026"), W("rim", "#7a4a34"); _basket(0, w, r)
+    for k in range(8): a = k * 0.785; rope([(0.5 * math.cos(a), 0.5 * math.sin(a), 0.62), (0.72 * math.cos(a), 0.72 * math.sin(a), 2.25)], 0.014, r)
+def balloon_red(): _balloon([("#d8432f", "#ec6548"), ("#fff1d0", "#ffe2ac")])
+def balloon_blue(): _balloon([("#2f5ec0", "#4f82e0"), ("#ffc83c", "#ffdc70")])
+def _chute(cols, hole):
+    """open canopy, apex at z 3.4, man hangs with his feet near z 0"""
+    _gores(cols, 12, 1.75, lambda v: (math.sin(1.5 * v), 3.4 - 1.25 * (1 - math.cos(1.5 * v))), hole, 0.03); r = W("rim", "#7a4a34"); q, z = 1.75 * math.sin(1.5), 3.4 - 1.25 * (1 - math.cos(1.5))
+    for k in range(12): a = 6.2832 * k / 12; rope([(q * math.cos(a), q * math.sin(a), z), (0.16 * math.cos(a), 0.16 * math.sin(a), 1.35)], 0.011, r)
+    if hole: h = 1.75 * math.sin(1.5 * hole); hz = 3.4 - 1.25 * (1 - math.cos(1.5 * hole)); rope([(h * (1 + 0.07 * (k % 2)) * math.cos(k * 0.2618), h * (1 + 0.07 * (k % 2)) * math.sin(k * 0.2618), hz) for k in range(25)], 0.03, W("hem", "#fffaf0"))
+def chute_hole(): _chute([("#d8432f", "#ec6548"), ("#fff1d0", "#ffe2ac")], 0.2)
+def chute_full(): _chute([("#2f5ec0", "#4f82e0"), ("#ffc83c", "#ffdc70")], 0.0)
+def square():
+    """town square: cobbles, a ring of houses open to -y, town hall with clock, bandstand rail, bunting"""
+    R = random.Random(12); ti, go = W("timber", "#8a5638", "#b07a50", noise=14), W("gold", "#c98a2a", "#f0c050", noise=8); box((0, 0, -0.1), (30, 26, 0.2), W("cob", "#8f93c4", "#adb1da", planks=0.6, axis="y", noise=5, gap="#666a9a"))
+    H = [("#e88a5a", "#f4a878"), ("#ffd98a", "#ffe8b4"), ("#5aa8a0", "#7cc4b8"), ("#e2707a", "#f08e94"), ("#9ab86a", "#b4cc88")]; rf = [W("roof", "#c24a3c", "#dc6450", planks=0.24, noise=6, gap="#7a2c38"), W("roof2", "#5a5ea0", "#767cc0", planks=0.24, noise=6)]
+    def house(cx, cy, w, h, c, k, ry): # built at the origin facing -y, then turned into place
+        n0 = len(bpy.data.objects); old = set(bpy.data.objects); m = W("h%d" % c, *H[c], noise=4); box((0, 1.6, h / 2), (w, 3.2, h), m); mesh("g", [(-w / 2 - 0.2, -0.2, h), (w / 2 + 0.2, -0.2, h), (0, -0.2, h + 1.8), (-w / 2 - 0.2, 3.4, h), (w / 2 + 0.2, 3.4, h), (0, 3.4, h + 1.8)], [(0, 1, 2), (3, 5, 4), (0, 2, 5, 3), (1, 4, 5, 2)], rf[k % 2], smooth=False, solid=0.1)
+        box((0, -0.04, 1.05), (1.2, 0.12, 2.1), W("dr%d" % (k % 3), *[("#2f6a88", "#4388a8"), ("#8a2f4a", "#a84a62"), ("#3f7a4a", "#5a9862")][k % 3]))
+        for wz in [2.9] if h < 5 else [2.9, 4.6]:
+            for wx in (-w / 4, w / 4): box((wx, -0.04, wz), (0.85, 0.12, 1.05), W("fr", "#fff6e2")); box((wx, -0.1, wz), (0.65, 0.08, 0.85), W("gl", "#6fb8d8", "#c8ecf4", noise=0.8)); box((wx, -0.15, wz), (0.05, 0.05, 0.85), W("fr", "#fff6e2"), bevel=0); box((wx, -0.2, wz - 0.62), (0.95, 0.25, 0.18), W("fl%d" % (k % 2), ["#e2483d", "#ffd23c"][k % 2], ["#f07868", "#5aa84a"][k % 2], noise=18))
+        T = [o for o in bpy.data.objects if o not in old]; M = __import__("mathutils").Matrix.Translation((cx, cy, 0)) @ __import__("mathutils").Matrix.Rotation(ry, 4, "Z"); bpy.context.view_layer.update()
+        for o in T: o.matrix_world = M @ o.matrix_world
+    for k, x in enumerate((-11, -7.1, 7.1, 11)): house(x, 7.5, 3.7, R.uniform(4.2, 6.4), k, k, 0)
+    for k, y in enumerate((-6, -2, 2, 6)): house(-13, y - 0.2, 3.7, R.uniform(4, 6.2), (k + 2) % 5, k + 1, -1.5708 + 3.1416); house(13, y - 0.2, 3.7, R.uniform(4, 6.2), (k + 4) % 5, k, -1.5708)
+    w = W("hall", "#ffeccc", "#fff7e4", noise=3); box((0, 9.4, 3), (9, 4, 6), w); box((0, 8.6, 5), (3, 3, 10), w); mesh("sp", [(-1.7, 6.9, 10), (1.7, 6.9, 10), (1.7, 10.3, 10), (-1.7, 10.3, 10), (0, 8.6, 13.4)], [(0, 1, 4), (1, 2, 4), (2, 3, 4), (3, 0, 4)], rf[1], smooth=False); rod((0, 7.1, 8.4), (0, 6.95, 8.4), 1.05, go, n=28); rod((0, 7.0, 8.4), (0, 6.9, 8.4), 0.9, W("fr", "#fff6e2"), n=28); box((0, 6.87, 8.7), (0.08, 0.04, 0.62), ti, bevel=0); box((0.2, 6.87, 8.4), (0.42, 0.04, 0.08), ti, bevel=0)
+    box((0, 7.0, 1.4), (1.8, 0.3, 2.8), ti); [rod((x, 6.4, 0), (x, 6.4, 3.4), 0.16, W("fr", "#fff6e2"), 0.13, 12) for x in (-1.4, 1.4)]; box((0, 6.5, 3.5), (3.6, 1.0, 0.25), W("fr", "#fff6e2"))
+    for x in (-3.3, 3.3):
+        for z in (1.9, 4.3): box((x, 7.36, z), (1.1, 0.12, 1.5), go); box((x, 7.28, z), (0.85, 0.08, 1.25), W("gl", "#6fb8d8", "#c8ecf4", noise=0.8))
+    C = [W("bn%d" % k, c) for k, c in enumerate(["#e2483d", "#ffd23c", "#4f82e0", "#fffaf0"])]
+    for (ax, ay, bx, by, z) in ((-11, 4, 11, 4, 4.6), (-11, -3, 11, -3, 5.0)):
+        P = lambda u: (ax + (bx - ax) * u, ay + (by - ay) * u, z - 1.1 * math.sin(math.pi * u)); rope([P(u / 20) for u in range(21)], 0.02, ti)
+        for k in range(26): x, y, zz = P((k + 0.5) / 26); mesh("fg", [(x - 0.22, y, zz), (x + 0.22, y, zz), (x, y, zz - 0.5)], [(0, 1, 2)], C[k % 4], smooth=False, solid=0.015)
+def _bricks(path, rows, thick=1, seed=1, x0=0, x1=1):
+    """single-skin brick wall along path(s) -> (x, y), s in metres; bricks 0.42 x 0.2 x 0.17"""
+    R = random.Random(seed); C = [W("b%d" % k, c, d, noise=9) for k, (c, d) in enumerate([("#c2583c", "#d87050"), ("#b34a3a", "#cc6448"), ("#d87a4c", "#e89464")])]; mo = W("mortar", "#a8705c", "#b88470", noise=8)
+    n = int((x1 - x0) / 0.44)
+    for r in range(rows):
+        for k in range(n):
+            s = x0 + 0.44 * (k + 0.5 * (r % 2) + 0.5); (ax, ay), (bx, by) = path(s - 0.02), path(s + 0.02); a = math.atan2(by - ay, bx - ax); x, y = path(s)
+            for t in range(thick): o = (t - (thick - 1) / 2) * 0.22; box((x - math.sin(a) * o, y + math.cos(a) * o, 0.1 + 0.19 * r), (0.415, 0.2, 0.165), C[R.randrange(3)], rot=(0, 0, a + R.uniform(-0.03, 0.03)), bevel=0.018)
+        pts = [path(x0 + (x1 - x0) * u / 60) for u in range(61)]; rope([(px, py, 0.1 + 0.19 * r) for px, py in pts], 0.088 * thick, mo)
+def wall_wavy(): _bricks(lambda s: (s, 0.62 * math.sin(s * 1.75)), 9, 1, 2, -4.6, 4.6)
+def wall_straight(): _bricks(lambda s: (s, 0), 9, 1, 3, -3.3, 3.3)
+def bricks_pile():
+    R = random.Random(6); C = [W("b%d" % k, c, d, noise=9) for k, (c, d) in enumerate([("#c2583c", "#d87050"), ("#b34a3a", "#cc6448"), ("#d87a4c", "#e89464")])]
+    for z in range(5):
+        for x in range(6 - z):
+            for y in range(4 - z // 2): box(((x - (5 - z) / 2) * 0.44 + R.uniform(-0.03, 0.03), (y - 1.5) * 0.23, 0.1 + 0.19 * z), (0.42, 0.21, 0.18), C[R.randrange(3)], rot=(0, 0, R.uniform(-0.12, 0.12)), bevel=0.018)
+def hut():
+    """small crooked brick house, front to -y"""
+    _bricks(lambda s: (s, -1.2), 11, 1, 5, 0.5, 1.6); _bricks(lambda s: (s, -1.2), 11, 1, 6, -1.6, -0.5); _bricks(lambda s: (s, 1.2), 11, 1, 7, -1.6, 1.6); _bricks(lambda s: (-1.5, s), 11, 1, 8, -1.2, 1.2); _bricks(lambda s: (1.5, s), 11, 1, 9, -1.2, 1.2); ti = W("timber", "#8a5638", "#b07a50", noise=14)
+    box((0, -1.2, 0.95), (1.0, 0.14, 1.9), W("door", "#3f8a98", "#58a8b0", planks=0.25, axis="x")); box((0, -1.2, 2.0), (1.4, 0.24, 0.2), ti); rod((0.32, -1.3, 0.95), (0.32, -1.26, 0.95), 0.05, W("gold", "#e8b040")); mesh("r", [(-1.9, -1.6, 2.05), (1.9, -1.6, 2.15), (0.1, -1.6, 3.35), (-1.9, 1.6, 2.05), (1.9, 1.6, 2.15), (0.1, 1.6, 3.35)], [(0, 1, 2), (3, 5, 4), (0, 2, 5, 3), (1, 4, 5, 2)], W("thatch", "#e0b04c", "#f4cc70", planks=0.2, noise=16, gap="#a87a30"), smooth=False, solid=0.16)
+    c = W("b0", "#c2583c", "#d87050"); [box((0.95 + 0.09 * (k % 3) - 0.05 * k, 0.3, 2.75 + 0.2 * k), (0.42, 0.42, 0.19), c, rot=(0, 0.05 * k - 0.1, 0.1 * k)) for k in range(7)]
+def cards(): # one playing card flat-standing and one bent, 1.4 m tall
+    m, r = W("card", "#fffdf6"), W("red", "#d8432f"); box((-0.8, 0, 0.7), (0.95, 0.03, 1.4), m, bevel=0.01); grid("bent", lambda u, v: (0.85 + 0.55 * math.sin(1.7 * (u - 0.5)), -0.5 * math.cos(1.7 * (u - 0.5)) + 0.4, 1.4 * v), 16, 4, m, solid=0.03)
+    for cx, cy in ((-0.8, -0.03), (0.85, -0.125)): mesh("d", [(cx, cy, 0.42), (cx + 0.2, cy, 0.7), (cx, cy, 0.98), (cx - 0.2, cy, 0.7)], [(0, 1, 2, 3)], r, smooth=False, solid=0.03)
 if __name__ == "__main__":
     n = sys.argv[1]; start(); globals()[n](); bake(f"../models/{n}", int(sys.argv[2]) if len(sys.argv) > 2 else 1024)

@@ -19,7 +19,7 @@ Separate subagents, so that nobody marks his own work. Each gets its own file, t
 - **B. HOOK MASTER** (`agents/hook_master.md`), on the script before the voice is paid, then on the stills of the first 3 seconds. He has a veto: no voice and no render until he says yes.
 - **C. CRITICO** (`agents/critico.md`), on two contact sheets of stills next to the harbour sheet, then on the finished film.
 - **D. PUBBLICO** (`agents/spettatore.md`), same sheets, without seeing the critic's answer: where he swipes away and why.
-- **E. CACCIATORE DI BUG** (`agents/cacciatore_bug.md`), before the render and on the finished film: `node film.mjs <name> bugs` plus five yes/no questions per shot. Andrea sees jerks, trembling and empty backgrounds first.
+- **E. CACCIATORE DI BUG** (`agents/cacciatore_bug.md`), before the render and on the finished film: `node film.mjs <name> bugs` plus six yes/no questions per shot. Andrea sees jerks, trembling and empty backgrounds first.
 Fix what B, C, D, E find before the final render; if the finished film scores below harbour (7.1), one more round.
 **Improvement loop, every film:** start by reading the last block of `agents/RESOCONTI.md` and doing its "per la prossima volta"; ask nothing, but if Andrea gave numbers or an opinion write them in `miglioramento/12_i_nostri_dati.md` first. End with step 12: the film is not finished until the new lessons are pushed, because the next chat knows only what is written here.
 
@@ -42,6 +42,7 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 
 ## Lessons that count most
 - **Characters** (study 18): `setCast("stick", "long")` = longer legs, like Rick, and a calm body. Costumes in `engine.js`: shirt, vest, overalls, uniform, blazer, gown, knit, hats bobby/square/beanie, `wrap`, `freckles`, `beard` (sheet: `videos/zz_cast.js`). A new hero every film; three people in a shot = three outfits and three heads.
+- **Stick people's outline is ALWAYS black, at night too** (Andrea, 23/12 23:58): never pass `rim: "#..."` to `actor()` in a new film; in `roof` and `harbour` it drew an orange or blue border around them in the evening shots. To lift them off a dark background use a lamp near them, the moon or a lit window behind, or a lighter sky. (`trim:` in the costumes is another thing and is fine.) Check before the render: `grep -n "[ {]rim:" paper/videos/<name>.js` must find nothing.
 - **Still is fine.** Hold the pose, move eyes and one clear gesture. Who is not the subject hardly moves. Fast sines (over 3 a second) look like trembling. `kick: 1` only for who really kicks.
 - **No street into nothing:** rows of houses at the ends, then hills and trees (`far()` in `city/roof.py`).
 - Two signs or two people must never melt into each other: `a.cut` on every change of sign and on the last joke. If the big thing looks small in a wide shot, scale it up x1.9: nobody notices, everybody sees it.

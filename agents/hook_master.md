@@ -53,3 +53,6 @@ Ask Andrea (or vidIQ when there are credits) for "Viewed vs swiped away" and the
 - "Non c'e' niente" va detto con i segnali di divieto (fuoco, uccello, gatto): mostrare un fuoco vero mentre la voce dice "no fire" confonde chi guarda senza audio.
 - Chi guarda deve sapere una cosa che i personaggi non sanno: qui "la' sopra non c'e' niente", detto al secondo 4.
 - Prima di scegliere: cercare la storia su YouTube Shorts. 14 copie in due settimane = storia bruciata.
+
+## Gancio provato in immagini prima del testo (23/12, porto)
+Un interruttore gigante e tutto cio' che si accende: gesto semplice, conseguenza enorme, zero parole. Prima di scrivere un copione, disegnare questi 3 fotogrammi: prima, scatto, dopo. Se non si capisce senza voce, il gancio e' sbagliato.

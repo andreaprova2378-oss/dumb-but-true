@@ -22,3 +22,10 @@ Siamo un po' troppo scuri: alzare `hemi` in `nightE` quando la scena dura piu' d
 2. Camera bassa sull'asfalto bagnato: il terzo basso, che di giorno e' vuoto, diventa il piu' bello del quadro.
 3. Personaggio fra la camera e la luce = sagoma (`nightB`); personaggio sotto la luce = caldo (`nightW`). Mai il viola piatto di mezzo.
 4. Nel prossimo film almeno un terzo delle scene di notte o al chiuso. Il fermo-prova va guardato prima di scrivere il copione: la notte deve servire alla storia (qualcuno che si nasconde, un'insegna, un faro).
+
+## Seconda prova: il porto di lampadine (`paper/videos/zz_harbour.js`)
+Apertura del prossimo film (`prove/porto_bozza.md`): interruttore rosso gigante, clac, le lampadine si accendono in fila lungo i moli e si specchiano nell'acqua. Mezzo secondo a fotogramma.
+- Mille luci costano niente: una sola `InstancedMesh` di palline con colore pieno (mai valori sopra 1,2: diventano azzurre) e `bloom` alto.
+- La luce che si accende cambia l'intera scena: due ambienti (`HB` prima, `HW` dopo) scambiati sullo scatto, piu' tre aloni larghi all'orizzonte.
+- Il fotogramma si legge senza voce: OFF, ON, citta' accesa. E' la prova che il gancio regge.
+- Da sistemare: la leva va mossa dalla mano di lui, il mago di spalle e' troppo scuro (serve un bordo caldo sulla sagoma), le navi sono scatole (modelli veri in Blender).

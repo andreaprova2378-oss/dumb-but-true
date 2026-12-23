@@ -27,5 +27,6 @@ Siamo un po' troppo scuri: alzare `hemi` in `nightE` quando la scena dura piu' d
 Apertura del prossimo film (`prove/porto_bozza.md`): interruttore rosso gigante, clac, le lampadine si accendono in fila lungo i moli e si specchiano nell'acqua. Mezzo secondo a fotogramma.
 - Mille luci costano niente: una sola `InstancedMesh` di palline con colore pieno (mai valori sopra 1,2: diventano azzurre) e `bloom` alto.
 - La luce che si accende cambia l'intera scena: due ambienti (`HB` prima, `HW` dopo) scambiati sullo scatto, piu' tre aloni larghi all'orizzonte.
+- **Bordo di luce sulle sagome**: `actor(..., { rim: "#ffb45a" })`, luce calda dietro una figura scura; `side: 1` per un lato solo. Senza, di notte i personaggi spariscono nel fondo.
 - Il fotogramma si legge senza voce: OFF, ON, citta' accesa. E' la prova che il gancio regge.
-- Da sistemare: la leva va mossa dalla mano di lui, il mago di spalle e' troppo scuro (serve un bordo caldo sulla sagoma), le navi sono scatole (modelli veri in Blender).
+- Da sistemare: la leva va mossa dalla mano di lui, le navi sono scatole (modelli veri in Blender).

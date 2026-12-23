@@ -317,6 +317,9 @@ export const actor = (S, who, pos, pose = {}, o = {}) => {
   if (CLEAN && S.sunXY) p.sun = [(o.flip ? -1 : 1) * S.sunXY[0], S.sunXY[1]]; // face shade follows the sun, in steps so the redraws stay few
   const s = d < size * 2.2 ? 2 : d < size * 6 ? 1 : 0.5;
   const t = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? ""), 700, 1000, (g) => puppet(g, who, p), 12, s);
+  if (o.rim) { // light behind a dark shape: the same drawing in one colour, a finger wider. o.side -1 left, 1 right, missing = both
+    const r = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? "") + o.rim, 700, 1000, (g) => { puppet(g, who, p); g.globalCompositeOperation = "source-in"; g.fillStyle = o.rim; g.fillRect(-900, -900, 3000, 3000); }, 12, s), F = V(0, 0, 0); S.cam.getWorldDirection(F); camR.setFromMatrixColumn(S.cam.matrixWorld, 0);
+    for (const k of o.side ? [o.side] : [-1, 1]) S.card(r, [pos[0] + camR.x * k * size * 0.013 + F.x * 0.03, pos[1] - size * 0.027 + (L?.dy ?? 0), pos[2] + camR.z * k * size * 0.013 + F.z * 0.03], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, full: o.full, shadow: false, lit: true }); }
   S.blob(pos[0], o.ground ?? pos[1], pos[2], size * 0.3, 0.45);
   return S.card(t, [pos[0], pos[1] - size * 0.035 + (L?.dy ?? 0), pos[2]], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { who: 1, flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, full: o.full, shadow: o.shadow, color: o.color ?? S.face });
 };

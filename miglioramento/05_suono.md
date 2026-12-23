@@ -11,3 +11,7 @@
 - Musica: 5 video su 6 girano intorno al RE: probabilmente sempre lo stesso tappeto o la stessa famiglia. Noi cambiamo genere ogni volta e a ogni scena. Provare **un tema nostro fisso**, piano e contrabbasso pizzicato, che si ferma una volta sola: sulla rivelazione.
 - Effetti: uno per ogni gesto, piccoli e continui (passi, carta, legno).
 - "Ovattato": corretto in sound.py, aspetta l'orecchio di Andrea.
+
+## Tema fisso nostro (23/12, notte)
+`theme(durata, bpm, stops, low, up)` in `paper/sound.py`: corde pizzicate vere (Karplus-Strong), contrabbasso che cammina, piano leggero, spazzole, re minore. Melodia nostra. Si ferma UNA volta sola, sulla rivelazione; `low` = solo basso (notte, pericolo). Prova "Tema nuovo sotto la voce.mp3": nelle bande misura quasi come il mix precedente; se e' BELLO lo dice Andrea.
+Corretto anche un difetto: senza effetti sonori il mix usciva muto.

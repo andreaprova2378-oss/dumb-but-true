@@ -154,6 +154,30 @@ def wind(d, g=1.0): n = int(d * SR); x = bp(rng.standard_normal(n), 300, 1600); 
 def chimes(fs, step, k, d): out = np.zeros(int(d * SR)); [place(out, np.sin(2 * np.pi * f * tt(int(0.3 * SR))) * np.exp(-tt(int(0.3 * SR)) * k), step * i, 0.35) for i, f in enumerate(fs)]; return out
 def coins(): return chimes([2637, 3520, 2960, 3951, 3136, 4186], 0.055, 22, 0.7)
 def sparkle(): return chimes([1568, 2093, 2637, 3136, 4186], 0.06, 10, 0.7)
+# ---------------- our fixed theme (23/12): plucked strings, upright bass, soft piano, brushes; D minor, sly walk. Same tune in every video, only tempo and colour change ----------------
+def string(m, d=0.7, damp=0.5, bright=5000):
+    """plucked string (Karplus-Strong): real wood-and-gut sound instead of sine beeps"""
+    n = int(d * SR); p = max(2, int(round(SR / m2f(m)))); a = np.zeros(p + 1); a[0] = 1; a[p - 1] = a[p] = -0.5 * (0.988 + 0.011 * (1 - damp)); x = np.zeros(n); x[:p] = np.random.default_rng(m).uniform(-1, 1, p); from scipy.signal import lfilter
+    y = lfilter([1], a, lp(x, bright)); return y / (np.max(np.abs(y)) + 1e-9) * env(n, 0.001, min(0.12, d / 3))
+def piano(m, d=1.2):
+    n = int(d * SR); t = tt(n); f = m2f(m); return sum(np.sin(2 * np.pi * f * k * (1 + 0.0004 * k * k) * t) * 0.55 ** (k - 1) * np.exp(-t * (2.2 + 1.1 * k)) for k in range(1, 7)) * env(n, 0.003, 0.1) * 0.6
+def brush(g=1.0): n = int(0.16 * SR); return bp(rng.standard_normal(n), 2500, 9000) * env(n, 0.03, 0.11) * 0.35 * g
+TUNE = ((0, 62), (0.67, 65), (1, 69), (2, 68), (2.67, 69), (3, 65), (4, 67), (4.67, 64), (5, 60), (6, 61), (7, 62), (8, 62), (8.67, 65), (9, 69), (10, 72), (10.67, 70), (11, 69), (12, 67), (12.67, 65), (13, 64), (14, 61), (15, 62)) # (beat, midi) in 16 beats, swung
+WALK = (38, 45, 41, 44, 36, 43, 40, 37, 38, 45, 46, 45, 43, 40, 45, 37)
+def theme(total, bpm=112, stops=(), low=(), up=0):
+    """bed for a whole film. stops = [(t0, t1)]: total silence (the reveal, ONE per film); low = [(t0, t1)]: bass and brushes only (danger, night)"""
+    out = np.zeros(int(total * SR)); q = 60 / bpm; inn = lambda t, L: any(a <= t < b for a, b in L)
+    for k in range(int(total / q)):
+        t = k * q
+        if inn(t, stops): continue
+        place(out, string(WALK[k % 16] + up, 0.62, 0.6, 1400), t, 0.95); place(out, brush(), t, 0.5 if k % 2 else 0.22); place(out, brush(0.6), t + 0.67 * q, 0.3)
+        if k % 2 and not inn(t, low): root = WALK[k % 16 - 1] + up; [place(out, piano(n, 0.5), t, 0.2) for n in ((62, 65, 69) if root % 12 in (2, 5, 9, 10) else (61, 64, 67) if root % 12 in (1, 4, 7) else (60, 64, 67))]
+    for bar in range(int(total / (16 * q)) + 1):
+        for b, m in TUNE:
+            t = (bar * 16 + b) * q
+            if t < total - 0.1 and not inn(t, stops) and not inn(t, low): place(out, string(m + up + (12 if bar % 2 else 0), 0.55, 0.35, 5200), t, 0.55); bar % 2 and place(out, piano(m + up, 0.7), t, 0.22)
+    for a, b in stops: i, j = int(a * SR), min(len(out), int(b * SR)); f = min(int(0.05 * SR), i); out[i - f: i] *= np.linspace(1, 0, f); out[i:j] = 0
+    return out
 VOICE_EQ = ((60, 0), (110, 2.5), (180, 4), (300, 1.5), (450, -0.5), (700, -1.5), (1000, 0), (2500, 0.5), (3500, 1.5), (5000, 4), (6500, 1.5), (7500, -1), (9000, -1), (11500, 2.5), (16000, 5), (24000, 0)) # dB, measured 22/12 against 6 Ricks films (agents/misura_audio.py): our voice lacked body and presence, "ovattata"
 def eq(x, pts):
     """linear-phase EQ through (Hz, dB) points"""
@@ -164,10 +188,12 @@ def master(root, music, sfx, music_db=-4.0, out="mix.wav", voice_eq=VOICE_EQ, wi
     if voice_eq: voice = eq(voice, voice_eq)
     duck = np.zeros(N)
     for w in json.load(open(os.path.join(root, "voice", "words.json"))): duck[int(w["start"] * SR): int((w["end"] + 0.12) * SR)] = 1
-    k = int(0.1 * SR); duck = np.convolve(duck, np.ones(k) / k, mode="same"); rms = lambda x: np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2) + 1e-12)
+    k = int(0.1 * SR); duck = np.convolve(duck, np.ones(k) / k, mode="same"); rms = lambda x: np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2) + 1e-12) if (np.abs(x) > 1e-4).any() else 1.0
     music = hp(music, 60); music = (music - 0.35 * bp(music, 300, 700)) * 0.18 / rms(music); sfx = sfx * 0.2 / max(rms(sfx), 1e-6)
     bed = music * 10 ** (music_db / 20) * 0.5 * (1 - 0.4 * duck) + sfx * 0.6 * (1 - 0.25 * duck); d = int(0.011 * SR); side = hp(np.concatenate([np.zeros(d), bed[:-d]]), 300) * width # the voice stays in the middle; summed to mono the side cancels
     x = (voice / rms(voice) * 0.25 + bed)[:, None] + np.stack([side, -side], 1); x *= 0.95 / np.max(np.abs(x))
     d = os.path.join(root, "audio"); os.makedirs(d, exist_ok=True); raw = os.path.join(d, "mix_raw.wav"); wavfile.write(raw, SR, (x * 32767).astype(np.int16))
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     I = float(r.rsplit("I:", 1)[1].split("LUFS")[0]); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"volume={-13.8 - I}dB,aresample=192000,alimiter=limit=0.82:attack=2:release=80:level=false", "-ar", "48000", os.path.join(d, out)], check=True)
+if __name__ == "__main__": # self-check: right length, no clipping to NaN, silent stop
+    x = theme(12, stops=[(5, 6)]); assert len(x) == 12 * SR and np.isfinite(x).all() and np.abs(x[int(5.05 * SR): int(5.95 * SR)]).max() == 0 and np.abs(x[: SR]).max() > 0.2; print("theme ok")

@@ -35,3 +35,8 @@ Quadro vuoto: prima 48,5%, ora 36% (golf) e 35% (guanti); Rick 40%. Sono fotogra
 ## Prova di movimento (4 s, golf)
 Camera che passa davanti alla palla, erba che si muove, il ricco che tira: movimento 51,7% (Rick 46%, noi prima 36%), vuoto 43% (Rick 40%); in alto resta tanto cielo (83%): aggiungere rami, mongolfiere o insegne.
 Costo: 2,2 s a fotogramma. Un film da 65 s = 40-50 minuti di render con due lavoratori: dentro i 20-30 minuti in più che Andrea ha accettato.
+
+## Ripresa delle 01:10
+- Mondi nuovi: piazza del paese con municipio, due mongolfiere, paracadute col buco e senza; campo con muro a onde, muro dritto, mucchio di mattoni, casetta storta, carte (`immagini/altri_due_mondi.jpg`, `zz_chute.js`, `zz_wall2.js`).
+- `water()` in shots.js: acqua mossa per laghetto e porto. Interni piu' chiari (`immagini/interni_e_acqua.jpg`).
+- Lezione: il fotogramma 0 di un oggetto con una forma (buco, muro storto) va ripreso DALL'ALTO, altrimenti la forma non si legge.

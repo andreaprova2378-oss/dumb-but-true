@@ -16,8 +16,10 @@ Regole: niente pubblicazioni, niente render completi, niente voci a pagamento, n
 
 ## Fase 2 (dalla ripresa delle 01:10 in poi)
 - [x] 12. Giudicare alla cieca paracadute e muro (testo + immagini), correggere.
-- [ ] 13. Mondi in Blender per paracadute (mongolfiere, piazza) e muro (campo, muro a onde).
+- [x] 13. Mondi in Blender per paracadute (mongolfiere, piazza) e muro (campo, muro a onde).
 - [x] 14. Movimento: provato sul golf (09_blender.md). Restano gli altri mondi.
-- [ ] 15. Musica: temi nuovi in sound.py con le misure di 05_suono.md.
-- [ ] 16. Interni piu' chiari (hemi 2,2+), acqua mossa nel laghetto, pali mai davanti alle facce.
+- [x] 15. Musica: temi nuovi in sound.py con le misure di 05_suono.md.
+- [x] 16. Interni piu' chiari (hemi 2,2+), acqua mossa nel laghetto, pali mai davanti alle facce.
+- [ ] 18. Film golf completo in `paper/videos/golf.js` seguendo la scaletta di 11_idee_e_scaletta.md, tempi presi da una voce gratuita provvisoria (Kokoro): solo fotogrammi, niente render intero, niente ElevenLabs. Quando arriva la voce vera i tempi si aggiustano da soli.
+- [ ] 19. Critico + spettatore sui fotogrammi del golf, correzioni.
 - [ ] 17. Rapporto del mattino ad Andrea (entro le 08:40).

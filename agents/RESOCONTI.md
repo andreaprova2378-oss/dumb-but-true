@@ -85,3 +85,11 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO + SPETTATORE (un solo agente, due giri): 6,6 -> 7,1. Mancavano il pericolo nel gancio e i tre primi piani di cartone, lenzuola, lampadina. Gli ultimi due difetti (cartello FAKE sopra il porto vero, uomo del bagno di due colori) corretti dopo il voto. Stima, non dati: 72% oltre i 3 secondi.
 - Per la prossima volta: piu' gesti dei personaggi (vita 2,2%, obiettivo 3,5%), un po' piu' di luce (35 contro 50 di Rick).
 - Costo: 526 crediti ElevenLabs, un agente. La percentuale del piano la legge Andrea nell'app.
+
+## 23/12, 21:04-22:55: roof, "They Parked a Car on the Roof Overnight" (film muto, voce da fare)
+- RICERCATORE: non usato come agente (regola arrivata a film iniziato). Storia scelta dal CREATORE; nessuno Short trovato con la ricerca web, ma la ricerca dentro YouTube non e' stata possibile (vidIQ senza crediti).
+- HOOK MASTER: VETO sul primo giro: auto ferma, altezza invisibile, rischio solo a meta'. Riscritte 5 frasi (gratis: la voce non c'era ancora) e aperto col poliziotto appeso al paraurti sopra il vuoto. Secondo giro: SI.
+- CREATORE: 17 modelli nuovi, 36 inquadrature. Prima versione quasi tutta frontale davanti alla stessa facciata, luce uguale: il confronto con harbour chiesto da Andrea l'ha cambiata piu' di ogni voto (strada in controluce, bagnato, luna dietro le facce, protagonista col berretto rosso).
+- CRITICO: 7,3 sui fermi, 7,6 sul film (harbour 7,1 con lo stesso metro). PUBBLICO: 7, poi 7,5; se ne andrebbe sul divano (corretto) e sul dialogo in strada.
+- Misure: vita 3,8% (harbour 2,2), scatti 15 al minuto (obiettivo 8: quasi tutti nella scena del preside, flash dei fotografi e fuoco), luce 41,6 (Rick 49,6).
+- Per la prossima volta: agenti A e B PRIMA di disegnare; foglio di harbour accanto al primo foglio; copione a 165 parole (questo e' 187, circa 55-59 s); togliere gli scatti dalle scene con fuoco e flash.

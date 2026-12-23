@@ -28,13 +28,13 @@ Fix what B, C, D find before the final render; if the finished film scores below
 0. `./setup.sh` (installs everything, builds the 3D models, draws one test image). Look at the image.
 1. **Story.** Next ideas: last block of `agents/IDEE.md` (`tail -20`). Already done: `ls` of this repo, `agents/REGISTRO.md`, and the titles on the channel. Search it on YouTube Shorts: more than 5 copies in the last month = change story. Best shapes: a secret in plain sight (the viewer knows, the others do not); an everyday psychology effect with our own story; one BIG object that is built, broken or moved. No device used in the last 5 films. (agent A)
 2. **Script.** 160-175 words, about 50 s, models `harbour/script.txt` and `window/script.txt`. The danger or the question is inside the first sentence AND visible in frame 0. Plain, amused narrator; one everyday comparison; a last line that turns the story and leads back to the start. Write down 11-20 shots, 6-8 different places, day/dusk/night mixed, and one silent gag that the voice never mentions. Agent B approves before step 3.
-3. **Voice.** `creative_generate_speech` ONCE (never repeat: it charges again), prompt = script with [casual, fast-paced] at the start of paragraphs and [deadpan] on the dry lines. Get `fallback_download_url` from `creative_get_flow_run_status` -> `<name>/voice/raw.mp3`. Then `python3 agents/eleven.py <name>/script.txt <name>/voice 1 0.24` -> `words.json` with exact times. About 530 credits.
+3. **Silent film first** (Andrea, 23/12: no ElevenLabs credits before he has seen the pictures): `python3 agents/prova_tempi.py <name>` writes a words.json with Mark's pace, 0 credits; do steps 4-7, 9 and 10 with it (`anullsrc` as mix), send him the mute mp4 and wait. After his yes: **Voice.** `creative_generate_speech` ONCE (never repeat: it charges again), prompt = script with [casual, fast-paced] at the start of paragraphs and [deadpan] on the dry lines. Get `fallback_download_url` from `creative_get_flow_run_status` -> `<name>/voice/raw.mp3`. Then `python3 agents/eleven.py <name>/script.txt <name>/voice 1 0.24` -> `words.json` with exact times. About 530 credits.
 4. **Models.** New places and objects in ONE file `paper/city/<name>.py` (example `port.py`); add it to the list in `setup.sh`. Animals: `beast(S, "cat", [x,y,z], {yaw, size})` from `paper/beasts.js` (cat, dog, rabbit, gull, pigeon, sheep), new ones in `animals.py`. Existing sets: city street, cars, rooms, garage, port, bomber, cockpit, corridor with bathroom.
 5. **Film.** Copy `paper/videos/harbour.js` to `paper/videos/<name>.js`, write it whole in one go. `at(sentence, word)` gives the times.
 6. **Look.** `paper/fermi.sh <name> 4,30,60,... out.jpg 8` = many stills in one image. 3-5 images in all; all fixes of a round in one script.
 7. **Agents B, C, D** on the stills, together. Fix. C and D once more on the finished film.
 8. **Sound.** Copy `harbour/audio/mix.py` (`from sound2 import *`), new tune each film. `master()` gives -14 LUFS. Do not add compressors or stretch the voice. You cannot hear: say so.
-9. **Render.** `paper/pezzi.sh <name> /tmp/hb 0-250 250-500 ...` (12 min for 50 s; `done` in log.txt), then `python3 paper/join.py out.mp4 mix.wav /tmp/hb/0.mp4@0 ...`. One changed shot = render only that piece and join again. Never draw stills while it renders: memory runs out and it hangs.
+9. **Render.** `paper/pezzi.sh <name> /tmp/hb 0-250 250-500 ...` (12-25 min for 50-60 s; `done` in log.txt), then `python3 paper/join.py out.mp4 mix.wav /tmp/hb/0.mp4@0 ...`. One changed shot = render only that piece and join again. Never draw stills while it renders: memory runs out and it hangs.
 10. **Check.** Contact sheet of the film, loudness, `agents/misura.py`, `agents/misura_vita.py` (life above 3.5%, pops under 8 a minute; harbour has 2.2% and 13).
 11. **Deliver.** mp4 (max 95 MB) and texts (title, description, tags, first comment: model `harbour/harbour.txt`) with SendUserFile. On branch `scorta`: mp4 + txt as `scorta/<date>-<name>`, date in `QUANDO` of `indice.py`, `python3 indice.py`, push. Clone it with `--depth 1 --filter=blob:none --no-checkout`, `git read-tree HEAD`, check out what is not mp4, `touch` the other mp4 names, add only your files.
 12. **Write down.** One line in REGISTRO, one per agent plus "per la prossima volta" in RESOCONTI, new lessons HERE (replace old lines, keep this page short). Commit and push `main`.
@@ -42,6 +42,11 @@ Fix what B, C, D find before the final render; if the finished film scores below
 ## Lessons that count most
 - Frame 0 already shows the danger, with a face or a clear action. The big thing happens within 1.5 s.
 - If the voice lists three things, three close-ups, one per word. Two similar places = signs on both from the start, each on its own place.
+- Height, danger and size must be visible in frame 0, not told: look down past the hero with the street tiny below; a wall behind him kills the height.
+- Look ALONG the street (camera towards -x or +x), not at the facade: sky, sun or moon behind the heads, `S.wet` on the ground. A front view of a building lit all over is our worst habit.
+- The hero needs one bright sign (red cap) in every shot; extras with a job get a full costume, the same from the back.
+- Cut hard after the last word of a joke: a dissolve on the punch word shows two pictures. A comparison shot (the couch) needs its own event in the middle.
+- Day counter or list of days = a different pose and a different sky each day.
 - One strong light per place, a third of the frame dark. Light a bit brighter than harbour (35 against Rick's 50). Fog colour = horizon colour. Shaded cards turn brown: set `shade` of the env.
 - Faces above the caption (71% of the height). Objects in the hand are separate cards. Looking to +z, screen right is -x.
 - Hard cuts only on punches (`a.cut`), the rest melts in 5 frames. Never two chest-height front shots in a row. At most 8 s in the same street.
@@ -49,7 +54,8 @@ Fix what B, C, D find before the final render; if the finished film scores below
 - No second of black before the last joke: it looks like the end. The last picture stays about 1.3 s.
 - Same person in two shots = same clothes and hair.
 
-## State on 23/12, 21:00
+## State on 23/12, 23:00
+- `roof` (car on the roof): MUTE film delivered, critic 7.6, audience 7.5. Waiting for Andrea's yes, then voice, new full render (20-25 min), sound, `scorta`. See `roof/SCRIPT.md`. Proposed 26/12 16:30.
 - Delivered: `window` (3D animals, proposed 24/12 16:30), `harbour` (proposed 25/12 16:30, agents 7.1). Calendar of the others: `indice.py` on branch `scorta`.
 - Waiting for the numbers of `chute`, `window`, `harbour` (views, average % watched, "restano"): `miglioramento/12_i_nostri_dati.md` has the older ones.
 - Cost of the evening of 23/12 (one film + one remade + new tools): about 2% of his weekly plan. ElevenLabs: 30,000 credits a month.

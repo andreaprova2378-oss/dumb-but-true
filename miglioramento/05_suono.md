@@ -15,3 +15,11 @@
 ## Tema fisso nostro (23/12, notte)
 `theme(durata, bpm, stops, low, up)` in `paper/sound.py`: corde pizzicate vere (Karplus-Strong), contrabbasso che cammina, piano leggero, spazzole, re minore. Melodia nostra. Si ferma UNA volta sola, sulla rivelazione; `low` = solo basso (notte, pericolo). Prova "Tema nuovo sotto la voce.mp3": nelle bande misura quasi come il mix precedente; se e' BELLO lo dice Andrea.
 Corretto anche un difetto: senza effetti sonori il mix usciva muto.
+
+## Perche' era ovattato (23/12, dopo il secondo no di Andrea)
+Avevo confrontato la media dell'intero film: dentro i bassi di Rick c'e' la MUSICA, non la voce, e io alzavo i 180 Hz della voce. Misurando solo i momenti forti (voce sopra la musica):
+- Sebastian ha +8,5 dB a 700 Hz (voce in una scatola) e +10 dB a 11 kHz (soffio); nel mix restavano +4,9 e +9,3.
+- `clear()` in sound.py misura OGNI voce e la porta sulla curva di Rick (scarto finale entro 0,5 dB fra 250 Hz e 8 kHz).
+- Niente piu' velocizzazione del 18% (impasta le consonanti): con frasi lunghe e tag [casual, fast-paced] la voce esce gia' a 3,7 parole al secondo. Se serve: rubberband, non atempo. Tolto il compressore.
+- Musica piu' bassa sotto la voce (0,5 invece di 0,4).
+- Voce dal connettore ElevenLabs: 0,5 crediti a carattere (652 per il paracadute). Il sito non serve.

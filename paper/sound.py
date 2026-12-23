@@ -178,19 +178,30 @@ def theme(total, bpm=112, stops=(), low=(), up=0):
             if t < total - 0.1 and not inn(t, stops) and not inn(t, low): place(out, string(m + up + (12 if bar % 2 else 0), 0.55, 0.35, 5200), t, 0.55); bar % 2 and place(out, piano(m + up, 0.7), t, 0.22)
     for a, b in stops: i, j = int(a * SR), min(len(out), int(b * SR)); f = min(int(0.05 * SR), i); out[i - f: i] *= np.linspace(1, 0, f); out[i:j] = 0
     return out
-VOICE_EQ = ((60, 0), (110, 2.5), (180, 4), (300, 1.5), (450, -0.5), (700, -1.5), (1000, 0), (2500, 0.5), (3500, 1.5), (5000, 4), (6500, 1.5), (7500, -1), (9000, -1), (11500, 2.5), (16000, 5), (24000, 0)) # dB, measured 22/12 against 6 Ricks films (agents/misura_audio.py): our voice lacked body and presence, "ovattata"
+# Target curve of a CLEAR voice (dB, relative to the mean of 1-4 kHz), median of the loud moments of 6 Ricks films, 23/12. Our Sebastian had +8.5 dB at 700 Hz (voice in a box: "ovattato") and +10 at 11 kHz (hiss)
+CURVE = ((125, 22.8), (180, 25.5), (250, 22.8), (350, 19.8), (500, 16.7), (700, 10), (1000, 6.5), (1400, 2.3), (2000, -0.4), (2800, -3.5), (4000, -5.1), (5600, -5.4), (8000, -7.4), (11000, -9.4), (14000, -14.7))
+def spectrum(v):
+    """level per band of the loud 35% of the frames, relative to 1-4 kHz"""
+    from scipy.signal import welch
+    h = SR // 25; F = v[: len(v) // h * h].reshape(-1, h); r = (F ** 2).mean(1); f, P_ = welch(F[r > np.percentile(r, 65)].ravel(), SR, nperseg=8192)
+    b = np.array([10 * np.log10(P_[(f >= c / 1.19) & (f < c * 1.19)].mean() + 1e-20) for c, _ in CURVE]); return b - b[6:11].mean()
+def clear(v):
+    """measure this voice, bring it to CURVE. Lows are hardly raised (the rest of Rick's lows is music), harsh highs only lowered a little"""
+    pts = np.zeros(len(CURVE)); T = np.array([d for _, d in CURVE]); C = [c for c, _ in CURVE]; top = np.array([2 if c <= 250 else 3 if c <= 1400 else 5 for c in C]); low = np.array([-10 if 350 <= c <= 1000 else -7 for c in C])
+    for _ in range(3): x = eq(v, [(0, -12), (70, -6)] + list(zip(C, pts)) + [(20000, pts[-1]), (24000, 0)]) if pts.any() else v; pts = np.clip(pts + 0.8 * (T - spectrum(x)), low, top)
+    print("voice EQ:", " ".join(f"{c}:{p:+.1f}" for c, p in zip(C, pts))); return eq(v, [(0, -12), (70, -6)] + list(zip(C, pts)) + [(20000, pts[-1]), (24000, 0)])
 def eq(x, pts):
     """linear-phase EQ through (Hz, dB) points"""
-    h = firwin2(4001, [0] + [f for f, _ in pts], [10 ** (pts[0][1] / 20)] + [10 ** (d / 20) for _, d in pts], fs=SR); return fftconvolve(x, h, mode="same")
-def master(root, music, sfx, music_db=-4.0, out="mix.wav", voice_eq=VOICE_EQ, width=0.35):
+    pts = pts if pts[0][0] == 0 else [(0, pts[0][1])] + list(pts); f = np.linspace(0, SR / 2, 2001); g = np.interp(np.log(f + 20), [np.log(a + 20) for a, _ in pts], [b for _, b in pts]); h = firwin2(4001, f, 10 ** (g / 20), fs=SR); return fftconvolve(x, h, mode="same")
+def master(root, music, sfx, music_db=-4.0, out="mix.wav", voice_eq=True, width=0.35):
     """voice (EQ) + ducked music (slightly wide) + effects -> root/audio/<out>, stereo, loudness to -14 LUFS, true peak -1.2. No compressor on the sum: with loud music it made the voice sound dirty (Andrea, 22/12)"""
     N = len(music); sr, v = wavfile.read(os.path.join(root, "voice", "voice.wav")); v = v.astype(np.float64) / 32768; voice = np.zeros(N); voice[: min(N, len(v))] = v[:N]
-    if voice_eq: voice = eq(voice, voice_eq)
+    if voice_eq: voice = clear(voice)
     duck = np.zeros(N)
     for w in json.load(open(os.path.join(root, "voice", "words.json"))): duck[int(w["start"] * SR): int((w["end"] + 0.12) * SR)] = 1
     k = int(0.1 * SR); duck = np.convolve(duck, np.ones(k) / k, mode="same"); rms = lambda x: np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2) + 1e-12) if (np.abs(x) > 1e-4).any() else 1.0
     music = hp(music, 60); music = (music - 0.35 * bp(music, 300, 700)) * 0.18 / rms(music); sfx = sfx * 0.2 / max(rms(sfx), 1e-6)
-    bed = music * 10 ** (music_db / 20) * 0.5 * (1 - 0.4 * duck) + sfx * 0.6 * (1 - 0.25 * duck); d = int(0.011 * SR); side = hp(np.concatenate([np.zeros(d), bed[:-d]]), 300) * width # the voice stays in the middle; summed to mono the side cancels
+    bed = music * 10 ** (music_db / 20) * 0.5 * (1 - 0.5 * duck) + sfx * 0.6 * (1 - 0.25 * duck); d = int(0.011 * SR); side = hp(np.concatenate([np.zeros(d), bed[:-d]]), 300) * width # the voice stays in the middle; summed to mono the side cancels
     x = (voice / rms(voice) * 0.25 + bed)[:, None] + np.stack([side, -side], 1); x *= 0.95 / np.max(np.abs(x))
     d = os.path.join(root, "audio"); os.makedirs(d, exist_ok=True); raw = os.path.join(d, "mix_raw.wav"); wavfile.write(raw, SR, (x * 32767).astype(np.int16))
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr

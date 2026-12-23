@@ -13,20 +13,29 @@ Goals: 500-1,000 subscribers and one video with 10k views by year end; every vid
 - **Rick is the level, not the source:** never his characters, sets, shots, stories or voice. No material of his in this public repo.
 - He types his passwords himself, never in chat. No mp4/wav/mp3/bin on `main`.
 
+## The agent house (Andrea, 23/12 21:58: they must check EVERY video; no automatic videos, the scheduled tasks stay paused)
+Separate subagents, so that nobody marks his own work. Each gets its own file, the material and "max 250 words, no commands, severe".
+- **A. RICERCATORE** (`agents/creativo.md`, `agents/analista.md`), before the story: 3 candidates with copies found on Shorts, the strongest first.
+- **B. HOOK MASTER** (`agents/hook_master.md`), on the script before the voice is paid, then on the stills of the first 3 seconds. He has a veto: no voice and no render until he says yes.
+- **C. CRITICO** (`agents/critico.md`), on two contact sheets of stills next to the harbour sheet, then on the finished film.
+- **D. PUBBLICO** (`agents/spettatore.md`), same sheets, without seeing the critic's answer: where he swipes away and why.
+Fix what B, C, D find before the final render; if the finished film scores below harbour (7.1), one more round.
+**Improvement loop, every film:** start by reading the last block of `agents/RESOCONTI.md` and doing its "per la prossima volta"; ask nothing, but if Andrea gave numbers or an opinion write them in `miglioramento/12_i_nostri_dati.md` first. End with step 12: the film is not finished until the new lessons are pushed, because the next chat knows only what is written here.
+
 ## Make a film
 0. `./setup.sh` (installs everything, builds the 3D models, draws one test image). Look at the image.
-1. **Story.** Next ideas: last block of `agents/IDEE.md` (`tail -20`). Already done: `ls` of this repo, `agents/REGISTRO.md`, and the titles on the channel. Search it on YouTube Shorts: more than 5 copies in the last month = change story. Best shapes: a secret in plain sight (the viewer knows, the others do not); an everyday psychology effect with our own story; one BIG object that is built, broken or moved. No device used in the last 5 films.
-2. **Script.** 160-175 words, about 50 s, models `harbour/script.txt` and `window/script.txt`. The danger or the question is inside the first sentence AND visible in frame 0. Plain, amused narrator; one everyday comparison; a last line that turns the story and leads back to the start. Write down 11-20 shots, 6-8 different places, day/dusk/night mixed, and one silent gag that the voice never mentions.
+1. **Story.** Next ideas: last block of `agents/IDEE.md` (`tail -20`). Already done: `ls` of this repo, `agents/REGISTRO.md`, and the titles on the channel. Search it on YouTube Shorts: more than 5 copies in the last month = change story. Best shapes: a secret in plain sight (the viewer knows, the others do not); an everyday psychology effect with our own story; one BIG object that is built, broken or moved. No device used in the last 5 films. (agent A)
+2. **Script.** 160-175 words, about 50 s, models `harbour/script.txt` and `window/script.txt`. The danger or the question is inside the first sentence AND visible in frame 0. Plain, amused narrator; one everyday comparison; a last line that turns the story and leads back to the start. Write down 11-20 shots, 6-8 different places, day/dusk/night mixed, and one silent gag that the voice never mentions. Agent B approves before step 3.
 3. **Voice.** `creative_generate_speech` ONCE (never repeat: it charges again), prompt = script with [casual, fast-paced] at the start of paragraphs and [deadpan] on the dry lines. Get `fallback_download_url` from `creative_get_flow_run_status` -> `<name>/voice/raw.mp3`. Then `python3 agents/eleven.py <name>/script.txt <name>/voice 1 0.24` -> `words.json` with exact times. About 530 credits.
 4. **Models.** New places and objects in ONE file `paper/city/<name>.py` (example `port.py`); add it to the list in `setup.sh`. Animals: `beast(S, "cat", [x,y,z], {yaw, size})` from `paper/beasts.js` (cat, dog, rabbit, gull, pigeon, sheep), new ones in `animals.py`. Existing sets: city street, cars, rooms, garage, port, bomber, cockpit, corridor with bathroom.
 5. **Film.** Copy `paper/videos/harbour.js` to `paper/videos/<name>.js`, write it whole in one go. `at(sentence, word)` gives the times.
 6. **Look.** `paper/fermi.sh <name> 4,30,60,... out.jpg 8` = many stills in one image. 3-5 images in all; all fixes of a round in one script.
-7. **One agent** = CRITICO + SPETTATORE together: two contact sheets + script, severe, max 250 words, 6 fixes with frame numbers, no commands. Fix. Send it the finished film once more.
+7. **Agents B, C, D** on the stills, together. Fix. C and D once more on the finished film.
 8. **Sound.** Copy `harbour/audio/mix.py` (`from sound2 import *`), new tune each film. `master()` gives -14 LUFS. Do not add compressors or stretch the voice. You cannot hear: say so.
 9. **Render.** `paper/pezzi.sh <name> /tmp/hb 0-250 250-500 ...` (12 min for 50 s; `done` in log.txt), then `python3 paper/join.py out.mp4 mix.wav /tmp/hb/0.mp4@0 ...`. One changed shot = render only that piece and join again. Never draw stills while it renders: memory runs out and it hangs.
 10. **Check.** Contact sheet of the film, loudness, `agents/misura.py`, `agents/misura_vita.py` (life above 3.5%, pops under 8 a minute; harbour has 2.2% and 13).
 11. **Deliver.** mp4 (max 95 MB) and texts (title, description, tags, first comment: model `harbour/harbour.txt`) with SendUserFile. On branch `scorta`: mp4 + txt as `scorta/<date>-<name>`, date in `QUANDO` of `indice.py`, `python3 indice.py`, push. Clone it with `--depth 1 --filter=blob:none --no-checkout`, `git read-tree HEAD`, check out what is not mp4, `touch` the other mp4 names, add only your files.
-12. **Write down.** One line in REGISTRO, five in RESOCONTI, new lessons HERE (replace old lines, keep this page short). Commit and push `main`.
+12. **Write down.** One line in REGISTRO, one per agent plus "per la prossima volta" in RESOCONTI, new lessons HERE (replace old lines, keep this page short). Commit and push `main`.
 
 ## Lessons that count most
 - Frame 0 already shows the danger, with a face or a clear action. The big thing happens within 1.5 s.

@@ -1,7 +1,7 @@
 # Dumb But True: how to make the next video (rewritten 23/12 21:00)
 
 YouTube Shorts channel (id UC00qFM83PLHYoUE8tmCriCw), cartoon stories in English. Owner: Andrea, Italian: short messages to him in Italian, videos and texts in English.
-This page is enough to work. Do NOT read the long files unless a line below sends you there: they cost tokens. The old rules are in `agents/CLAUDE_vecchio.md` (history only; this page wins).
+**Read the studies first (Andrea, 23/12 21:55: a new chat must not feel like starting from zero):** `miglioramento/01`, `06`, `12`, `16` and `agents/hook_master.md` before the story; `04`, `14`, `15`, `17` before the film; `05` before the sound. Then open `paper/videos/harbour.js` and `window.js` whole, and draw one contact sheet of harbour (`paper/fermi.sh harbour 3,30,56,130,190,240,300,360,440,505,560,620,680,700,728,765,835,880,930,985,1120,1190,1230,1330,1385,1435,1475,1500 ref.jpg 7`): put every sheet of the new film next to it, and fix until it is at least as good. Do NOT read the other long files. The old rules are in `agents/CLAUDE_vecchio.md` (history only; this page wins).
 Goals: 500-1,000 subscribers and one video with 10k views by year end; every video better than the last, up to the level of Ricks Clips.
 
 ## What Andrea decided

@@ -27,6 +27,21 @@ def beam(g, mat, pts, w, t, col, up=(0, 1, 0)):
         for i in range(4): j = (i + 1) % 4; g.poly(mat, [A[i], A[j], B[j], B[i]], col); g.poly(mat, [B[i], B[j], A[j], A[i]], col) if False else None
 def rbox(g, mat, c, s, col, r=.06, rot=(0, 0, 0)):
     bpy.ops.mesh.primitive_cube_add(size=1, location=c, rotation=rot); o = bpy.context.object; o.scale = s; bpy.ops.object.transform_apply(location=True, rotation=True, scale=True); b = o.modifiers.new("b", "BEVEL"); b.width = min(r, min(s) * .45); b.segments = 3; b.limit_method = "NONE"; add(g, mat, o, col, 60)
+def patch(g, mat, T, c, r, col, off, face="f", n=3.0, rings=9, seg=36):
+    """rounded panel laid on the body: centre c and half sizes r in the plane seen from `face` (f front, b back, t top), lifted by off"""
+    from mathutils import Vector; D = dict(f=(0, 0, -1), b=(0, 0, 1), t=(0, -1, 0))[face]; G = []
+    for i in range(rings + 1):
+        for j in range(seg):
+            a = j / seg * 2 * math.pi; u, v = [math.copysign(abs(q) ** (2 / n), q) * i / rings for q in (math.cos(a), math.sin(a))]; u, v = c[0] + r[0] * u, c[1] + r[1] * v; o = (u, v, 4) if face == "f" else (u, v, -4) if face == "b" else (u, 4, v)
+            h, N, _, _ = T.ray_cast(Vector(o), Vector(D)); G.append(None if h is None else np.array(h) + np.array(N) * off * (1 if N.dot(Vector(D)) < 0 else -1))
+    for i in range(rings):
+        for j in range(seg):
+            q = [G[i * seg + j], G[(i + 1) * seg + j], G[(i + 1) * seg + (j + 1) % seg], G[i * seg + (j + 1) % seg]]
+            if any(x is None for x in q) or np.ptp([x[2 if face != "t" else 1] for x in q]) > .25: continue
+            g.poly(mat, q if face == "f" else q[::-1], col, uv=(0, 0, .2, .2))
+def seam(g, T, P, r=.011, col="#1c1820"):
+    """dark line on the body through the points (x, z) seen from above"""
+    from mathutils import Vector; Q = [T.ray_cast(Vector((x, 4, z)), Vector((0, -1, 0)))[0] for x, z in P]; Q = [np.array(q) for q in Q if q is not None]; [g.cyl("dark", a, b, r, col, n=6, cap=False) for a, b in zip(Q, Q[1:])]
 def car(kind):
     K = KIND[kind]; g = Geo(); L = K["L"]; top, wid = curve(K["top"]), curve(K["w"]); bot = curve([(L, .36), (L - .4, .26), (-L + .4, .27), (-L, .38)]); ns, nt = 74, 30; V, F = [], []
     for i in range(ns + 1): # closed skin, station by station
@@ -43,14 +58,14 @@ def car(kind):
     bpy.context.view_layer.objects.active = o; o.select_set(True)
     for m in list(o.modifiers): bpy.ops.object.modifier_apply(modifier=m.name)
     for c in cut: bpy.data.objects.remove(c)
-    add(g, "paint", o, "#ffffff")
+    from mathutils.bvhtree import BVHTree; bpy.context.view_layer.update(); T = BVHTree.FromObject(o, bpy.context.evaluated_depsgraph_get()); add(g, "paint", o, "#ffffff")
     for z in K["ax"]: # dark wheel wells
         for s in (-1, 1): g.cyl("dark", (s * .62, .36, z), (s * .66, .36, z), .42, "#16141c", n=18)
     # cabin glass and roof
     by = lambda z: top(z) + .02; H = K["roof"]; hx = K["hx"]; bx = lambda z: wid(z) * .90 - .02; wf, wt = K["ws"]; rb, rt = K["rs"]; A = lambda s: (s * bx(wf), by(wf), wf); B = lambda s: (s * hx, H - .05, wt); C = lambda s: (s * hx, H - .05, rt); D = lambda s: (s * bx(rb), by(rb), rb); PC = "#ffffff"
     pil = [-.42] if kind == "sedan" else [-.35, -1.35] if kind == "suv" else [.55]
     for s in (-1, 1):
-        beam(g, "paint", [A(s), B(s)], .09, .07, PC); beam(g, "paint", [B(s), C(s)], .09, .08, PC); beam(g, "paint", [D(s), C(s)], .12 if kind != "van" else .1, .09, PC); beam(g, "dark", [(s * (bx(z) - .0), by(z), z) for z in np.linspace(wf, rb, 9)], .05, .05, "#26222e")
+        [g.cyl("paint", a, b, .046, PC, n=12, cap=False) for a, b in ((A(s), B(s)), (B(s), C(s)))]; g.cyl("paint", D(s), C(s), .06, PC, .05, n=12, cap=False); [g.ball("paint", q, r, PC, 12, 8) for q, r in ((B(s), .047), (C(s), .05), (A(s), .05), (D(s), .062))]; beam(g, "dark", [(s * (bx(z) - .0), by(z), z) for z in np.linspace(wf, rb, 9)], .05, .05, "#26222e")
         for z in pil: beam(g, "dark", [(s * bx(z), by(z), z), (s * hx, H - .05, z - .04)], .07, .09, "#221e2a", up=(0, 0, 1))
         def side(z, k): a = (s * bx(z), by(z)); return np.array([a[0] + (s * hx - a[0]) * k, a[1] + (H - .07 - a[1]) * k, z])
         def edge(k): zf = wf + (wt - wf) * k; zr = rb + (rt - rb) * k; return zf, zr
@@ -65,13 +80,18 @@ def car(kind):
     # face: lamps, grille, bumpers, plates, mirrors, seams
     f = top(L - .1); zf = L - .02
     for s in (-1, 1):
-        rbox(g, "lamp", (s * .56, f - .10 if kind == "sedan" else f - .14, L - .13), (.38, .13, .26), "#fff8e8", .05); rbox(g, "tail", (s * .60, top(-L + .1) - .12, -L + .06), (.36 if kind == "sedan" else .2, .13 if kind == "sedan" else .34, .14), "#e0202c", .04); rbox(g, "paint", (s * (bx(wf) + .16), by(wf) + .10, wf - .12), (.24, .15, .13), PC, .06); g.poly("chrome", [(s * (bx(wf) + .16) + .09, by(wf) + .04, wf - .19), (s * (bx(wf) + .16) - .09, by(wf) + .04, wf - .19), (s * (bx(wf) + .16) - .09, by(wf) + .16, wf - .19), (s * (bx(wf) + .16) + .09, by(wf) + .16, wf - .19)], "#cfd8e2")
+        ly = f - .13 if kind == "sedan" else f - .19; hz = kind == "sedan"
+        patch(g, "dark", T, (s * .54, ly), (.255, .098) if hz else (.20, .15), "#1c1a24", .012); patch(g, "lamp", T, (s * .54, ly), (.225, .072) if hz else (.17, .122), "#fff8e8", .022); patch(g, "chrome", T, (s * .54, ly), (.085, .052) if hz else (.10, .08), "#aab8cc", .030, n=2); patch(g, "lamp", T, (s * .54, ly), (.055, .034) if hz else (.07, .055), "#fffdf4", .038, n=2)
+        by_ = top(-L + .1) - .14; patch(g, "dark", T, (s * .58, by_), (.225, .092) if hz else (.13, .21), "#1c1a24", .006, "b"); patch(g, "tail", T, (s * .58, by_), (.195, .066) if hz else (.10, .18), "#e0202c", .016, "b"); patch(g, "chrome", T, (s * .52, by_), (.05, .045), "#e8e4e0", .024, "b", n=2)
+        rbox(g, "paint", (s * (bx(wf) + .16), by(wf) + .10, wf - .12), (.24, .15, .13), PC, .06); g.poly("chrome", [(s * (bx(wf) + .16) + .09, by(wf) + .04, wf - .19), (s * (bx(wf) + .16) - .09, by(wf) + .04, wf - .19), (s * (bx(wf) + .16) - .09, by(wf) + .16, wf - .19), (s * (bx(wf) + .16) + .09, by(wf) + .16, wf - .19)], "#cfd8e2")
         for z in (wf - .12, pil[0], rb + .55 if kind != "van" else .1): x = wid(z) + .003; beam(g, "dark", [(s * (x - .015), .40, z), (s * x, .62, z), (s * (x - .06), top(z) - .08, z)], .02, .02, "#1c1820", up=(1, 0, 0))
         for z in (pil[0] + .22, rb + .85 if kind != "van" else -.4): rbox(g, "chrome", (s * (wid(z) - .005), top(z) - .2, z), (.05, .04, .2), "#dfe6ee", .02)
         beam(g, "dark", [(s * (wid(z) - .012), .36, z) for z in np.linspace(K["ax"][0] - .46, K["ax"][1] + .46, 6)], .03, .09, "#2a2632", up=(0, 1, 0))
-    rbox(g, "dark", (0, f - .26, L - .035), (.92, .17, .1), "#1c1a24", .03); [rbox(g, "chrome", (0, f - .31 + .05 * k, L + .01), (.86, .014, .05), "#c8d0da", .006) for k in range(3)]
+    gy = ly - .005; patch(g, "chrome", T, (0, gy), (.265, .078 if hz else .12), "#dfe6ee", .008, n=5); patch(g, "dark", T, (0, gy), (.245, .060 if hz else .10), "#15131b", .016, n=5); [patch(g, "chrome", T, (0, gy + q), (.225, .007), "#cfd6e0", .026, n=8, rings=1) for q in ((-.026, .026) if hz else (-.055, 0, .055))]
+    zh = L - .30; W2 = .60 if hz else .64; seam(g, T, [(-W2 - .06 * k, wf + .06 + (zh - wf - .06) * (1 - k)) for k in np.linspace(1, 0, 8)] + [(-W2 + .12 * k, zh + .05 * k) for k in (.5, 1)] + [(x, zh + .05) for x in np.linspace(-W2 + .2, W2 - .2, 7)] + [(W2 - .12 * k, zh + .05 * k) for k in (1, .5)] + [(W2 + .06 * k, wf + .06 + (zh - wf - .06) * (1 - k)) for k in np.linspace(0, 1, 8)])
+    [seam(g, T, [(s * .26, zh - .12), (s * .30, wf + .25)], .008, "#5a3a44") for s in (-1, 1)]; [g.cyl("dark", (x, by(wf) + .015, wf + .05), (x + .42, by(wf) + .10, wf - .06), .011, "#16141c", n=6) for x in (-.52, .02)]
     rbox(g, "dark", (0, .42, L - .04), (1.34, .14, .16), "#2c2834", .05); rbox(g, "dark", (0, .45, -L + .04), (1.4, .16, .16), "#2c2834", .05)
-    for z, q in ((L + .045, 1), (-L - .045, -1)): g.poly("plate", [(-.2 * q, .40, z), (.2 * q, .40, z), (.2 * q, .52, z), (-.2 * q, .52, z)], "#fff8e8")
+    for z, q in ((L + .045, 1), (-L - .045, -1)): g.poly("plate", [(-.2 * q, .37, z), (.2 * q, .37, z), (.2 * q, .49, z), (-.2 * q, .49, z)], "#fff8e8", uv=(0, 0, 1, 1))
     # cabin
     S, D2 = "#7a5a48", "#3a3442"; fl = .34; g.poly("cloth", [(-.8, fl, z0), (.8, fl, z0), (.8, fl, z1), (-.8, fl, z1)], "#4a4250", nv=(4, 6)); dz = wf - .30 if kind != "van" else wf - .35; dy = by(wf) - .04; SY = dy - .42
     for x in (-.4, .4):

@@ -232,3 +232,4 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Il limite adesso sono i LUOGHI (6-8 per film, decisi nel copione) e il dettaglio delle auto, non i personaggi.
 - Oggetti grandi in mano: carta separata (`tool()`), dentro il disegno del pupazzo vengono tagliati.
 - Primo piano con sfondo lontano: usare `near` nell'act, se no il personaggio va fuori fuoco.
+- Strato di vita acceso da `wide.js`; facce che scorrono sulla testa; camera che passa attraverso qualcosa; battuta che cresce in 0,3 s. Dettagli in miglioramento/14_vita_e_auto.md.

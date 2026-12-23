@@ -1,5 +1,6 @@
 // Paper engine: the channel's own look. A pop-up paper diorama (three.js, soft light, cut-paper edges) with cut-out
 // puppets (coloured skin, white sticker border), one-word captions and torn-paper transitions between acts.
+import { alive, record, idOf } from "./live.js";
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 export { THREE };
@@ -167,7 +168,7 @@ export const puppet = (g, o, p) => {
   const { armL = 0.18, armR = 0.18, foreL = 0.1, foreR = 0.1, tilt = 0, lean = 0, eyes = "open", brow = 0, mouth = "flat", look = 0, lookY = 0, step = null, bow = 0, hold = null } = p;
   if (CLEAN && !Object.hasOwn(g, "lineWidth")) { const d = Object.getOwnPropertyDescriptor(CanvasRenderingContext2D.prototype, "lineWidth"); Object.defineProperty(g, "lineWidth", { set(v) { d.set.call(this, v * 1.32); }, get() { return d.get.call(this) / 1.32; } }); }
   const st = o.stick ?? STICK, top = o.topCol, skin = st ? o.tint ?? "#fffaf0" : o.skin, dark = mixc(skin, "#7a2a3a", 0.35);
-  const L = step === null ? [0, 0] : [Math.max(0, Math.sin(step)) * 46, Math.max(0, -Math.sin(step)) * 46], sx = step === null ? 0 : Math.cos(step) * 34;
+  const L = step === null ? [0, 0] : [Math.max(0, Math.sin(step)) * 46, Math.max(0, -Math.sin(step)) * 46], sx = step === null ? 0 : Math.cos(step) * (p.stride ?? 34);
   // legs
   if (o.noLegs) ; else if (st && p.cross) for (const d of [1, -1]) { g.beginPath(); g.moveTo(350 - d * 32, 700); g.quadraticCurveTo(350 - d * 60, 800, 350 + d * 20, 806); g.quadraticCurveTo(350 + d * 70, 812, 350 + d * 74, 880); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, 350 + d * 92, 888, 34, 17); ink(g, LINE, 0); } // sitting in the air, legs crossed
   else if (st) [[-46, L[0], sx], [46, L[1], -sx]].forEach(([x, up, dx]) => { g.beginPath(); g.moveTo(350 + x * 0.7, 700); g.quadraticCurveTo(350 + x + dx * 0.3 + Math.sign(x) * 8, 820 - up * 0.6, 350 + x + dx, 938 - up); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, 350 + x + dx + Math.sign(x) * 14, 942 - up, 34, 17); ink(g, LINE, 0); });
@@ -226,6 +227,7 @@ export const puppet = (g, o, p) => {
   if (o.hair === "band") { g.save(); g.translate(350, 214); rr(g, -176, -24, 352, 46, 18); ink(g, "#fff6e2", 8); g.fillStyle = "#3f73c4"; for (let k = -2; k <= 2; k++) { ell(g, k * 62, 0, 13, 13); g.fill(); } g.restore(); }
   if (o.hair === "kerchief") { g.beginPath(); g.moveTo(176, 330); g.bezierCurveTo(140, 60, 560, 60, 524, 330); g.bezierCurveTo(500, 230, 430, 196, 350, 196); g.bezierCurveTo(270, 196, 200, 230, 176, 330); g.closePath(); ink(g, o.scarf); g.save(); g.clip(); g.fillStyle = "rgba(255,255,255,.75)"; for (let k = 0; k < 14; k++) { ell(g, 190 + (k * 97) % 330, 110 + (k * 53) % 200, 9, 9); g.fill(); } g.restore(); }
   if (o.hair === "wig") { for (const s of [-1, 1]) for (let k = 0; k < 3; k++) { ell(g, 350 + s * (172 + k * 3), 262 + k * 52, 40, 30); ink(g, hc, 7); } g.beginPath(); g.moveTo(180, 262); g.bezierCurveTo(150, 60, 550, 60, 520, 262); g.bezierCurveTo(480, 200, 430, 186, 350, 188); g.bezierCurveTo(270, 186, 220, 200, 180, 262); g.closePath(); ink(g, hc); }
+  g.save(); if (p.hat) { g.translate(350, 215); g.rotate(p.hat); g.translate(-350, -215); }
   if (o.hat === "tricorn") { g.beginPath(); g.moveTo(222, 170); g.bezierCurveTo(230, 40, 470, 40, 478, 170); g.closePath(); ink(g, o.hatCol); g.beginPath(); g.moveTo(120, 196); g.quadraticCurveTo(190, 84, 350, 176); g.quadraticCurveTo(510, 84, 580, 196); g.quadraticCurveTo(470, 214, 350, 206); g.quadraticCurveTo(230, 214, 120, 196); g.closePath(); ink(g, o.hatCol); g.beginPath(); g.moveTo(134, 188); g.quadraticCurveTo(200, 104, 350, 188); g.quadraticCurveTo(500, 104, 566, 188); g.strokeStyle = o.hatTrim ?? "#f2c53d"; g.lineWidth = 8; g.stroke(); }
   if (o.hat === "round") { g.beginPath(); g.moveTo(228, 196); g.bezierCurveTo(232, 84, 468, 84, 472, 196); g.closePath(); ink(g, o.hatCol); g.fillStyle = o.hatTrim ?? "#c98a2a"; g.fillRect(232, 162, 236, 26); ell(g, 350, 200, 236, 30); ink(g, o.hatCol); }
   if (o.hat === "bicorne") { g.beginPath(); g.moveTo(96, 214); g.bezierCurveTo(150, 150, 190, 30, 350, 26); g.bezierCurveTo(510, 30, 550, 150, 604, 214); g.quadraticCurveTo(480, 170, 350, 172); g.quadraticCurveTo(220, 170, 96, 214); g.closePath(); ink(g, o.hatCol); g.beginPath(); g.moveTo(112, 208); g.quadraticCurveTo(230, 160, 350, 162); g.quadraticCurveTo(470, 160, 588, 208); g.strokeStyle = "#ffc83a"; g.lineWidth = 11; g.stroke(); ell(g, 350, 100, 30, 30); ink(g, "#e2483d", 7); ell(g, 350, 100, 14, 14); ink(g, "#fffaf0", 5); }
@@ -237,13 +239,15 @@ export const puppet = (g, o, p) => {
   if (o.hat === "bonnet") { g.beginPath(); g.moveTo(170, 330); g.bezierCurveTo(130, 50, 570, 50, 530, 330); g.bezierCurveTo(500, 220, 440, 186, 350, 186); g.bezierCurveTo(260, 186, 200, 220, 170, 330); g.closePath(); ink(g, o.hatCol); for (let k = 0; k < 9; k++) { ell(g, 184 + k * 41.5, 262 - 74 * Math.sin((k / 8) * Math.PI), 24, 18); ink(g, "#fffdf5", 5); } }
   if (o.hair === "helmet") { g.beginPath(); g.moveTo(180, 236); g.bezierCurveTo(180, 50, 520, 50, 520, 236); g.closePath(); ink(g, o.hatCol ?? "#f4c23c"); rr(g, 160, 218, 380, 34, 17); ink(g, o.hatCol ?? "#f4c23c"); g.beginPath(); g.moveTo(350, 92); g.lineTo(350, 216); ink(g, null, 8); }
   if (o.hair === "cap") { g.beginPath(); g.moveTo(182, 240); g.bezierCurveTo(180, 74, 520, 74, 518, 240); g.closePath(); ink(g, o.scarf); rr(g, 210, 222, 330, 34, 17); ink(g, mixc(o.scarf, "#301040", 0.25)); }
+  g.restore();
   if (p.back) { // seen from behind: hair (or hat) covers the head, no face
     if (st && o.hair !== "bald") { ell(g, 350, 290, 172, 170); ink(g, o.hairCol); }
     if (!["kerchief", "helmet", "cap"].includes(o.hair) && o.hair !== "bald") { g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(180, 110, 520, 110, 510, 280); g.bezierCurveTo(516, 380, 450, 430, 350, 430); g.bezierCurveTo(250, 430, 184, 380, 190, 280); g.closePath(); ink(g, hc); if (o.hair === "band") { rr(g, 176, 212, 348, 46, 16); ink(g, "#fff6e2", 8); g.beginPath(); g.moveTo(350, 236); g.lineTo(300, 320); g.lineTo(334, 326); g.lineTo(350, 236); g.lineTo(404, 316); g.lineTo(374, 330); g.closePath(); ink(g, "#fff6e2", 7); } }
     if (o.hair === "kerchief" || o.hair === "cap") { g.beginPath(); g.moveTo(182, 240); g.bezierCurveTo(180, 330, 230, 420, 350, 420); g.bezierCurveTo(470, 420, 520, 330, 518, 240); g.closePath(); ink(g, o.hair === "cap" ? o.hairCol : o.scarf); if (o.hair === "cap") { rr(g, 180, 214, 340, 36, 14); ink(g, o.scarf); } }
     g.restore(); if (armL > 1.2) arm(-1, armL, foreL); if (armR > 1.2) arm(1, armR, foreR); g.restore(); return;
   }
-  // face
+  // face: with the life layer it slides over the round head, so the head seems to turn
+  g.save(); if (p.slide) { g.translate(350 + look * 34, 300 + lookY * 15); g.scale(1 - 0.10 * Math.abs(look), 1); g.translate(-350, -300); }
   if (o.mask) { g.beginPath(); g.moveTo(184, 282); g.quadraticCurveTo(350, 252, 516, 282); g.lineTo(516, 336); g.quadraticCurveTo(430, 366, 350, 334); g.quadraticCurveTo(270, 366, 184, 336); g.closePath(); g.fillStyle = LINE; g.fill(); }
   const eyeInk = o.mask ? "#fffaf0" : LINE;
   const ex = 64, ey = 312, lx = look * 17, ly = lookY * 12;
@@ -277,6 +281,7 @@ export const puppet = (g, o, p) => {
   if (mouth === "o") { ell(g, mx, my + 4, 22, 28); g.fillStyle = "#7a1f36"; g.fill(); g.stroke(); }
   if (mouth === "grit") { rr(g, mx - 46, my - 20, 92, 36, 12); ink(g, "#fffdf5", 8); g.beginPath(); for (const k of [-22, 0, 22]) { g.moveTo(mx + k, my - 20); g.lineTo(mx + k, my + 16); } g.lineWidth = 4; g.stroke(); }
   if (o.moustache) { for (const s of [-1, 1]) { g.beginPath(); g.moveTo(mx, 382); g.bezierCurveTo(mx + s * 34, 366, mx + s * 62, 384, mx + s * 74, 402); g.bezierCurveTo(mx + s * 40, 408, mx + s * 12, 404, mx, 396); g.closePath(); ink(g, o.moustache, 6); } }
+  g.restore();
   if (p.sweat) { g.beginPath(); g.moveTo(520, 180); g.quadraticCurveTo(552, 236, 520, 240); g.quadraticCurveTo(488, 236, 520, 180); ink(g, "#9fdcf5", 6); }
   if (p.tear) { for (const s of [-1, 1]) { ell(g, 350 + s * 70, 366, 10, 15); ink(g, "#9fdcf5", 5); } }
   g.restore();
@@ -288,13 +293,18 @@ export const puppet = (g, o, p) => {
 };
 const q12 = (v) => typeof v === "number" ? Math.round(v * 24) / 24 : v;
 /** put a puppet in the scene; poses are quantised so redraws stay cheap. size = height in metres of the 1000-unit card */
+export const lastArm = {}; const camR = new THREE.Vector3(), dummy = new THREE.Mesh();
 export const actor = (S, who, pos, pose = {}, o = {}) => {
-  const p = {}; for (const k in pose) p[k] = q12(pose[k]);
+  if (S.rec) { S.rec.set(idOf(S.n, who), { p: pose, pos }); return dummy; }
+  const size = o.size ?? 2, d = S.cam.position.distanceTo(V(pos[0], pos[1] + size * 0.6, pos[2])); let L = null;
+  if (S.live) { const id = idOf(S.cnt, who); if (o.live !== false) { camR.setFromMatrixColumn(S.cam.matrixWorld, 0); L = alive(S.live, id, pose, pos, size, S.t, [camR.x, camR.z], o.flip); pose = L.p; } }
+  lastArm.R = pose.armR; lastArm.F = pose.foreR;
+  const p = {}, Q = L ? (d < size * 2.6 ? 96 : d < size * 6 ? 48 : 24) : 24; for (const k in pose) p[k] = typeof pose[k] === "number" ? Math.round(pose[k] * Q) / Q : pose[k];
   if (CLEAN && S.sunXY) p.sun = [(o.flip ? -1 : 1) * S.sunXY[0], S.sunXY[1]]; // face shade follows the sun, in steps so the redraws stay few
-  const size = o.size ?? 2, d = S.cam.position.distanceTo(V(pos[0], pos[1] + size * 0.6, pos[2])), s = d < size * 2.2 ? 2 : d < size * 6 ? 1 : 0.5;
+  const s = d < size * 2.2 ? 2 : d < size * 6 ? 1 : 0.5;
   const t = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? ""), 700, 1000, (g) => puppet(g, who, p), 12, s);
   S.blob(pos[0], o.ground ?? pos[1], pos[2], size * 0.3, 0.45);
-  return S.card(t, [pos[0], pos[1] - size * 0.035, pos[2]], size * 0.7, size, { flip: o.flip, rot: o.rot, yaw: o.yaw, color: o.color });
+  return S.card(t, [pos[0], pos[1] - size * 0.035 + (L?.dy ?? 0), pos[2]], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, color: o.color });
 };
 /** world offset of the right hand for a pose with the default lean (to attach props) */
 export const handAt = ({ armR = 0.18, foreR = 0.1 }, size = 2, back = false) => { const a = armR + foreR; return [((112 + Math.sin(armR) * 112 + Math.sin(a) * 136) / 1000) * size, ((965 - 505 - Math.cos(armR) * 112 - Math.cos(a) * 136) / 1000 - 0.035 + 0.035) * size]; };
@@ -329,7 +339,7 @@ export class Film {
     const R = a.shadow ?? 60, c = V(...(a.center ?? l)), dir = V(...env.dir).normalize(); this.S.lit.sun.value.copy(dir); this.S.lit.shade.value.set(env.shade ?? "#8f86b8"); this.sun.target.position.copy(c); this.sun.position.copy(c).addScaledVector(dir, 300); this.sun.target.updateMatrixWorld();
     const sc = this.sun.shadow.camera; sc.left = sc.bottom = -R; sc.right = sc.top = R; sc.near = 10; sc.far = 700; sc.updateProjectionMatrix(); this.sun.shadow.normalBias = R * 0.0016;
     this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff"); { const v = dir.clone().transformDirection(this.cam.matrixWorldInverse), A = Math.round(Math.atan2(Math.max(0.25, v.y), v.x) * 4 / Math.PI) * Math.PI / 4; this.S.sunXY = [+Math.cos(A).toFixed(2), +Math.sin(A).toFixed(2)]; }
-    this.sky(env, this.cam, t); this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
+    this.sky(env, this.cam, t); if (globalThis.LIVE && a.run) { this.S.live = record(this.S, a, t, dummy); this.S.cnt = new Map(); this.S.t = t; } this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
     if (CLEAN) this.post(a.focus ?? V(...p).distanceTo(V(...l)), a.near ?? V(...p).distanceTo(V(...l))); else this.r.render(this.scene, this.cam);
     g.globalCompositeOperation = "source-over"; g.filter = "none"; g.drawImage(this.r.domElement, 0, 0);
     // bloom: a small, contrast-boosted, blurred copy added back

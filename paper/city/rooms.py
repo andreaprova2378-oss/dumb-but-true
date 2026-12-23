@@ -49,3 +49,13 @@ for r in range(4):
     for x in np.arange(-4.8, 4.9, 1.2): g.box("wood", x, y + .42, z + .1, .72, .07, .6, "#c03a44"); g.box("wood", x, y + .49, z - .2, .72, .66, .08, "#c03a44"); [g.box("wood", x + a, y, z + b, .07, .42, .07, "#5a3020") for a in (-.3, .3) for b in (-.15, .35)]
 g.box("plain", 0, 0, 1.6, 2.2, .012, 13, "#a82a3c")
 A = g.arrays(); bake(A, 40, 2.4, .85, skip=("bulb",)); save(A, "hall.bin")
+# ---- embassy study (embassy.bin): panelled wall for the eagle at (0, 2.1, -3.3), desk with papers and tea, tall lamps
+g = Geo(); W, H, D = 5.2, 4.8, 3.6; shell(g, W, H, D, "#2f4a78", "#8a4e2c", "#6a3820"); [window(g, x, 1.3, -D + .06, 1.5, 2.7, "#bfe4ff") for x in (-3.3, 3.3)]; [curtain(g, x + s * 1.0, .5, -D + .3, .55, 3.9, "#c8902c") for x in (-3.3, 3.3) for s in (-1, 1)]
+for x in (-1.75, 1.75): g.box("wood", x, 1.14, -D + .12, .22, 3.3, .16, "#7a4428"); g.box("wood", x, 4.3, -D + .14, .34, .16, .22, "#e8b84a")
+g.poly("wood", [(-1.65, 1.14, -D + .09), (1.65, 1.14, -D + .09), (1.65, 4.44, -D + .09), (-1.65, 4.44, -D + .09)], "#3f8a80", tile=2.6, nv=(24, 24)); [g.box("wood", 0, y, -D + .1, 2.9, .06, .06, "#e8b84a") for y in (1.3, 4.1)]; [g.box("wood", s * 1.45, 1.3, -D + .1, .06, 2.86, .06, "#e8b84a") for s in (-1, 1)]
+g.cyl("plain", (0, 0, .4), (0, .015, .4), 3.1, "#8a2436", n=40); g.cyl("plain", (0, .015, .4), (0, .02, .4), 2.8, "#e0b050", n=40); g.cyl("plain", (0, .02, .4), (0, .026, .4), 2.65, "#6a1c2c", n=40)
+g.box("wood", 0, .82, .3, 2.7, .1, 1.3, "#8a4a28"); g.box("wood", 0, .12, .8, 2.5, .7, .08, "#6a3820"); [g.box("wood", x, .2, .86, .7, .52, .05, "#9a5a34") for x in (-.8, 0, .8)]; [g.box("wood", s * 1.18, 0, .3, .28, .82, 1.1, "#5e301a") for s in (-1, 1)]
+for k in range(14): g.box("plain", -.75 + R.uniform(-.03, .03), .92 + .014 * k, .3 + R.uniform(-.03, .03), .42, .012, .56, R.choice(["#fffaf0", "#f0e6d4", "#fff3d8"]))
+g.cyl("plain", (.75, .92, .35), (.75, .94, .35), .13, "#fffaf0", n=20); g.cyl("plain", (.75, .94, .35), (.75, 1.05, .35), .055, "#4f82c0", .075, n=18); g.cyl("metal", (0, .92, .5), (0, .95, .5), .12, "#e8b84a", n=18); g.cyl("metal", (0, .95, .5), (0, 1.0, .5), .05, "#e8b84a", n=14)
+for x in (-1.12, 1.15): g.cyl("metal", (x, .92, .1), (x, .97, .1), .1, "#e8b84a", n=16); g.cyl("metal", (x, .97, .1), (x, 1.35, .1), .018, "#e8b84a", n=8); g.cyl("plain", (x, 1.33, .1), (x, 1.52, .1), .2, "#2f8a5a", .11, n=20)
+A = g.arrays(); bake(A, 40, 2.2, .85, skip=("bulb",)); save(A, "embassy.bin")

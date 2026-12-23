@@ -48,4 +48,4 @@ personaggi 7,0/8,4 - mondo 6,4/8,7 - luce 7,2/8,8 - veicoli 5,8/8,7 - inquadratu
 Impronte vocali: Rick con Rick 0,94-0,97; la piu' vicina di 290 voci del catalogo ElevenLabs e' "Mark - Normal" (WTUK291rZZ9CLPCiFTfh) 0,58: NON e' la stessa persona. Il canale dice che la voce e' di Rick; che sia AI non e' confermato (ovideo.io/resources/does-ricks-clips-use-ai). Non si clona.
 
 ## Rifare i modelli in una sessione nuova
-I file .bin non sono nel repo. `cd paper/city && for f in cars props garage rooms city; do python3 $f.py; done` (serve bpy, circa 1 minuto).
+I file .bin non sono nel repo. `cd paper/city && for f in cars props garage rooms eagle city; do python3 $f.py; done` (serve bpy, circa 1 minuto).

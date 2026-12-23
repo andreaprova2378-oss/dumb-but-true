@@ -12,6 +12,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
 | 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
 | 26/12 ore 13:30 | [He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦](#lemon) |
+| 26/12 ore 16:30 | [They Parked a Car on the Roof Overnight](#roof) |
 | 26/12 ore 19:30 | [He Won the Olympic Marathon. By Car. 🚗🏃](#marathon) |
 | 26/12 ore 22:30 | [This Monkey Had a Real Railway Job 🐒🚂](#jack) |
 | 27/12 ore 13:30 | [Your Mom Lied to You About Carrots 🥕👀](#carrots) |
@@ -262,6 +263,36 @@ True story from 1995. (The dialogue is ours.)
 Tag
 ```
 dumbest criminal, lemon juice robber, bank robbery, dunning kruger, i wore the juice, true story, funny story, weird story, psychology, animation
+```
+
+---
+
+<a name="roof"></a>
+
+## 26/12 ore 16:30
+### They Parked a Car on the Roof Overnight
+
+<img src="img/roof.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-23-roof.mp4)**
+
+Titolo
+```
+They Parked a Car on the Roof Overnight
+```
+Descrizione
+```
+Seventy feet up. No ramp. No road. And the cat never even moved. 🚗
+Based on a real prank: in June 1958, twelve Cambridge engineering students lifted an Austin Seven onto the roof of the Senate House in about three hours. They told passing rowers it was a balloon. It took days to get it down. The hanging policeman, the couch and the cat are ours.
+Did you spot the cat in the last scene? 🐈
+#shorts #animation #history
+```
+Tag
+```
+cambridge car prank, senate house car, 1958 prank, austin seven roof, student prank, engineering prank, animated story, funny animation, cartoon history, dumb but true
+
+FIRST COMMENT (pin it)
+The cat was on that car the whole time 🐈 Would you have believed "it's a balloon"?
 ```
 
 ---

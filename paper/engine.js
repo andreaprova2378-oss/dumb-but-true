@@ -169,7 +169,8 @@ export const puppet = (g, o, p) => {
   const st = o.stick ?? STICK, top = o.topCol, skin = st ? o.tint ?? "#fffaf0" : o.skin, dark = mixc(skin, "#7a2a3a", 0.35);
   const L = step === null ? [0, 0] : [Math.max(0, Math.sin(step)) * 46, Math.max(0, -Math.sin(step)) * 46], sx = step === null ? 0 : Math.cos(step) * 34;
   // legs
-  if (o.noLegs) ; else if (st) [[-46, L[0], sx], [46, L[1], -sx]].forEach(([x, up, dx]) => { g.beginPath(); g.moveTo(350 + x * 0.7, 700); g.quadraticCurveTo(350 + x + dx * 0.3 + Math.sign(x) * 8, 820 - up * 0.6, 350 + x + dx, 938 - up); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, 350 + x + dx + Math.sign(x) * 14, 942 - up, 34, 17); ink(g, LINE, 0); });
+  if (o.noLegs) ; else if (st && p.cross) for (const d of [1, -1]) { g.beginPath(); g.moveTo(350 - d * 32, 700); g.quadraticCurveTo(350 - d * 60, 800, 350 + d * 20, 806); g.quadraticCurveTo(350 + d * 70, 812, 350 + d * 74, 880); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, 350 + d * 92, 888, 34, 17); ink(g, LINE, 0); } // sitting in the air, legs crossed
+  else if (st) [[-46, L[0], sx], [46, L[1], -sx]].forEach(([x, up, dx]) => { g.beginPath(); g.moveTo(350 + x * 0.7, 700); g.quadraticCurveTo(350 + x + dx * 0.3 + Math.sign(x) * 8, 820 - up * 0.6, 350 + x + dx, 938 - up); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, 350 + x + dx + Math.sign(x) * 14, 942 - up, 34, 17); ink(g, LINE, 0); });
   else if (!o.robe) [[-58, L[0], sx], [58, L[1], -sx]].forEach(([x, up, dx]) => {
     g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x + dx, 925 - up); g.strokeStyle = LINE; g.lineWidth = 86; g.stroke(); g.strokeStyle = o.shorts ? skin : o.pants; g.lineWidth = 68; g.stroke();
     if (o.shorts) { g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x * 0.88 + dx * 0.45, 822 - up * 0.45); g.strokeStyle = LINE; g.lineWidth = 104; g.stroke(); g.strokeStyle = o.shorts; g.lineWidth = 86; g.stroke(); }

@@ -215,6 +215,7 @@ def _chute(cols, hole):
     for k in range(12): a = 6.2832 * k / 12; rope([(q * math.cos(a), q * math.sin(a), z), (0.16 * math.cos(a), 0.16 * math.sin(a), 1.35)], 0.011, r)
     if hole: h = 1.75 * math.sin(1.5 * hole); hz = 3.4 - 1.25 * (1 - math.cos(1.5 * hole)); rope([(h * (1 + 0.07 * (k % 2)) * math.cos(k * 0.2618), h * (1 + 0.07 * (k % 2)) * math.sin(k * 0.2618), hz) for k in range(25)], 0.03, W("hem", "#fffaf0"))
 def chute_hole(): _chute([("#d8432f", "#ec6548"), ("#fff1d0", "#ffe2ac")], 0.2)
+def chute_red(): _chute([("#d8432f", "#ec6548"), ("#fff1d0", "#ffe2ac")], 0.0)
 def chute_full(): _chute([("#2f5ec0", "#4f82e0"), ("#ffc83c", "#ffdc70")], 0.0)
 def square():
     """town square: cobbles, a ring of houses open to -y, town hall with clock, bandstand rail, bunting"""

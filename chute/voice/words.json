@@ -1,0 +1,1157 @@
+[
+ {
+  "word": "The",
+  "start": 0.02,
+  "end": 0.07
+ },
+ {
+  "word": "night",
+  "start": 0.08,
+  "end": 0.26
+ },
+ {
+  "word": "before",
+  "start": 0.28,
+  "end": 0.54
+ },
+ {
+  "word": "the",
+  "start": 0.56,
+  "end": 0.66
+ },
+ {
+  "word": "big",
+  "start": 0.68,
+  "end": 0.94
+ },
+ {
+  "word": "jump,",
+  "start": 0.96,
+  "end": 1.3
+ },
+ {
+  "word": "he",
+  "start": 1.32,
+  "end": 1.46
+ },
+ {
+  "word": "climbed",
+  "start": 1.48,
+  "end": 1.9
+ },
+ {
+  "word": "up",
+  "start": 1.92,
+  "end": 2.06
+ },
+ {
+  "word": "on",
+  "start": 2.08,
+  "end": 2.18
+ },
+ {
+  "word": "his",
+  "start": 2.2,
+  "end": 2.34
+ },
+ {
+  "word": "own",
+  "start": 2.36,
+  "end": 2.58
+ },
+ {
+  "word": "parachute",
+  "start": 2.6,
+  "end": 3.14
+ },
+ {
+  "word": "and",
+  "start": 3.16,
+  "end": 3.3
+ },
+ {
+  "word": "cut",
+  "start": 3.32,
+  "end": 3.5
+ },
+ {
+  "word": "a",
+  "start": 3.52,
+  "end": 3.62
+ },
+ {
+  "word": "hole",
+  "start": 3.64,
+  "end": 3.9
+ },
+ {
+  "word": "in",
+  "start": 3.92,
+  "end": 4.1
+ },
+ {
+  "word": "it.",
+  "start": 4.12,
+  "end": 4.243
+ },
+ {
+  "word": "The",
+  "start": 4.443,
+  "end": 4.493
+ },
+ {
+  "word": "whole",
+  "start": 4.503,
+  "end": 4.723
+ },
+ {
+  "word": "town",
+  "start": 4.743,
+  "end": 5.083
+ },
+ {
+  "word": "already",
+  "start": 5.103,
+  "end": 5.523
+ },
+ {
+  "word": "had",
+  "start": 5.543,
+  "end": 5.723
+ },
+ {
+  "word": "tickets,",
+  "start": 5.743,
+  "end": 6.203
+ },
+ {
+  "word": "and",
+  "start": 6.223,
+  "end": 6.323
+ },
+ {
+  "word": "nobody",
+  "start": 6.343,
+  "end": 6.843
+ },
+ {
+  "word": "was",
+  "start": 6.863,
+  "end": 7.043
+ },
+ {
+  "word": "coming",
+  "start": 7.063,
+  "end": 7.323
+ },
+ {
+  "word": "to",
+  "start": 7.343,
+  "end": 7.483
+ },
+ {
+  "word": "see",
+  "start": 7.503,
+  "end": 7.683
+ },
+ {
+  "word": "him",
+  "start": 7.703,
+  "end": 7.883
+ },
+ {
+  "word": "fly,",
+  "start": 7.903,
+  "end": 8.283
+ },
+ {
+  "word": "they",
+  "start": 8.303,
+  "end": 8.443
+ },
+ {
+  "word": "were",
+  "start": 8.463,
+  "end": 8.603
+ },
+ {
+  "word": "coming",
+  "start": 8.623,
+  "end": 8.883
+ },
+ {
+  "word": "to",
+  "start": 8.903,
+  "end": 9.043
+ },
+ {
+  "word": "see",
+  "start": 9.063,
+  "end": 9.243
+ },
+ {
+  "word": "him",
+  "start": 9.263,
+  "end": 9.483
+ },
+ {
+  "word": "swing,",
+  "start": 9.503,
+  "end": 9.883
+ },
+ {
+  "word": "because",
+  "start": 9.903,
+  "end": 10.283
+ },
+ {
+  "word": "every",
+  "start": 10.303,
+  "end": 10.563
+ },
+ {
+  "word": "time",
+  "start": 10.583,
+  "end": 10.843
+ },
+ {
+  "word": "he",
+  "start": 10.863,
+  "end": 11.083
+ },
+ {
+  "word": "jumped,",
+  "start": 11.103,
+  "end": 11.483
+ },
+ {
+  "word": "the",
+  "start": 11.503,
+  "end": 11.683
+ },
+ {
+  "word": "thing",
+  "start": 11.703,
+  "end": 11.963
+ },
+ {
+  "word": "rocked",
+  "start": 11.983,
+  "end": 12.363
+ },
+ {
+  "word": "from",
+  "start": 12.383,
+  "end": 12.603
+ },
+ {
+  "word": "side",
+  "start": 12.623,
+  "end": 12.843
+ },
+ {
+  "word": "to",
+  "start": 12.863,
+  "end": 13.083
+ },
+ {
+  "word": "side",
+  "start": 13.103,
+  "end": 13.403
+ },
+ {
+  "word": "like",
+  "start": 13.423,
+  "end": 13.563
+ },
+ {
+  "word": "a",
+  "start": 13.583,
+  "end": 13.723
+ },
+ {
+  "word": "bell,",
+  "start": 13.743,
+  "end": 14.083
+ },
+ {
+  "word": "harder",
+  "start": 14.103,
+  "end": 14.483
+ },
+ {
+  "word": "and",
+  "start": 14.503,
+  "end": 14.683
+ },
+ {
+  "word": "harder,",
+  "start": 14.703,
+  "end": 15.083
+ },
+ {
+  "word": "all",
+  "start": 15.103,
+  "end": 15.283
+ },
+ {
+  "word": "the",
+  "start": 15.303,
+  "end": 15.483
+ },
+ {
+  "word": "way",
+  "start": 15.503,
+  "end": 15.763
+ },
+ {
+  "word": "down.",
+  "start": 15.783,
+  "end": 16.099
+ },
+ {
+  "word": "Last",
+  "start": 16.299,
+  "end": 16.419
+ },
+ {
+  "word": "time",
+  "start": 16.439,
+  "end": 16.619
+ },
+ {
+  "word": "he",
+  "start": 16.639,
+  "end": 16.779
+ },
+ {
+  "word": "threw",
+  "start": 16.799,
+  "end": 16.979
+ },
+ {
+  "word": "up",
+  "start": 16.999,
+  "end": 17.179
+ },
+ {
+  "word": "on",
+  "start": 17.199,
+  "end": 17.259
+ },
+ {
+  "word": "the",
+  "start": 17.279,
+  "end": 17.419
+ },
+ {
+  "word": "mayor.",
+  "start": 17.439,
+  "end": 17.791
+ },
+ {
+  "word": "So",
+  "start": 17.991,
+  "end": 18.071
+ },
+ {
+  "word": "his",
+  "start": 18.091,
+  "end": 18.191
+ },
+ {
+  "word": "rival",
+  "start": 18.211,
+  "end": 18.591
+ },
+ {
+  "word": "sews",
+  "start": 18.611,
+  "end": 18.911
+ },
+ {
+  "word": "a",
+  "start": 18.931,
+  "end": 19.031
+ },
+ {
+  "word": "better",
+  "start": 19.051,
+  "end": 19.311
+ },
+ {
+  "word": "one,",
+  "start": 19.331,
+  "end": 19.511
+ },
+ {
+  "word": "twice",
+  "start": 19.531,
+  "end": 19.871
+ },
+ {
+  "word": "as",
+  "start": 19.891,
+  "end": 20.071
+ },
+ {
+  "word": "thick,",
+  "start": 20.091,
+  "end": 20.391
+ },
+ {
+  "word": "not",
+  "start": 20.411,
+  "end": 20.631
+ },
+ {
+  "word": "a",
+  "start": 20.651,
+  "end": 20.751
+ },
+ {
+  "word": "single",
+  "start": 20.771,
+  "end": 21.151
+ },
+ {
+  "word": "gap,",
+  "start": 21.171,
+  "end": 21.471
+ },
+ {
+  "word": "you",
+  "start": 21.491,
+  "end": 21.631
+ },
+ {
+  "word": "could",
+  "start": 21.651,
+  "end": 21.831
+ },
+ {
+  "word": "carry",
+  "start": 21.851,
+  "end": 22.111
+ },
+ {
+  "word": "soup",
+  "start": 22.131,
+  "end": 22.431
+ },
+ {
+  "word": "in",
+  "start": 22.451,
+  "end": 22.631
+ },
+ {
+  "word": "it.",
+  "start": 22.651,
+  "end": 22.734
+ },
+ {
+  "word": "They",
+  "start": 22.934,
+  "end": 22.984
+ },
+ {
+  "word": "go",
+  "start": 22.934,
+  "end": 23.134
+ },
+ {
+  "word": "up",
+  "start": 23.154,
+  "end": 23.294
+ },
+ {
+  "word": "in",
+  "start": 23.314,
+  "end": 23.454
+ },
+ {
+  "word": "two",
+  "start": 23.474,
+  "end": 23.694
+ },
+ {
+  "word": "balloons,",
+  "start": 23.714,
+  "end": 24.414
+ },
+ {
+  "word": "side",
+  "start": 24.434,
+  "end": 24.774
+ },
+ {
+  "word": "by",
+  "start": 24.794,
+  "end": 25.054
+ },
+ {
+  "word": "side,",
+  "start": 25.074,
+  "end": 25.374
+ },
+ {
+  "word": "and",
+  "start": 25.394,
+  "end": 25.534
+ },
+ {
+  "word": "the",
+  "start": 25.554,
+  "end": 25.654
+ },
+ {
+  "word": "rival",
+  "start": 25.674,
+  "end": 26.094
+ },
+ {
+  "word": "looks",
+  "start": 26.114,
+  "end": 26.374
+ },
+ {
+  "word": "across,",
+  "start": 26.394,
+  "end": 26.934
+ },
+ {
+  "word": "sees",
+  "start": 26.954,
+  "end": 27.294
+ },
+ {
+  "word": "the",
+  "start": 27.314,
+  "end": 27.454
+ },
+ {
+  "word": "sky",
+  "start": 27.474,
+  "end": 27.854
+ },
+ {
+  "word": "shining",
+  "start": 27.874,
+  "end": 28.334
+ },
+ {
+  "word": "through",
+  "start": 28.354,
+  "end": 28.574
+ },
+ {
+  "word": "that",
+  "start": 28.594,
+  "end": 28.774
+ },
+ {
+  "word": "hole,",
+  "start": 28.794,
+  "end": 29.014
+ },
+ {
+  "word": "and",
+  "start": 29.034,
+  "end": 29.214
+ },
+ {
+  "word": "waves",
+  "start": 29.234,
+  "end": 29.581
+ },
+ {
+  "word": "goodbye",
+  "start": 29.601,
+  "end": 30.094
+ },
+ {
+  "word": "to",
+  "start": 30.114,
+  "end": 30.294
+ },
+ {
+  "word": "him.",
+  "start": 30.314,
+  "end": 30.51
+ },
+ {
+  "word": "Then",
+  "start": 30.71,
+  "end": 30.76
+ },
+ {
+  "word": "they",
+  "start": 30.73,
+  "end": 30.87
+ },
+ {
+  "word": "both",
+  "start": 30.89,
+  "end": 31.11
+ },
+ {
+  "word": "cut",
+  "start": 31.13,
+  "end": 31.31
+ },
+ {
+  "word": "the",
+  "start": 31.33,
+  "end": 31.43
+ },
+ {
+  "word": "rope.",
+  "start": 31.45,
+  "end": 31.787
+ },
+ {
+  "word": "The",
+  "start": 31.987,
+  "end": 32.037
+ },
+ {
+  "word": "perfect",
+  "start": 32.007,
+  "end": 32.467
+ },
+ {
+  "word": "one",
+  "start": 32.487,
+  "end": 32.707
+ },
+ {
+  "word": "opens",
+  "start": 32.727,
+  "end": 33.107
+ },
+ {
+  "word": "like",
+  "start": 33.127,
+  "end": 33.267
+ },
+ {
+  "word": "a",
+  "start": 33.287,
+  "end": 33.427
+ },
+ {
+  "word": "flower,",
+  "start": 33.447,
+  "end": 33.867
+ },
+ {
+  "word": "and",
+  "start": 33.887,
+  "end": 34.022
+ },
+ {
+  "word": "it's",
+  "start": 34.042,
+  "end": 34.227
+ },
+ {
+  "word": "beautiful,",
+  "start": 34.247,
+  "end": 34.907
+ },
+ {
+  "word": "right",
+  "start": 34.927,
+  "end": 35.187
+ },
+ {
+  "word": "up",
+  "start": 35.207,
+  "end": 35.347
+ },
+ {
+  "word": "until",
+  "start": 35.367,
+  "end": 35.627
+ },
+ {
+  "word": "it",
+  "start": 35.647,
+  "end": 35.787
+ },
+ {
+  "word": "tips.",
+  "start": 35.807,
+  "end": 36.208
+ },
+ {
+  "word": "All",
+  "start": 36.408,
+  "end": 36.458
+ },
+ {
+  "word": "that",
+  "start": 36.408,
+  "end": 36.728
+ },
+ {
+  "word": "air",
+  "start": 36.748,
+  "end": 37.008
+ },
+ {
+  "word": "is",
+  "start": 37.028,
+  "end": 37.208
+ },
+ {
+  "word": "stuck",
+  "start": 37.228,
+  "end": 37.488
+ },
+ {
+  "word": "under",
+  "start": 37.508,
+  "end": 37.768
+ },
+ {
+  "word": "there,",
+  "start": 37.788,
+  "end": 37.928
+ },
+ {
+  "word": "so",
+  "start": 37.948,
+  "end": 38.128
+ },
+ {
+  "word": "it",
+  "start": 38.148,
+  "end": 38.248
+ },
+ {
+  "word": "spills",
+  "start": 38.268,
+  "end": 38.688
+ },
+ {
+  "word": "out",
+  "start": 38.708,
+  "end": 38.928
+ },
+ {
+  "word": "on",
+  "start": 38.948,
+  "end": 39.008
+ },
+ {
+  "word": "the",
+  "start": 39.028,
+  "end": 39.128
+ },
+ {
+  "word": "left",
+  "start": 39.148,
+  "end": 39.408
+ },
+ {
+  "word": "and",
+  "start": 39.428,
+  "end": 39.568
+ },
+ {
+  "word": "throws",
+  "start": 39.588,
+  "end": 39.968
+ },
+ {
+  "word": "him",
+  "start": 39.988,
+  "end": 40.128
+ },
+ {
+  "word": "to",
+  "start": 40.148,
+  "end": 40.288
+ },
+ {
+  "word": "the",
+  "start": 40.308,
+  "end": 40.408
+ },
+ {
+  "word": "right,",
+  "start": 40.428,
+  "end": 40.688
+ },
+ {
+  "word": "and",
+  "start": 40.708,
+  "end": 40.888
+ },
+ {
+  "word": "then",
+  "start": 40.908,
+  "end": 41.048
+ },
+ {
+  "word": "it",
+  "start": 41.068,
+  "end": 41.208
+ },
+ {
+  "word": "spills",
+  "start": 41.228,
+  "end": 41.688
+ },
+ {
+  "word": "out",
+  "start": 41.708,
+  "end": 41.888
+ },
+ {
+  "word": "on",
+  "start": 41.908,
+  "end": 42.008
+ },
+ {
+  "word": "the",
+  "start": 42.028,
+  "end": 42.128
+ },
+ {
+  "word": "right",
+  "start": 42.148,
+  "end": 42.368
+ },
+ {
+  "word": "and",
+  "start": 42.388,
+  "end": 42.528
+ },
+ {
+  "word": "throws",
+  "start": 42.548,
+  "end": 42.928
+ },
+ {
+  "word": "him",
+  "start": 42.948,
+  "end": 43.168
+ },
+ {
+  "word": "back.",
+  "start": 43.188,
+  "end": 43.418
+ },
+ {
+  "word": "But",
+  "start": 43.618,
+  "end": 43.668
+ },
+ {
+  "word": "under",
+  "start": 43.678,
+  "end": 43.858
+ },
+ {
+  "word": "the",
+  "start": 43.878,
+  "end": 44.018
+ },
+ {
+  "word": "other",
+  "start": 44.038,
+  "end": 44.218
+ },
+ {
+  "word": "one",
+  "start": 44.238,
+  "end": 44.378
+ },
+ {
+  "word": "the",
+  "start": 44.398,
+  "end": 44.578
+ },
+ {
+  "word": "air",
+  "start": 44.598,
+  "end": 44.818
+ },
+ {
+  "word": "has",
+  "start": 44.838,
+  "end": 45.018
+ },
+ {
+  "word": "found",
+  "start": 45.038,
+  "end": 45.258
+ },
+ {
+  "word": "a",
+  "start": 45.278,
+  "end": 45.418
+ },
+ {
+  "word": "door,",
+  "start": 45.438,
+  "end": 45.818
+ },
+ {
+  "word": "straight",
+  "start": 45.838,
+  "end": 46.218
+ },
+ {
+  "word": "up",
+  "start": 46.238,
+  "end": 46.418
+ },
+ {
+  "word": "through",
+  "start": 46.438,
+  "end": 46.578
+ },
+ {
+  "word": "the",
+  "start": 46.598,
+  "end": 46.698
+ },
+ {
+  "word": "middle,",
+  "start": 46.718,
+  "end": 47.018
+ },
+ {
+  "word": "so",
+  "start": 47.038,
+  "end": 47.178
+ },
+ {
+  "word": "it",
+  "start": 47.198,
+  "end": 47.338
+ },
+ {
+  "word": "just",
+  "start": 47.358,
+  "end": 47.618
+ },
+ {
+  "word": "leaves.",
+  "start": 47.638,
+  "end": 48.158
+ },
+ {
+  "word": "And",
+  "start": 48.358,
+  "end": 48.408
+ },
+ {
+  "word": "the",
+  "start": 48.377,
+  "end": 48.477
+ },
+ {
+  "word": "man",
+  "start": 48.497,
+  "end": 48.677
+ },
+ {
+  "word": "with",
+  "start": 48.697,
+  "end": 48.877
+ },
+ {
+  "word": "the",
+  "start": 48.897,
+  "end": 49.037
+ },
+ {
+  "word": "hole",
+  "start": 49.057,
+  "end": 49.398
+ },
+ {
+  "word": "comes",
+  "start": 49.418,
+  "end": 49.758
+ },
+ {
+  "word": "down",
+  "start": 49.778,
+  "end": 50.037
+ },
+ {
+  "word": "as",
+  "start": 50.057,
+  "end": 50.197
+ },
+ {
+  "word": "steady",
+  "start": 50.217,
+  "end": 50.597
+ },
+ {
+  "word": "as",
+  "start": 50.617,
+  "end": 50.758
+ },
+ {
+  "word": "an",
+  "start": 50.778,
+  "end": 50.877
+ },
+ {
+  "word": "elevator,",
+  "start": 50.897,
+  "end": 51.437
+ },
+ {
+  "word": "with",
+  "start": 51.457,
+  "end": 51.557
+ },
+ {
+  "word": "his",
+  "start": 51.577,
+  "end": 51.758
+ },
+ {
+  "word": "legs",
+  "start": 51.778,
+  "end": 52.117
+ },
+ {
+  "word": "crossed,",
+  "start": 52.137,
+  "end": 52.638
+ },
+ {
+  "word": "reading",
+  "start": 52.658,
+  "end": 53.037
+ },
+ {
+  "word": "the",
+  "start": 53.057,
+  "end": 53.238
+ },
+ {
+  "word": "paper.",
+  "start": 53.258,
+  "end": 53.626
+ },
+ {
+  "word": "Behind",
+  "start": 53.826,
+  "end": 54.105
+ },
+ {
+  "word": "him",
+  "start": 54.125,
+  "end": 54.306
+ },
+ {
+  "word": "the",
+  "start": 54.326,
+  "end": 54.465
+ },
+ {
+  "word": "whole",
+  "start": 54.485,
+  "end": 54.746
+ },
+ {
+  "word": "town",
+  "start": 54.766,
+  "end": 55.145
+ },
+ {
+  "word": "is",
+  "start": 55.165,
+  "end": 55.345
+ },
+ {
+  "word": "slowly",
+  "start": 55.365,
+  "end": 55.825
+ },
+ {
+  "word": "turning",
+  "start": 55.845,
+  "end": 56.226
+ },
+ {
+  "word": "their",
+  "start": 56.246,
+  "end": 56.425
+ },
+ {
+  "word": "heads,",
+  "start": 56.445,
+  "end": 56.825
+ },
+ {
+  "word": "left,",
+  "start": 56.845,
+  "end": 57.226
+ },
+ {
+  "word": "then",
+  "start": 57.246,
+  "end": 57.545
+ },
+ {
+  "word": "right,",
+  "start": 57.565,
+  "end": 57.945
+ },
+ {
+  "word": "then",
+  "start": 57.965,
+  "end": 58.186
+ },
+ {
+  "word": "left,",
+  "start": 58.206,
+  "end": 58.585
+ },
+ {
+  "word": "and",
+  "start": 58.605,
+  "end": 58.706
+ },
+ {
+  "word": "the",
+  "start": 58.726,
+  "end": 58.865
+ },
+ {
+  "word": "mayor",
+  "start": 58.885,
+  "end": 59.186
+ },
+ {
+  "word": "is",
+  "start": 59.206,
+  "end": 59.385
+ },
+ {
+  "word": "opening",
+  "start": 59.405,
+  "end": 59.746
+ },
+ {
+  "word": "an",
+  "start": 59.766,
+  "end": 59.905
+ },
+ {
+  "word": "umbrella.",
+  "start": 59.925,
+  "end": 60.435
+ }
+]

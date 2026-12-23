@@ -51,3 +51,9 @@ Golf 8,1 · paracadute 8,0 · guanti 7,8 · lotteria 7,0 · muro 6,6. Testi poi 
 - **Ordine di uscita consigliato: golf, lotteria, paracadute, guanti, muro.** Tre su cinque sono "il brutto vince": mai uno dopo l'altro.
 - Lunghezza: 215-235 parole = circa 65 s al passo di Rick (3,5 parole al secondo). Da ascoltare: se Sebastian corre, tagliare a 200.
 - Il paracadute e il muro hanno l'aiuto della fisica vera; la gara, il sindaco e i fratelli sono inventati: "inspired by", non #truestory.
+
+## Film golf a fotogrammi (03:40-04:20)
+- Primo giudizio 6,3, dopo le correzioni un ALTRO giudice 5,8: giudici diversi non si confrontano. Da ora lo stesso agente giudica prima e dopo, oppure si guardano solo i difetti.
+- Difetti veri trovati grazie a loro: lo shopping non si capiva (ora un quadro per oggetto, che cade sulla parola), il martello dall'alto era illeggibile (ora di lato, ad altezza banco), 13 secondi di schema senza personaggi (ora i due uomini stanno IN PIEDI sulle palle), finale senza vittima (ora il ricco paga il dollaro).
+- **Regole:** ogni nome della frase = un oggetto grande nel quadro proprio su quella parola; mai piu' di 3 secondi di schema senza una faccia che reagisce; un colpo si riprende di lato.
+- Tagli netti: 9 nel film, contro 1-3 di Rick. Scelta voluta per lo shopping e il finale; da verificare con la ritenzione.

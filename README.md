@@ -5,6 +5,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | Quando | Video |
 |---|---|
 | 24/12 ore 13:30 | [This Army School Had a RIOT Over Eggnog 🥛🎄](#eggnog) |
+| 24/12 ore 16:30 | [The Empty Window That Stopped a City](#window) |
 | 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
 | 25/12 ore 13:30 | [Two Armies Stopped a War for Christmas 🎄⚽](#truce) |
 | 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
@@ -63,6 +64,33 @@ True story: the Eggnog Riot at West Point. (The dialogue is ours.)
 Tag
 ```
 eggnog riot, west point, christmas history, weird history, true story, history shorts, christmas story, funny history, 1826, animation
+```
+
+---
+
+<a name="window"></a>
+
+## 24/12 ore 16:30
+### The Empty Window That Stopped a City
+
+<img src="img/window.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-23-window.mp4)**
+
+Titolo
+```
+The Empty Window That Stopped a City
+```
+Descrizione
+```
+He stopped, looked up at an empty window... and the whole street looked up with him. 👀
+Inspired by a real street experiment from 1968 (Milgram, Bickman and Berkowitz): when one person stared up at a window, 42% of the people walking by looked up too. With fifteen people it was 86%. And yes, they were filmed from that same window. The rest of the story is told with a lot of imagination.
+How many times did you see the cat? 🐈
+#shorts #animation #psychology
+```
+Tag
+```
+social proof, psychology facts, crowd psychology, street experiment, milgram experiment, animated story, funny animation, cartoon story, why people follow the crowd, dumb but true
 ```
 
 ---

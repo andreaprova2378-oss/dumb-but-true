@@ -15,7 +15,7 @@ export const hh = (i, s = 0) => { const v = Math.sin(i * 127.1 + s * 311.7) * 43
 export const mixc = (a, b, t) => "#" + new THREE.Color(a).convertLinearToSRGB().lerp(new THREE.Color(b).convertLinearToSRGB(), t).convertSRGBToLinear().getHexString();
 /** clean look (no paper: no grain, no edges, no white sticker border, whip transitions): a video imports ../clean.js before the engine */
 const CLEAN = !!globalThis.CLEAN;
-export const LINE = CLEAN ? "#1c1220" : "#40263a";
+export let LINE = CLEAN ? "#1c1220" : "#40263a";
 
 // ---------------- canvas textures ----------------
 const texs = new Map(), inFrame = new Set(); // inFrame: puppets drawn in this frame
@@ -162,14 +162,19 @@ const ell = (g, x, y, a, b, rot = 0, s = 0, e = 7) => { g.beginPath(); g.ellipse
 /** fill with a hard shadow down-right: together with the stroke the line is thin top-left and thick bottom-right, like a brush */
 export const fillInk = (g, fill, k) => { g.fillStyle = fill; if (CLEAN && k) { const m = g.getTransform(); g.shadowColor = LINE; g.shadowOffsetX = k * Math.hypot(m.a, m.b); g.shadowOffsetY = k * 1.35 * Math.hypot(m.a, m.b); } g.fill(); g.shadowColor = "transparent"; g.shadowOffsetX = g.shadowOffsetY = 0; };
 const ink = (g, fill, lw = 9) => { if (fill) fillInk(g, fill, lw >= 7 ? lw * 1.05 : 0); if (lw) { g.strokeStyle = LINE; g.lineWidth = lw; g.stroke(); } };
-let STICK = false, UP = 1; // UP = size of head and body above the hips: 0.86 gives legs 35% of the height (it was 26%, Rick about 40%)
+let STICK = false, HAND = false, UP = 1; // UP = size of head and body above the hips: 0.86 gives legs 35% of the height (it was 26%, Rick about 40%)
 const upY = (y) => 122 + (y - 122) * UP;
 /** "puppet" (our paper people) or "stick" (stickman: round white head, line limbs). Call once at the top of a video. */
 /** long: longer legs, people who stand still stand still (live.js). Films before "roof" were posed on the short legs: do not add it there */
-export const setCast = (style, long) => { STICK = style === "stick"; UP = long ? 0.86 : 1; globalThis.CALM = !!long; };
+export const setCast = (style, long) => { STICK = style === "stick"; UP = long === 2 ? 0.75 : long ? 0.86 : 1; HAND = long === 2; if (HAND) LINE = "#000000"; globalThis.CALM = !!long; };
 /** o = who (skin, top, topCol, pants, hair, hairCol, glasses, moustache, old, scarf...), p = pose. 700 x 1000 units, soles at y 965. */
 const btn = (g, x, y, c = "#ffe9b0", r = 9) => { ell(g, x, y, r, r); ink(g, c, 5); }, seam = (g, pts, w = 6, c = "rgba(30,10,40,.55)") => { g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.strokeStyle = c; g.lineWidth = w; g.stroke(); };
 const collar = (g, c) => { for (const s of [-1, 1]) { g.beginPath(); g.moveTo(350, 482); g.lineTo(350 + s * 66, 430); g.lineTo(350 + s * 84, 474); g.lineTo(350 + s * 34, 520); g.closePath(); ink(g, c, 7); } };
+/** head drawn by hand (setCast("stick", 2)): slightly crooked, line thick on one side and thin on the other; who = same head in every frame */
+const handHead = (g, id, skin) => {
+  let h = 7; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) % 997; const a = h % 7, b = h % 5, th = 0.75 + 0.35 * Math.sin(h); // thick side: low right, a little different for each
+  const loop = (cut) => { g.beginPath(); for (let k = 0; k <= 72; k++) { const t = k * Math.PI / 36, R = 178 * (1 + 0.028 * Math.sin(2 * t + a) + 0.018 * Math.sin(3 * t + b)) - (cut ? 7 + 17 * (0.5 + 0.5 * Math.cos(t - th)) ** 1.5 : 0); g.lineTo(350 + R * Math.cos(t), 289 + R * 0.985 * Math.sin(t)); } g.closePath(); };
+  loop(0); g.fillStyle = LINE; g.fill(); loop(1); ink(g, skin, 0); };
 /** clothes drawn on the torso (x 238-462, y 440-bot, already clipped): one per job, so people are told apart by the body too. trim = second colour */
 const WARD = {
   shirt: (g, o, b) => { seam(g, [[350, 500], [350, b]]); for (let k = 0; k < 3; k++) btn(g, 350, 560 + k * 58, "#fffaf0", 7); rr(g, 384, 548, 52, 56, 8); ink(g, null, 6); collar(g, o.trim ?? mixc(o.topCol, "#ffffff", 0.35)); },
@@ -187,7 +192,7 @@ export const puppet = (g, o, p) => {
   const L = step === null ? [0, 0] : [Math.max(0, Math.sin(step)) * 46, Math.max(0, -Math.sin(step)) * 46], sx = step === null ? 0 : Math.cos(step) * (p.stride ?? 34);
   // legs
   if (o.noLegs) ; else if (st && p.cross) for (const d of [1, -1]) { g.beginPath(); g.moveTo(350 - d * 32, 700); g.quadraticCurveTo(350 - d * 60, 800, 350 + d * 20, 806); g.quadraticCurveTo(350 + d * 70, 812, 350 + d * 74, 880); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, 350 + d * 92, 888, 34, 17); ink(g, LINE, 0); } // sitting in the air, legs crossed
-  else if (st) [[-46, L[0], sx], [46, L[1], -sx]].forEach(([x, up, dx]) => { const hy = upY(700); g.beginPath(); g.moveTo(350 + x * 0.7 * UP, hy); g.quadraticCurveTo(350 + x + dx * 0.3 + Math.sign(x) * (UP < 1 ? 3 : 8), (hy + 940) / 2 - up * 0.6, 350 + x + dx, 938 - up); g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, 350 + x + dx + Math.sign(x) * 14, 942 - up, 34, 17); ink(g, LINE, 0); });
+  else if (st) [[-46, L[0], sx], [46, L[1], -sx]].forEach(([x, up, dx]) => { const hy = upY(700); g.beginPath(); g.moveTo(350 + x * 0.7 * UP, hy); g.quadraticCurveTo(350 + x + dx * 0.3 + Math.sign(x) * (UP < 1 ? 3 : 8), (hy + 940) / 2 - up * 0.6, 350 + x + dx, 938 - up); g.strokeStyle = LINE; g.lineWidth = HAND ? 15 : 19; g.stroke(); ell(g, 350 + x + dx + Math.sign(x) * 14, 942 - up, HAND ? 27 : 34, HAND ? 13 : 17); ink(g, LINE, 0); });
   else if (!o.robe) [[-58, L[0], sx], [58, L[1], -sx]].forEach(([x, up, dx]) => {
     g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x + dx, 925 - up); g.strokeStyle = LINE; g.lineWidth = 86; g.stroke(); g.strokeStyle = o.shorts ? skin : o.pants; g.lineWidth = 68; g.stroke();
     if (o.shorts) { g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x * 0.88 + dx * 0.45, 822 - up * 0.45); g.strokeStyle = LINE; g.lineWidth = 104; g.stroke(); g.strokeStyle = o.shorts; g.lineWidth = 86; g.stroke(); }
@@ -233,7 +238,7 @@ export const puppet = (g, o, p) => {
   g.save(); g.translate(350, 440); g.rotate(tilt); g.translate(-350, -440);
   if (o.hair === "long" || o.hair === "bun") { ell(g, 350, 300, 190, 178); ink(g, o.hairCol); if (o.hair === "bun") { ell(g, 350, 112, 62, 52); ink(g, o.hairCol); } }
   if (!st) for (const s of [-1, 1]) { ell(g, 350 + s * 166, 318, 34, 40); ink(g, skin); }
-  g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(190, 120, 510, 120, 510, 280); g.bezierCurveTo(522, 400, 460, 462, 350, 462); g.bezierCurveTo(240, 462, 178, 400, 190, 280); g.closePath(); if (st) ell(g, 350, 290, 170, 168); ink(g, skin, st ? 12 : 9);
+  g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(190, 120, 510, 120, 510, 280); g.bezierCurveTo(522, 400, 460, 462, 350, 462); g.bezierCurveTo(240, 462, 178, 400, 190, 280); g.closePath(); if (st && HAND) handHead(g, o.id, skin); else { if (st) ell(g, 350, 290, 170, 168); ink(g, skin, st ? 12 : 9); }
   g.save(); g.clip();
   if (CLEAN) { const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createRadialGradient(350 + sx0 * 62, 290 - sy0 * 62, 70, 350 + sx0 * 26, 284 - sy0 * 26, 206); q.addColorStop(0, "rgba(255,255,255,.5)"); q.addColorStop(0.62, "rgba(200,170,170,0)"); q.addColorStop(1, "rgba(150,120,150,.36)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else { g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); } g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
   g.restore();

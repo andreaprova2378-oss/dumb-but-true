@@ -17,3 +17,7 @@ Ogni oggetto fatto di scatole sembra cartone. `wb()` in `paper/city/kitp.py` = s
 1. Ordine: ricercatore e hook master PRIMA di disegnare. In `roof` sono arrivati dopo e meta' delle inquadrature e' stata rifatta.
 2. Nuovo: `agents/cacciatore_bug.md`. Il critico vota l'insieme e non vede i difetti piccoli che Andrea vede subito.
 3. Un voto da solo non serve: chiedere sempre "le 3 correzioni che cambiano di piu', con il numero del fotogramma".
+## Esercizio: aeroporto (`paper/city/airport.py`, prova `videos/zz_airport.js`, immagine `immagini/aeroporto_prova.jpg`)
+Due luoghi in un file: sala bagagli col nastro e corridoio lungo 60 m. Tutto con `wb()`. Cosa ha funzionato: finestre alte accese, travi ripetute (la profondita' si vede), zoccolo di colore diverso, lampade in fila, un tappeto rosso che porta l'occhio in fondo. Da fare se diventa un film: soffitto della sala (ora si vede il cielo), nastro che gira davvero, cartelli dei gate, un aereo fuori dalla finestra.
+Trappola: i materiali validi sono solo quelli di `SRC` in `world.js`; un nome sbagliato ferma il film con "PAGE Event". "metal" ha le righe da saracinesca: per il metallo liscio usare "plain".
+Tempo vero di questa sessione: circa 50 minuti (23:05-23:58), in parte mentre girava il rendering.

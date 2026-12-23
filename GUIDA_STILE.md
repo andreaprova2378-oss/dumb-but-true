@@ -248,3 +248,11 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - LA CODA: un particolare che vede solo chi guarda, messo mentre la voce dice il contrario, e ripetuto nel punto dove la gente se ne va (la spiegazione).
 - FINTO FINALE: se una frase suona come l'ultima, il suono della scena dopo deve gia' essere cominciato.
 - UN'INQUADRATURA CAMBIATA NON E' UN RENDER: `node film.mjs <nome> part <da> <a> pezzo.mp4`, poi `python3 paper/join.py finale.mp4 mix.wav 0.mp4@0 ... pezzo.mp4@<da>` (dove si sovrappongono vince l'ultimo). Un minuto invece di venticinque.
+
+## 23/12 sera: il porto di lampadine (harbour)
+- Il pericolo si vede dal fotogramma 0: gli aerei davanti alla luna stanno gia' nell'inquadratura quando lui accende la luce. Senza, a muto era "un uomo che accende un interruttore".
+- Se la voce elenca tre cose (cartone, lenzuola, lampadine), tre primi piani di 0,6 s, uno per parola. Il campo largo non le fa leggere.
+- Due posti uguali = due cartelli (REAL, FAKE) gia' presenti prima che la voce lo spieghi.
+- Notte: colore della nebbia = colore dell'orizzonte, altrimenti si vede una riga nera sul mare. Viste dall'alto: nebbia spenta.
+- Il buio prima della battuta finale deve mostrare ancora il volto e la folla: un secondo di nero sembra la fine del video.
+- Per la prossima volta: piu' gesti (vita 2,2% contro 3,5% voluto) e meno pose di fronte a mezzo busto.

@@ -192,5 +192,5 @@ Da controllare su YouTube Shorts prima di scrivere (effetto vero + storia nostra
 3. Raddoppia il prezzo per sbaglio e vende tutto (negozio di turchesi, Arizona): "caro = buono".
 4. Il meteo che mente apposta sulla pioggia (wet bias).
 5. I treni che partono un minuto dopo l'orario scritto, apposta.
-6. **PRIMA SCELTA per il prossimo film:** il mago che sposta un porto con le lampadine (leggenda, Alessandria 1941). Bozza, inquadrature e controllo copie in `miglioramento/prove/porto_bozza.md`. Solo 3 short in giro.
+6. **FATTO 23/12 (harbour):** il mago che sposta un porto con le lampadine (leggenda, Alessandria 1941). Bozza, inquadrature e controllo copie in `miglioramento/prove/porto_bozza.md`. Solo 3 short in giro.
 Bruciate anche (23/12 19:50): faro spostato sul sapone (15 copie), finte citta' in fiamme (15 copie).

@@ -136,7 +136,7 @@ const cardMat = (u) => { const m = new THREE.MeshLambertMaterial({ transparent: 
 /** per-frame pool of cards: S.card(texture, pos, w, h, opts) */
 export class Stage {
   constructor(scene) { this.scene = scene; this.pool = []; this.n = 0; this.tint = new THREE.Color("#ffffff"); this.lit = { sun: { value: new THREE.Vector3(0, 1, 0) }, shade: { value: new THREE.Color("#8f86b8") } }; }
-  begin() { this.n = 0; }
+  begin() { this.n = 0; this.bn = {}; }
   card(t, [x, y, z], w, h, o = {}) {
     let m = this.pool[this.n];
     if (!m) { m = new THREE.Mesh(cardGeo, cardMat(this.lit)); m.receiveShadow = true; m.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, alphaTest: 0.5, side: THREE.DoubleSide }); this.pool.push(m); this.scene.add(m); }
@@ -153,7 +153,7 @@ export class Stage {
   }
   /** soft contact shadow on the ground */
   blob(x, y, z, r, a = 0.4) { this.card(tex("blob", 128, 128, (g) => { const q = g.createRadialGradient(64, 64, 4, 64, 64, 62); q.addColorStop(0, "rgba(40,16,60,.9)"); q.addColorStop(1, "rgba(40,16,60,0)"); g.fillStyle = q; g.fillRect(0, 0, 128, 128); }), [x, y + 0.03, z], r * 2, r * 1.3, { flat: true, mid: true, soft: true, opacity: a, lit: true, order: 1 }); }
-  end() { for (let i = this.n; i < this.pool.length; i++) this.pool[i].visible = false; }
+  end() { for (const k in this.beasts) this.beasts[k].forEach((g, i) => { g.visible = i < (this.bn[k] ?? 0); }); for (let i = this.n; i < this.pool.length; i++) this.pool[i].visible = false; }
 }
 
 // ---------------- puppets ----------------

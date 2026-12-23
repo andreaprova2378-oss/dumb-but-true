@@ -1,0 +1,857 @@
+[
+ {
+  "word": "He",
+  "start": 0.02,
+  "end": 0.1
+ },
+ {
+  "word": "turned",
+  "start": 0.12,
+  "end": 0.3
+ },
+ {
+  "word": "on",
+  "start": 0.32,
+  "end": 0.54
+ },
+ {
+  "word": "every",
+  "start": 0.56,
+  "end": 0.86
+ },
+ {
+  "word": "light",
+  "start": 0.88,
+  "end": 1.06
+ },
+ {
+  "word": "in",
+  "start": 1.08,
+  "end": 1.18
+ },
+ {
+  "word": "the",
+  "start": 1.2,
+  "end": 1.3
+ },
+ {
+  "word": "harbour,",
+  "start": 1.32,
+  "end": 1.612
+ },
+ {
+  "word": "on",
+  "start": 1.86,
+  "end": 1.91
+ },
+ {
+  "word": "the",
+  "start": 1.92,
+  "end": 2.02
+ },
+ {
+  "word": "exact",
+  "start": 2.04,
+  "end": 2.54
+ },
+ {
+  "word": "night",
+  "start": 2.56,
+  "end": 2.74
+ },
+ {
+  "word": "the",
+  "start": 2.76,
+  "end": 2.9
+ },
+ {
+  "word": "bombers",
+  "start": 2.92,
+  "end": 3.34
+ },
+ {
+  "word": "were",
+  "start": 3.36,
+  "end": 3.46
+ },
+ {
+  "word": "coming.",
+  "start": 3.48,
+  "end": 3.637
+ },
+ {
+  "word": "You",
+  "start": 3.98,
+  "end": 4.03
+ },
+ {
+  "word": "see,",
+  "start": 4.04,
+  "end": 4.343
+ },
+ {
+  "word": "this",
+  "start": 4.46,
+  "end": 4.54
+ },
+ {
+  "word": "man",
+  "start": 4.56,
+  "end": 4.78
+ },
+ {
+  "word": "isn't",
+  "start": 4.8,
+  "end": 5.06
+ },
+ {
+  "word": "a",
+  "start": 5.08,
+  "end": 5.22
+ },
+ {
+  "word": "soldier.",
+  "start": 5.24,
+  "end": 5.708
+ },
+ {
+  "word": "He's",
+  "start": 5.94,
+  "end": 6.02
+ },
+ {
+  "word": "a",
+  "start": 6.04,
+  "end": 6.14
+ },
+ {
+  "word": "stage",
+  "start": 6.16,
+  "end": 6.54
+ },
+ {
+  "word": "magician.",
+  "start": 6.56,
+  "end": 7.013
+ },
+ {
+  "word": "And",
+  "start": 7.033,
+  "end": 7.083
+ },
+ {
+  "word": "the",
+  "start": 7.313,
+  "end": 7.533
+ },
+ {
+  "word": "general",
+  "start": 7.553,
+  "end": 7.973
+ },
+ {
+  "word": "finds",
+  "start": 7.993,
+  "end": 8.293
+ },
+ {
+  "word": "that",
+  "start": 8.313,
+  "end": 8.533
+ },
+ {
+  "word": "hilarious.",
+  "start": 8.553,
+  "end": 9.365
+ },
+ {
+  "word": "First,",
+  "start": 9.613,
+  "end": 9.813
+ },
+ {
+  "word": "he",
+  "start": 9.833,
+  "end": 9.915
+ },
+ {
+  "word": "paints",
+  "start": 9.993,
+  "end": 10.293
+ },
+ {
+  "word": "the",
+  "start": 10.313,
+  "end": 10.453
+ },
+ {
+  "word": "docks",
+  "start": 10.473,
+  "end": 10.813
+ },
+ {
+  "word": "black.",
+  "start": 10.833,
+  "end": 11.055
+ },
+ {
+  "word": "But",
+  "start": 11.193,
+  "end": 11.333
+ },
+ {
+  "word": "the",
+  "start": 11.353,
+  "end": 11.533
+ },
+ {
+  "word": "moon",
+  "start": 11.553,
+  "end": 11.773
+ },
+ {
+  "word": "on",
+  "start": 11.793,
+  "end": 11.853
+ },
+ {
+  "word": "the",
+  "start": 11.873,
+  "end": 12.013
+ },
+ {
+  "word": "water",
+  "start": 12.033,
+  "end": 12.333
+ },
+ {
+  "word": "gives",
+  "start": 12.353,
+  "end": 12.573
+ },
+ {
+  "word": "them",
+  "start": 12.593,
+  "end": 12.813
+ },
+ {
+  "word": "away.",
+  "start": 12.833,
+  "end": 13.05
+ },
+ {
+  "word": "Then",
+  "start": 13.263,
+  "end": 13.333
+ },
+ {
+  "word": "he",
+  "start": 13.353,
+  "end": 13.493
+ },
+ {
+  "word": "tries",
+  "start": 13.513,
+  "end": 13.893
+ },
+ {
+  "word": "smoke.",
+  "start": 13.913,
+  "end": 14.201
+ },
+ {
+  "word": "The",
+  "start": 14.263,
+  "end": 14.463
+ },
+ {
+  "word": "wind",
+  "start": 14.583,
+  "end": 15.003
+ },
+ {
+  "word": "has",
+  "start": 15.023,
+  "end": 15.323
+ },
+ {
+  "word": "other",
+  "start": 15.343,
+  "end": 15.603
+ },
+ {
+  "word": "plans.",
+  "start": 15.623,
+  "end": 16.138
+ },
+ {
+  "word": "So",
+  "start": 16.363,
+  "end": 16.413
+ },
+ {
+  "word": "he",
+  "start": 16.383,
+  "end": 16.563
+ },
+ {
+  "word": "stops",
+  "start": 16.583,
+  "end": 16.923
+ },
+ {
+  "word": "hiding",
+  "start": 16.943,
+  "end": 17.203
+ },
+ {
+  "word": "the",
+  "start": 17.223,
+  "end": 17.363
+ },
+ {
+  "word": "harbour,",
+  "start": 17.383,
+  "end": 17.803
+ },
+ {
+  "word": "drives",
+  "start": 17.973,
+  "end": 18.243
+ },
+ {
+  "word": "three",
+  "start": 18.263,
+  "end": 18.483
+ },
+ {
+  "word": "miles",
+  "start": 18.503,
+  "end": 18.883
+ },
+ {
+  "word": "down",
+  "start": 18.903,
+  "end": 19.043
+ },
+ {
+  "word": "the",
+  "start": 19.063,
+  "end": 19.163
+ },
+ {
+  "word": "coast",
+  "start": 19.183,
+  "end": 19.403
+ },
+ {
+  "word": "to",
+  "start": 19.423,
+  "end": 19.523
+ },
+ {
+  "word": "an",
+  "start": 19.543,
+  "end": 19.643
+ },
+ {
+  "word": "empty",
+  "start": 19.663,
+  "end": 20.003
+ },
+ {
+  "word": "bay",
+  "start": 20.023,
+  "end": 20.243
+ },
+ {
+  "word": "with",
+  "start": 20.263,
+  "end": 20.363
+ },
+ {
+  "word": "the",
+  "start": 20.383,
+  "end": 20.483
+ },
+ {
+  "word": "same",
+  "start": 20.503,
+  "end": 20.803
+ },
+ {
+  "word": "shape,",
+  "start": 20.823,
+  "end": 21.145
+ },
+ {
+  "word": "and",
+  "start": 21.323,
+  "end": 21.373
+ },
+ {
+  "word": "builds",
+  "start": 21.343,
+  "end": 21.683
+ },
+ {
+  "word": "another",
+  "start": 21.703,
+  "end": 22.003
+ },
+ {
+  "word": "one.",
+  "start": 22.023,
+  "end": 22.114
+ },
+ {
+  "word": "Out",
+  "start": 22.333,
+  "end": 22.383
+ },
+ {
+  "word": "of",
+  "start": 22.383,
+  "end": 22.528
+ },
+ {
+  "word": "cardboard,",
+  "start": 22.653,
+  "end": 23.195
+ },
+ {
+  "word": "bedsheets,",
+  "start": 23.303,
+  "end": 23.754
+ },
+ {
+  "word": "and",
+  "start": 23.873,
+  "end": 23.923
+ },
+ {
+  "word": "light",
+  "start": 23.943,
+  "end": 24.163
+ },
+ {
+  "word": "bulbs.",
+  "start": 24.183,
+  "end": 24.5
+ },
+ {
+  "word": "Midnight.",
+  "start": 24.725,
+  "end": 25.082
+ },
+ {
+  "word": "He",
+  "start": 25.235,
+  "end": 25.375
+ },
+ {
+  "word": "switches",
+  "start": 25.395,
+  "end": 25.815
+ },
+ {
+  "word": "the",
+  "start": 25.835,
+  "end": 25.935
+ },
+ {
+  "word": "real",
+  "start": 25.955,
+  "end": 26.255
+ },
+ {
+  "word": "harbour",
+  "start": 26.275,
+  "end": 26.695
+ },
+ {
+  "word": "off,",
+  "start": 26.715,
+  "end": 26.985
+ },
+ {
+  "word": "and",
+  "start": 27.075,
+  "end": 27.175
+ },
+ {
+  "word": "the",
+  "start": 27.195,
+  "end": 27.335
+ },
+ {
+  "word": "fake",
+  "start": 27.355,
+  "end": 27.655
+ },
+ {
+  "word": "one",
+  "start": 27.675,
+  "end": 27.935
+ },
+ {
+  "word": "on.",
+  "start": 27.955,
+  "end": 28.16
+ },
+ {
+  "word": "And",
+  "start": 28.235,
+  "end": 28.375
+ },
+ {
+  "word": "the",
+  "start": 28.395,
+  "end": 28.535
+ },
+ {
+  "word": "bombers",
+  "start": 28.555,
+  "end": 29.095
+ },
+ {
+  "word": "turn.",
+  "start": 29.115,
+  "end": 29.3
+ },
+ {
+  "word": "All",
+  "start": 29.555,
+  "end": 29.855
+ },
+ {
+  "word": "night",
+  "start": 29.875,
+  "end": 30.175
+ },
+ {
+  "word": "long,",
+  "start": 30.195,
+  "end": 30.455
+ },
+ {
+  "word": "they",
+  "start": 30.475,
+  "end": 30.749
+ },
+ {
+  "word": "flatten",
+  "start": 30.875,
+  "end": 31.135
+ },
+ {
+  "word": "a",
+  "start": 31.155,
+  "end": 31.295
+ },
+ {
+  "word": "city",
+  "start": 31.315,
+  "end": 31.615
+ },
+ {
+  "word": "made",
+  "start": 31.635,
+  "end": 31.815
+ },
+ {
+  "word": "of",
+  "start": 31.835,
+  "end": 31.975
+ },
+ {
+  "word": "laundry.",
+  "start": 31.995,
+  "end": 32.454
+ },
+ {
+  "word": "Well,",
+  "start": 32.785,
+  "end": 32.935
+ },
+ {
+  "word": "it's",
+  "start": 32.955,
+  "end": 33.255
+ },
+ {
+  "word": "called",
+  "start": 33.275,
+  "end": 33.455
+ },
+ {
+  "word": "misdirection.",
+  "start": 33.475,
+  "end": 34.13
+ },
+ {
+  "word": "In",
+  "start": 34.15,
+  "end": 34.2
+ },
+ {
+  "word": "the",
+  "start": 34.39,
+  "end": 34.57
+ },
+ {
+  "word": "dark,",
+  "start": 34.59,
+  "end": 34.975
+ },
+ {
+  "word": "nobody",
+  "start": 35.07,
+  "end": 35.45
+ },
+ {
+  "word": "bombs",
+  "start": 35.47,
+  "end": 35.786
+ },
+ {
+  "word": "a",
+  "start": 35.806,
+  "end": 35.9
+ },
+ {
+  "word": "place.",
+  "start": 35.95,
+  "end": 36.28
+ },
+ {
+  "word": "They",
+  "start": 36.49,
+  "end": 36.54
+ },
+ {
+  "word": "bomb",
+  "start": 36.55,
+  "end": 36.85
+ },
+ {
+  "word": "a",
+  "start": 36.87,
+  "end": 36.97
+ },
+ {
+  "word": "pattern",
+  "start": 36.99,
+  "end": 37.41
+ },
+ {
+  "word": "of",
+  "start": 37.43,
+  "end": 37.57
+ },
+ {
+  "word": "lights.",
+  "start": 37.59,
+  "end": 37.982
+ },
+ {
+  "word": "Like",
+  "start": 38.21,
+  "end": 38.29
+ },
+ {
+  "word": "walking",
+  "start": 38.31,
+  "end": 38.57
+ },
+ {
+  "word": "to",
+  "start": 38.59,
+  "end": 38.69
+ },
+ {
+  "word": "the",
+  "start": 38.71,
+  "end": 38.81
+ },
+ {
+  "word": "bathroom",
+  "start": 38.83,
+  "end": 39.21
+ },
+ {
+  "word": "at",
+  "start": 39.23,
+  "end": 39.37
+ },
+ {
+  "word": "night,",
+  "start": 39.39,
+  "end": 39.549
+ },
+ {
+  "word": "and",
+  "start": 39.74,
+  "end": 39.79
+ },
+ {
+  "word": "opening",
+  "start": 39.79,
+  "end": 40.09
+ },
+ {
+  "word": "the",
+  "start": 40.11,
+  "end": 40.25
+ },
+ {
+  "word": "wrong",
+  "start": 40.27,
+  "end": 40.57
+ },
+ {
+  "word": "door,",
+  "start": 40.59,
+  "end": 40.894
+ },
+ {
+  "word": "just",
+  "start": 41.07,
+  "end": 41.12
+ },
+ {
+  "word": "because",
+  "start": 41.11,
+  "end": 41.37
+ },
+ {
+  "word": "that's",
+  "start": 41.39,
+  "end": 41.65
+ },
+ {
+  "word": "where",
+  "start": 41.67,
+  "end": 41.77
+ },
+ {
+  "word": "the",
+  "start": 41.79,
+  "end": 41.89
+ },
+ {
+  "word": "light",
+  "start": 41.91,
+  "end": 42.17
+ },
+ {
+  "word": "was.",
+  "start": 42.19,
+  "end": 42.398
+ },
+ {
+  "word": "By",
+  "start": 42.64,
+  "end": 42.77
+ },
+ {
+  "word": "morning,",
+  "start": 42.79,
+  "end": 43.25
+ },
+ {
+  "word": "the",
+  "start": 43.27,
+  "end": 43.41
+ },
+ {
+  "word": "real",
+  "start": 43.43,
+  "end": 43.77
+ },
+ {
+  "word": "harbour",
+  "start": 43.79,
+  "end": 44.17
+ },
+ {
+  "word": "is",
+  "start": 44.19,
+  "end": 44.37
+ },
+ {
+  "word": "still",
+  "start": 44.39,
+  "end": 44.69
+ },
+ {
+  "word": "there,",
+  "start": 44.71,
+  "end": 44.83
+ },
+ {
+  "word": "and",
+  "start": 44.85,
+  "end": 45.291
+ },
+ {
+  "word": "four",
+  "start": 45.39,
+  "end": 45.47
+ },
+ {
+  "word": "thousand",
+  "start": 45.49,
+  "end": 45.91
+ },
+ {
+  "word": "sailors",
+  "start": 45.93,
+  "end": 46.39
+ },
+ {
+  "word": "are",
+  "start": 46.41,
+  "end": 46.59
+ },
+ {
+  "word": "safe.",
+  "start": 46.61,
+  "end": 46.819
+ },
+ {
+  "word": "As",
+  "start": 47.2,
+  "end": 47.25
+ },
+ {
+  "word": "long",
+  "start": 47.21,
+  "end": 47.39
+ },
+ {
+  "word": "as",
+  "start": 47.41,
+  "end": 47.55
+ },
+ {
+  "word": "nobody",
+  "start": 47.57,
+  "end": 47.91
+ },
+ {
+  "word": "lights",
+  "start": 47.93,
+  "end": 48.19
+ },
+ {
+  "word": "a",
+  "start": 48.21,
+  "end": 48.35
+ },
+ {
+  "word": "match.",
+  "start": 48.37,
+  "end": 48.732
+ }
+]

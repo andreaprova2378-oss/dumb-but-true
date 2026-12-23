@@ -79,3 +79,9 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO: 6,1 -> 7,2 -> 7,7 contro Rick 8,3-8,9 con gli stessi giudici. Alla pari su personaggi, battute e finale; sotto su rifinitura, mondo e luce (troppa strada uguale). Prova finale con un giudice nuovo e fotogrammi non scelti: 6,8 contro 7,4 e 8,4 (davanti su battute, storia e finale, dietro di due punti su luce, mondo e inquadrature).
 - SPETTATORE: resta a 1 e a 3 secondi, ne porta alla fine circa 30 su 100: "e' lungo, con due finti finali". Da li' la coda del gatto a 5 e a 49 secondi e la sirena sotto "Nobody noticed". Lo manderebbe agli amici con "sabato lo facciamo in centro, fisso io per primo".
 - Per la prossima volta: 45-50 secondi invece di 69, massimo 8 secondi nella stessa strada, tre cieli diversi.
+
+## 23/12, 20:12-20:50: harbour + animali 3D nella finestra
+- CREATORE: porto, porto finto, aerei e animali tutti in Blender; 21 scene in un solo file. Rendering completo in 12 minuti. Nessun blocco di memoria.
+- CRITICO + SPETTATORE (un solo agente, due giri): 6,6 -> 7,1. Mancavano il pericolo nel gancio e i tre primi piani di cartone, lenzuola, lampadina. Gli ultimi due difetti (cartello FAKE sopra il porto vero, uomo del bagno di due colori) corretti dopo il voto. Stima, non dati: 72% oltre i 3 secondi.
+- Per la prossima volta: piu' gesti dei personaggi (vita 2,2%, obiettivo 3,5%), un po' piu' di luce (35 contro 50 di Rick).
+- Costo: 526 crediti ElevenLabs, un agente. La percentuale del piano la legge Andrea nell'app.

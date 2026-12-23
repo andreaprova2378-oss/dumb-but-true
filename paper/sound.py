@@ -190,13 +190,22 @@ def clear(v):
     pts = np.zeros(len(CURVE)); T = np.array([d for _, d in CURVE]); C = [c for c, _ in CURVE]; top = np.array([2 if c <= 250 else 3 if c <= 1400 else 5 for c in C]); low = np.array([-10 if 350 <= c <= 1000 else -7 for c in C])
     for _ in range(3): x = eq(v, [(0, -12), (70, -6)] + list(zip(C, pts)) + [(20000, pts[-1]), (24000, 0)]) if pts.any() else v; pts = np.clip(pts + 0.8 * (T - spectrum(x)), low, top)
     print("voice EQ:", " ".join(f"{c}:{p:+.1f}" for c, p in zip(C, pts))); return eq(v, [(0, -12), (70, -6)] + list(zip(C, pts)) + [(20000, pts[-1]), (24000, 0)])
+AIR = ((3000, 5000, -14.2), (5000, 8000, -12.8), (8000, 12000, -13.6), (12000, 15500, -18.2)) # peaks of the "s" sounds in 5 Rick films, dB under the voice (music does not reach them)
+def esses(v):
+    h = SR // 50; r = lambda x: np.sqrt((x[: len(x) // h * h].reshape(-1, h) ** 2).mean(1)); ref = np.percentile(r(v), 90)
+    return np.array([20 * np.log10(np.percentile(r(hp(v, a) - hp(v, b)), 95) / ref + 1e-9) for a, b, _ in AIR])
+def air(v):
+    """ElevenLabs voices arrive dark above 5 kHz (the "muffled" sound Andrea hears): lift the "s" to Rick's level. At most +10 dB: the file is a 128k mp3, more would lift its noise"""
+    g = np.zeros(4); C = [np.sqrt(a * b) for a, b, _ in AIR]; T = np.array([t for *_, t in AIR]); f = lambda: eq(v, [(0, 0), (2500, 0)] + list(zip(C, g)) + [(16000, g[-1]), (24000, 0)])
+    for _ in range(5): g = np.clip(g + 0.8 * (T - esses(f())), -4, 10)
+    print("voice air:", " ".join(f"{c / 1000:.1f}k:{x:+.1f}" for c, x in zip(C, g))); return f()
 def eq(x, pts):
     """linear-phase EQ through (Hz, dB) points"""
     pts = pts if pts[0][0] == 0 else [(0, pts[0][1])] + list(pts); f = np.linspace(0, SR / 2, 2001); g = np.interp(np.log(f + 20), [np.log(a + 20) for a, _ in pts], [b for _, b in pts]); h = firwin2(4001, f, 10 ** (g / 20), fs=SR); return fftconvolve(x, h, mode="same")
 def master(root, music, sfx, music_db=-4.0, out="mix.wav", voice_eq=True, width=0.35):
     """voice (EQ) + ducked music (slightly wide) + effects -> root/audio/<out>, stereo, loudness to -14 LUFS, true peak -1.2. No compressor on the sum: with loud music it made the voice sound dirty (Andrea, 22/12)"""
     N = len(music); sr, v = wavfile.read(os.path.join(root, "voice", "voice.wav")); v = v.astype(np.float64) / 32768; voice = np.zeros(N); voice[: min(N, len(v))] = v[:N]
-    if voice_eq: voice = clear(voice)
+    if voice_eq: voice = air(clear(voice))
     duck = np.zeros(N)
     for w in json.load(open(os.path.join(root, "voice", "words.json"))): duck[int(w["start"] * SR): int((w["end"] + 0.12) * SR)] = 1
     k = int(0.1 * SR); duck = np.convolve(duck, np.ones(k) / k, mode="same"); rms = lambda x: np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2) + 1e-12) if (np.abs(x) > 1e-4).any() else 1.0

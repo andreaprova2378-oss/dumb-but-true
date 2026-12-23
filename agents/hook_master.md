@@ -36,3 +36,8 @@ Ask Andrea (or vidIQ when there are credits) for "Viewed vs swiped away" and the
 - Forme che hanno retto meglio: oggetto brutto che vince ("The ugliest ball on the golf course kept beating everybody"), quantita' assurda con un dettaglio sbagliato ("Ten thousand gloves... every single one was for the left hand"), gesto quotidiano spostato di poco.
 - Veto ai trucchi che tutti hanno gia' visto (mosca nel bagno, bagagli, specchi nell'ascensore).
 - Controllare REGISTRO: lo stesso scheletro non torna prima di 5 video.
+
+## Dai nostri dati veri (23/12, miglioramento/12_i_nostri_dati.md): vince sulle righe vecchie
+- Media nostra: 62% resta. Obiettivo del gancio: 70%+. Vietato aprire con anno, guerra, paese, "He saw a commercial".
+- **Secondi 4-15 = secondo gancio.** Qui perdiamo di piu' dopo lo swipe: UNA frase di contesto, nessun numero, nessun nome.
+- Veto se manca una di queste: (a) fotogramma 0 "ma che fa?"; (b) lo spettatore sa qualcosa che un personaggio non sa; (c) qualcuno rischia qualcosa di serio; (d) si racconta a un amico in una frase.

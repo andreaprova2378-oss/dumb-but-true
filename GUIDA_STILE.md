@@ -226,3 +226,9 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Per ogni film almeno: una sopra la spalla, una dall'alto, un dettaglio enorme, un omino piccolo in un mondo grande.
 - Primo piano sempre occupato (erba, banco, casse); soffitto nelle stanze.
 - Frasi lunghe e legate, zero "!", spiegazione in una sola immagine, ultimo quadro che paga, nessuna morale.
+
+## 23/12 pomeriggio: la citta' (dettagli in miglioramento/13_sessione_citta.md)
+- Geometria 3D vera con ombra calcolata da Blender (paper/city/), auto con abitacolo e mani sul volante. Voto 4,9 -> 6,3 contro 8,3-8,5 di Rick.
+- Il limite adesso sono i LUOGHI (6-8 per film, decisi nel copione) e il dettaglio delle auto, non i personaggi.
+- Oggetti grandi in mano: carta separata (`tool()`), dentro il disegno del pupazzo vengono tagliati.
+- Primo piano con sfondo lontano: usare `near` nell'act, se no il personaggio va fuori fuoco.

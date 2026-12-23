@@ -185,7 +185,7 @@ export const puppet = (g, o, p) => {
     ell(g, x0, y0, 11, 11); ink(g, "#e9b94a", 5); // brass puppet pin
     return [x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24];
   };
-  if (armL <= 1.2) arm(-1, armL, foreL); if (armR <= 1.2 && !p.frontR) arm(1, armR, foreR);
+  if (p.fold || p.noArms) ; else { if (armL <= 1.2) arm(-1, armL, foreL); if (armR <= 1.2 && !p.frontR) arm(1, armR, foreR); }
   // torso
   const bot = o.robe ? 940 : st ? 736 : 780, bw = o.robe ? 190 : st ? 112 : 158;
   g.beginPath(); g.moveTo(268, 440); g.bezierCurveTo(215, 450, 212, 520, 350 - bw, bot - 30); g.quadraticCurveTo(350 - bw, bot, 350 - bw + 34, bot); g.lineTo(350 + bw - 34, bot); g.quadraticCurveTo(350 + bw, bot, 350 + bw, bot - 30); g.bezierCurveTo(488, 520, 485, 450, 432, 440); g.closePath(); ink(g, top);
@@ -281,7 +281,8 @@ export const puppet = (g, o, p) => {
   if (p.tear) { for (const s of [-1, 1]) { ell(g, 350 + s * 70, 366, 10, 15); ink(g, "#9fdcf5", 5); } }
   g.restore();
   let hand = null;
-  if (armL > 1.2) arm(-1, armL, foreL); if (armR > 1.2 || p.frontR) hand = arm(1, armR, foreR);
+  if (p.fold) for (const [c, w] of [[LINE, 21]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(268, 500); g.quadraticCurveTo(214, 610, 300, 632); g.lineTo(438, 590); g.stroke(); g.beginPath(); g.moveTo(432, 500); g.quadraticCurveTo(486, 640, 396, 646); g.lineTo(276, 584); g.stroke(); ell(g, 442, 588, 20, 20); ink(g, LINE, 0); ell(g, 270, 580, 20, 20); ink(g, LINE, 0); } else if (!p.noArms) {
+  if (armL > 1.2) arm(-1, armL, foreL); if (armR > 1.2 || p.frontR) hand = arm(1, armR, foreR); }
   if (hold && hand) hold(g, hand);
   g.restore();
 };
@@ -314,6 +315,7 @@ export class Film {
   }
   actAt(t) { return this.acts.find((a) => t >= a.from && t < a.to) ?? this.acts[this.acts.length - 1]; }
   path(a, t) {
+    if (globalThis.WIDE && !a.raw) { a.raw = 1; let P = [0, 0, 0], L = [0, 0, 0], F = 0, w = 0; for (let i = -5; i <= 5; i++) { const u = clamp(t + i * 0.055, a.from, a.to), k = Math.exp(-i * i / 9), [, p, l, f] = this.path(a, u); P = P.map((v, j) => v + p[j] * k); L = L.map((v, j) => v + l[j] * k); F += f * k; w += k; } a.raw = 0; return [t, P.map((v) => v / w), L.map((v) => v / w), F / w]; } // no velocity steps at the keys
     const K = a.keys, n = K.length; if (n === 1 || t <= K[0][0]) return K[0]; if (t >= K[n - 1][0]) return K[n - 1];
     let i = 0; while (t > K[i + 1][0]) i++; const [A, B] = [K[i], K[i + 1]], x = (t - A[0]) / (B[0] - A[0]), e = 0.35 * x + 0.65 * smooth(x), L = (p, q) => p.map((v, j) => lerp(v, q[j], e));
     return [t, L(A[1], B[1]), L(A[2], B[2]), lerp(A[3], B[3], e)];
@@ -328,7 +330,7 @@ export class Film {
     const sc = this.sun.shadow.camera; sc.left = sc.bottom = -R; sc.right = sc.top = R; sc.near = 10; sc.far = 700; sc.updateProjectionMatrix(); this.sun.shadow.normalBias = R * 0.0016;
     this.scene.fog.color.set(env.fog); this.scene.fog.near = env.near; this.scene.fog.far = env.far; this.S.tint.set(env.tint ?? "#ffffff"); { const v = dir.clone().transformDirection(this.cam.matrixWorldInverse), A = Math.round(Math.atan2(Math.max(0.25, v.y), v.x) * 4 / Math.PI) * Math.PI / 4; this.S.sunXY = [+Math.cos(A).toFixed(2), +Math.sin(A).toFixed(2)]; }
     this.sky(env, this.cam, t); this.S.begin(); a.run?.(this.S, t, (t - a.from) / (a.to - a.from)); this.S.end();
-    if (CLEAN) this.post(a.focus ?? V(...p).distanceTo(V(...l)), V(...p).distanceTo(V(...l))); else this.r.render(this.scene, this.cam);
+    if (CLEAN) this.post(a.focus ?? V(...p).distanceTo(V(...l)), a.near ?? V(...p).distanceTo(V(...l))); else this.r.render(this.scene, this.cam);
     g.globalCompositeOperation = "source-over"; g.filter = "none"; g.drawImage(this.r.domElement, 0, 0);
     // bloom: a small, contrast-boosted, blurred copy added back
     const s = this.small.getContext("2d"); s.globalCompositeOperation = "source-over"; s.filter = "brightness(.78) contrast(3.4) blur(9px)"; s.drawImage(g.canvas, 0, 0, W / 4, H / 4); s.filter = "none";
@@ -337,15 +339,15 @@ export class Film {
   /** clean look: ink lines where depth jumps, far background out of focus, richer colour */
   post(focus, near) {
     const P = this.pp ??= (() => { const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType) });
-      const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { c: { value: rt.texture }, z: { value: rt.depthTexture }, n: { value: 0.1 }, f: { value: 1600 }, foc: { value: 5 }, nr: { value: 3 } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `
-        uniform sampler2D c, z; uniform float n, f, foc, nr; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.);
+      const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { c: { value: rt.texture }, z: { value: rt.depthTexture }, n: { value: 0.1 }, f: { value: 1600 }, foc: { value: 5 }, nr: { value: 3 }, wd: { value: globalThis.WIDE ? 1 : 0 } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `
+        uniform sampler2D c, z; uniform float n, f, foc, nr, wd; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.);
         float D(vec2 p){ float q = texture2D(z, p).r * 2. - 1.; return 2. * n * f / (f + n - q * (f - n)); }
         float coc(float d){ return max(smoothstep(foc * 1.8, foc * 4.5, d), .8 * (1. - smoothstep(nr * .30, nr * .46, d))); }
         void main(){ float d = D(u), k = coc(d); vec3 col = texture2D(c, u).rgb;
           if (k > .03) { vec3 s = col; float w = 1.; for (int i = 1; i < 25; i++) { float a = float(i) * 2.39996, r = sqrt(float(i) / 24.) * 11. * k; vec2 p = u + vec2(cos(a), sin(a)) * r * px; float q = coc(D(p)); q = q * q + .001; s += min(texture2D(c, p).rgb, vec3(1.6)) * q; w += q; } col = s / w; }
           { float y = dot(col, vec3(.3, .59, .11)); col += vec3(.024, .018, .092) * smoothstep(.003, .02, y) * (1. - smoothstep(.03, .2, y)); } float w0 = 1. / d, o = clamp(16. / d, 1., 2.6), e = 0.; for (int i = 0; i < 4; i++) { vec2 v = (i == 0 ? vec2(1., 0.) : i == 1 ? vec2(0., 1.) : i == 2 ? vec2(.7, .7) : vec2(.7, -.7)) * o * px; e = max(e, (2. * w0 - 1. / D(u + v) - 1. / D(u - v)) / w0); }
-          col = mix(col, vec3(.012, .006, .014), smoothstep(.05, .13, e) * .92 * (1. - k) * smoothstep(75., 30., d));
-          col = pow(max(col, 0.), vec3(1. / 2.2)); float g = dot(col, vec3(.3, .59, .11)); col = mix(vec3(g), col, 1.1); col = mix(col, col * col * (3. - 2. * col), .32); col *= mix(.84, 1., smoothstep(-.02, .4, u.y)); float m = max(col.r, max(col.g, col.b)); if (m > .82) col *= (.82 + .15 * (1. - exp(-(m - .82) / .15))) / m; gl_FragColor = vec4(col, 1.); }` });
+          col = mix(col, vec3(.012, .006, .014), smoothstep(mix(.05, .035, wd), mix(.13, .10, wd), e) * .92 * (1. - k) * smoothstep(mix(75., 170., wd), mix(30., 50., wd), d));
+          col = pow(max(col, 0.), vec3(1. / 2.2)); float g = dot(col, vec3(.3, .59, .11)); col = mix(vec3(g), col, 1.1); col = mix(col, col * col * (3. - 2. * col), .32); col *= mix(mix(.84, .95, wd), 1., smoothstep(-.02, .4, u.y)); float m = max(col.r, max(col.g, col.b)); if (m > .82) col *= (.82 + .15 * (1. - exp(-(m - .82) / .15))) / m; gl_FragColor = vec4(col, 1.); }` });
       const q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; const s = new THREE.Scene(); s.add(q); return { rt, m, s }; })();
     P.m.uniforms.foc.value = focus; P.m.uniforms.nr.value = near; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); this.r.setRenderTarget(null); this.r.render(P.s, this.cam);
   }
@@ -367,7 +369,7 @@ export class Film {
       g.save(); g.shadowColor = "rgba(30,10,40,.55)"; g.shadowBlur = 40; poly(g, -34); g.fillStyle = "#fff6e4"; g.fill(); g.restore(); g.save(); poly(g, 12); g.clip(); g.drawImage(tmp, 0, 0); g.restore(); }
     }
     const v = this.vig ??= (() => { const c = document.createElement("canvas"); c.width = W; c.height = H; const q = c.getContext("2d"), r = q.createRadialGradient(W / 2, H * 0.47, H * 0.3, W / 2, H * 0.47, H * 0.66); r.addColorStop(0, "rgba(40,10,60,0)"); r.addColorStop(1, "rgba(40,10,60,.42)"); q.fillStyle = r; q.fillRect(0, 0, W, H); return c; })();
-    g.drawImage(v, 0, 0);
+    if (!globalThis.WIDE) g.drawImage(v, 0, 0);
     this.overlay?.(g, t); this.caption(g, t);
     return this.out;
   }

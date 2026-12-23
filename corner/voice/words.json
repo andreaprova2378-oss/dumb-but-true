@@ -1,0 +1,1257 @@
+[
+ {
+  "word": "He",
+  "start": 0.02,
+  "end": 0.07
+ },
+ {
+  "word": "closed",
+  "start": 0.04,
+  "end": 0.42
+ },
+ {
+  "word": "his",
+  "start": 0.44,
+  "end": 0.66
+ },
+ {
+  "word": "eyes,",
+  "start": 0.68,
+  "end": 1.009
+ },
+ {
+  "word": "folded",
+  "start": 1.18,
+  "end": 1.42
+ },
+ {
+  "word": "his",
+  "start": 1.44,
+  "end": 1.58
+ },
+ {
+  "word": "arms,",
+  "start": 1.6,
+  "end": 1.964
+ },
+ {
+  "word": "and",
+  "start": 2.16,
+  "end": 2.21
+ },
+ {
+  "word": "walked",
+  "start": 2.2,
+  "end": 2.58
+ },
+ {
+  "word": "backwards",
+  "start": 2.6,
+  "end": 3.14
+ },
+ {
+  "word": "into",
+  "start": 3.16,
+  "end": 3.3
+ },
+ {
+  "word": "the",
+  "start": 3.32,
+  "end": 3.5
+ },
+ {
+  "word": "busiest",
+  "start": 3.52,
+  "end": 3.98
+ },
+ {
+  "word": "intersection",
+  "start": 4.0,
+  "end": 4.58
+ },
+ {
+  "word": "in",
+  "start": 4.6,
+  "end": 4.7
+ },
+ {
+  "word": "the",
+  "start": 4.72,
+  "end": 4.86
+ },
+ {
+  "word": "city.",
+  "start": 4.88,
+  "end": 5.035
+ },
+ {
+  "word": "And",
+  "start": 5.328,
+  "end": 5.378
+ },
+ {
+  "word": "not",
+  "start": 5.328,
+  "end": 5.508
+ },
+ {
+  "word": "a",
+  "start": 5.528,
+  "end": 5.708
+ },
+ {
+  "word": "single",
+  "start": 5.728,
+  "end": 6.148
+ },
+ {
+  "word": "car",
+  "start": 6.168,
+  "end": 6.388
+ },
+ {
+  "word": "hit",
+  "start": 6.408,
+  "end": 6.588
+ },
+ {
+  "word": "him.",
+  "start": 6.608,
+  "end": 6.684
+ },
+ {
+  "word": "You",
+  "start": 6.918,
+  "end": 6.968
+ },
+ {
+  "word": "see,",
+  "start": 6.968,
+  "end": 7.228
+ },
+ {
+  "word": "he",
+  "start": 7.248,
+  "end": 7.298
+ },
+ {
+  "word": "was",
+  "start": 7.448,
+  "end": 7.588
+ },
+ {
+  "word": "the",
+  "start": 7.608,
+  "end": 7.788
+ },
+ {
+  "word": "traffic",
+  "start": 7.808,
+  "end": 8.228
+ },
+ {
+  "word": "engineer,",
+  "start": 8.248,
+  "end": 8.629
+ },
+ {
+  "word": "and",
+  "start": 8.808,
+  "end": 8.948
+ },
+ {
+  "word": "this",
+  "start": 8.968,
+  "end": 9.188
+ },
+ {
+  "word": "corner",
+  "start": 9.208,
+  "end": 9.508
+ },
+ {
+  "word": "had",
+  "start": 9.528,
+  "end": 9.668
+ },
+ {
+  "word": "been",
+  "start": 9.688,
+  "end": 9.828
+ },
+ {
+  "word": "wrecking",
+  "start": 9.848,
+  "end": 10.228
+ },
+ {
+  "word": "cars",
+  "start": 10.248,
+  "end": 10.548
+ },
+ {
+  "word": "for",
+  "start": 10.568,
+  "end": 10.828
+ },
+ {
+  "word": "years.",
+  "start": 10.848,
+  "end": 11.146
+ },
+ {
+  "word": "So",
+  "start": 11.266,
+  "end": 11.566
+ },
+ {
+  "word": "after",
+  "start": 11.586,
+  "end": 11.966
+ },
+ {
+  "word": "every",
+  "start": 11.986,
+  "end": 12.286
+ },
+ {
+  "word": "crash,",
+  "start": 12.306,
+  "end": 12.686
+ },
+ {
+  "word": "they",
+  "start": 12.706,
+  "end": 12.756
+ },
+ {
+  "word": "put",
+  "start": 12.866,
+  "end": 13.046
+ },
+ {
+  "word": "up",
+  "start": 13.066,
+  "end": 13.206
+ },
+ {
+  "word": "another",
+  "start": 13.226,
+  "end": 13.486
+ },
+ {
+  "word": "sign.",
+  "start": 13.506,
+  "end": 13.787
+ },
+ {
+  "word": "Then",
+  "start": 14.096,
+  "end": 14.246
+ },
+ {
+  "word": "a",
+  "start": 14.266,
+  "end": 14.406
+ },
+ {
+  "word": "bigger",
+  "start": 14.426,
+  "end": 14.766
+ },
+ {
+  "word": "sign.",
+  "start": 14.786,
+  "end": 15.005
+ },
+ {
+  "word": "Then",
+  "start": 15.296,
+  "end": 15.346
+ },
+ {
+  "word": "a",
+  "start": 15.346,
+  "end": 15.486
+ },
+ {
+  "word": "sign",
+  "start": 15.506,
+  "end": 15.806
+ },
+ {
+  "word": "telling",
+  "start": 15.826,
+  "end": 16.046
+ },
+ {
+  "word": "you",
+  "start": 16.066,
+  "end": 16.206
+ },
+ {
+  "word": "to",
+  "start": 16.226,
+  "end": 16.326
+ },
+ {
+  "word": "look",
+  "start": 16.346,
+  "end": 16.486
+ },
+ {
+  "word": "at",
+  "start": 16.506,
+  "end": 16.646
+ },
+ {
+  "word": "the",
+  "start": 16.666,
+  "end": 16.779
+ },
+ {
+  "word": "other",
+  "start": 16.826,
+  "end": 17.126
+ },
+ {
+  "word": "sign.",
+  "start": 17.146,
+  "end": 17.293
+ },
+ {
+  "word": "So",
+  "start": 17.679,
+  "end": 17.738
+ },
+ {
+  "word": "one",
+  "start": 17.759,
+  "end": 17.978
+ },
+ {
+  "word": "night",
+  "start": 17.999,
+  "end": 18.218
+ },
+ {
+  "word": "he",
+  "start": 18.239,
+  "end": 18.378
+ },
+ {
+  "word": "shows",
+  "start": 18.399,
+  "end": 18.699
+ },
+ {
+  "word": "up",
+  "start": 18.719,
+  "end": 18.858
+ },
+ {
+  "word": "with",
+  "start": 18.879,
+  "end": 18.978
+ },
+ {
+  "word": "a",
+  "start": 18.999,
+  "end": 19.098
+ },
+ {
+  "word": "saw.",
+  "start": 19.119,
+  "end": 19.407
+ },
+ {
+  "word": "He",
+  "start": 19.629,
+  "end": 19.679
+ },
+ {
+  "word": "takes",
+  "start": 19.639,
+  "end": 19.898
+ },
+ {
+  "word": "the",
+  "start": 19.919,
+  "end": 19.978
+ },
+ {
+  "word": "stop",
+  "start": 19.999,
+  "end": 20.339
+ },
+ {
+  "word": "signs,",
+  "start": 20.359,
+  "end": 20.738
+ },
+ {
+  "word": "he",
+  "start": 20.759,
+  "end": 20.809
+ },
+ {
+  "word": "takes",
+  "start": 20.919,
+  "end": 21.178
+ },
+ {
+  "word": "the",
+  "start": 21.199,
+  "end": 21.258
+ },
+ {
+  "word": "traffic",
+  "start": 21.279,
+  "end": 21.658
+ },
+ {
+  "word": "lights,",
+  "start": 21.679,
+  "end": 21.915
+ },
+ {
+  "word": "and",
+  "start": 22.039,
+  "end": 22.179
+ },
+ {
+  "word": "he",
+  "start": 22.199,
+  "end": 22.339
+ },
+ {
+  "word": "even",
+  "start": 22.359,
+  "end": 22.618
+ },
+ {
+  "word": "scrubs",
+  "start": 22.639,
+  "end": 23.018
+ },
+ {
+  "word": "the",
+  "start": 23.039,
+  "end": 23.138
+ },
+ {
+  "word": "lines",
+  "start": 23.159,
+  "end": 23.458
+ },
+ {
+  "word": "off",
+  "start": 23.479,
+  "end": 23.658
+ },
+ {
+  "word": "the",
+  "start": 23.679,
+  "end": 23.819
+ },
+ {
+  "word": "road.",
+  "start": 23.839,
+  "end": 24.066
+ },
+ {
+  "word": "By",
+  "start": 24.239,
+  "end": 24.418
+ },
+ {
+  "word": "morning",
+  "start": 24.439,
+  "end": 24.779
+ },
+ {
+  "word": "the",
+  "start": 24.799,
+  "end": 24.978
+ },
+ {
+  "word": "mayor",
+  "start": 24.999,
+  "end": 25.258
+ },
+ {
+  "word": "is",
+  "start": 25.279,
+  "end": 25.418
+ },
+ {
+  "word": "standing",
+  "start": 25.439,
+  "end": 25.778
+ },
+ {
+  "word": "there",
+  "start": 25.799,
+  "end": 25.938
+ },
+ {
+  "word": "in",
+  "start": 25.959,
+  "end": 26.059
+ },
+ {
+  "word": "his",
+  "start": 26.079,
+  "end": 26.179
+ },
+ {
+  "word": "slippers.",
+  "start": 26.199,
+  "end": 26.568
+ },
+ {
+  "word": "How",
+  "start": 26.594,
+  "end": 26.934
+ },
+ {
+  "word": "is",
+  "start": 26.954,
+  "end": 27.214
+ },
+ {
+  "word": "anybody",
+  "start": 27.234,
+  "end": 27.734
+ },
+ {
+  "word": "supposed",
+  "start": 27.754,
+  "end": 28.094
+ },
+ {
+  "word": "to",
+  "start": 28.114,
+  "end": 28.174
+ },
+ {
+  "word": "know",
+  "start": 28.194,
+  "end": 28.374
+ },
+ {
+  "word": "when",
+  "start": 28.394,
+  "end": 28.534
+ },
+ {
+  "word": "to",
+  "start": 28.554,
+  "end": 28.654
+ },
+ {
+  "word": "stop?",
+  "start": 28.674,
+  "end": 28.995
+ },
+ {
+  "word": "And",
+  "start": 29.174,
+  "end": 29.224
+ },
+ {
+  "word": "he",
+  "start": 29.194,
+  "end": 29.414
+ },
+ {
+  "word": "just",
+  "start": 29.434,
+  "end": 29.654
+ },
+ {
+  "word": "says,",
+  "start": 29.674,
+  "end": 30.005
+ },
+ {
+  "word": "Exactly.",
+  "start": 30.214,
+  "end": 30.796
+ },
+ {
+  "word": "Then",
+  "start": 31.024,
+  "end": 31.094
+ },
+ {
+  "word": "the",
+  "start": 31.114,
+  "end": 31.294
+ },
+ {
+  "word": "first",
+  "start": 31.314,
+  "end": 31.614
+ },
+ {
+  "word": "car",
+  "start": 31.634,
+  "end": 31.894
+ },
+ {
+  "word": "rolls",
+  "start": 31.914,
+  "end": 32.254
+ },
+ {
+  "word": "up,",
+  "start": 32.274,
+  "end": 32.367
+ },
+ {
+  "word": "and",
+  "start": 32.434,
+  "end": 32.574
+ },
+ {
+  "word": "there's",
+  "start": 32.594,
+  "end": 32.854
+ },
+ {
+  "word": "nothing",
+  "start": 32.874,
+  "end": 33.134
+ },
+ {
+  "word": "there",
+  "start": 33.154,
+  "end": 33.334
+ },
+ {
+  "word": "to",
+  "start": 33.354,
+  "end": 33.454
+ },
+ {
+  "word": "tell",
+  "start": 33.474,
+  "end": 33.614
+ },
+ {
+  "word": "him",
+  "start": 33.634,
+  "end": 33.774
+ },
+ {
+  "word": "what",
+  "start": 33.794,
+  "end": 33.934
+ },
+ {
+  "word": "to",
+  "start": 33.954,
+  "end": 34.134
+ },
+ {
+  "word": "do,",
+  "start": 34.154,
+  "end": 34.204
+ },
+ {
+  "word": "so",
+  "start": 34.206,
+  "end": 34.277
+ },
+ {
+  "word": "he",
+  "start": 34.526,
+  "end": 34.666
+ },
+ {
+  "word": "does",
+  "start": 34.686,
+  "end": 34.906
+ },
+ {
+  "word": "something",
+  "start": 34.926,
+  "end": 35.226
+ },
+ {
+  "word": "he",
+  "start": 35.246,
+  "end": 35.386
+ },
+ {
+  "word": "hasn't",
+  "start": 35.406,
+  "end": 35.746
+ },
+ {
+  "word": "done",
+  "start": 35.766,
+  "end": 35.986
+ },
+ {
+  "word": "in",
+  "start": 36.006,
+  "end": 36.242
+ },
+ {
+  "word": "ten",
+  "start": 36.346,
+  "end": 36.466
+ },
+ {
+  "word": "years.",
+  "start": 36.486,
+  "end": 36.925
+ },
+ {
+  "word": "He",
+  "start": 37.116,
+  "end": 37.166
+ },
+ {
+  "word": "looks",
+  "start": 37.166,
+  "end": 37.426
+ },
+ {
+  "word": "out",
+  "start": 37.446,
+  "end": 37.586
+ },
+ {
+  "word": "the",
+  "start": 37.606,
+  "end": 37.746
+ },
+ {
+  "word": "window.",
+  "start": 37.766,
+  "end": 38.071
+ },
+ {
+  "word": "And",
+  "start": 38.166,
+  "end": 38.306
+ },
+ {
+  "word": "there's",
+  "start": 38.326,
+  "end": 38.506
+ },
+ {
+  "word": "a",
+  "start": 38.526,
+  "end": 38.706
+ },
+ {
+  "word": "kid",
+  "start": 38.783,
+  "end": 38.833
+ },
+ {
+  "word": "on",
+  "start": 38.846,
+  "end": 38.946
+ },
+ {
+  "word": "a",
+  "start": 38.966,
+  "end": 39.106
+ },
+ {
+  "word": "bike,",
+  "start": 39.126,
+  "end": 39.321
+ },
+ {
+  "word": "and",
+  "start": 39.586,
+  "end": 39.636
+ },
+ {
+  "word": "a",
+  "start": 39.606,
+  "end": 39.746
+ },
+ {
+  "word": "grandma",
+  "start": 39.766,
+  "end": 40.186
+ },
+ {
+  "word": "with",
+  "start": 40.206,
+  "end": 40.346
+ },
+ {
+  "word": "a",
+  "start": 40.366,
+  "end": 40.466
+ },
+ {
+  "word": "cake,",
+  "start": 40.486,
+  "end": 40.712
+ },
+ {
+  "word": "and",
+  "start": 40.976,
+  "end": 41.026
+ },
+ {
+  "word": "another",
+  "start": 41.006,
+  "end": 41.386
+ },
+ {
+  "word": "driver",
+  "start": 41.406,
+  "end": 41.826
+ },
+ {
+  "word": "looking",
+  "start": 41.846,
+  "end": 42.146
+ },
+ {
+  "word": "right",
+  "start": 42.166,
+  "end": 42.426
+ },
+ {
+  "word": "back",
+  "start": 42.446,
+  "end": 42.666
+ },
+ {
+  "word": "at",
+  "start": 42.686,
+  "end": 42.866
+ },
+ {
+  "word": "him.",
+  "start": 42.886,
+  "end": 42.936
+ },
+ {
+  "word": "You",
+  "start": 43.206,
+  "end": 43.266
+ },
+ {
+  "word": "see,",
+  "start": 43.286,
+  "end": 43.447
+ },
+ {
+  "word": "a",
+  "start": 43.467,
+  "end": 43.583
+ },
+ {
+  "word": "green",
+  "start": 43.747,
+  "end": 44.087
+ },
+ {
+  "word": "light",
+  "start": 44.107,
+  "end": 44.419
+ },
+ {
+  "word": "doesn't",
+  "start": 44.497,
+  "end": 44.727
+ },
+ {
+  "word": "tell",
+  "start": 44.747,
+  "end": 44.927
+ },
+ {
+  "word": "you",
+  "start": 44.947,
+  "end": 45.087
+ },
+ {
+  "word": "the",
+  "start": 45.107,
+  "end": 45.207
+ },
+ {
+  "word": "road",
+  "start": 45.227,
+  "end": 45.447
+ },
+ {
+  "word": "is",
+  "start": 45.467,
+  "end": 45.607
+ },
+ {
+  "word": "safe.",
+  "start": 45.627,
+  "end": 45.837
+ },
+ {
+  "word": "It",
+  "start": 46.147,
+  "end": 46.197
+ },
+ {
+  "word": "tells",
+  "start": 46.187,
+  "end": 46.407
+ },
+ {
+  "word": "you",
+  "start": 46.427,
+  "end": 46.567
+ },
+ {
+  "word": "to",
+  "start": 46.587,
+  "end": 46.687
+ },
+ {
+  "word": "stop",
+  "start": 46.707,
+  "end": 47.007
+ },
+ {
+  "word": "looking.",
+  "start": 47.027,
+  "end": 47.307
+ },
+ {
+  "word": "Everybody",
+  "start": 47.537,
+  "end": 47.967
+ },
+ {
+  "word": "had",
+  "start": 47.987,
+  "end": 48.087
+ },
+ {
+  "word": "been",
+  "start": 48.107,
+  "end": 48.247
+ },
+ {
+  "word": "driving",
+  "start": 48.267,
+  "end": 48.647
+ },
+ {
+  "word": "with",
+  "start": 48.667,
+  "end": 48.807
+ },
+ {
+  "word": "their",
+  "start": 48.827,
+  "end": 48.967
+ },
+ {
+  "word": "eyes",
+  "start": 48.987,
+  "end": 49.247
+ },
+ {
+  "word": "on",
+  "start": 49.267,
+  "end": 49.367
+ },
+ {
+  "word": "a",
+  "start": 49.387,
+  "end": 49.527
+ },
+ {
+  "word": "light",
+  "start": 49.547,
+  "end": 49.807
+ },
+ {
+  "word": "bulb,",
+  "start": 49.827,
+  "end": 49.996
+ },
+ {
+  "word": "instead",
+  "start": 50.267,
+  "end": 50.487
+ },
+ {
+  "word": "of",
+  "start": 50.507,
+  "end": 50.647
+ },
+ {
+  "word": "on",
+  "start": 50.667,
+  "end": 50.767
+ },
+ {
+  "word": "each",
+  "start": 50.787,
+  "end": 50.967
+ },
+ {
+  "word": "other.",
+  "start": 50.987,
+  "end": 51.204
+ },
+ {
+  "word": "But",
+  "start": 51.407,
+  "end": 51.457
+ },
+ {
+  "word": "when",
+  "start": 51.427,
+  "end": 51.607
+ },
+ {
+  "word": "nobody",
+  "start": 51.627,
+  "end": 52.087
+ },
+ {
+  "word": "knows",
+  "start": 52.107,
+  "end": 52.367
+ },
+ {
+  "word": "who",
+  "start": 52.387,
+  "end": 52.607
+ },
+ {
+  "word": "goes",
+  "start": 52.627,
+  "end": 52.967
+ },
+ {
+  "word": "first,",
+  "start": 52.987,
+  "end": 53.275
+ },
+ {
+  "word": "everybody",
+  "start": 53.513,
+  "end": 53.982
+ },
+ {
+  "word": "slows",
+  "start": 54.002,
+  "end": 54.342
+ },
+ {
+  "word": "down",
+  "start": 54.363,
+  "end": 54.582
+ },
+ {
+  "word": "and",
+  "start": 54.603,
+  "end": 54.742
+ },
+ {
+  "word": "checks.",
+  "start": 54.762,
+  "end": 55.229
+ },
+ {
+  "word": "That",
+  "start": 55.452,
+  "end": 55.542
+ },
+ {
+  "word": "corner",
+  "start": 55.562,
+  "end": 55.942
+ },
+ {
+  "word": "went",
+  "start": 55.963,
+  "end": 56.142
+ },
+ {
+  "word": "from",
+  "start": 56.162,
+  "end": 56.342
+ },
+ {
+  "word": "nine",
+  "start": 56.362,
+  "end": 56.622
+ },
+ {
+  "word": "crashes",
+  "start": 56.642,
+  "end": 57.102
+ },
+ {
+  "word": "a",
+  "start": 57.122,
+  "end": 57.222
+ },
+ {
+  "word": "year",
+  "start": 57.242,
+  "end": 57.5
+ },
+ {
+  "word": "to",
+  "start": 57.742,
+  "end": 57.822
+ },
+ {
+  "word": "one.",
+  "start": 57.842,
+  "end": 58.118
+ },
+ {
+  "word": "And",
+  "start": 58.353,
+  "end": 58.403
+ },
+ {
+  "word": "whenever",
+  "start": 58.362,
+  "end": 58.702
+ },
+ {
+  "word": "somebody",
+  "start": 58.723,
+  "end": 59.222
+ },
+ {
+  "word": "still",
+  "start": 59.242,
+  "end": 59.462
+ },
+ {
+  "word": "didn't",
+  "start": 59.482,
+  "end": 59.742
+ },
+ {
+  "word": "believe",
+  "start": 59.762,
+  "end": 60.102
+ },
+ {
+  "word": "him,",
+  "start": 60.122,
+  "end": 60.299
+ },
+ {
+  "word": "he'd",
+  "start": 60.502,
+  "end": 60.552
+ },
+ {
+  "word": "take",
+  "start": 60.562,
+  "end": 60.742
+ },
+ {
+  "word": "them",
+  "start": 60.762,
+  "end": 60.902
+ },
+ {
+  "word": "to",
+  "start": 60.922,
+  "end": 61.022
+ },
+ {
+  "word": "the",
+  "start": 61.042,
+  "end": 61.142
+ },
+ {
+  "word": "same",
+  "start": 61.162,
+  "end": 61.462
+ },
+ {
+  "word": "corner,",
+  "start": 61.482,
+  "end": 61.917
+ },
+ {
+  "word": "fold",
+  "start": 62.183,
+  "end": 62.302
+ },
+ {
+  "word": "his",
+  "start": 62.322,
+  "end": 62.502
+ },
+ {
+  "word": "arms,",
+  "start": 62.522,
+  "end": 62.877
+ },
+ {
+  "word": "close",
+  "start": 63.171,
+  "end": 63.321
+ },
+ {
+  "word": "his",
+  "start": 63.341,
+  "end": 63.561
+ },
+ {
+  "word": "eyes,",
+  "start": 63.581,
+  "end": 63.864
+ },
+ {
+  "word": "and",
+  "start": 64.091,
+  "end": 64.141
+ },
+ {
+  "word": "start",
+  "start": 64.101,
+  "end": 64.441
+ },
+ {
+  "word": "walking",
+  "start": 64.461,
+  "end": 64.801
+ },
+ {
+  "word": "backwards.",
+  "start": 64.821,
+  "end": 65.369
+ },
+ {
+  "word": "Nobody",
+  "start": 65.611,
+  "end": 66.001
+ },
+ {
+  "word": "even",
+  "start": 66.021,
+  "end": 66.313
+ },
+ {
+  "word": "honked.",
+  "start": 66.333,
+  "end": 66.592
+ }
+]

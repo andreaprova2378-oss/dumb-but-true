@@ -42,3 +42,4 @@
 | 22/12 | samoa — This Country Deleted a Friday (Samoa 2011) — per 30/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | FINITO, consegnato ad Andrea per 30/12 13:30 (lo programma lui) | non votato | - |
 
 - 23/12 chute, "Why He Cut a Hole in His Own Parachute" (paper engine + Blender, Sebastian v4 senza velocizzazione, tema fisso). Scheletro: gara, il difettoso vince. Consegnato ad Andrea 23/12; proposta 23/12 13:30. Primo video della fase "uno alla volta".
+| 23/12 | corner — He Walked Backwards Into Traffic (Hans Monderman, Drachten, senza nome) — ESERCIZIO, citta' 3D, stickman | ElevenLabs v4 Mark - Normal | FINITO come esercizio, non programmato: decide Andrea | 6.3 (Rick 8.3-8.5, stessi giudici) | - |

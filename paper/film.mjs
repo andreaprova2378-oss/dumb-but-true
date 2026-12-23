@@ -7,7 +7,7 @@ if (mode === "all") { // two workers, then join without re-encoding
   const run = () => { const j = jobs.shift(); return j ? new Promise((ok, no) => spawn("node", [import.meta.filename, name, "part", j[0], j[1], j[2]], { stdio: "inherit" }).on("exit", (c) => c ? no(new Error("part " + j)) : ok())).then(run) : null; };
   await Promise.all([run(), run()]); fs.writeFileSync(dir + "/list.txt", files); const r = spawnSync("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", dir + "/list.txt", "-c", "copy", out], { stdio: "inherit" }); process.exit(r.status);
 }
-const js = (await build({ entryPoints: [`${here}/videos/${name}.js`], bundle: true, write: false, format: "iife", loader: { ".json": "json", ".glb": "binary" }, logLevel: "error" })).outputFiles[0].text;
+const js = (await build({ entryPoints: [`${here}/videos/${name}.js`], bundle: true, write: false, format: "iife", loader: { ".json": "json", ".glb": "binary", ".bin": "binary", ".jpg": "dataurl", ".png": "dataurl" }, logLevel: "error" })).outputFiles[0].text;
 const font = fs.readFileSync(`${here}/node_modules/@fontsource/lilita-one/files/lilita-one-latin-400-normal.woff2`).toString("base64");
 const html = `<!doctype html><style>@font-face{font-family:"Lilita One";src:url(data:font/woff2;base64,${font})}</style><body><script src="/v.js"></script>`;
 const srv = http.createServer((q, r) => { r.setHeader("content-type", q.url === "/v.js" ? "text/javascript" : "text/html; charset=utf-8"); r.end(q.url === "/v.js" ? js : html); }).listen(0);

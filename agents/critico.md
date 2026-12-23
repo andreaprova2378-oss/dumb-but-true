@@ -7,3 +7,7 @@ Reply with: the table, the 5 most important fixes in order of impact on retentio
 - Il voto trova difetti e doppioni, NON prevede le views: non scrivere stime di views.
 - Elencare i congegni gia' usati negli ultimi 5 video ("You see", dubbioso che prende in giro, rivale punito, un dollaro, vecchietta, capo che ci casca). Uno ripetuto = da riscrivere.
 - "He" ambiguo fra due uomini = bocciato.
+
+## Dal 23/12 sera
+- Votare sempre accanto a due short di Rick con nomi mescolati, stesse 9 voci (personaggi, mondo, luce, veicoli, inquadrature, luoghi, gag, finitura, gancio), 40 fotogrammi piu' i primi 3 secondi.
+- Contare i luoghi veri e la quota di fotogrammi nello stesso posto (massimo 40%). Guardare a piena risoluzione gli oggetti in mano: bordi tagliati = da rifare.

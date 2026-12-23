@@ -1,5 +1,6 @@
 # Paracadute - "He Cut a Hole in His Own Parachute"
-Stato: film montato in `paper/videos/chute.js`, SOLO fotogrammi, voce provvisoria. Mancano voce vera, render, via di Andrea.
+Stato: FINITO 23/12 10:30 e consegnato ad Andrea (voce Sebastian v4, 59 s). Aspetta la sua analisi prima del prossimo video.
+Misure: -14,1 LUFS; vuoto 43,7% (Rick 40); movimento 31% (Rick 46: ancora sotto); luce 63 (Rick 50).
 
 Titolo: Why He Cut a Hole in His Own Parachute
 Descrizione: A parachute with a hole in the middle comes down steadier than a perfect one. Inspired by the first parachutes, which swung wildly until someone opened a vent at the top. The two rivals and the mayor are invented.

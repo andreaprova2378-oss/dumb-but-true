@@ -40,3 +40,5 @@
 | 22/12 | lemon — He Robbed Two Banks With Lemon Juice on His Face (Pittsburgh 1995, senza nome) — per 26/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | FINITO, consegnato ad Andrea per 26/12 13:30 (lo programma lui) | non votato | - |
 | 22/12 | carrots — Your Mom Lied About Carrots (radar RAF 1940) — per 27/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | FINITO, consegnato ad Andrea per 27/12 13:30 (lo programma lui) | non votato | - |
 | 22/12 | samoa — This Country Deleted a Friday (Samoa 2011) — per 30/12 13:30 — STICKMAN, stile liscio, chat | ElevenLabs v4 Sebastian (sito) | FINITO, consegnato ad Andrea per 30/12 13:30 (lo programma lui) | non votato | - |
+
+- 23/12 chute, "Why He Cut a Hole in His Own Parachute" (paper engine + Blender, Sebastian v4 senza velocizzazione, tema fisso). Scheletro: gara, il difettoso vince. Consegnato ad Andrea 23/12; proposta 23/12 13:30. Primo video della fase "uno alla volta".

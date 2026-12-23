@@ -233,3 +233,18 @@ Costi ElevenLabs: voce ~6 crediti/parola + trascrizione Scribe ~275 per video.
 - Oggetti grandi in mano: carta separata (`tool()`), dentro il disegno del pupazzo vengono tagliati.
 - Primo piano con sfondo lontano: usare `near` nell'act, se no il personaggio va fuori fuoco.
 - Strato di vita acceso da `wide.js`; facce che scorrono sulla testa; camera che passa attraverso qualcosa; battuta che cresce in 0,3 s. Dettagli in miglioramento/14_vita_e_auto.md.
+
+## 23/12 sera: "La finestra vuota" (window), da 6,1 a 7,2 in due giri di critico
+- LA PAROLA SULLA FACCIA: la didascalia sta fissa al 71% dell'altezza. In ogni primo piano occhi e bocca vanno SOPRA quella riga: abbassare il punto guardato dalla camera (`target y`) finche' la parola cade su collo o petto. Controllare i fermi CON la parola accesa.
+- Terzo basso vuoto (strada, prato) = difetto. Si riempie con una battuta, non con comparse: il piccione della finestra che becca l'hot dog caduto, davanti alla sagoma di lui che non c'e' piu'.
+- Spiegare un effetto che cresce: una sola inquadratura dall'alto, nuche che si girano a 1, 2, 4, 8, 16. Meglio di quattro campi medi uguali e meglio di un grafico.
+- STORIA MUTA: il gatto perduto si vede 4 volte e la voce non lo dice mai; l'ultimo fotogramma lo paga. E' il motivo per riguardare e per commentare. Voto del finale 8,5, pari a Rick.
+- Una cosa importante per la svolta mai scura su scuro: cinepresa grigia, non nera, contro la stanza blu, e la stessa inquadratura tenuta fino alla parola che la spiega.
+- "Che non c'e'" = la cosa sparisce e resta il tratteggio bianco (la recinzione, l'uomo che se n'e' andato). Tratto spesso con bordo scuro, se no si perde sul giallo.
+- Cartello al bordo: controllare primo E ultimo fotogramma ("SOLD OUT" perdeva la S perche' la camera si avvicinava).
+- FOLLE: chi sta fermo ora si disegna una volta sola e non a ogni fotogramma (`evict` in `engine.js`): da 3-4 secondi a 1,2 per fotogramma e meta' memoria. Quindi: comparse con `live: false` e pose da un elenco corto.
+- RENDER: `FAST` (acceso da `wide.js`) = FXAA al posto di MSAA, meta' tempo e stessa qualita'. 2.080 fotogrammi in circa 25 minuti. Mai disegnare fermi mentre girano i 2 lavori: 8 GB non bastano, il sistema uccide un Chrome e il lavoro resta appeso senza errori (controllare con `dmesg | tail`).
+- NUCA DI UN CALVO: una mezzaluna sottile sembra un sorriso, con le ciocche parallele sembra una dentiera. Calvo solo in cima, capelli pieni fino al collo, colletto e cucitura della giacca (fatto in `engine.js`).
+- LA CODA: un particolare che vede solo chi guarda, messo mentre la voce dice il contrario, e ripetuto nel punto dove la gente se ne va (la spiegazione).
+- FINTO FINALE: se una frase suona come l'ultima, il suono della scena dopo deve gia' essere cominciato.
+- UN'INQUADRATURA CAMBIATA NON E' UN RENDER: `node film.mjs <nome> part <da> <a> pezzo.mp4`, poi `python3 paper/join.py finale.mp4 mix.wav 0.mp4@0 ... pezzo.mp4@<da>` (dove si sovrappongono vince l'ultimo). Un minuto invece di venticinque.

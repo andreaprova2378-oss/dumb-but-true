@@ -55,3 +55,12 @@ Testo pronto: `prove/FINALE_aquila.txt`.
 ## Audio: trovata una causa dell'ovattato
 - Voci ElevenLabs (5 provate, piu' il paracadute): le "s" sono 4-6 dB sotto Rick a 5-8 kHz, 3-10 dB a 8-12 kHz, 5-12 dB sopra 12 kHz. `clear()` alzava al massimo 5 dB. Aggiunta `air()` in paper/sound.py: porta le "s" al livello di Rick (scarto sotto 1,1 dB nelle prove).
 - Altezza: Rick 184-198 Hz, Sebastian 158, Gregory 196, Akira 175, Jordan 163, PJ 152. Le 5 voci sono state mandate ad Andrea: sceglie lui.
+
+## Prime ore del paracadute (pagina pubblica del canale, 23/12 alle 19:01)
+| video | uscito | views adesso |
+|---|---|---|
+| Paracadute | 23/12 16:30 | 986 dopo 2 ore e mezza |
+| Napoleone | 23/12 15:30 | circa 1.100 dopo 3 ore e mezza |
+| Balena, Jet Pepsi, Topi, Maiale, Orso, Gimli | 19-22/12 | fra 1.100 e 1.500 |
+| Nobel | 20/12 | 3.900 |
+Quasi tutti si fermano fra 1.100 e 1.500: e' il gruppo di prova che YouTube da' a ogni short. Per capire se il paracadute lo supera servono "restano" e "visto in media" da YouTube Studio (li deve mandare Andrea: vidIQ ha finito i crediti, ne restano 3).

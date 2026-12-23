@@ -16,3 +16,6 @@ Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19
 - Fanno meglio di noi: un TEMA riconoscibile (chi guarda un video trova altri dieci uguali) e durata piu' corta. Noi 45-66 s e temi sparsi.
 - DECISO (Andrea, 22/12 17:15): NIENTE serie solo cibo. Temi liberi, stile sempre uguale: storie coinvolgenti con l'omino 2D come Rick. Una storia di cibo/bevande ogni tanto (circa 1 su 3) se e' assurda quanto le altre. Durata da provare: 40-50 s.
 - Idee: chi ha provato a vietare la pasta/il caffe'/la forchetta; un cibo di lusso che era mangime o punizione per carcerati (aragosta).
+
+## 23/12/2026 (17:33, letto dal canale di Rick e dalla ricerca di YouTube)
+Tabella completa in miglioramento/16_storie_di_rick_e_nicchie.md. In breve: 35 short, 7 nicchie; lo scheletro conta piu' della nicchia. Ultimi 5 video di Rick fra 0,6 e 2,4 mln (prima 6-37). Psicologia quotidiana > trucchi di guerra nell'ultimo confronto (2,4 contro 0,6, un giorno di distanza). I "fatti veri" famosi sono saturi di copie da 1-3 mila views.

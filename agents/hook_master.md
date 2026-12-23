@@ -46,3 +46,10 @@ Ask Andrea (or vidIQ when there are credits) for "Viewed vs swiped away" and the
 - Il pericolo deve essere GIA' in movimento a 0,0 s e toccare quasi il protagonista entro 1,0 s. Se nei primi 12 fotogrammi (4 al secondo) 9 hanno la stessa inquadratura, bocciato.
 - Dopo il gancio non fermarsi: niente uomo che cammina e parla. La prima frase di contesto ha gia' il secondo guaio nel quadro.
 - Contare i luoghi nel copione: meno di 6 posti diversi = si riscrive.
+
+## Da "The Empty Window" (23/12 sera)
+- Il gancio puo' mostrare subito la conseguenza assurda (secondo 3: tutta la folla che guarda in camera), mai il perche'.
+- Fotogramma 0: cammina tranquillo con il taxi che gli frena addosso (chi guarda vede il pericolo, lui no); a 0,27 s si blocca con un piede avanti, testa all'indietro, bocca aperta. Il primo tentativo partiva gia' bloccato: il critico non vedeva che si era FERMATO. Il verbo della prima parola va mostrato come cambiamento, non come posa.
+- "Non c'e' niente" va detto con i segnali di divieto (fuoco, uccello, gatto): mostrare un fuoco vero mentre la voce dice "no fire" confonde chi guarda senza audio.
+- Chi guarda deve sapere una cosa che i personaggi non sanno: qui "la' sopra non c'e' niente", detto al secondo 4.
+- Prima di scegliere: cercare la storia su YouTube Shorts. 14 copie in due settimane = storia bruciata.

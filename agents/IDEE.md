@@ -182,3 +182,13 @@ Debolezze da correggere (REVIEW R9-R10): conflitto in scena e nella voce entro 1
 - **Twist:** Instead of chaos, crashes actually went **down** for a while — everyone was so scared they drove super carefully.
 - **Perché è visivo:** strada vista dall'alto con tutte le auto ferme e l'orologio 4:50; tutte che "saltano" di corsia insieme; cartelli che si girano. Formato Ricks "Why Drivers…/Why Perfect Railroads…".
 - **Fonti:** [Wikipedia – Dagen H](https://en.wikipedia.org/wiki/Dagen_H); [99% Invisible – H Day](https://99percentinvisible.org/episode/h-day/); [Mental Floss](https://www.mentalfloss.com/history/day-everyone-sweden-had-start-driving-other-side-road).
+
+
+# IDEE 23/12 sera (dopo la ricerca sulla saturazione; metodo in miglioramento/16)
+Bruciate, da non fare: aquila spia, ponte e soldati, banca del formaggio, palazzo girato, ingorgo fantasma, strada chiusa (Braess).
+Da controllare su YouTube Shorts prima di scrivere (effetto vero + storia nostra):
+1. La battuta sul treno che ha svuotato una banca (Giappone 1973, Toyokawa Shinkin): nessun risultato trovato oggi. Catena di pettegolezzi, 6-7 luoghi.
+2. Quattro persone, 80 km nel deserto, un pranzo che non voleva nessuno (paradosso di Abilene): chi guarda legge i pensieri, loro no.
+3. Raddoppia il prezzo per sbaglio e vende tutto (negozio di turchesi, Arizona): "caro = buono".
+4. Il meteo che mente apposta sulla pioggia (wet bias).
+5. I treni che partono un minuto dopo l'orario scritto, apposta.

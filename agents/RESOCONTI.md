@@ -70,3 +70,12 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - PUBBLICATORE: niente caricamenti, programma Andrea; file sul branch scorta e in chat.
 - Per la prossima volta: critico su truce/samoa finiti, per sapere se la telecamera che viaggia vale davvero di piu'.
 - Misure: carrots luce 43, samoa luce 62,6 e ombre 14,8 (Rick 49,6 e 32,6): samoa troppo chiara. Prossimo film al sole: nuvole, palme o un porticato che facciano ombra.
+
+## 23/12 sera (chat, 17:31-19:36) - window, "The Empty Window That Stopped a City" (verifica di fine quadrimestre: un solo video)
+- ANALISTA: letti i 35 short 3D di Rick dal suo canale: 7 nicchie, in comune hanno lo scheletro e non l'argomento (miglioramento/16). Scoperta: l'aquila spia ha 14 copie in due settimane, quasi tutte sotto le 4.000 views -> scartata prima di produrla.
+- CREATIVO: storia nostra sopra un effetto vero (Milgram 1969, la folla che guarda in su). Solo 3 short in giro sull'argomento, il migliore 545 views. Storia muta: il gatto perduto.
+- HOOK MASTER: il primo fotogramma era gia' fermo e il critico non vedeva che "si e' fermato". Ora cammina 0,27 s e si blocca; al secondo 3 c'e' tutta la folla.
+- CREATORE: 36 inquadrature, 11 luoghi, citta' vera in 3D, voce Mark in una presa sola (700 crediti). Fatica: il sistema ha ucciso il rendering per la memoria quattro volte, una per colpa mia (fermi disegnati mentre girava), due per la folla di 400 persone ridisegnata a ogni fotogramma (risolto in `engine.js`: chi sta fermo si disegna una volta). Nuovo: rendering a meta' tempo (FXAA) e `paper/join.py` per rifare solo l'inquadratura sbagliata.
+- CRITICO: 6,1 -> 7,2 -> 7,7 contro Rick 8,3-8,9 con gli stessi giudici. Alla pari su personaggi, battute e finale; sotto su rifinitura, mondo e luce (troppa strada uguale). Le correzioni dopo il terzo giro non sono state rivotate.
+- SPETTATORE: resta a 1 e a 3 secondi, ne porta alla fine circa 30 su 100: "e' lungo, con due finti finali". Da li' la coda del gatto a 5 e a 49 secondi e la sirena sotto "Nobody noticed". Lo manderebbe agli amici con "sabato lo facciamo in centro, fisso io per primo".
+- Per la prossima volta: 45-50 secondi invece di 69, massimo 8 secondi nella stessa strada, tre cieli diversi.

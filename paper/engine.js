@@ -18,19 +18,21 @@ const CLEAN = !!globalThis.CLEAN;
 export const LINE = CLEAN ? "#1c1220" : "#40263a";
 
 // ---------------- canvas textures ----------------
-const texs = new Map();
+const texs = new Map(), inFrame = new Set(); // inFrame: puppets drawn in this frame
 export const tex = (key, w, h, draw, repeat) => {
   let t = texs.get(key);
   if (!t) {
     const c = document.createElement("canvas"); c.width = w; c.height = h; draw(c.getContext("2d"), w, h);
     t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
     if (repeat) { t.wrapS = t.wrapT = THREE.RepeatWrapping; }
+    if (key[0] === "P") t.onUpdate = () => { c.width = c.height = 0; }; // it is on the graphics card now: free the canvas (400 people = 1 GB)
     texs.set(key, t);
   } else if (key[0] === "P") { texs.delete(key); texs.set(key, t); } // keep recently used puppets last
+  if (key[0] === "P") inFrame.add(key);
   return t;
 };
-/** puppet drawings are new almost every frame: drop the oldest ones, or a long render runs out of memory */
-const evict = (keep = 26) => { const ks = [...texs.keys()].filter((k) => k[0] === "P"); for (const k of ks.slice(0, Math.max(0, ks.length - keep))) { const t = texs.get(k); t.dispose(); t.image.width = t.image.height = 0; texs.delete(k); } };
+/** puppet drawings are new almost every frame: drop the oldest ones, or a long render runs out of memory; a crowd that stands still is kept, so it is drawn once and not at every frame */
+const evict = () => { const keep = inFrame.size + 26; inFrame.clear(); const ks = [...texs.keys()].filter((k) => k[0] === "P"); for (const k of ks.slice(0, Math.max(0, ks.length - keep))) { const t = texs.get(k); t.dispose(); t.image.width = t.image.height = 0; texs.delete(k); } };
 /** gouache-like mottling: soft strokes around a base colour */
 export const gouache = (g, w, h, base, n = 260, amt = 0.1, seed = 1, long = 1) => {
   if (CLEAN) amt *= 0.3;
@@ -218,7 +220,7 @@ export const puppet = (g, o, p) => {
   if (!st) for (const s of [-1, 1]) { ell(g, 350 + s * 166, 318, 34, 40); ink(g, skin); }
   g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(190, 120, 510, 120, 510, 280); g.bezierCurveTo(522, 400, 460, 462, 350, 462); g.bezierCurveTo(240, 462, 178, 400, 190, 280); g.closePath(); if (st) ell(g, 350, 290, 170, 168); ink(g, skin, st ? 12 : 9);
   g.save(); g.clip();
-  if (CLEAN) { const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createRadialGradient(350 + sx0 * 62, 290 - sy0 * 62, 70, 350 + sx0 * 26, 284 - sy0 * 26, 206); q.addColorStop(0, "rgba(255,255,255,.3)"); q.addColorStop(0.58, "rgba(150,128,116,0)"); q.addColorStop(1, "rgba(108,84,76,.68)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else { g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); } g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
+  if (CLEAN) { const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createRadialGradient(350 + sx0 * 62, 290 - sy0 * 62, 70, 350 + sx0 * 26, 284 - sy0 * 26, 206); q.addColorStop(0, "rgba(255,255,255,.5)"); q.addColorStop(0.62, "rgba(200,170,170,0)"); q.addColorStop(1, "rgba(150,120,150,.36)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else { g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); } g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
   g.restore();
   g.fillStyle = `rgba(235,95,90,${st ? 0 : 0.38})`; for (const s of [-1, 1]) { ell(g, 350 + s * 108 + look * 6, 372, 34, 24); g.fill(); }
   // hair + hats
@@ -230,7 +232,7 @@ export const puppet = (g, o, p) => {
   if (o.hair === "band") { g.save(); g.translate(350, 214); rr(g, -176, -24, 352, 46, 18); ink(g, "#fff6e2", 8); g.fillStyle = "#3f73c4"; for (let k = -2; k <= 2; k++) { ell(g, k * 62, 0, 13, 13); g.fill(); } g.restore(); }
   if (o.hair === "kerchief") { g.beginPath(); g.moveTo(176, 330); g.bezierCurveTo(140, 60, 560, 60, 524, 330); g.bezierCurveTo(500, 230, 430, 196, 350, 196); g.bezierCurveTo(270, 196, 200, 230, 176, 330); g.closePath(); ink(g, o.scarf); g.save(); g.clip(); g.fillStyle = "rgba(255,255,255,.75)"; for (let k = 0; k < 14; k++) { ell(g, 190 + (k * 97) % 330, 110 + (k * 53) % 200, 9, 9); g.fill(); } g.restore(); }
   if (o.hair === "wig") { for (const s of [-1, 1]) for (let k = 0; k < 3; k++) { ell(g, 350 + s * (172 + k * 3), 262 + k * 52, 40, 30); ink(g, hc, 7); } g.beginPath(); g.moveTo(180, 262); g.bezierCurveTo(150, 60, 550, 60, 520, 262); g.bezierCurveTo(480, 200, 430, 186, 350, 188); g.bezierCurveTo(270, 186, 220, 200, 180, 262); g.closePath(); ink(g, hc); }
-  g.save(); if (p.hat) { g.translate(350, 215); g.rotate(p.hat); g.translate(-350, -215); }
+  g.save(); if (p.hat) { g.translate(350, 215); g.rotate(p.hat); g.translate(-350, -215); } if (p.up) { g.translate(350, 190 - 34 * p.up); g.scale(1, 1 - 0.34 * p.up); g.translate(-350, -190); }
   if (o.hat === "tricorn") { g.beginPath(); g.moveTo(222, 170); g.bezierCurveTo(230, 40, 470, 40, 478, 170); g.closePath(); ink(g, o.hatCol); g.beginPath(); g.moveTo(120, 196); g.quadraticCurveTo(190, 84, 350, 176); g.quadraticCurveTo(510, 84, 580, 196); g.quadraticCurveTo(470, 214, 350, 206); g.quadraticCurveTo(230, 214, 120, 196); g.closePath(); ink(g, o.hatCol); g.beginPath(); g.moveTo(134, 188); g.quadraticCurveTo(200, 104, 350, 188); g.quadraticCurveTo(500, 104, 566, 188); g.strokeStyle = o.hatTrim ?? "#f2c53d"; g.lineWidth = 8; g.stroke(); }
   if (o.hat === "round") { g.beginPath(); g.moveTo(228, 196); g.bezierCurveTo(232, 84, 468, 84, 472, 196); g.closePath(); ink(g, o.hatCol); g.fillStyle = o.hatTrim ?? "#c98a2a"; g.fillRect(232, 162, 236, 26); ell(g, 350, 200, 236, 30); ink(g, o.hatCol); }
   if (o.hat === "bicorne") { g.beginPath(); g.moveTo(96, 214); g.bezierCurveTo(150, 150, 190, 30, 350, 26); g.bezierCurveTo(510, 30, 550, 150, 604, 214); g.quadraticCurveTo(480, 170, 350, 172); g.quadraticCurveTo(220, 170, 96, 214); g.closePath(); ink(g, o.hatCol); g.beginPath(); g.moveTo(112, 208); g.quadraticCurveTo(230, 160, 350, 162); g.quadraticCurveTo(470, 160, 588, 208); g.strokeStyle = "#ffc83a"; g.lineWidth = 11; g.stroke(); ell(g, 350, 100, 30, 30); ink(g, "#e2483d", 7); ell(g, 350, 100, 14, 14); ink(g, "#fffaf0", 5); }
@@ -248,10 +250,17 @@ export const puppet = (g, o, p) => {
     if (st && o.hair !== "bald") { ell(g, 350, 290, 172, 170); ink(g, o.hairCol); }
     if (!["kerchief", "helmet", "cap"].includes(o.hair) && o.hair !== "bald") { g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(180, 110, 520, 110, 510, 280); g.bezierCurveTo(516, 380, 450, 430, 350, 430); g.bezierCurveTo(250, 430, 184, 380, 190, 280); g.closePath(); ink(g, hc); if (o.hair === "band") { rr(g, 176, 212, 348, 46, 16); ink(g, "#fff6e2", 8); g.beginPath(); g.moveTo(350, 236); g.lineTo(300, 320); g.lineTo(334, 326); g.lineTo(350, 236); g.lineTo(404, 316); g.lineTo(374, 330); g.closePath(); ink(g, "#fff6e2", 7); } }
     if (o.hair === "kerchief" || o.hair === "cap") { g.beginPath(); g.moveTo(182, 240); g.bezierCurveTo(180, 330, 230, 420, 350, 420); g.bezierCurveTo(470, 420, 520, 330, 518, 240); g.closePath(); ink(g, o.hair === "cap" ? o.hairCol : o.scarf); if (o.hair === "cap") { rr(g, 180, 214, 340, 36, 14); ink(g, o.scarf); } }
+    if (o.hair === "bald") { // bald only on top, hair down to the neck: a thin crescent, or parallel strands, read as a grin
+      const hd = mixc(hc, "#2a1840", 0.16); g.beginPath(); g.moveTo(180, 225); g.bezierCurveTo(205, 206, 226, 226, 236, 244); g.bezierCurveTo(262, 280, 310, 288, 350, 288); g.bezierCurveTo(390, 288, 438, 280, 464, 244); g.bezierCurveTo(474, 226, 495, 206, 520, 225); g.bezierCurveTo(534, 320, 504, 396, 456, 430); g.bezierCurveTo(424, 455, 390, 461, 350, 461); g.bezierCurveTo(310, 461, 276, 455, 244, 430); g.bezierCurveTo(196, 396, 166, 320, 180, 225); g.closePath(); ink(g, hd);
+      g.save(); g.strokeStyle = LINE; g.lineCap = "round"; g.lineWidth = 7; g.globalAlpha = 0.5; g.beginPath(); for (const [x, y, a, b] of [[282, 282, -10, 30], [404, 288, 8, 36], [226, 372, 16, 34], [468, 352, -10, 40]]) { g.moveTo(x, y); g.quadraticCurveTo(x + a * 0.2, y + b * 0.6, x + a, y + b); } g.stroke(); g.restore();
+      g.beginPath(); g.moveTo(316, 460); g.quadraticCurveTo(350, 414, 384, 460); g.closePath(); ink(g, skin, 7); }
+    if (o.top === "suit" && o.hair === "bald") { g.strokeStyle = LINE; g.lineCap = "round"; g.lineWidth = 9; g.beginPath(); g.moveTo(258, 476); g.quadraticCurveTo(350, 528, 442, 476); g.stroke(); g.lineWidth = 7; g.beginPath(); g.moveTo(350, 506); g.lineTo(350, 712); g.stroke(); }
+    if (o.hair === "helmet") { g.beginPath(); g.moveTo(180, 236); g.bezierCurveTo(180, 50, 520, 50, 520, 236); g.closePath(); ink(g, o.hatCol ?? "#f4c23c"); rr(g, 160, 218, 380, 34, 17); ink(g, o.hatCol ?? "#f4c23c"); g.beginPath(); g.moveTo(350, 92); g.lineTo(350, 216); ink(g, null, 8); }
+    if (o.hat === "round") { const e = p.up ?? 0; g.beginPath(); g.moveTo(228, 196 + 40 * e); g.bezierCurveTo(232, 84 + 60 * e, 468, 84 + 60 * e, 472, 196 + 40 * e); g.closePath(); ink(g, o.hatCol); g.fillStyle = o.hatTrim ?? "#c98a2a"; g.fillRect(232, 162 + 40 * e, 236, 26); ell(g, 350, 200 + 40 * e, 236, 30 + 40 * e); ink(g, o.hatCol); }
     g.restore(); if (armL > 1.2) arm(-1, armL, foreL); if (armR > 1.2) arm(1, armR, foreR); g.restore(); return;
   }
   // face: with the life layer it slides over the round head, so the head seems to turn
-  g.save(); if (p.slide) { g.translate(350 + look * 34, 300 + lookY * 15); g.scale(1 - 0.10 * Math.abs(look), 1); g.translate(-350, -300); }
+  g.save(); if (p.slide || p.up) { const U = p.up ?? 0; g.translate(350 + look * (p.slide ? 34 : 24), 300 + (p.slide ? lookY * 15 : 0) - 74 * U); g.scale(1 - 0.10 * Math.abs(look), 1 - 0.20 * U); g.translate(-350, -300); }
   if (o.mask) { g.beginPath(); g.moveTo(184, 282); g.quadraticCurveTo(350, 252, 516, 282); g.lineTo(516, 336); g.quadraticCurveTo(430, 366, 350, 334); g.quadraticCurveTo(270, 366, 184, 336); g.closePath(); g.fillStyle = LINE; g.fill(); }
   const eyeInk = o.mask ? "#fffaf0" : LINE;
   const ex = 64, ey = 312, lx = look * 17, ly = lookY * 12;
@@ -271,7 +280,7 @@ export const puppet = (g, o, p) => {
     }
     g.save(); g.translate(x, ey - (eyes === "wide" ? 72 : 58) - Math.abs(brow) * 4); g.rotate(s * -brow * 0.42); if (CLEAN) { g.beginPath(); g.moveTo(-s * 36, -13); g.quadraticCurveTo(s * 6, -14, s * 40, 2); g.quadraticCurveTo(s * 4, 7, -s * 36, 11); g.closePath(); } else rr(g, -32, -8, 64, st ? 12 : 17, 6); g.fillStyle = st ? LINE : o.browCol ?? (o.hairCol === "#ffffff" ? "#cfc8d6" : o.hairCol ?? LINE); g.fill(); g.strokeStyle = LINE; g.lineWidth = 4; g.stroke(); g.restore();
   }
-  if (o.glasses) { for (const s of [-1, 1]) { rr(g, 350 + s * ex + look * 8 - 50, ey - 46, 100, 92, 34); g.strokeStyle = o.glasses; g.lineWidth = 11; g.stroke(); } g.beginPath(); g.moveTo(336 + look * 8, ey - 8); g.lineTo(364 + look * 8, ey - 8); g.stroke(); }
+  if (o.glasses) { for (const s of [-1, 1]) { rr(g, 350 + s * ex + look * 8 - 50, ey - 46, 100, 92, 34); if (o.shades) { g.fillStyle = "#14101c"; g.fill(); g.save(); g.clip(); g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(350 + s * ex + look * 8 - 40, ey - 60, 16, 120); g.restore(); } g.strokeStyle = o.glasses; g.lineWidth = 11; g.stroke(); } g.beginPath(); g.moveTo(336 + look * 8, ey - 8); g.lineTo(364 + look * 8, ey - 8); g.stroke(); }
   const nx = 350 + look * 16; if (!st) { g.beginPath(); g.moveTo(nx - 13, 352); g.quadraticCurveTo(nx + 26 * (look < 0 ? -1 : 1), 350, nx + 2, 372); g.strokeStyle = dark; g.lineWidth = 9; g.stroke(); }
   if (o.old && !st) { g.strokeStyle = dark; g.lineWidth = 5; for (const s of [-1, 1]) { g.beginPath(); g.arc(350 + s * 70, 372, 34, s > 0 ? 0.1 : 2.2, s > 0 ? 0.95 : 3.04); g.stroke(); } }
   const mx = 350 + look * 14, my = 412;
@@ -284,6 +293,7 @@ export const puppet = (g, o, p) => {
   if (mouth === "open") openM(34, 26, true, false);
   if (mouth === "o") { ell(g, mx, my + 4, 22, 28); g.fillStyle = "#7a1f36"; g.fill(); g.stroke(); }
   if (mouth === "grit") { rr(g, mx - 46, my - 20, 92, 36, 12); ink(g, "#fffdf5", 8); g.beginPath(); for (const k of [-22, 0, 22]) { g.moveTo(mx + k, my - 20); g.lineTo(mx + k, my + 16); } g.lineWidth = 4; g.stroke(); }
+  if (p.puff) for (const s of [-1, 1]) { ell(g, 350 + s * 104 + look * 10, 388, 50, 44); g.fillStyle = mixc(skin, "#ff7a8a", 0.35); g.fill(); g.lineWidth = 8; g.beginPath(); g.arc(350 + s * 104 + look * 10, 388, 46, s > 0 ? -0.9 : 2.3, s > 0 ? 1.6 : 4.0); g.stroke(); }
   if (o.moustache) { for (const s of [-1, 1]) { g.beginPath(); g.moveTo(mx, 382); g.bezierCurveTo(mx + s * 34, 366, mx + s * 62, 384, mx + s * 74, 402); g.bezierCurveTo(mx + s * 40, 408, mx + s * 12, 404, mx, 396); g.closePath(); ink(g, o.moustache, 6); } }
   g.restore();
   if (p.sweat) { g.beginPath(); g.moveTo(520, 180); g.quadraticCurveTo(552, 236, 520, 240); g.quadraticCurveTo(488, 236, 520, 180); ink(g, "#9fdcf5", 6); }
@@ -308,7 +318,7 @@ export const actor = (S, who, pos, pose = {}, o = {}) => {
   const s = d < size * 2.2 ? 2 : d < size * 6 ? 1 : 0.5;
   const t = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? ""), 700, 1000, (g) => puppet(g, who, p), 12, s);
   S.blob(pos[0], o.ground ?? pos[1], pos[2], size * 0.3, 0.45);
-  return S.card(t, [pos[0], pos[1] - size * 0.035 + (L?.dy ?? 0), pos[2]], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { who: 1, flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, color: o.color ?? S.face });
+  return S.card(t, [pos[0], pos[1] - size * 0.035 + (L?.dy ?? 0), pos[2]], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { who: 1, flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, full: o.full, shadow: o.shadow, color: o.color ?? S.face });
 };
 /** world offset of the right hand for a pose with the default lean (to attach props) */
 export const handAt = ({ armR = 0.18, foreR = 0.1 }, size = 2, back = false) => { const a = armR + foreR; return [((112 + Math.sin(armR) * 112 + Math.sin(a) * 136) / 1000) * size, ((965 - 505 - Math.cos(armR) * 112 - Math.cos(a) * 136) / 1000 - 0.035 + 0.035) * size]; };
@@ -352,18 +362,22 @@ export class Film {
   }
   /** clean look: ink lines where depth jumps, far background out of focus, richer colour */
   post(focus, near) {
-    const P = this.pp ??= (() => { const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType) });
+    const P = this.pp ??= (() => { const rt = new THREE.WebGLRenderTarget(W, H, { samples: globalThis.FAST ? 0 : 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType) });
       const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { c: { value: rt.texture }, z: { value: rt.depthTexture }, n: { value: 0.1 }, f: { value: 1600 }, foc: { value: 5 }, nr: { value: 3 }, wd: { value: globalThis.WIDE ? 1 : 0 }, lf: { value: new THREE.Vector3(0.024, 0.018, 0.092) } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `
         uniform sampler2D c, z; uniform float n, f, foc, nr, wd; uniform vec3 lf; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.);
         float D(vec2 p){ float q = texture2D(z, p).r * 2. - 1.; return 2. * n * f / (f + n - q * (f - n)); }
         float coc(float d){ return max(smoothstep(foc * 1.8, foc * 4.5, d), .8 * (1. - smoothstep(nr * .30, nr * .46, d))); }
         void main(){ float d = D(u), k = coc(d); vec3 col = texture2D(c, u).rgb;
-          if (k > .03) { vec3 s = col; float w = 1.; for (int i = 1; i < 25; i++) { float a = float(i) * 2.39996, r = sqrt(float(i) / 24.) * 11. * k; vec2 p = u + vec2(cos(a), sin(a)) * r * px; float q = coc(D(p)); q = q * q + .001; s += min(texture2D(c, p).rgb, vec3(1.6)) * q; w += q; } col = s / w; }
+          if (k > .03) { vec3 s = col; float w = 1.; for (int i = 1; i < 16; i++) { float a = float(i) * 2.39996, r = sqrt(float(i) / 15.) * 11. * k; vec2 p = u + vec2(cos(a), sin(a)) * r * px; float q = coc(D(p)); q = q * q + .001; s += min(texture2D(c, p).rgb, vec3(1.6)) * q; w += q; } col = s / w; }
           { float y = dot(col, vec3(.3, .59, .11)); col += lf * smoothstep(.003, .02, y) * (1. - smoothstep(.03, .2, y)); } float w0 = 1. / d, o = clamp(16. / d, 1., 2.6), e = 0.; for (int i = 0; i < 4; i++) { vec2 v = (i == 0 ? vec2(1., 0.) : i == 1 ? vec2(0., 1.) : i == 2 ? vec2(.7, .7) : vec2(.7, -.7)) * o * px; e = max(e, (2. * w0 - 1. / D(u + v) - 1. / D(u - v)) / w0); }
           col = mix(col, vec3(.012, .006, .014), smoothstep(mix(.05, .035, wd), mix(.13, .10, wd), e) * .92 * (1. - k) * smoothstep(mix(75., 170., wd), mix(30., 50., wd), d));
           col = pow(max(col, 0.), vec3(1. / 2.2)); float g = dot(col, vec3(.3, .59, .11)); col = mix(vec3(g), col, 1.1); col = mix(col, col * col * (3. - 2. * col), .32); col *= mix(mix(.84, .95, wd), 1., smoothstep(-.02, .4, u.y)); float m = max(col.r, max(col.g, col.b)); if (m > .82) col *= (.82 + .15 * (1. - exp(-(m - .82) / .15))) / m; gl_FragColor = vec4(col, 1.); }` });
-      const q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; const s = new THREE.Scene(); s.add(q); return { rt, m, s }; })();
-    P.m.uniforms.foc.value = focus; P.m.uniforms.lf.value.set(...(this.lift ?? [0.024, 0.018, 0.092])); P.m.uniforms.nr.value = near; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); this.r.setRenderTarget(null); this.r.render(P.s, this.cam);
+      const q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; const s = new THREE.Scene(); s.add(q); const o = { rt, m, s }; if (globalThis.FAST) { o.b = new THREE.WebGLRenderTarget(W, H, { depthBuffer: false }); const fm = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { t: { value: o.b.texture } }, vertexShader: "varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }", fragmentShader: `uniform sampler2D t; varying vec2 u; const vec2 px = vec2(1. / 1080., 1. / 1920.); const vec3 L = vec3(.299, .587, .114);
+        void main(){ vec3 M = texture2D(t, u).rgb; float a = dot(texture2D(t, u + vec2(-1., -1.) * px).rgb, L), b = dot(texture2D(t, u + vec2(1., -1.) * px).rgb, L), c = dot(texture2D(t, u + vec2(-1., 1.) * px).rgb, L), d = dot(texture2D(t, u + vec2(1., 1.) * px).rgb, L), m = dot(M, L), lo = min(m, min(min(a, b), min(c, d))), hi = max(m, max(max(a, b), max(c, d)));
+          if (hi - lo < .06) { gl_FragColor = vec4(M, 1.); return; }
+          vec2 v = vec2(-((a + b) - (c + d)), (a + c) - (b + d)); float k = max((a + b + c + d) * .03125, .0078); v = clamp(v / (min(abs(v.x), abs(v.y)) + k), -8., 8.) * px;
+          vec3 A = .5 * (texture2D(t, u + v * (1. / 3. - .5)).rgb + texture2D(t, u + v * (2. / 3. - .5)).rgb), B = A * .5 + .25 * (texture2D(t, u - v * .5).rgb + texture2D(t, u + v * .5).rgb); float q = dot(B, L); gl_FragColor = vec4(q < lo || q > hi ? A : B, 1.); }` }); const fq = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), fm); fq.frustumCulled = false; o.fs = new THREE.Scene(); o.fs.add(fq); } return o; })();
+    P.m.uniforms.foc.value = focus; P.m.uniforms.lf.value.set(...(this.lift ?? [0.024, 0.018, 0.092])); P.m.uniforms.nr.value = near; this.r.setRenderTarget(P.rt); this.r.render(this.scene, this.cam); if (P.b) { this.r.setRenderTarget(P.b); this.r.render(P.s, this.cam); this.r.setRenderTarget(null); this.r.render(P.fs, this.cam); } else { this.r.setRenderTarget(null); this.r.render(P.s, this.cam); }
   }
   frame(f) {
     evict();

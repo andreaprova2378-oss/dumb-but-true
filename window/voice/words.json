@@ -1,0 +1,1252 @@
+[
+ {
+  "word": "He",
+  "start": 0.02,
+  "end": 0.07
+ },
+ {
+  "word": "stopped,",
+  "start": 0.04,
+  "end": 0.484
+ },
+ {
+  "word": "stared",
+  "start": 0.83,
+  "end": 1.02
+ },
+ {
+  "word": "up",
+  "start": 1.04,
+  "end": 1.18
+ },
+ {
+  "word": "at",
+  "start": 1.2,
+  "end": 1.26
+ },
+ {
+  "word": "an",
+  "start": 1.28,
+  "end": 1.42
+ },
+ {
+  "word": "empty",
+  "start": 1.44,
+  "end": 1.78
+ },
+ {
+  "word": "window,",
+  "start": 1.8,
+  "end": 2.3
+ },
+ {
+  "word": "and",
+  "start": 2.32,
+  "end": 2.5
+ },
+ {
+  "word": "an",
+  "start": 2.52,
+  "end": 2.7
+ },
+ {
+  "word": "entire",
+  "start": 2.72,
+  "end": 3.26
+ },
+ {
+  "word": "city",
+  "start": 3.28,
+  "end": 3.66
+ },
+ {
+  "word": "stopped",
+  "start": 3.68,
+  "end": 4.039
+ },
+ {
+  "word": "with",
+  "start": 4.08,
+  "end": 4.26
+ },
+ {
+  "word": "him.",
+  "start": 4.28,
+  "end": 4.373
+ },
+ {
+  "word": "You",
+  "start": 4.62,
+  "end": 4.67
+ },
+ {
+  "word": "see,",
+  "start": 4.68,
+  "end": 4.979
+ },
+ {
+  "word": "there's",
+  "start": 5.14,
+  "end": 5.34
+ },
+ {
+  "word": "nothing",
+  "start": 5.36,
+  "end": 5.66
+ },
+ {
+  "word": "up",
+  "start": 5.68,
+  "end": 5.9
+ },
+ {
+  "word": "there.",
+  "start": 5.92,
+  "end": 6.012
+ },
+ {
+  "word": "No",
+  "start": 6.267,
+  "end": 6.367
+ },
+ {
+  "word": "fire,",
+  "start": 6.387,
+  "end": 6.927
+ },
+ {
+  "word": "no",
+  "start": 6.947,
+  "end": 7.207
+ },
+ {
+  "word": "bird,",
+  "start": 7.227,
+  "end": 7.639
+ },
+ {
+  "word": "not",
+  "start": 7.807,
+  "end": 7.887
+ },
+ {
+  "word": "even",
+  "start": 7.907,
+  "end": 8.127
+ },
+ {
+  "word": "a",
+  "start": 8.147,
+  "end": 8.267
+ },
+ {
+  "word": "cat.",
+  "start": 8.347,
+  "end": 8.563
+ },
+ {
+  "word": "But",
+  "start": 8.587,
+  "end": 8.727
+ },
+ {
+  "word": "the",
+  "start": 8.747,
+  "end": 8.887
+ },
+ {
+  "word": "lady",
+  "start": 8.907,
+  "end": 9.127
+ },
+ {
+  "word": "behind",
+  "start": 9.147,
+  "end": 9.527
+ },
+ {
+  "word": "him",
+  "start": 9.547,
+  "end": 9.687
+ },
+ {
+  "word": "doesn't",
+  "start": 9.707,
+  "end": 10.007
+ },
+ {
+  "word": "know",
+  "start": 10.027,
+  "end": 10.247
+ },
+ {
+  "word": "that,",
+  "start": 10.267,
+  "end": 10.44
+ },
+ {
+  "word": "so",
+  "start": 10.697,
+  "end": 10.747
+ },
+ {
+  "word": "she",
+  "start": 10.707,
+  "end": 10.927
+ },
+ {
+  "word": "looks",
+  "start": 10.947,
+  "end": 11.207
+ },
+ {
+  "word": "up",
+  "start": 11.227,
+  "end": 11.356
+ },
+ {
+  "word": "too.",
+  "start": 11.387,
+  "end": 11.616
+ },
+ {
+  "word": "Then",
+  "start": 11.837,
+  "end": 11.887
+ },
+ {
+  "word": "the",
+  "start": 11.907,
+  "end": 12.084
+ },
+ {
+  "word": "mailman.",
+  "start": 12.104,
+  "end": 12.463
+ },
+ {
+  "word": "Then",
+  "start": 12.788,
+  "end": 12.838
+ },
+ {
+  "word": "a",
+  "start": 12.818,
+  "end": 12.918
+ },
+ {
+  "word": "guy",
+  "start": 12.938,
+  "end": 13.158
+ },
+ {
+  "word": "with",
+  "start": 13.178,
+  "end": 13.318
+ },
+ {
+  "word": "a",
+  "start": 13.338,
+  "end": 13.438
+ },
+ {
+  "word": "ladder,",
+  "start": 13.458,
+  "end": 13.82
+ },
+ {
+  "word": "who",
+  "start": 13.908,
+  "end": 13.998
+ },
+ {
+  "word": "suddenly",
+  "start": 14.018,
+  "end": 14.478
+ },
+ {
+  "word": "feels",
+  "start": 14.498,
+  "end": 14.878
+ },
+ {
+  "word": "very",
+  "start": 14.898,
+  "end": 15.198
+ },
+ {
+  "word": "important.",
+  "start": 15.218,
+  "end": 15.638
+ },
+ {
+  "word": "Now",
+  "start": 15.978,
+  "end": 16.078
+ },
+ {
+  "word": "there's",
+  "start": 16.098,
+  "end": 16.358
+ },
+ {
+  "word": "a",
+  "start": 16.378,
+  "end": 16.518
+ },
+ {
+  "word": "crowd,",
+  "start": 16.538,
+  "end": 16.938
+ },
+ {
+  "word": "and",
+  "start": 17.178,
+  "end": 17.228
+ },
+ {
+  "word": "nobody",
+  "start": 17.218,
+  "end": 17.678
+ },
+ {
+  "word": "wants",
+  "start": 17.698,
+  "end": 17.918
+ },
+ {
+  "word": "to",
+  "start": 17.938,
+  "end": 17.988
+ },
+ {
+  "word": "be",
+  "start": 18.018,
+  "end": 18.118
+ },
+ {
+  "word": "the",
+  "start": 18.138,
+  "end": 18.238
+ },
+ {
+  "word": "one",
+  "start": 18.258,
+  "end": 18.398
+ },
+ {
+  "word": "to",
+  "start": 18.418,
+  "end": 18.558
+ },
+ {
+  "word": "ask.",
+  "start": 18.578,
+  "end": 18.857
+ },
+ {
+  "word": "So",
+  "start": 19.148,
+  "end": 19.198
+ },
+ {
+  "word": "they",
+  "start": 19.178,
+  "end": 19.358
+ },
+ {
+  "word": "guess.",
+  "start": 19.378,
+  "end": 19.739
+ },
+ {
+  "word": "It's",
+  "start": 19.953,
+  "end": 20.003
+ },
+ {
+  "word": "a",
+  "start": 20.003,
+  "end": 20.143
+ },
+ {
+  "word": "fire.",
+  "start": 20.163,
+  "end": 20.527
+ },
+ {
+  "word": "No,",
+  "start": 20.683,
+  "end": 20.983
+ },
+ {
+  "word": "it's",
+  "start": 21.003,
+  "end": 21.223
+ },
+ {
+  "word": "a",
+  "start": 21.243,
+  "end": 21.343
+ },
+ {
+  "word": "movie",
+  "start": 21.363,
+  "end": 21.703
+ },
+ {
+  "word": "star.",
+  "start": 21.723,
+  "end": 21.985
+ },
+ {
+  "word": "By",
+  "start": 22.243,
+  "end": 22.293
+ },
+ {
+  "word": "the",
+  "start": 22.283,
+  "end": 22.423
+ },
+ {
+  "word": "corner,",
+  "start": 22.443,
+  "end": 22.942
+ },
+ {
+  "word": "it's",
+  "start": 23.123,
+  "end": 23.173
+ },
+ {
+  "word": "a",
+  "start": 23.163,
+  "end": 23.263
+ },
+ {
+  "word": "movie",
+  "start": 23.283,
+  "end": 23.623
+ },
+ {
+  "word": "star",
+  "start": 23.643,
+  "end": 23.945
+ },
+ {
+  "word": "on",
+  "start": 24.003,
+  "end": 24.263
+ },
+ {
+  "word": "fire.",
+  "start": 24.283,
+  "end": 24.651
+ },
+ {
+  "word": "A",
+  "start": 24.763,
+  "end": 24.903
+ },
+ {
+  "word": "hot",
+  "start": 24.923,
+  "end": 25.183
+ },
+ {
+  "word": "dog",
+  "start": 25.203,
+  "end": 25.383
+ },
+ {
+  "word": "guy",
+  "start": 25.403,
+  "end": 25.663
+ },
+ {
+  "word": "sells",
+  "start": 25.683,
+  "end": 25.983
+ },
+ {
+  "word": "out",
+  "start": 26.003,
+  "end": 26.143
+ },
+ {
+  "word": "in",
+  "start": 26.163,
+  "end": 26.357
+ },
+ {
+  "word": "ten",
+  "start": 26.483,
+  "end": 26.583
+ },
+ {
+  "word": "minutes.",
+  "start": 26.603,
+  "end": 27.023
+ },
+ {
+  "word": "The",
+  "start": 27.043,
+  "end": 27.183
+ },
+ {
+  "word": "man",
+  "start": 27.203,
+  "end": 27.383
+ },
+ {
+  "word": "who",
+  "start": 27.403,
+  "end": 27.583
+ },
+ {
+  "word": "started",
+  "start": 27.603,
+  "end": 27.915
+ },
+ {
+  "word": "it",
+  "start": 27.935,
+  "end": 28.063
+ },
+ {
+  "word": "all",
+  "start": 28.083,
+  "end": 28.263
+ },
+ {
+  "word": "went",
+  "start": 28.283,
+  "end": 28.463
+ },
+ {
+  "word": "home",
+  "start": 28.483,
+  "end": 28.623
+ },
+ {
+  "word": "an",
+  "start": 28.643,
+  "end": 28.783
+ },
+ {
+  "word": "hour",
+  "start": 28.803,
+  "end": 29.063
+ },
+ {
+  "word": "ago.",
+  "start": 29.083,
+  "end": 29.335
+ },
+ {
+  "word": "Nobody",
+  "start": 29.663,
+  "end": 30.063
+ },
+ {
+  "word": "noticed.",
+  "start": 30.083,
+  "end": 30.5
+ },
+ {
+  "word": "Then",
+  "start": 30.762,
+  "end": 30.812
+ },
+ {
+  "word": "the",
+  "start": 30.802,
+  "end": 30.942
+ },
+ {
+  "word": "police",
+  "start": 30.962,
+  "end": 31.302
+ },
+ {
+  "word": "show",
+  "start": 31.322,
+  "end": 31.502
+ },
+ {
+  "word": "up",
+  "start": 31.522,
+  "end": 31.582
+ },
+ {
+  "word": "to",
+  "start": 31.602,
+  "end": 31.702
+ },
+ {
+  "word": "clear",
+  "start": 31.722,
+  "end": 31.982
+ },
+ {
+  "word": "the",
+  "start": 32.002,
+  "end": 32.142
+ },
+ {
+  "word": "road,",
+  "start": 32.162,
+  "end": 32.494
+ },
+ {
+  "word": "ask",
+  "start": 32.682,
+  "end": 32.822
+ },
+ {
+  "word": "what's",
+  "start": 32.842,
+  "end": 33.102
+ },
+ {
+  "word": "going",
+  "start": 33.122,
+  "end": 33.382
+ },
+ {
+  "word": "on,",
+  "start": 33.402,
+  "end": 33.622
+ },
+ {
+  "word": "and",
+  "start": 33.642,
+  "end": 33.692
+ },
+ {
+  "word": "now",
+  "start": 33.842,
+  "end": 34.022
+ },
+ {
+  "word": "the",
+  "start": 34.042,
+  "end": 34.222
+ },
+ {
+  "word": "police",
+  "start": 34.242,
+  "end": 34.662
+ },
+ {
+  "word": "are",
+  "start": 34.682,
+  "end": 34.862
+ },
+ {
+  "word": "looking",
+  "start": 34.882,
+  "end": 35.142
+ },
+ {
+  "word": "up.",
+  "start": 35.162,
+  "end": 35.212
+ },
+ {
+  "word": "The",
+  "start": 35.482,
+  "end": 35.532
+ },
+ {
+  "word": "ladder's",
+  "start": 35.535,
+  "end": 35.965
+ },
+ {
+  "word": "five",
+  "start": 36.052,
+  "end": 36.222
+ },
+ {
+  "word": "floors",
+  "start": 36.242,
+  "end": 36.662
+ },
+ {
+  "word": "short,",
+  "start": 36.682,
+  "end": 36.802
+ },
+ {
+  "word": "so",
+  "start": 36.822,
+  "end": 36.872
+ },
+ {
+  "word": "they",
+  "start": 37.132,
+  "end": 37.242
+ },
+ {
+  "word": "call",
+  "start": 37.262,
+  "end": 37.442
+ },
+ {
+  "word": "the",
+  "start": 37.462,
+  "end": 37.562
+ },
+ {
+  "word": "fire",
+  "start": 37.582,
+  "end": 37.802
+ },
+ {
+  "word": "department.",
+  "start": 37.822,
+  "end": 38.136
+ },
+ {
+  "word": "The",
+  "start": 38.422,
+  "end": 38.522
+ },
+ {
+  "word": "whole",
+  "start": 38.542,
+  "end": 38.802
+ },
+ {
+  "word": "street",
+  "start": 38.822,
+  "end": 39.122
+ },
+ {
+  "word": "holds",
+  "start": 39.142,
+  "end": 39.442
+ },
+ {
+  "word": "its",
+  "start": 39.462,
+  "end": 39.665
+ },
+ {
+  "word": "breath",
+  "start": 39.742,
+  "end": 39.922
+ },
+ {
+  "word": "while",
+  "start": 39.942,
+  "end": 40.042
+ },
+ {
+  "word": "the",
+  "start": 40.062,
+  "end": 40.162
+ },
+ {
+  "word": "chief",
+  "start": 40.182,
+  "end": 40.482
+ },
+ {
+  "word": "climbs",
+  "start": 40.502,
+  "end": 40.922
+ },
+ {
+  "word": "up,",
+  "start": 40.942,
+  "end": 41.099
+ },
+ {
+  "word": "wipes",
+  "start": 41.312,
+  "end": 41.522
+ },
+ {
+  "word": "the",
+  "start": 41.542,
+  "end": 41.682
+ },
+ {
+  "word": "glass,",
+  "start": 41.702,
+  "end": 41.978
+ },
+ {
+  "word": "and",
+  "start": 41.998,
+  "end": 42.095
+ },
+ {
+  "word": "looks",
+  "start": 42.278,
+  "end": 42.578
+ },
+ {
+  "word": "inside.",
+  "start": 42.598,
+  "end": 43.039
+ },
+ {
+  "word": "And",
+  "start": 43.078,
+  "end": 43.258
+ },
+ {
+  "word": "there's",
+  "start": 43.278,
+  "end": 43.498
+ },
+ {
+  "word": "a",
+  "start": 43.518,
+  "end": 43.618
+ },
+ {
+  "word": "man",
+  "start": 43.638,
+  "end": 43.858
+ },
+ {
+  "word": "in",
+  "start": 43.878,
+  "end": 44.018
+ },
+ {
+  "word": "there,",
+  "start": 44.038,
+  "end": 44.176
+ },
+ {
+  "word": "filming",
+  "start": 44.548,
+  "end": 44.818
+ },
+ {
+  "word": "them.",
+  "start": 44.838,
+  "end": 44.989
+ },
+ {
+  "word": "He's",
+  "start": 45.198,
+  "end": 45.258
+ },
+ {
+  "word": "a",
+  "start": 45.278,
+  "end": 45.378
+ },
+ {
+  "word": "professor,",
+  "start": 45.398,
+  "end": 45.927
+ },
+ {
+  "word": "and",
+  "start": 45.998,
+  "end": 46.138
+ },
+ {
+  "word": "that",
+  "start": 46.158,
+  "end": 46.338
+ },
+ {
+  "word": "first",
+  "start": 46.358,
+  "end": 46.65
+ },
+ {
+  "word": "guy?",
+  "start": 46.681,
+  "end": 46.938
+ },
+ {
+  "word": "He",
+  "start": 46.958,
+  "end": 47.008
+ },
+ {
+  "word": "paid",
+  "start": 47.118,
+  "end": 47.338
+ },
+ {
+  "word": "him",
+  "start": 47.358,
+  "end": 47.498
+ },
+ {
+  "word": "five",
+  "start": 47.518,
+  "end": 47.778
+ },
+ {
+  "word": "bucks.",
+  "start": 47.798,
+  "end": 48.139
+ },
+ {
+  "word": "Well,",
+  "start": 48.364,
+  "end": 48.454
+ },
+ {
+  "word": "it's",
+  "start": 48.474,
+  "end": 48.854
+ },
+ {
+  "word": "called",
+  "start": 48.874,
+  "end": 49.134
+ },
+ {
+  "word": "social",
+  "start": 49.154,
+  "end": 49.574
+ },
+ {
+  "word": "proof.",
+  "start": 49.594,
+  "end": 49.78
+ },
+ {
+  "word": "One",
+  "start": 50.114,
+  "end": 50.254
+ },
+ {
+  "word": "man",
+  "start": 50.274,
+  "end": 50.494
+ },
+ {
+  "word": "staring",
+  "start": 50.514,
+  "end": 50.854
+ },
+ {
+  "word": "at",
+  "start": 50.874,
+  "end": 51.054
+ },
+ {
+  "word": "nothing",
+  "start": 51.074,
+  "end": 51.374
+ },
+ {
+  "word": "is",
+  "start": 51.394,
+  "end": 51.534
+ },
+ {
+  "word": "a",
+  "start": 51.554,
+  "end": 51.694
+ },
+ {
+  "word": "weirdo.",
+  "start": 51.714,
+  "end": 52.06
+ },
+ {
+  "word": "But",
+  "start": 52.314,
+  "end": 52.374
+ },
+ {
+  "word": "every",
+  "start": 52.394,
+  "end": 52.694
+ },
+ {
+  "word": "head",
+  "start": 52.714,
+  "end": 52.934
+ },
+ {
+  "word": "that",
+  "start": 52.954,
+  "end": 53.094
+ },
+ {
+  "word": "joins",
+  "start": 53.114,
+  "end": 53.494
+ },
+ {
+  "word": "in",
+  "start": 53.514,
+  "end": 53.694
+ },
+ {
+  "word": "makes",
+  "start": 53.714,
+  "end": 53.934
+ },
+ {
+  "word": "the",
+  "start": 53.954,
+  "end": 54.054
+ },
+ {
+  "word": "next",
+  "start": 54.074,
+  "end": 54.414
+ },
+ {
+  "word": "one",
+  "start": 54.434,
+  "end": 54.654
+ },
+ {
+  "word": "more",
+  "start": 54.674,
+  "end": 54.974
+ },
+ {
+  "word": "sure,",
+  "start": 54.994,
+  "end": 55.274
+ },
+ {
+  "word": "like",
+  "start": 55.531,
+  "end": 55.641
+ },
+ {
+  "word": "sheep",
+  "start": 55.661,
+  "end": 56.029
+ },
+ {
+  "word": "jumping",
+  "start": 56.101,
+  "end": 56.281
+ },
+ {
+  "word": "a",
+  "start": 56.301,
+  "end": 56.401
+ },
+ {
+  "word": "fence",
+  "start": 56.421,
+  "end": 56.681
+ },
+ {
+  "word": "that",
+  "start": 56.701,
+  "end": 56.801
+ },
+ {
+  "word": "isn't",
+  "start": 56.821,
+  "end": 57.161
+ },
+ {
+  "word": "there.",
+  "start": 57.181,
+  "end": 57.323
+ },
+ {
+  "word": "So",
+  "start": 57.591,
+  "end": 57.641
+ },
+ {
+  "word": "the",
+  "start": 57.661,
+  "end": 57.801
+ },
+ {
+  "word": "professor",
+  "start": 57.821,
+  "end": 58.321
+ },
+ {
+  "word": "packs",
+  "start": 58.341,
+  "end": 58.721
+ },
+ {
+  "word": "up,",
+  "start": 58.741,
+  "end": 58.896
+ },
+ {
+  "word": "locks",
+  "start": 59.111,
+  "end": 59.321
+ },
+ {
+  "word": "the",
+  "start": 59.341,
+  "end": 59.441
+ },
+ {
+  "word": "door,",
+  "start": 59.461,
+  "end": 59.787
+ },
+ {
+  "word": "and",
+  "start": 59.911,
+  "end": 59.961
+ },
+ {
+  "word": "walks",
+  "start": 59.981,
+  "end": 60.281
+ },
+ {
+  "word": "outside.",
+  "start": 60.301,
+  "end": 60.699
+ },
+ {
+  "word": "And",
+  "start": 60.781,
+  "end": 60.921
+ },
+ {
+  "word": "there's",
+  "start": 60.941,
+  "end": 61.281
+ },
+ {
+  "word": "four",
+  "start": 61.401,
+  "end": 61.561
+ },
+ {
+  "word": "hundred",
+  "start": 61.581,
+  "end": 61.921
+ },
+ {
+  "word": "people",
+  "start": 61.941,
+  "end": 62.241
+ },
+ {
+  "word": "still",
+  "start": 62.261,
+  "end": 62.561
+ },
+ {
+  "word": "staring",
+  "start": 62.581,
+  "end": 62.961
+ },
+ {
+  "word": "at",
+  "start": 62.981,
+  "end": 63.121
+ },
+ {
+  "word": "his",
+  "start": 63.141,
+  "end": 63.321
+ },
+ {
+  "word": "window.",
+  "start": 63.341,
+  "end": 63.651
+ },
+ {
+  "word": "Now,",
+  "start": 63.87,
+  "end": 64.06
+ },
+ {
+  "word": "he's",
+  "start": 64.08,
+  "end": 64.5
+ },
+ {
+  "word": "the",
+  "start": 64.52,
+  "end": 64.66
+ },
+ {
+  "word": "one",
+  "start": 64.68,
+  "end": 64.94
+ },
+ {
+  "word": "man",
+  "start": 64.96,
+  "end": 65.18
+ },
+ {
+  "word": "on",
+  "start": 65.2,
+  "end": 65.34
+ },
+ {
+  "word": "earth",
+  "start": 65.36,
+  "end": 65.62
+ },
+ {
+  "word": "who",
+  "start": 65.64,
+  "end": 65.86
+ },
+ {
+  "word": "knows",
+  "start": 65.88,
+  "end": 66.22
+ },
+ {
+  "word": "there's",
+  "start": 66.24,
+  "end": 66.54
+ },
+ {
+  "word": "nothing",
+  "start": 66.56,
+  "end": 66.82
+ },
+ {
+  "word": "up",
+  "start": 66.84,
+  "end": 66.988
+ },
+ {
+  "word": "there.",
+  "start": 67.04,
+  "end": 67.145
+ },
+ {
+  "word": "And",
+  "start": 67.42,
+  "end": 67.5
+ },
+ {
+  "word": "he",
+  "start": 67.52,
+  "end": 67.7
+ },
+ {
+  "word": "looks",
+  "start": 67.72,
+  "end": 68.06
+ },
+ {
+  "word": "up.",
+  "start": 68.08,
+  "end": 68.191
+ }
+]

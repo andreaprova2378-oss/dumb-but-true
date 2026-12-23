@@ -1,7 +1,7 @@
 // Life layer: films write poses that snap; here every pose is played through springs, with anticipation, takes, blinks, breathing, steps that do not slide and hats that lag.
 // No state between frames (two workers render different parts): the act is run dry at the frames around t and only the poses are recorded. On with globalThis.LIVE (set in wide.js). o.live = false on one actor turns it off.
 const { sin, cos, abs, min, max, PI, exp, floor, hypot } = Math, HZ = 30, B = 14, A = 5;
-const SPR = { armL: [4.6, 0.55], armR: [4.6, 0.55], foreL: [3.8, 0.5], foreR: [3.8, 0.5], tilt: [3.6, 0.5], lean: [3.4, 0.5], brow: [6, 0.8], look: [7, 0.9], lookY: [7, 0.9] }, DEF = { armL: 0.18, armR: 0.18, foreL: 0.1, foreR: 0.1 };
+const SPR = { armL: [4.6, 0.55], armR: [4.6, 0.55], foreL: [3.8, 0.5], foreR: [3.8, 0.5], tilt: [3.6, 0.5], lean: [3.4, 0.5], brow: [6, 0.8], look: [7, 0.9], lookY: [7, 0.9], up: [4.2, 0.55] }, DEF = { armL: 0.18, armR: 0.18, foreL: 0.1, foreR: 0.1 };
 /** last value of a damped spring that chases the list v (one value a frame) */
 export const spring = (v, f, z) => { let x = v[0], s = 0; const w = 2 * PI * f, d = 1 / HZ / 4; for (let i = 1; i < v.length; i++) for (let k = 0; k < 4; k++) { s += (w * w * (v[i] - x) - 2 * z * w * s) * d; x += s * d; } return x; };
 const hash = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 9973; return h / 9973 * 40; };

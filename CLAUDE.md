@@ -22,6 +22,8 @@ Separate subagents, so that nobody marks his own work. Each gets its own file, t
 Fix what B, C, D find before the final render; if the finished film scores below harbour (7.1), one more round.
 **Improvement loop, every film:** start by reading the last block of `agents/RESOCONTI.md` and doing its "per la prossima volta"; ask nothing, but if Andrea gave numbers or an opinion write them in `miglioramento/12_i_nostri_dati.md` first. End with step 12: the film is not finished until the new lessons are pushed, because the next chat knows only what is written here.
 
+**See the previous film too:** the newest mp4 is on branch `scorta` (`curl -sL https://raw.githubusercontent.com/andreaprova2378-oss/dumb-but-true/scorta/scorta/<date>-<name>.mp4`): make one contact sheet of it and look at it before writing.
+
 ## Make a film
 0. `./setup.sh` (installs everything, builds the 3D models, draws one test image). Look at the image.
 1. **Story.** Next ideas: last block of `agents/IDEE.md` (`tail -20`). Already done: `ls` of this repo, `agents/REGISTRO.md`, and the titles on the channel. Search it on YouTube Shorts: more than 5 copies in the last month = change story. Best shapes: a secret in plain sight (the viewer knows, the others do not); an everyday psychology effect with our own story; one BIG object that is built, broken or moved. No device used in the last 5 films. (agent A)

@@ -67,3 +67,12 @@ Quasi tutti si fermano fra 1.100 e 1.500: e' il gruppo di prova che YouTube da' 
 
 ## Opinione di Andrea su `roof` muto (23/12, 23:00)
 Gli piace, si va avanti con la voce. Difetti visti da lui: qualche scatto, strade con sfondo vuoto, omini che traballano anche quando non serve. Richieste: gambe piu' lunghe, personaggi piu' caratteristici, storie anche non storiche.
+
+## 24/12 ore 11:35, pagina pubblica (7 iscritti, 11 video)
+| video | uscito | views |
+|---|---|---|
+| Paracadute (`chute`, stile nuovo) | 23/12 16:30 | **5.500, il migliore del canale** (erano 986 dopo 2 ore e mezza) |
+| Napoleone | 23/12 15:30 | 1.300 |
+| Muro gigante | 23/12 | 1.000 |
+| Lago | 23/12 22:30 | 1.200 |
+Il paracadute ha superato il gruppo di prova (1.100-1.500), gli altri no. E' l'unico dello stile nuovo fra questi: buon segno, da confermare con `window`, `harbour`, `roof`. Servono ancora "restano" e "visto in media".

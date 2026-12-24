@@ -20,6 +20,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 27/12 ore 19:30 | [It Rained Meat. Two Guys Tasted It. 🥩☔](#meat) |
 | 27/12 ore 22:30 | [The King's Warship Sank on Day 1 🚢👑](#vasa) |
 | 28/12 ore 15:30 | [The Day a Whole Country Switched Sides of the Road](#dagenh) |
+| 28/12 ore 17:30 | [The Last Car to Finish Wins $1,000,000](#lastcar) |
 | 28/12 ore 19:30 | [The King Who Tried to Prove Coffee Kills](#coffee) |
 | 28/12 ore 22:30 | [They Threw Trash at Him for Using an Umbrella](#umbrella) |
 | 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
@@ -492,6 +493,36 @@ True story: Dagen H ("H Day"), Sweden, Sunday 3 September 1967. At 04:50 all tra
 Tag
 ```
 dagen h, sweden, driving on the right, true story, funny history, animation, history shorts, traffic
+```
+
+---
+
+<a name="lastcar"></a>
+
+## 28/12 ore 17:30
+### The Last Car to Finish Wins $1,000,000
+
+<img src="img/lastcar.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-24-lastcar.mp4)**
+
+Titolo
+```
+The Last Car to Finish Wins $1,000,000
+```
+Descrizione
+```
+Last car across the line wins a million dollars. So the gun fires... and nobody moves. 🏁🚗
+The story is made up, built on an old riddle: how do you race when the slowest car wins? You swap cars.
+Would you have figured it out before grandma did? 👵
+#shorts #animation #riddle
+```
+Tag
+```
+riddle, brain teaser, last car wins, slowest car wins, race riddle, funny animation, animated story, plot twist, smart grandma, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+Be honest: did you see the trick before she jumped into the red car? 👇
 ```
 
 ---

@@ -6,7 +6,7 @@ QUANDO = {  # name: (order, text)
  "coffee": (9, "28/12 ore 19:30"), "umbrella": (10, "28/12 ore 22:30"), "lawnchair": (11, "29/12 ore 15:30"), "wrongway": (12, "29/12 ore 19:30"),
  "catspy": (13, "29/12 ore 22:30"), "hippo": (14, "30/12 ore 15:30"), "potato": (15, "30/12 ore 19:30"), "dance": (16, "30/12 ore 22:30"), "moon": (17, "31/12 ore 15:30"),
  "eggnog": (0, "24/12 ore 13:30"), "window": (0.5, "24/12 ore 16:30"), "harbour": (1.7, "25/12 ore 16:30"), "truce": (1.5, "25/12 ore 13:30"), "roof": (3.7, "26/12 ore 16:30"), "lemon": (3.5, "26/12 ore 13:30"), "carrots": (5.5, "27/12 ore 13:30"), "samoa": (13.5, "30/12 ore 13:30"),
- "norton": (18, "31/12 ore 19:30"), "bucket": (19, "31/12 ore 22:30"), "deadpope": (20, "1/1 ore 15:30"), "fakeland": (21, "1/1 ore 19:30"), "icedrink": (22, "1/1 ore 22:30"),
+ "movewall": (5.7, "27/12 ore 16:30"), "norton": (18, "31/12 ore 19:30"), "bucket": (19, "31/12 ore 22:30"), "deadpope": (20, "1/1 ore 15:30"), "fakeland": (21, "1/1 ore 19:30"), "icedrink": (22, "1/1 ore 22:30"),
  "whale": (91, "USCITO 22/12"), "lake": (92, "USCITO 23/12"), "maple": (93, "GIÀ PROGRAMMATO 24/12 ore 19:30"),
  "bats": (95, "RISERVA, non programmare"), "rats": (99, "NON CARICARE: storia già uscita il 21/12")}
 URL = "https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/"

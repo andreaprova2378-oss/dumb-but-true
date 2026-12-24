@@ -16,6 +16,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 26/12 ore 19:30 | [He Won the Olympic Marathon. By Car. 🚗🏃](#marathon) |
 | 26/12 ore 22:30 | [This Monkey Had a Real Railway Job 🐒🚂](#jack) |
 | 27/12 ore 13:30 | [Your Mom Lied to You About Carrots 🥕👀](#carrots) |
+| 27/12 ore 16:30 | [He Stole a Bank One Inch at a Time](#movewall) |
 | 27/12 ore 19:30 | [It Rained Meat. Two Guys Tasted It. 🥩☔](#meat) |
 | 27/12 ore 22:30 | [The King's Warship Sank on Day 1 🚢👑](#vasa) |
 | 28/12 ore 15:30 | [The Day a Whole Country Switched Sides of the Road](#dagenh) |
@@ -377,6 +378,36 @@ True story of the radar secret. The part about the enemy pilots eating carrots i
 Tag
 ```
 carrots, night vision, carrots myth, ww2, radar, weird history, true story, history shorts, food facts, funny history, animation
+```
+
+---
+
+<a name="movewall"></a>
+
+## 27/12 ore 16:30
+### He Stole a Bank One Inch at a Time
+
+<img src="img/movewall.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-24-movewall.mp4)**
+
+Titolo
+```
+He Stole a Bank One Inch at a Time
+```
+Descrizione
+```
+He didn't break into the bank. He just moved the wall. One inch a night. 🧱🏦
+The story is made up, the effect isn't: when things change slowly enough, we stop noticing. It's called creeping normality.
+Be honest: would you have noticed the wall? 👀
+#shorts #animation #psychology
+```
+Tag
+```
+creeping normality, psychology facts, bank heist, heist story, funny animation, animated story, clever thief, plot twist, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+On which night would you have noticed the wall? Be honest 👇
 ```
 
 ---

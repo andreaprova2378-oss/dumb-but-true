@@ -7,7 +7,7 @@ QUANDO = {  # name: (order, text)
  "catspy": (13, "29/12 ore 22:30"), "hippo": (14, "30/12 ore 15:30"), "potato": (15, "30/12 ore 19:30"), "dance": (16, "30/12 ore 22:30"), "moon": (17, "31/12 ore 15:30"),
  "eggnog": (0, "24/12 ore 13:30"), "window": (0.5, "24/12 ore 16:30"), "harbour": (1.7, "25/12 ore 16:30"), "truce": (1.5, "25/12 ore 13:30"), "roof": (3.7, "26/12 ore 16:30"), "lemon": (3.5, "26/12 ore 13:30"), "carrots": (5.5, "27/12 ore 13:30"), "samoa": (13.5, "30/12 ore 13:30"),
  "norton": (18, "31/12 ore 19:30"), "bucket": (19, "31/12 ore 22:30"), "deadpope": (20, "1/1 ore 15:30"), "fakeland": (21, "1/1 ore 19:30"), "icedrink": (22, "1/1 ore 22:30"),
- "whale": (91, "GIÀ PROGRAMMATO 22/12 ore 22:30"), "lake": (92, "GIÀ PROGRAMMATO 23/12 ore 22:30"), "maple": (93, "GIÀ PROGRAMMATO 24/12 ore 19:30"),
+ "whale": (91, "USCITO 22/12"), "lake": (92, "USCITO 23/12"), "maple": (93, "GIÀ PROGRAMMATO 24/12 ore 19:30"),
  "bats": (95, "RISERVA, non programmare"), "rats": (99, "NON CARICARE: storia già uscita il 21/12")}
 URL = "https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/"
 def parse(t):
@@ -19,7 +19,7 @@ for f in sorted(os.listdir("scorta")):
     b = f[:-4]; n = b[11:]; o, q = QUANDO.get(n, (50, "DA DECIDERE")); im = f"img/{n}.jpg"
     if not os.path.exists(im): subprocess.run(["ffmpeg", "-v", "error", "-ss", "1.2", "-i", "scorta/" + f, "-frames:v", "1", "-vf", "scale=240:-1", "-q:v", "4", im], check=True)
     rows.append((o, n, q, f, im, *parse(open(f"scorta/{b}.txt").read())))
-rows.sort(); out = ["# Video pronti", "", "Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel riquadro. Contenuti alterati o sintetici: **No**.", "", "| Quando | Video |", "|---|---|"]
+rows.sort(); out = ["# Video pronti", "", "Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel riquadro. Contenuti alterati o sintetici: **No**.", "", "| Quando (solo la data = proposta, non confermata) | Video |", "|---|---|"]
 out += [f"| {q} | [{t}](#{n}) |" for _, n, q, _, _, t, _, _ in rows]
 for _, n, q, f, im, t, d, g in rows: out += ["", "---", "", f'<a name="{n}"></a>', "", f"## {q}", f"### {t}", "", f'<img src="{im}" width="180">', "", f"**[⬇️ Scarica il video]({URL}{f})**", "", "Titolo", "```", t, "```", "Descrizione", "```", d, "```", "Tag", "```", g, "```"]
 open("README.md", "w").write("\n".join(out) + "\n"); print(len(rows), "video")

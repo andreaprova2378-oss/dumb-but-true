@@ -2,7 +2,7 @@
 
 Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel riquadro. Contenuti alterati o sintetici: **No**.
 
-| Quando | Video |
+| Quando (solo la data = proposta, non confermata) | Video |
 |---|---|
 | 24/12 ore 13:30 | [This Army School Had a RIOT Over Eggnog 🥛🎄](#eggnog) |
 | 24/12 ore 16:30 | [The Empty Window That Stopped a City](#window) |
@@ -34,8 +34,8 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
 | 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
 | 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
-| GIÀ PROGRAMMATO 22/12 ore 22:30 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
-| GIÀ PROGRAMMATO 23/12 ore 22:30 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
+| USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
+| USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
 | RISERVA, non programmare | [The Bat Bomb That Burned Its Own Base](#bats) |
 | NON CARICARE: storia già uscita il 21/12 | [This Rat Sold His Tail for One Cent 🐀💰](#rats) |
@@ -886,7 +886,7 @@ frederic tudor, ice king, ice trade, history of ice, cold drinks, weird history,
 
 <a name="whale"></a>
 
-## GIÀ PROGRAMMATO 22/12 ore 22:30
+## USCITO 22/12
 ### They Blew Up a Whale. Then It Rained Whale. 🐋💥
 
 <img src="img/whale.jpg" width="180">
@@ -914,7 +914,7 @@ true story, exploding whale, oregon whale, 1970, florence oregon, dynamite, anim
 
 <a name="lake"></a>
 
-## GIÀ PROGRAMMATO 23/12 ore 22:30
+## USCITO 23/12
 ### They Drilled One Hole. The Whole Lake Disappeared. 🌀
 
 <img src="img/lake.jpg" width="180">

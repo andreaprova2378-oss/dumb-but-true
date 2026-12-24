@@ -107,3 +107,9 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CREATORE: 13 modelli nuovi (due negozi in spaccato, muro su ruote, caveau), 32 inquadrature. Rendering 8 minuti.
 - CRITICO 7,4, PUBBLICO 6,5, sui fermi prima delle ultime correzioni: non rivotati. BUG: cartelli tagliati, forbici senza mano, scritta specchiata.
 - Per la prossima volta: cartelli controllati all'inizio E alla fine di ogni inquadratura (la camera che avanza li taglia); far VEDERE il cambiamento con camera ferma; meno inquadrature nello stesso ufficio.
+
+## 24/12, 12:09-12:35: movewall con la voce
+- ANDREA: "carino", ma il gatto era sottosopra e non c'entrava: tolti tutti gli animali. Gli animali si mettono solo se servono alla storia.
+- CRITICO 7,6 (harbour 7,1). PUBBLICO 6,5: se ne andrebbe a 22 s (spiegazione + letto) e non capiva le forbici. BUG: sbarra sulla faccia, metro non in mano, cartelli tagliati. Corretti e ri-renderizzati solo quei pezzi, non rivotati.
+- Misure: vita 2,6%, scatti 5 al minuto, luce 32,6, -14,0 LUFS, 52 s. Il suono non e' stato ascoltato da nessuno prima di Andrea.
+- Per la prossima volta: la spiegazione a meta' film deve far avanzare la storia, non fermarla; seminare prima chi sara' il ladro del finale; luoghi piu' diversi.

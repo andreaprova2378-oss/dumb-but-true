@@ -76,3 +76,6 @@ Gli piace, si va avanti con la voce. Difetti visti da lui: qualche scatto, strad
 | Muro gigante | 23/12 | 1.000 |
 | Lago | 23/12 22:30 | 1.200 |
 Il paracadute ha superato il gruppo di prova (1.100-1.500), gli altri no. E' l'unico dello stile nuovo fra questi: buon segno, da confermare con `window`, `harbour`, `roof`. Servono ancora "restano" e "visto in media".
+
+## Opinione di Andrea su `movewall` (24/12, 12:57)
+"Questo mi e' piaciuto, bravo, continua cosi'" (storia inventata, furbo con un piano, finale che ricomincia; il gatto invece no). Per ora 2-3 video al giorno, sempre muto prima della voce. Se la storia non tiene incollati fino alla fine si cambia storia. ElevenLabs: quando finisce lo ricarica lui.

@@ -113,3 +113,9 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO 7,6 (harbour 7,1). PUBBLICO 6,5: se ne andrebbe a 22 s (spiegazione + letto) e non capiva le forbici. BUG: sbarra sulla faccia, metro non in mano, cartelli tagliati. Corretti e ri-renderizzati solo quei pezzi, non rivotati.
 - Misure: vita 2,6%, scatti 5 al minuto, luce 32,6, -14,0 LUFS, 52 s. Il suono non e' stato ascoltato da nessuno prima di Andrea.
 - Per la prossima volta: la spiegazione a meta' film deve far avanzare la storia, non fermarla; seminare prima chi sara' il ladro del finale; luoghi piu' diversi.
+
+## lastcar (24/12), film muto
+- Hook Master: veto sul primo fotogramma (sembrava una partenza normale), risolto con BANG gia' acceso, giudice di lato e pilota a braccia conserte.
+- Critico 7.9 (movewall 7.6), pubblico 7: arrivo rifatto di lato con la faccia di lei, scambio delle auto da vicino, un salto diverso per ciascuno, trattore di lato.
+- Misure del muto: luce 45.9 (Rick 49.6), vita 3.17%, scatti 9 al minuto. Le correzioni non sono state rivotate.
+- Per la prossima volta: la stessa strada con la torre torna troppe volte e il cielo arancione dura 25 secondi: 3 luoghi davvero diversi nella seconda meta'.

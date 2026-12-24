@@ -7,7 +7,7 @@ Goals: 500-1,000 subscribers and one video with 10k views by year end; every vid
 ## What Andrea decided
 - **Tell him when a chat gets heavy** (Andrea, 24/12): after a delivered film, or when the chat has been summarised once, say in one line "questa chat e' pesante, aprine una nuova" (everything needed is in this repo).
 - **Every finished video goes on GitHub, branch `scorta`** (step 11). The one list of what is scheduled is `QUANDO` in `indice.py` on that branch: "USCITO" = public, "GIÀ PROGRAMMATO" = he told us, only a date = PROPOSED, he has not confirmed it. When he says "ho programmato X" change it at once. If he asks "quali non ho programmato?": answer from that list, after a look at the public channel page (`youtube.com/channel/UC00qFM83PLHYoUE8tmCriCw/shorts`); what is scheduled inside YouTube Studio cannot be seen by us, so say which ones are only "not confirmed".
-- **One video at a time.** Deliver it, wait for his opinion and the numbers, then start the next. New chat for each video. Few tokens.
+- **2-3 videos a day, one at a time** (Andrea, 24/12 12:57): silent film, his opinion, voice, then the next. Few tokens. If a story does not hold the viewer to the last second, drop it and find another.
 - **He schedules everything himself** in YouTube Studio. Never publish or schedule. Propose a day and time.
 - **Look:** as in `paper/videos/harbour.js`, which he called "molto bello" (23/12). Stick people are 2D; EVERYTHING else, animals included, is 3D low-poly from Blender.
 - **Voice:** ElevenLabs "Mark - Normal" `WTUK291rZZ9CLPCiFTfh`, model `eleven_v4`.
@@ -50,6 +50,8 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - **Faces, clothes, objects of `setCast("stick", 2)`** (24/12 11:30; sheet `videos/zz_hand.js`, image `miglioramento/immagini/personaggi_nuovi.jpg`: OPEN IT before writing the film, this is the level of the people). Still missing: different bodies (one big, one thin, one short). Eyes `half` (the usual one) `open angry wide happy closed squeeze`; mouths `flat smile smirk frown press half teeth o open laugh grit`; `look` -1..1 and `lookY` move the pupils under a still lid: look at the thing, then at the person, then back. One brow is always higher (fixed by `id`). Big face only on the punch.
   Who: `hat` kepi, hard, fedora, chef; `bags` tired eyes; `brows` thickness; `name` on the tag; `bits: [...]` = small details (pen name belt keys badge radio patch ruler stain chain square medal strap pin), each costume has its usual ones (`JOB`). Pose: `item` in the right hand (wrench cup clip torch bag phone). New job = add 1 hat, 2-3 bits, 1 item in `engine.js`, never a bare costume.
 - **Signs and faces are checked at the first AND the last frame of every shot:** a camera that pushes in crops them. A close-up of a tool must show whose hand it is and why (the giant scissors confused all three agents).
+- **Frame 0 = the strange thing itself, already happened** (BANG already on, the driver with folded arms): the first version showed an ordinary race start and got a veto. A flight over an empty road needs someone in the foreground first.
+- Camera towards +z: screen right is -x; towards -z: +x; towards +x: +z; towards -x: -z. Check it before the first sheet, most framing errors come from this.
 - **Still is fine.** Hold the pose, move eyes and one clear gesture. Who is not the subject hardly moves. Fast sines (over 3 a second) look like trembling. `kick: 1` only for who really kicks.
 - **No street into nothing:** rows of houses at the ends, then hills and trees (`far()` in `city/roof.py`).
 - Two signs or two people must never melt into each other: `a.cut` on every change of sign and on the last joke. If the big thing looks small in a wide shot, scale it up x1.9: nobody notices, everybody sees it.
@@ -69,6 +71,7 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - Same person in two shots = same clothes and hair.
 
 ## State on 23/12, 23:50
+- **`lastcar` (24/12, invented on an old riddle: the last car over the line wins a million, a grandma swaps cars): MUTE film delivered, waiting for Andrea's yes.** Then: voice (once), `lastcar/audio/mix.py`, render, `lastcar/lastcar.txt`, branch `scorta`; 27/12 16:30 is taken. Agents on the stills before the last fixes: critic 7.9, audience 7.
 - **`movewall` (24/12, invented: a baker moves the bank's wall one inch a night; the guard does it to him in the end): FINISHED with voice, delivered, proposed 27/12 16:30.** Critic 7.6, audience 6.5. Next film: at least 3 places that are not the same room, and one big body action per shot, not only a new face.
 - Andrea, 24/12: do not search for copies when the story is invented by us.
 - `roof` (car on the roof): FINISHED with voice, delivered, proposed 26/12 16:30. Critic 7.9, audience 7.8 (before the last fixes). The airport idea is REJECTED by Andrea (he does not like the story; the 3D set stays usable). Next session: agent A brings 3 new candidates, chosen for tension, closer to a trickster with a plan than to a curious fact.

@@ -2,51 +2,79 @@
 
 Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel riquadro. Contenuti alterati o sintetici: **No**.
 
-| Quando (solo la data = proposta, non confermata) | Video |
+| Quando | Video |
 |---|---|
-| 24/12 ore 13:30 | [This Army School Had a RIOT Over Eggnog 🥛🎄](#eggnog) |
-| 24/12 ore 16:30 | [The Empty Window That Stopped a City](#window) |
-| 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
-| 25/12 ore 13:30 | [Two Armies Stopped a War for Christmas 🎄⚽](#truce) |
-| 25/12 ore 16:30 | [He Moved a Harbour With Light Bulbs](#harbour) |
-| 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
-| 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
-| 26/12 ore 13:30 | [He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦](#lemon) |
-| 26/12 ore 16:30 | [They Parked a Car on the Roof Overnight](#roof) |
-| 26/12 ore 19:30 | [He Won the Olympic Marathon. By Car. 🚗🏃](#marathon) |
-| 26/12 ore 22:30 | [This Monkey Had a Real Railway Job 🐒🚂](#jack) |
-| 27/12 ore 13:30 | [Your Mom Lied to You About Carrots 🥕👀](#carrots) |
-| 27/12 ore 16:30 | [He Stole a Bank One Inch at a Time](#movewall) |
-| 27/12 ore 19:30 | [It Rained Meat. Two Guys Tasted It. 🥩☔](#meat) |
-| 27/12 ore 22:30 | [The King's Warship Sank on Day 1 🚢👑](#vasa) |
-| 28/12 ore 15:30 | [The Day a Whole Country Switched Sides of the Road](#dagenh) |
-| 28/12 ore 17:30 | [The Last Car to Finish Wins $1,000,000](#lastcar) |
-| 28/12 ore 19:30 | [The King Who Tried to Prove Coffee Kills](#coffee) |
-| 28/12 ore 22:30 | [They Threw Trash at Him for Using an Umbrella](#umbrella) |
-| 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
-| 29/12 ore 19:30 | [He Flew to the Wrong Country. "By Accident." ✈️](#wrongway) |
-| 29/12 ore 22:30 | [The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️](#catspy) |
-| 30/12 ore 13:30 | [This Country Deleted a Friday 📅🌴](#samoa) |
-| 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
-| 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
-| 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
-| 31/12 ore 15:30 | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
-| 31/12 ore 19:30 | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
-| 31/12 ore 22:30 | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
-| 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
-| 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
-| 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
+| PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
+| PROGRAMMATO 24/12 ore 21:00 | [This Army School Had a RIOT Over Eggnog 🥛🎄](#eggnog) |
+| PROGRAMMATO 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
+| PROGRAMMATO 25/12 ore 13:30 | [Two Armies Stopped a War for Christmas 🎄⚽](#truce) |
+| PROGRAMMATO 25/12 ore 16:30 | [He Moved a Harbour With Light Bulbs](#harbour) |
+| PROGRAMMATO 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
+| PROGRAMMATO 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
+| PROGRAMMATO 26/12 ore 13:30 | [He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦](#lemon) |
+| PROGRAMMATO 26/12 ore 16:30 | [They Parked a Car on the Roof Overnight](#roof) |
+| PROGRAMMATO 26/12 ore 19:30 | [He Won the Olympic Marathon. By Car. 🚗🏃](#marathon) |
+| PROGRAMMATO 26/12 ore 22:30 | [This Monkey Had a Real Railway Job 🐒🚂](#jack) |
+| PROGRAMMATO 27/12 ore 13:30 | [Your Mom Lied to You About Carrots 🥕👀](#carrots) |
+| PROGRAMMATO 27/12 ore 16:30 | [The Empty Window That Stopped a City](#window) |
+| PROGRAMMATO 27/12 ore 19:30 | [It Rained Meat. Two Guys Tasted It. 🥩☔](#meat) |
+| PROGRAMMATO 27/12 ore 22:30 | [The King's Warship Sank on Day 1 🚢👑](#vasa) |
+| PROGRAMMATO 28/12 ore 15:30 | [The Day a Whole Country Switched Sides of the Road](#dagenh) |
+| PROGRAMMATO 28/12 ore 17:30 | [The Last Car to Finish Wins $1,000,000](#lastcar) |
+| PROGRAMMATO 28/12 ore 19:30 | [The King Who Tried to Prove Coffee Kills](#coffee) |
+| PROGRAMMATO 28/12 ore 22:30 | [They Threw Trash at Him for Using an Umbrella](#umbrella) |
+| PROGRAMMATO 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
+| PROGRAMMATO 29/12 ore 19:30 | [He Flew to the Wrong Country. "By Accident." ✈️](#wrongway) |
+| PROGRAMMATO 29/12 ore 22:30 | [The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️](#catspy) |
+| PROGRAMMATO 30/12 ore 13:30 | [This Country Deleted a Friday 📅🌴](#samoa) |
+| PROGRAMMATO 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
+| PROGRAMMATO 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
+| PROGRAMMATO 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
+| PROGRAMMATO 31/12 ore 15:30 | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
+| PROGRAMMATO 31/12 ore 19:30 | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
+| PROGRAMMATO 31/12 ore 22:30 | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
+| PROGRAMMATO 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
+| PROGRAMMATO 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
+| PROGRAMMATO 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
 | USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
-| GIÀ PROGRAMMATO 24/12 ore 19:30 | [They Stole $18 Million of Pancake Syrup 🥞](#maple) |
+| USCITO 24/12 | [He Stole a Bank One Inch at a Time](#movewall) |
 | RISERVA, non programmare | [The Bat Bomb That Burned Its Own Base](#bats) |
 | NON CARICARE: storia già uscita il 21/12 | [This Rat Sold His Tail for One Cent 🐀💰](#rats) |
 
 ---
 
+<a name="maple"></a>
+
+## PROGRAMMATO 24/12 ore 19:30
+### They Stole $18 Million of Pancake Syrup 🥞
+
+<img src="img/maple.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-maple.mp4)**
+
+Titolo
+```
+They Stole $18 Million of Pancake Syrup 🥞
+```
+Descrizione
+```
+Canada keeps a giant emergency stash of maple syrup. A gang drained it barrel by barrel, for almost a year, and filled the barrels with water. Then one man climbed to the top of the stack.
+
+True story: the Quebec maple syrup heist, 2011-2012. About 9,570 barrels, 18.7 million Canadian dollars. Dialogue and some scenes are dramatized.
+
+#shorts #history #truestory
+```
+Tag
+```
+true story, maple syrup heist, canada, quebec, heist, pancakes, weird crime, funny history, history shorts, animation
+```
+
+---
+
 <a name="eggnog"></a>
 
-## 24/12 ore 13:30
+## PROGRAMMATO 24/12 ore 21:00
 ### This Army School Had a RIOT Over Eggnog 🥛🎄
 
 <img src="img/eggnog.jpg" width="180">
@@ -72,36 +100,9 @@ eggnog riot, west point, christmas history, weird history, true story, history s
 
 ---
 
-<a name="window"></a>
-
-## 24/12 ore 16:30
-### The Empty Window That Stopped a City
-
-<img src="img/window.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-23-window.mp4)**
-
-Titolo
-```
-The Empty Window That Stopped a City
-```
-Descrizione
-```
-He stopped, looked up at an empty window... and the whole street looked up with him. 👀
-Inspired by a real street experiment from 1968 (Milgram, Bickman and Berkowitz): when one person stared up at a window, 42% of the people walking by looked up too. With fifteen people it was 86%. And yes, they were filmed from that same window. The rest of the story is told with a lot of imagination.
-How many times did you see the cat? 🐈
-#shorts #animation #psychology
-```
-Tag
-```
-social proof, psychology facts, crowd psychology, street experiment, milgram experiment, animated story, funny animation, cartoon story, why people follow the crowd, dumb but true
-```
-
----
-
 <a name="ghost"></a>
 
-## 24/12 ore 22:30
+## PROGRAMMATO 24/12 ore 22:30
 ### How Did 4 Men Lift a 40-Ton Tank? 🎈
 
 <img src="img/ghost.jpg" width="180">
@@ -129,7 +130,7 @@ true story, ghost army, ww2, inflatable tank, fake army, secret mission, weird h
 
 <a name="truce"></a>
 
-## 25/12 ore 13:30
+## PROGRAMMATO 25/12 ore 13:30
 ### Two Armies Stopped a War for Christmas 🎄⚽
 
 <img src="img/truce.jpg" width="180">
@@ -157,7 +158,7 @@ christmas truce, 1914, world war 1, christmas story, true story, history shorts,
 
 <a name="harbour"></a>
 
-## 25/12 ore 16:30
+## PROGRAMMATO 25/12 ore 16:30
 ### He Moved a Harbour With Light Bulbs
 
 <img src="img/harbour.jpg" width="180">
@@ -187,7 +188,7 @@ The rabbit is in almost every scene 🐇 How many times did you find it?
 
 <a name="babymail"></a>
 
-## 25/12 ore 19:30
+## PROGRAMMATO 25/12 ore 19:30
 ### People Actually Mailed Their Kids 📮👶
 
 <img src="img/babymail.jpg" width="180">
@@ -215,7 +216,7 @@ true story, mailed children, post office, 1913, parcel post, baby in the mail, w
 
 <a name="robot"></a>
 
-## 25/12 ore 22:30
+## PROGRAMMATO 25/12 ore 22:30
 ### This Robot Beat Napoleon at Chess. In 1809. 🤖♟️
 
 <img src="img/robot.jpg" width="180">
@@ -243,7 +244,7 @@ true story, chess robot, mechanical turk, napoleon, chess, automaton, ai history
 
 <a name="lemon"></a>
 
-## 26/12 ore 13:30
+## PROGRAMMATO 26/12 ore 13:30
 ### He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦
 
 <img src="img/lemon.jpg" width="180">
@@ -271,7 +272,7 @@ dumbest criminal, lemon juice robber, bank robbery, dunning kruger, i wore the j
 
 <a name="roof"></a>
 
-## 26/12 ore 16:30
+## PROGRAMMATO 26/12 ore 16:30
 ### They Parked a Car on the Roof Overnight
 
 <img src="img/roof.jpg" width="180">
@@ -301,7 +302,7 @@ The cat was on that car the whole time 🐈 Would you have believed "it's a ball
 
 <a name="marathon"></a>
 
-## 26/12 ore 19:30
+## PROGRAMMATO 26/12 ore 19:30
 ### He Won the Olympic Marathon. By Car. 🚗🏃
 
 <img src="img/marathon.jpg" width="180">
@@ -329,7 +330,7 @@ true story, 1904 olympics, olympic marathon, st louis 1904, marathon, weird hist
 
 <a name="jack"></a>
 
-## 26/12 ore 22:30
+## PROGRAMMATO 26/12 ore 22:30
 ### This Monkey Had a Real Railway Job 🐒🚂
 
 <img src="img/jack.jpg" width="180">
@@ -357,7 +358,7 @@ true story, jack the baboon, monkey, railway, south africa, trains, animals with
 
 <a name="carrots"></a>
 
-## 27/12 ore 13:30
+## PROGRAMMATO 27/12 ore 13:30
 ### Your Mom Lied to You About Carrots 🥕👀
 
 <img src="img/carrots.jpg" width="180">
@@ -383,39 +384,36 @@ carrots, night vision, carrots myth, ww2, radar, weird history, true story, hist
 
 ---
 
-<a name="movewall"></a>
+<a name="window"></a>
 
-## 27/12 ore 16:30
-### He Stole a Bank One Inch at a Time
+## PROGRAMMATO 27/12 ore 16:30
+### The Empty Window That Stopped a City
 
-<img src="img/movewall.jpg" width="180">
+<img src="img/window.jpg" width="180">
 
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-24-movewall.mp4)**
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-23-window.mp4)**
 
 Titolo
 ```
-He Stole a Bank One Inch at a Time
+The Empty Window That Stopped a City
 ```
 Descrizione
 ```
-He didn't break into the bank. He just moved the wall. One inch a night. 🧱🏦
-The story is made up, the effect isn't: when things change slowly enough, we stop noticing. It's called creeping normality.
-Be honest: would you have noticed the wall? 👀
+He stopped, looked up at an empty window... and the whole street looked up with him. 👀
+Inspired by a real street experiment from 1968 (Milgram, Bickman and Berkowitz): when one person stared up at a window, 42% of the people walking by looked up too. With fifteen people it was 86%. And yes, they were filmed from that same window. The rest of the story is told with a lot of imagination.
+How many times did you see the cat? 🐈
 #shorts #animation #psychology
 ```
 Tag
 ```
-creeping normality, psychology facts, bank heist, heist story, funny animation, animated story, clever thief, plot twist, cartoon story, dumb but true
-
-FIRST COMMENT (pin it)
-On which night would you have noticed the wall? Be honest 👇
+social proof, psychology facts, crowd psychology, street experiment, milgram experiment, animated story, funny animation, cartoon story, why people follow the crowd, dumb but true
 ```
 
 ---
 
 <a name="meat"></a>
 
-## 27/12 ore 19:30
+## PROGRAMMATO 27/12 ore 19:30
 ### It Rained Meat. Two Guys Tasted It. 🥩☔
 
 <img src="img/meat.jpg" width="180">
@@ -443,7 +441,7 @@ true story, kentucky meat shower, raining meat, 1876, vultures, weird history, f
 
 <a name="vasa"></a>
 
-## 27/12 ore 22:30
+## PROGRAMMATO 27/12 ore 22:30
 ### The King's Warship Sank on Day 1 🚢👑
 
 <img src="img/vasa.jpg" width="180">
@@ -471,7 +469,7 @@ true story, vasa, vasa ship, warship, sweden, stockholm, shipwreck, 1628, histor
 
 <a name="dagenh"></a>
 
-## 28/12 ore 15:30
+## PROGRAMMATO 28/12 ore 15:30
 ### The Day a Whole Country Switched Sides of the Road
 
 <img src="img/dagenh.jpg" width="180">
@@ -499,7 +497,7 @@ dagen h, sweden, driving on the right, true story, funny history, animation, his
 
 <a name="lastcar"></a>
 
-## 28/12 ore 17:30
+## PROGRAMMATO 28/12 ore 17:30
 ### The Last Car to Finish Wins $1,000,000
 
 <img src="img/lastcar.jpg" width="180">
@@ -533,7 +531,7 @@ The last car to finish wins $1,000,000. So nobody moves. 🏁👵
 
 <a name="coffee"></a>
 
-## 28/12 ore 19:30
+## PROGRAMMATO 28/12 ore 19:30
 ### The King Who Tried to Prove Coffee Kills
 
 <img src="img/coffee.jpg" width="180">
@@ -561,7 +559,7 @@ coffee, gustav III, sweden, coffee experiment, tea, true story, funny history, a
 
 <a name="umbrella"></a>
 
-## 28/12 ore 22:30
+## PROGRAMMATO 28/12 ore 22:30
 ### They Threw Trash at Him for Using an Umbrella
 
 <img src="img/umbrella.jpg" width="180">
@@ -589,7 +587,7 @@ true story, history, jonas hanway, umbrella, london, 18th century, animation, hi
 
 <a name="lawnchair"></a>
 
-## 29/12 ore 15:30
+## PROGRAMMATO 29/12 ore 15:30
 ### He Tied 45 Balloons to a Lawn Chair 🎈
 
 <img src="img/lawnchair.jpg" width="180">
@@ -616,7 +614,7 @@ lawn chair balloons, lawnchair larry, weather balloons, 1982, los angeles, funny
 
 <a name="wrongway"></a>
 
-## 29/12 ore 19:30
+## PROGRAMMATO 29/12 ore 19:30
 ### He Flew to the Wrong Country. "By Accident." ✈️
 
 <img src="img/wrongway.jpg" width="180">
@@ -644,7 +642,7 @@ wrong way corrigan, douglas corrigan, aviation history, 1938, ireland, dublin, f
 
 <a name="catspy"></a>
 
-## 29/12 ore 22:30
+## PROGRAMMATO 29/12 ore 22:30
 ### The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️
 
 <img src="img/catspy.jpg" width="180">
@@ -672,7 +670,7 @@ acoustic kitty, cia cat, spy cat, cia, cold war, weird history, funny history, h
 
 <a name="samoa"></a>
 
-## 30/12 ore 13:30
+## PROGRAMMATO 30/12 ore 13:30
 ### This Country Deleted a Friday 📅🌴
 
 <img src="img/samoa.jpg" width="180">
@@ -700,7 +698,7 @@ samoa, date line, country skipped a day, deleted a day, time zones, 2011, true s
 
 <a name="hippo"></a>
 
-## 30/12 ore 15:30
+## PROGRAMMATO 30/12 ore 15:30
 ### Congress Almost Filled America With Hippos 🦛🥓
 
 <img src="img/hippo.jpg" width="180">
@@ -728,7 +726,7 @@ hippo, american hippo bill, lake cow bacon, colombia hippos, weird history, true
 
 <a name="potato"></a>
 
-## 30/12 ore 19:30
+## PROGRAMMATO 30/12 ore 19:30
 ### This King Tricked Everyone Into Stealing Potatoes 🥔👑
 
 <img src="img/potato.jpg" width="180">
@@ -756,7 +754,7 @@ frederick the great, potato king, potatoes, reverse psychology, legend, funny hi
 
 <a name="dance"></a>
 
-## 30/12 ore 22:30
+## PROGRAMMATO 30/12 ore 22:30
 ### This Whole City Couldn't Stop Dancing 💃😭
 
 <img src="img/dance.jpg" width="180">
@@ -784,7 +782,7 @@ dancing plague, strasbourg 1518, weird history, true story, history shorts, funn
 
 <a name="moon"></a>
 
-## 31/12 ore 15:30
+## PROGRAMMATO 31/12 ore 15:30
 ### This Newspaper Found Bat People on the Moon 🦇🌙
 
 <img src="img/moon.jpg" width="180">
@@ -812,7 +810,7 @@ great moon hoax, bat people, moon, fake news, new york 1835, weird history, true
 
 <a name="norton"></a>
 
-## 31/12 ore 19:30
+## PROGRAMMATO 31/12 ore 19:30
 ### He Declared Himself Emperor of America. They Let Him. 👑🇺🇸
 
 <img src="img/norton.jpg" width="180">
@@ -840,7 +838,7 @@ emperor norton, emperor of the united states, san francisco, weird history, true
 
 <a name="bucket"></a>
 
-## 31/12 ore 22:30
+## PROGRAMMATO 31/12 ore 22:30
 ### Two Cities Went to War Over a Bucket 🪣⚔️
 
 <img src="img/bucket.jpg" width="180">
@@ -868,7 +866,7 @@ war of the bucket, modena, bologna, zappolino 1325, medieval history, weird hist
 
 <a name="deadpope"></a>
 
-## 1/1 ore 15:30
+## PROGRAMMATO 1/1 ore 15:30
 ### They Put a Dead Pope on Trial 💀⚖️
 
 <img src="img/deadpope.jpg" width="180">
@@ -896,7 +894,7 @@ cadaver synod, pope formosus, dead pope trial, weird history, true story, mediev
 
 <a name="fakeland"></a>
 
-## 1/1 ore 19:30
+## PROGRAMMATO 1/1 ore 19:30
 ### He Sold a Country That Didn't Exist 🏝️💰
 
 <img src="img/fakeland.jpg" width="180">
@@ -924,7 +922,7 @@ gregor macgregor, poyais, fake country, biggest scam, con man, weird history, tr
 
 <a name="icedrink"></a>
 
-## 1/1 ore 22:30
+## PROGRAMMATO 1/1 ore 22:30
 ### Everyone Laughed When He Sold Ice to the Tropics 🧊🌴
 
 <img src="img/icedrink.jpg" width="180">
@@ -1006,30 +1004,32 @@ true story, lake peigneur, whirlpool, salt mine, oil rig, louisiana, disaster, w
 
 ---
 
-<a name="maple"></a>
+<a name="movewall"></a>
 
-## GIÀ PROGRAMMATO 24/12 ore 19:30
-### They Stole $18 Million of Pancake Syrup 🥞
+## USCITO 24/12
+### He Stole a Bank One Inch at a Time
 
-<img src="img/maple.jpg" width="180">
+<img src="img/movewall.jpg" width="180">
 
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-maple.mp4)**
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-24-movewall.mp4)**
 
 Titolo
 ```
-They Stole $18 Million of Pancake Syrup 🥞
+He Stole a Bank One Inch at a Time
 ```
 Descrizione
 ```
-Canada keeps a giant emergency stash of maple syrup. A gang drained it barrel by barrel, for almost a year, and filled the barrels with water. Then one man climbed to the top of the stack.
-
-True story: the Quebec maple syrup heist, 2011-2012. About 9,570 barrels, 18.7 million Canadian dollars. Dialogue and some scenes are dramatized.
-
-#shorts #history #truestory
+He didn't break into the bank. He just moved the wall. One inch a night. 🧱🏦
+The story is made up, the effect isn't: when things change slowly enough, we stop noticing. It's called creeping normality.
+Be honest: would you have noticed the wall? 👀
+#shorts #animation #psychology
 ```
 Tag
 ```
-true story, maple syrup heist, canada, quebec, heist, pancakes, weird crime, funny history, history shorts, animation
+creeping normality, psychology facts, bank heist, heist story, funny animation, animated story, clever thief, plot twist, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+On which night would you have noticed the wall? Be honest 👇
 ```
 
 ---

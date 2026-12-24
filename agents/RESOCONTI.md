@@ -129,3 +129,4 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO 7,0 poi 7,5; PUBBLICO 7 poi 7,5; dopo il voto rifatte 5 inquadrature con un'azione grande ciascuna (non rivotate). BUG: persone di spalle senza vestiti (corretto in `engine.js`: salopette e giacca hanno il dietro).
 - Misure: 58 s, luce 43,2, vita 1,6% (obiettivo 3,5), scatti 11 al minuto.
 - Per la prossima volta: scrivere nella scaletta UNA azione del corpo per inquadratura prima di disegnare; meno inquadrature "persona + foglio"; il riassunto a meta' (35-42 s) e' dove il pubblico scorre via.
+- Con la voce (24/12, 19:17-19:45): 622 crediti, 53,4 s, -14,3 LUFS, picco -2,7, vita 1,7%, scatti 10. Andrea sul muto: "buon video". BUG sul film finito: sacco dei soldi non toccato dalle mani, corretto. Il suono non e' stato ascoltato da nessuno prima di Andrea.

@@ -1,1 +1,902 @@
-[{"word": "Forty", "start": 0.02, "end": 0.368}, {"word": "cops", "start": 0.388, "end": 0.57}, {"word": "are", "start": 0.59, "end": 0.767}, {"word": "digging", "start": 0.787, "end": 1.146}, {"word": "up", "start": 1.166, "end": 1.338}, {"word": "this", "start": 1.358, "end": 1.54}, {"word": "man's", "start": 1.56, "end": 1.748}, {"word": "farm,", "start": 1.768, "end": 1.956}, {"word": "and", "start": 2.096, "end": 2.273}, {"word": "he's", "start": 2.293, "end": 2.475}, {"word": "bringing", "start": 2.495, "end": 2.86}, {"word": "them", "start": 2.88, "end": 3.062}, {"word": "lemonade.", "start": 3.082, "end": 3.613}, {"word": "If", "start": 3.913, "end": 4.084}, {"word": "they", "start": 4.104, "end": 4.287}, {"word": "find", "start": 4.307, "end": 4.489}, {"word": "the", "start": 4.509, "end": 4.686}, {"word": "stolen", "start": 4.706, "end": 5.059}, {"word": "million,", "start": 5.079, "end": 5.444}, {"word": "he", "start": 5.584, "end": 5.755}, {"word": "goes", "start": 5.775, "end": 5.958}, {"word": "to", "start": 5.978, "end": 6.149}, {"word": "prison", "start": 6.169, "end": 6.523}, {"word": "too.", "start": 6.543, "end": 6.725}, {"word": "See,", "start": 7.025, "end": 7.207}, {"word": "his", "start": 7.347, "end": 7.524}, {"word": "wife", "start": 7.544, "end": 7.727}, {"word": "robbed", "start": 7.747, "end": 8.1}, {"word": "a", "start": 8.12, "end": 8.286}, {"word": "bank.", "start": 8.306, "end": 8.494}, {"word": "They", "start": 8.794, "end": 8.976}, {"word": "caught", "start": 8.996, "end": 9.19}, {"word": "her,", "start": 9.21, "end": 9.392}, {"word": "not", "start": 9.532, "end": 9.709}, {"word": "the", "start": 9.729, "end": 9.906}, {"word": "money.", "start": 9.926, "end": 10.279}, {"word": "And", "start": 10.579, "end": 10.756}, {"word": "he", "start": 10.776, "end": 10.947}, {"word": "hates", "start": 10.967, "end": 11.315}, {"word": "digging.", "start": 11.335, "end": 11.7}, {"word": "So", "start": 12.0, "end": 12.171}, {"word": "she", "start": 12.191, "end": 12.368}, {"word": "writes", "start": 12.388, "end": 12.742}, {"word": "him", "start": 12.762, "end": 12.939}, {"word": "a", "start": 12.959, "end": 13.124}, {"word": "letter.", "start": 13.144, "end": 13.504}, {"word": "Honey,", "start": 13.804, "end": 14.157}, {"word": "whatever", "start": 14.297, "end": 14.822}, {"word": "you", "start": 14.842, "end": 15.019}, {"word": "do,", "start": 15.039, "end": 15.216}, {"word": "don't", "start": 15.356, "end": 15.544}, {"word": "dig", "start": 15.564, "end": 15.74}, {"word": "in", "start": 15.76, "end": 15.932}, {"word": "the", "start": 15.952, "end": 16.128}, {"word": "garden.", "start": 16.148, "end": 16.508}, {"word": "But", "start": 16.808, "end": 16.984}, {"word": "the", "start": 17.004, "end": 17.181}, {"word": "guards", "start": 17.201, "end": 17.395}, {"word": "read", "start": 17.415, "end": 17.597}, {"word": "every", "start": 17.617, "end": 18.125}, {"word": "letter.", "start": 18.145, "end": 18.504}, {"word": "By", "start": 18.804, "end": 18.976}, {"word": "sunrise,", "start": 18.996, "end": 19.36}, {"word": "the", "start": 19.5, "end": 19.677}, {"word": "whole", "start": 19.697, "end": 19.885}, {"word": "garden", "start": 19.905, "end": 20.259}, {"word": "is", "start": 20.279, "end": 20.45}, {"word": "dug.", "start": 20.47, "end": 20.652}, {"word": "No", "start": 20.952, "end": 21.124}, {"word": "money.", "start": 21.144, "end": 21.497}, {"word": "Perfect", "start": 21.797, "end": 22.157}, {"word": "for", "start": 22.177, "end": 22.353}, {"word": "potatoes.", "start": 22.373, "end": 22.904}, {"word": "So", "start": 23.204, "end": 23.375}, {"word": "she", "start": 23.395, "end": 23.572}, {"word": "writes", "start": 23.592, "end": 23.945}, {"word": "again.", "start": 23.965, "end": 24.319}, {"word": "Stay", "start": 24.619, "end": 24.801}, {"word": "out", "start": 24.821, "end": 24.998}, {"word": "of", "start": 25.018, "end": 25.189}, {"word": "the", "start": 25.209, "end": 25.386}, {"word": "barn.", "start": 25.406, "end": 25.594}, {"word": "By", "start": 25.894, "end": 26.065}, {"word": "lunch,", "start": 26.085, "end": 26.279}, {"word": "there", "start": 26.419, "end": 26.607}, {"word": "is", "start": 26.627, "end": 26.798}, {"word": "no", "start": 26.818, "end": 26.989}, {"word": "barn.", "start": 27.009, "end": 27.197}, {"word": "Don't", "start": 27.497, "end": 27.685}, {"word": "look", "start": 27.705, "end": 27.888}, {"word": "in", "start": 27.908, "end": 28.079}, {"word": "the", "start": 28.099, "end": 28.276}, {"word": "pond.", "start": 28.296, "end": 28.484}, {"word": "Now", "start": 28.784, "end": 28.961}, {"word": "he's", "start": 28.981, "end": 29.163}, {"word": "got", "start": 29.183, "end": 29.36}, {"word": "a", "start": 29.38, "end": 29.545}, {"word": "swimming", "start": 29.565, "end": 29.93}, {"word": "pool.", "start": 29.95, "end": 30.138}, {"word": "It's", "start": 30.438, "end": 30.621}, {"word": "called", "start": 30.641, "end": 30.994}, {"word": "reverse", "start": 31.014, "end": 31.374}, {"word": "psychology.", "start": 31.394, "end": 32.095}, {"word": "Like", "start": 32.395, "end": 32.578}, {"word": "a", "start": 32.598, "end": 32.763}, {"word": "wet", "start": 32.783, "end": 32.96}, {"word": "paint", "start": 32.98, "end": 33.168}, {"word": "sign,", "start": 33.188, "end": 33.376}, {"word": "everybody", "start": 33.516, "end": 34.366}, {"word": "touches", "start": 34.386, "end": 34.746}, {"word": "it.", "start": 34.766, "end": 34.942}, {"word": "But", "start": 35.242, "end": 35.419}, {"word": "the", "start": 35.439, "end": 35.616}, {"word": "detective", "start": 35.636, "end": 36.166}, {"word": "finally", "start": 36.186, "end": 36.706}, {"word": "gets", "start": 36.726, "end": 36.908}, {"word": "it.", "start": 36.928, "end": 37.105}, {"word": "New", "start": 37.405, "end": 37.582}, {"word": "garden.", "start": 37.602, "end": 37.961}, {"word": "New", "start": 38.261, "end": 38.438}, {"word": "view.", "start": 38.458, "end": 38.646}, {"word": "New", "start": 38.946, "end": 39.122}, {"word": "pool.", "start": 39.142, "end": 39.33}, {"word": "He's", "start": 39.63, "end": 39.813}, {"word": "been", "start": 39.833, "end": 40.015}, {"word": "working", "start": 40.035, "end": 40.395}, {"word": "for", "start": 40.415, "end": 40.591}, {"word": "a", "start": 40.611, "end": 40.777}, {"word": "bank", "start": 40.797, "end": 40.979}, {"word": "robber.", "start": 40.999, "end": 41.359}, {"word": "So", "start": 41.659, "end": 41.83}, {"word": "he", "start": 41.85, "end": 42.021}, {"word": "swears", "start": 42.041, "end": 42.235}, {"word": "he'll", "start": 42.255, "end": 42.443}, {"word": "never", "start": 42.463, "end": 42.811}, {"word": "dig", "start": 42.831, "end": 43.007}, {"word": "on", "start": 43.027, "end": 43.199}, {"word": "that", "start": 43.219, "end": 43.401}, {"word": "farm", "start": 43.421, "end": 43.603}, {"word": "again.", "start": 43.623, "end": 43.977}, {"word": "And", "start": 44.277, "end": 44.454}, {"word": "the", "start": 44.474, "end": 44.651}, {"word": "next", "start": 44.671, "end": 44.853}, {"word": "letter", "start": 44.873, "end": 45.227}, {"word": "says,", "start": 45.247, "end": 45.435}, {"word": "okay,", "start": 45.575, "end": 45.923}, {"word": "honey.", "start": 46.063, "end": 46.416}, {"word": "It's", "start": 46.716, "end": 46.899}, {"word": "under", "start": 46.919, "end": 47.267}, {"word": "the", "start": 47.287, "end": 47.463}, {"word": "scarecrow.", "start": 47.483, "end": 48.02}, {"word": "Nice", "start": 48.32, "end": 48.502}, {"word": "try,", "start": 48.522, "end": 48.704}, {"word": "says", "start": 48.844, "end": 49.027}, {"word": "the", "start": 49.047, "end": 49.224}, {"word": "detective,", "start": 49.244, "end": 49.78}, {"word": "laughing", "start": 49.92, "end": 50.284}, {"word": "so", "start": 50.304, "end": 50.476}, {"word": "hard", "start": 50.496, "end": 50.678}, {"word": "he", "start": 50.698, "end": 50.869}, {"word": "has", "start": 50.889, "end": 51.066}, {"word": "to", "start": 51.086, "end": 51.257}, {"word": "lean", "start": 51.277, "end": 51.46}, {"word": "on", "start": 51.48, "end": 51.651}, {"word": "it.", "start": 51.671, "end": 51.848}, {"word": "So", "start": 52.148, "end": 52.319}, {"word": "the", "start": 52.339, "end": 52.516}, {"word": "old", "start": 52.536, "end": 52.712}, {"word": "man", "start": 52.732, "end": 52.909}, {"word": "finally", "start": 52.929, "end": 53.448}, {"word": "digs", "start": 53.468, "end": 53.651}, {"word": "a", "start": 53.671, "end": 53.836}, {"word": "hole", "start": 53.856, "end": 54.039}, {"word": "himself.", "start": 54.059, "end": 54.424}, {"word": "And", "start": 54.724, "end": 54.9}, {"word": "the", "start": 54.92, "end": 55.097}, {"word": "detective", "start": 55.117, "end": 55.648}, {"word": "brings", "start": 55.668, "end": 55.861}, {"word": "him", "start": 55.881, "end": 56.058}, {"word": "lemonade.", "start": 56.078, "end": 56.609}]
+[
+ {
+  "word": "Forty",
+  "start": 0.02,
+  "end": 0.18
+ },
+ {
+  "word": "cops",
+  "start": 0.2,
+  "end": 0.5
+ },
+ {
+  "word": "are",
+  "start": 0.52,
+  "end": 0.62
+ },
+ {
+  "word": "digging",
+  "start": 0.64,
+  "end": 0.94
+ },
+ {
+  "word": "up",
+  "start": 0.96,
+  "end": 1.06
+ },
+ {
+  "word": "this",
+  "start": 1.08,
+  "end": 1.26
+ },
+ {
+  "word": "man's",
+  "start": 1.28,
+  "end": 1.563
+ },
+ {
+  "word": "farm,",
+  "start": 1.6,
+  "end": 1.938
+ },
+ {
+  "word": "and",
+  "start": 1.96,
+  "end": 2.1
+ },
+ {
+  "word": "he's",
+  "start": 2.12,
+  "end": 2.38
+ },
+ {
+  "word": "bringing",
+  "start": 2.4,
+  "end": 2.7
+ },
+ {
+  "word": "them",
+  "start": 2.72,
+  "end": 2.82
+ },
+ {
+  "word": "lemonade.",
+  "start": 2.84,
+  "end": 3.236
+ },
+ {
+  "word": "If",
+  "start": 3.48,
+  "end": 3.53
+ },
+ {
+  "word": "they",
+  "start": 3.52,
+  "end": 3.66
+ },
+ {
+  "word": "find",
+  "start": 3.68,
+  "end": 3.86
+ },
+ {
+  "word": "the",
+  "start": 3.88,
+  "end": 3.98
+ },
+ {
+  "word": "stolen",
+  "start": 4.0,
+  "end": 4.38
+ },
+ {
+  "word": "million,",
+  "start": 4.4,
+  "end": 4.844
+ },
+ {
+  "word": "he",
+  "start": 5.01,
+  "end": 5.06
+ },
+ {
+  "word": "goes",
+  "start": 5.04,
+  "end": 5.26
+ },
+ {
+  "word": "to",
+  "start": 5.28,
+  "end": 5.34
+ },
+ {
+  "word": "prison",
+  "start": 5.36,
+  "end": 5.74
+ },
+ {
+  "word": "too.",
+  "start": 5.76,
+  "end": 5.965
+ },
+ {
+  "word": "See,",
+  "start": 6.23,
+  "end": 6.561
+ },
+ {
+  "word": "his",
+  "start": 6.69,
+  "end": 6.82
+ },
+ {
+  "word": "wife",
+  "start": 6.84,
+  "end": 7.14
+ },
+ {
+  "word": "robbed",
+  "start": 7.16,
+  "end": 7.46
+ },
+ {
+  "word": "a",
+  "start": 7.48,
+  "end": 7.58
+ },
+ {
+  "word": "bank.",
+  "start": 7.6,
+  "end": 7.822
+ },
+ {
+  "word": "They",
+  "start": 8.16,
+  "end": 8.22
+ },
+ {
+  "word": "caught",
+  "start": 8.24,
+  "end": 8.5
+ },
+ {
+  "word": "her,",
+  "start": 8.52,
+  "end": 8.794
+ },
+ {
+  "word": "not",
+  "start": 8.94,
+  "end": 9.02
+ },
+ {
+  "word": "the",
+  "start": 9.04,
+  "end": 9.18
+ },
+ {
+  "word": "money.",
+  "start": 9.2,
+  "end": 9.421
+ },
+ {
+  "word": "And",
+  "start": 9.72,
+  "end": 9.77
+ },
+ {
+  "word": "he",
+  "start": 9.76,
+  "end": 10.056
+ },
+ {
+  "word": "hates",
+  "start": 10.18,
+  "end": 10.38
+ },
+ {
+  "word": "digging.",
+  "start": 10.4,
+  "end": 10.633
+ },
+ {
+  "word": "So",
+  "start": 11.037,
+  "end": 11.117
+ },
+ {
+  "word": "she",
+  "start": 11.137,
+  "end": 11.357
+ },
+ {
+  "word": "writes",
+  "start": 11.377,
+  "end": 11.597
+ },
+ {
+  "word": "him",
+  "start": 11.617,
+  "end": 11.717
+ },
+ {
+  "word": "a",
+  "start": 11.737,
+  "end": 11.877
+ },
+ {
+  "word": "letter.",
+  "start": 11.897,
+  "end": 12.087
+ },
+ {
+  "word": "Honey,",
+  "start": 12.327,
+  "end": 12.656
+ },
+ {
+  "word": "whatever",
+  "start": 12.787,
+  "end": 13.077
+ },
+ {
+  "word": "you",
+  "start": 13.097,
+  "end": 13.317
+ },
+ {
+  "word": "do,",
+  "start": 13.337,
+  "end": 13.638
+ },
+ {
+  "word": "don't",
+  "start": 13.847,
+  "end": 14.037
+ },
+ {
+  "word": "dig",
+  "start": 14.057,
+  "end": 14.277
+ },
+ {
+  "word": "in",
+  "start": 14.297,
+  "end": 14.397
+ },
+ {
+  "word": "the",
+  "start": 14.417,
+  "end": 14.557
+ },
+ {
+  "word": "garden.",
+  "start": 14.577,
+  "end": 14.834
+ },
+ {
+  "word": "But",
+  "start": 15.137,
+  "end": 15.187
+ },
+ {
+  "word": "the",
+  "start": 15.137,
+  "end": 15.237
+ },
+ {
+  "word": "guards",
+  "start": 15.257,
+  "end": 15.637
+ },
+ {
+  "word": "read",
+  "start": 15.657,
+  "end": 15.957
+ },
+ {
+  "word": "every",
+  "start": 15.977,
+  "end": 16.317
+ },
+ {
+  "word": "letter.",
+  "start": 16.337,
+  "end": 16.637
+ },
+ {
+  "word": "By",
+  "start": 16.907,
+  "end": 16.957
+ },
+ {
+  "word": "sunrise,",
+  "start": 16.977,
+  "end": 17.638
+ },
+ {
+  "word": "the",
+  "start": 17.737,
+  "end": 17.92
+ },
+ {
+  "word": "whole",
+  "start": 18.007,
+  "end": 18.157
+ },
+ {
+  "word": "garden",
+  "start": 18.177,
+  "end": 18.517
+ },
+ {
+  "word": "is",
+  "start": 18.537,
+  "end": 18.717
+ },
+ {
+  "word": "dug.",
+  "start": 18.737,
+  "end": 18.908
+ },
+ {
+  "word": "No",
+  "start": 19.137,
+  "end": 19.397
+ },
+ {
+  "word": "money.",
+  "start": 19.417,
+  "end": 19.602
+ },
+ {
+  "word": "Perfect",
+  "start": 19.932,
+  "end": 20.142
+ },
+ {
+  "word": "for",
+  "start": 20.162,
+  "end": 20.262
+ },
+ {
+  "word": "potatoes.",
+  "start": 20.282,
+  "end": 20.883
+ },
+ {
+  "word": "So",
+  "start": 21.152,
+  "end": 21.202
+ },
+ {
+  "word": "she",
+  "start": 21.202,
+  "end": 21.422
+ },
+ {
+  "word": "writes",
+  "start": 21.442,
+  "end": 21.742
+ },
+ {
+  "word": "again.",
+  "start": 21.762,
+  "end": 22.025
+ },
+ {
+  "word": "Stay",
+  "start": 22.242,
+  "end": 22.622
+ },
+ {
+  "word": "out",
+  "start": 22.642,
+  "end": 22.862
+ },
+ {
+  "word": "of",
+  "start": 22.882,
+  "end": 22.942
+ },
+ {
+  "word": "the",
+  "start": 22.962,
+  "end": 23.102
+ },
+ {
+  "word": "barn.",
+  "start": 23.122,
+  "end": 23.529
+ },
+ {
+  "word": "By",
+  "start": 23.792,
+  "end": 23.862
+ },
+ {
+  "word": "lunch,",
+  "start": 23.882,
+  "end": 24.338
+ },
+ {
+  "word": "there",
+  "start": 24.482,
+  "end": 24.542
+ },
+ {
+  "word": "is",
+  "start": 24.562,
+  "end": 24.742
+ },
+ {
+  "word": "no",
+  "start": 24.762,
+  "end": 24.942
+ },
+ {
+  "word": "barn.",
+  "start": 24.962,
+  "end": 25.149
+ },
+ {
+  "word": "Don't",
+  "start": 25.452,
+  "end": 25.582
+ },
+ {
+  "word": "look",
+  "start": 25.602,
+  "end": 25.742
+ },
+ {
+  "word": "in",
+  "start": 25.762,
+  "end": 25.862
+ },
+ {
+  "word": "the",
+  "start": 25.882,
+  "end": 25.982
+ },
+ {
+  "word": "pond.",
+  "start": 26.002,
+  "end": 26.346
+ },
+ {
+  "word": "Now",
+  "start": 26.572,
+  "end": 26.622
+ },
+ {
+  "word": "he's",
+  "start": 26.602,
+  "end": 26.822
+ },
+ {
+  "word": "got",
+  "start": 26.842,
+  "end": 26.982
+ },
+ {
+  "word": "a",
+  "start": 27.002,
+  "end": 27.062
+ },
+ {
+  "word": "swimming",
+  "start": 27.082,
+  "end": 27.462
+ },
+ {
+  "word": "pool.",
+  "start": 27.482,
+  "end": 27.636
+ },
+ {
+  "word": "It's",
+  "start": 27.899,
+  "end": 27.969
+ },
+ {
+  "word": "called",
+  "start": 27.989,
+  "end": 28.209
+ },
+ {
+  "word": "reverse",
+  "start": 28.229,
+  "end": 28.649
+ },
+ {
+  "word": "psychology.",
+  "start": 28.669,
+  "end": 29.267
+ },
+ {
+  "word": "Like",
+  "start": 29.559,
+  "end": 29.609
+ },
+ {
+  "word": "a",
+  "start": 29.589,
+  "end": 29.689
+ },
+ {
+  "word": "wet",
+  "start": 29.709,
+  "end": 29.929
+ },
+ {
+  "word": "paint",
+  "start": 29.949,
+  "end": 30.209
+ },
+ {
+  "word": "sign,",
+  "start": 30.229,
+  "end": 30.43
+ },
+ {
+  "word": "everybody",
+  "start": 30.639,
+  "end": 31.049
+ },
+ {
+  "word": "touches",
+  "start": 31.069,
+  "end": 31.409
+ },
+ {
+  "word": "it.",
+  "start": 31.429,
+  "end": 31.479
+ },
+ {
+  "word": "But",
+  "start": 31.589,
+  "end": 31.689
+ },
+ {
+  "word": "the",
+  "start": 31.709,
+  "end": 31.849
+ },
+ {
+  "word": "detective",
+  "start": 31.869,
+  "end": 32.47
+ },
+ {
+  "word": "finally",
+  "start": 32.619,
+  "end": 32.969
+ },
+ {
+  "word": "gets",
+  "start": 32.989,
+  "end": 33.249
+ },
+ {
+  "word": "it.",
+  "start": 33.269,
+  "end": 33.388
+ },
+ {
+  "word": "New",
+  "start": 33.549,
+  "end": 33.769
+ },
+ {
+  "word": "garden.",
+  "start": 33.789,
+  "end": 34.264
+ },
+ {
+  "word": "New",
+  "start": 34.479,
+  "end": 34.649
+ },
+ {
+  "word": "view.",
+  "start": 34.669,
+  "end": 35.083
+ },
+ {
+  "word": "New",
+  "start": 35.299,
+  "end": 35.449
+ },
+ {
+  "word": "pool.",
+  "start": 35.469,
+  "end": 35.812
+ },
+ {
+  "word": "He's",
+  "start": 36.059,
+  "end": 36.129
+ },
+ {
+  "word": "been",
+  "start": 36.149,
+  "end": 36.329
+ },
+ {
+  "word": "working",
+  "start": 36.349,
+  "end": 36.609
+ },
+ {
+  "word": "for",
+  "start": 36.629,
+  "end": 36.769
+ },
+ {
+  "word": "a",
+  "start": 36.789,
+  "end": 36.929
+ },
+ {
+  "word": "bank",
+  "start": 36.949,
+  "end": 37.249
+ },
+ {
+  "word": "robber.",
+  "start": 37.269,
+  "end": 37.512
+ },
+ {
+  "word": "So",
+  "start": 37.842,
+  "end": 37.892
+ },
+ {
+  "word": "he",
+  "start": 37.862,
+  "end": 38.082
+ },
+ {
+  "word": "swears",
+  "start": 38.102,
+  "end": 38.642
+ },
+ {
+  "word": "he'll",
+  "start": 38.662,
+  "end": 38.882
+ },
+ {
+  "word": "never",
+  "start": 38.902,
+  "end": 39.162
+ },
+ {
+  "word": "dig",
+  "start": 39.182,
+  "end": 39.402
+ },
+ {
+  "word": "on",
+  "start": 39.422,
+  "end": 39.522
+ },
+ {
+  "word": "that",
+  "start": 39.542,
+  "end": 39.682
+ },
+ {
+  "word": "farm",
+  "start": 39.702,
+  "end": 40.002
+ },
+ {
+  "word": "again.",
+  "start": 40.022,
+  "end": 40.242
+ },
+ {
+  "word": "And",
+  "start": 40.342,
+  "end": 40.482
+ },
+ {
+  "word": "the",
+  "start": 40.502,
+  "end": 40.562
+ },
+ {
+  "word": "next",
+  "start": 40.582,
+  "end": 40.922
+ },
+ {
+  "word": "letter",
+  "start": 40.942,
+  "end": 41.202
+ },
+ {
+  "word": "says,",
+  "start": 41.222,
+  "end": 41.571
+ },
+ {
+  "word": "okay,",
+  "start": 41.802,
+  "end": 42.042
+ },
+ {
+  "word": "honey.",
+  "start": 42.062,
+  "end": 42.423
+ },
+ {
+  "word": "It's",
+  "start": 42.622,
+  "end": 42.722
+ },
+ {
+  "word": "under",
+  "start": 42.742,
+  "end": 42.962
+ },
+ {
+  "word": "the",
+  "start": 42.982,
+  "end": 43.122
+ },
+ {
+  "word": "scarecrow.",
+  "start": 43.142,
+  "end": 43.711
+ },
+ {
+  "word": "Nice",
+  "start": 44.052,
+  "end": 44.402
+ },
+ {
+  "word": "try,",
+  "start": 44.422,
+  "end": 44.802
+ },
+ {
+  "word": "says",
+  "start": 44.822,
+  "end": 45.082
+ },
+ {
+  "word": "the",
+  "start": 45.102,
+  "end": 45.202
+ },
+ {
+  "word": "detective,",
+  "start": 45.222,
+  "end": 45.764
+ },
+ {
+  "word": "laughing",
+  "start": 46.002,
+  "end": 46.322
+ },
+ {
+  "word": "so",
+  "start": 46.342,
+  "end": 46.491
+ },
+ {
+  "word": "hard",
+  "start": 46.511,
+  "end": 46.743
+ },
+ {
+  "word": "he",
+  "start": 46.763,
+  "end": 46.912
+ },
+ {
+  "word": "has",
+  "start": 46.932,
+  "end": 47.122
+ },
+ {
+  "word": "to",
+  "start": 47.142,
+  "end": 47.282
+ },
+ {
+  "word": "lean",
+  "start": 47.302,
+  "end": 47.562
+ },
+ {
+  "word": "on",
+  "start": 47.582,
+  "end": 47.762
+ },
+ {
+  "word": "it.",
+  "start": 47.782,
+  "end": 47.856
+ },
+ {
+  "word": "So",
+  "start": 47.903,
+  "end": 48.049
+ },
+ {
+  "word": "the",
+  "start": 48.069,
+  "end": 48.219
+ },
+ {
+  "word": "old",
+  "start": 48.239,
+  "end": 48.419
+ },
+ {
+  "word": "man",
+  "start": 48.439,
+  "end": 48.805
+ },
+ {
+  "word": "finally",
+  "start": 48.919,
+  "end": 49.179
+ },
+ {
+  "word": "digs",
+  "start": 49.199,
+  "end": 49.459
+ },
+ {
+  "word": "a",
+  "start": 49.479,
+  "end": 49.579
+ },
+ {
+  "word": "hole",
+  "start": 49.599,
+  "end": 49.819
+ },
+ {
+  "word": "himself.",
+  "start": 49.839,
+  "end": 50.206
+ },
+ {
+  "word": "And",
+  "start": 50.319,
+  "end": 50.459
+ },
+ {
+  "word": "the",
+  "start": 50.479,
+  "end": 50.619
+ },
+ {
+  "word": "detective",
+  "start": 50.639,
+  "end": 51.179
+ },
+ {
+  "word": "brings",
+  "start": 51.199,
+  "end": 51.459
+ },
+ {
+  "word": "him",
+  "start": 51.479,
+  "end": 51.619
+ },
+ {
+  "word": "lemonade.",
+  "start": 51.639,
+  "end": 51.911
+ }
+]

@@ -81,3 +81,4 @@ Il paracadute ha superato il gruppo di prova (1.100-1.500), gli altri no. E' l'u
 "Questo mi e' piaciuto, bravo, continua cosi'" (storia inventata, furbo con un piano, finale che ricomincia; il gatto invece no). Per ora 2-3 video al giorno, sempre muto prima della voce. Se la storia non tiene incollati fino alla fine si cambia storia. ElevenLabs: quando finisce lo ricarica lui.
 - `lastcar` (24/12), opinione di Andrea sul muto: "in generale bravo stai facendo passi da gigante"; da migliorare: chiesa sullo sfondo piu' dettagliata, panni stesi ancora 2D.
 - **Studio, 24/12 18:15 (views):** chute 9.736, nobel 3.975, jet 1.562, Pepsi jet 1.475, rat tails 1.450, bunny 1.396, bear 1.270, whale 1.299, lake 1.265, pig 1.256, Fudai wall 1.072, emu 138 (just out), movewall 0 (just out).
+- `letter` (24/12), opinione di Andrea sul muto: "buon video", si procede con la voce senza correzioni.

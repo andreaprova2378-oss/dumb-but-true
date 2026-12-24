@@ -24,6 +24,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 28/12 ore 19:30 | [The King Who Tried to Prove Coffee Kills](#coffee) |
 | PROGRAMMATO 28/12 ore 22:30 | [They Threw Trash at Him for Using an Umbrella](#umbrella) |
 | PROGRAMMATO 29/12 ore 15:30 | [He Tied 45 Balloons to a Lawn Chair 🎈](#lawnchair) |
+| 29/12 ore 17:30 | [40 Cops Dug Up His Farm for Free](#letter) |
 | PROGRAMMATO 29/12 ore 19:30 | [He Flew to the Wrong Country. "By Accident." ✈️](#wrongway) |
 | PROGRAMMATO 29/12 ore 22:30 | [The CIA Spent Millions to Turn a Cat Into a Spy 🐱🕶️](#catspy) |
 | PROGRAMMATO 30/12 ore 13:30 | [This Country Deleted a Friday 📅🌴](#samoa) |
@@ -608,6 +609,40 @@ Some details are dramatized for the cartoon. Don't try this!
 Tag
 ```
 lawn chair balloons, lawnchair larry, weather balloons, 1982, los angeles, funny history, true story, history shorts, animation, aviation history
+```
+
+---
+
+<a name="letter"></a>
+
+## 29/12 ore 17:30
+### 40 Cops Dug Up His Farm for Free
+
+<img src="img/letter.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-24-letter.mp4)**
+
+Titolo
+```
+40 Cops Dug Up His Farm for Free
+```
+Descrizione
+```
+The police are digging up his whole farm looking for a stolen million... and he's bringing them lemonade. 🍋🚔
+The story is made up: it starts from a very old joke about a letter from prison. The barn, the pool and the scarecrow are ours.
+Would you have looked under the scarecrow? 👀
+#shorts #animation #funny
+```
+Tag
+```
+reverse psychology, bank robbery story, letter from prison, funny animation, animated story, plot twist, smart prisoner, cops, scarecrow, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+The scarecrow was there the whole time. When did you notice it? 👇
+
+TIKTOK (caption + 5 hashtags)
+40 cops are digging up his farm. He's bringing them lemonade. 🍋
+#reversepsychology #plottwist #animation #storytime #funnystory
 ```
 
 ---

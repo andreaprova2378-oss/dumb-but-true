@@ -8,6 +8,7 @@ QUANDO = {  # name: (order, text)
  "eggnog": (0.9, "PROGRAMMATO 24/12 ore 21:00"), "window": (5.7, "PROGRAMMATO 27/12 ore 16:30"), "harbour": (1.7, "PROGRAMMATO 25/12 ore 16:30"), "truce": (1.5, "PROGRAMMATO 25/12 ore 13:30"), "roof": (3.7, "PROGRAMMATO 26/12 ore 16:30"), "lemon": (3.5, "PROGRAMMATO 26/12 ore 13:30"), "carrots": (5.5, "PROGRAMMATO 27/12 ore 13:30"), "samoa": (13.5, "PROGRAMMATO 30/12 ore 13:30"),
  "movewall": (94, "USCITO 24/12"), "lastcar": (8.5, "PROGRAMMATO 28/12 ore 17:30"), "norton": (18, "PROGRAMMATO 31/12 ore 19:30"), "bucket": (19, "PROGRAMMATO 31/12 ore 22:30"), "deadpope": (20, "PROGRAMMATO 1/1 ore 15:30"), "fakeland": (21, "PROGRAMMATO 1/1 ore 19:30"), "icedrink": (22, "PROGRAMMATO 1/1 ore 22:30"),
  "whale": (91, "USCITO 22/12"), "lake": (92, "USCITO 23/12"), "maple": (0.8, "PROGRAMMATO 24/12 ore 19:30"),
+ "letter": (11.5, "29/12 ore 17:30"),
  "bats": (95, "RISERVA, non programmare"), "rats": (99, "NON CARICARE: storia già uscita il 21/12")}
 URL = "https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/"
 def parse(t):

@@ -122,3 +122,10 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - Film finito (55,7 s, -14.0 LUFS, luce 44.9, vita 3.19%, scatti 8): critico 7.8, pubblico 7. Dopo il voto: cartello LAST CAR piu' piccolo, uomini separati nel salto, tre margherite chiare al posto del motore, arrivo di lato con la linea in quadro.
 - Il pubblico scorre via al confronto del diner (4 s, stessa porta) e al trattore: un confronto dura al massimo 2,5 s.
 - Andrea: bravo, ma chiesa troppo spoglia e panni stesi in 2D. Prossimo film: oggetti tutti 3D, sfondi piu' ricchi.
+
+## letter (24/12, 18:27-19:20), film muto
+- RICERCATORE: due storie sue (pianoforte in prigione 7, statua d'oro 6) contro la nostra (7,5): scelta la lettera. HOOK MASTER: veto sul testo (196 parole, "troppo vecchio per scavare" rovinava il finale: ora ODIA scavare), veto sui primi fermi (spaventapasseri piu' grande di lui, buche invisibili), poi si'.
+- CREATORE: fattoria intera in un file (`paper/city/letter.py`, 26 modelli, 17 secondi), 34 inquadrature, 11 luoghi. Rendering 14 minuti + 3 per i pezzi rifatti.
+- CRITICO 7,0 poi 7,5; PUBBLICO 7 poi 7,5; dopo il voto rifatte 5 inquadrature con un'azione grande ciascuna (non rivotate). BUG: persone di spalle senza vestiti (corretto in `engine.js`: salopette e giacca hanno il dietro).
+- Misure: 58 s, luce 43,2, vita 1,6% (obiettivo 3,5), scatti 11 al minuto.
+- Per la prossima volta: scrivere nella scaletta UNA azione del corpo per inquadratura prima di disegnare; meno inquadrature "persona + foglio"; il riassunto a meta' (35-42 s) e' dove il pubblico scorre via.

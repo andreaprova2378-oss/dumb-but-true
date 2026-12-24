@@ -57,6 +57,8 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - **Backgrounds need more detail** (same message: the church behind the start was too bare): whatever stays behind the heads for more than 3 s gets a clock with hands, windows, a door with steps, a cross or flag, ledges, one thing that moves; and something in front of it (trees, benches, stalls, bunting).
 - **Still is fine.** Hold the pose, move eyes and one clear gesture. Who is not the subject hardly moves. Fast sines (over 3 a second) look like trembling. `kick: 1` only for who really kicks.
 - **No street into nothing:** rows of houses at the ends, then hills and trees (`far()` in `city/roof.py`).
+- **A thing on which the ending hangs (the scarecrow) stays whole and recognisable in every shot:** lying down behind the hole it became blue scraps nobody understood; standing at the edge of the hole, everybody does. Money = a banknote with the $ facing the camera.
+- **3 seconds of letter to read = give the body something big to do** (throw the shovel away, fold the letter into a plane, tear the envelope).
 - Two signs or two people must never melt into each other: `a.cut` on every change of sign and on the last joke. If the big thing looks small in a wide shot, scale it up x1.9: nobody notices, everybody sees it.
 - When people stare at something, one shot from ITS side, looking down at their faces.
 - Frame 0 already shows the danger, with a face or a clear action. The big thing happens within 1.5 s.
@@ -74,6 +76,7 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - Same person in two shots = same clothes and hair.
 
 ## State on 23/12, 23:50
+- **`letter` (24/12 evening, old folk joke of the letter from prison; barn, pool, the TRUE letter about the scarecrow and the lemonade ending are ours): SILENT film sent to Andrea, waiting for his opinion.** Missing: voice (step 3), sound, scorta, texts. Hook Master yes (veto twice before), critic 7.5, audience 7.5 (then 5 shots redone, not marked again). Life 1.6% (goal 3.5): the weak point.
 - **`lastcar` (24/12, invented on an old riddle: the last car over the line wins a million, a grandma swaps cars): FINISHED with voice, delivered, proposed 28/12 17:30.** Critic 7.8, audience 7 (4 fixes after the vote). Andrea: "stai facendo passi da gigante". Next film in a new chat: change light or place every 8 s (here 26 s of orange sky on one road).
 - **`movewall` (24/12, invented: a baker moves the bank's wall one inch a night; the guard does it to him in the end): FINISHED with voice, delivered, proposed 27/12 16:30.** Critic 7.6, audience 6.5. Next film: at least 3 places that are not the same room, and one big body action per shot, not only a new face.
 - Andrea, 24/12: do not search for copies when the story is invented by us.

@@ -79,3 +79,4 @@ Il paracadute ha superato il gruppo di prova (1.100-1.500), gli altri no. E' l'u
 
 ## Opinione di Andrea su `movewall` (24/12, 12:57)
 "Questo mi e' piaciuto, bravo, continua cosi'" (storia inventata, furbo con un piano, finale che ricomincia; il gatto invece no). Per ora 2-3 video al giorno, sempre muto prima della voce. Se la storia non tiene incollati fino alla fine si cambia storia. ElevenLabs: quando finisce lo ricarica lui.
+- `lastcar` (24/12), opinione di Andrea sul muto: "in generale bravo stai facendo passi da gigante"; da migliorare: chiesa sullo sfondo piu' dettagliata, panni stesi ancora 2D.

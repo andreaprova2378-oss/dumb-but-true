@@ -119,3 +119,6 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - Critico 7.9 (movewall 7.6), pubblico 7: arrivo rifatto di lato con la faccia di lei, scambio delle auto da vicino, un salto diverso per ciascuno, trattore di lato.
 - Misure del muto: luce 45.9 (Rick 49.6), vita 3.17%, scatti 9 al minuto. Le correzioni non sono state rivotate.
 - Per la prossima volta: la stessa strada con la torre torna troppe volte e il cielo arancione dura 25 secondi: 3 luoghi davvero diversi nella seconda meta'.
+- Film finito (55,7 s, -14.0 LUFS, luce 44.9, vita 3.19%, scatti 8): critico 7.8, pubblico 7. Dopo il voto: cartello LAST CAR piu' piccolo, uomini separati nel salto, tre margherite chiare al posto del motore, arrivo di lato con la linea in quadro.
+- Il pubblico scorre via al confronto del diner (4 s, stessa porta) e al trattore: un confronto dura al massimo 2,5 s.
+- Andrea: bravo, ma chiesa troppo spoglia e panni stesi in 2D. Prossimo film: oggetti tutti 3D, sfondi piu' ricchi.

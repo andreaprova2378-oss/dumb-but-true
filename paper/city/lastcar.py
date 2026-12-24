@@ -87,9 +87,10 @@ def old():
     wb(g, "plain", .71, .62, -.25, .02, .24, .34, "#a8c8d8", .005); wb(g, "plain", -.71, .62, -.6, .02, .24, .34, "#a8c8d8", .005); seat(g, .70, -.45, "#5a9a8a", 1.1); shield(g, .58, 1.0, .48, .5); swheel(g, 0, 1.12, .16); wb(g, "plain", 0, .5, -1.25, .9, .4, .4, "#b8783c", .05); g.cyl("plain", (-.5, .4, -1.2), (-.5, .34, -1.65), .06, "#8a6a5a", n=9)
     return g
 def flower(): # where the engine should be: origin on the floor of the bonnet, the film makes it pop up
-    g = Geo(); T = [(a, .16 * math.cos(a), .52 + .08 * math.sin(3 * a), .13 * math.sin(a)) for a in np.arange(5) * 1.26]; g.cyl("plain", (0, 0, 0), (0, .26, 0), .14, "#d8703c", .20, n=16); g.cyl("plain", (0, .26, 0), (0, .31, 0), .23, "#e88a50", n=16)
-    for a, x, y, z in T: g.cyl("plain", (0, .28, 0), (x, y, z), .018, "#4a9a4a", n=5); g.ball("plain", (x, y, z), .06, ORO, 8, 6); [g.ball("plain", (x + .10 * math.cos(b), y + .10 * math.sin(b), z - .02), .062, ["#ff5a7a", "#fffaf0", "#a86ae0"][int(a * 3) % 3], 7, 5) for b in np.arange(5) * 1.26]
-    [g.ball("leaf", (.16 * math.cos(a), .32, .16 * math.sin(a)), .10, "#4a9a4a", 7, 5, .5) for a in (0, 2, 4)]; wb(g, "plain", .40, 0, .12, .3, .16, .3, "#f0d090", .04); wb(g, "plain", .40, .06, .12, .33, .05, .33, "#6ac05a", .01); return g
+    g = Geo(); g.cyl("plain", (0, 0, 0), (0, .26, 0), .16, "#d8703c", .23, n=16); g.cyl("plain", (0, .26, 0), (0, .31, 0), .26, "#e88a50", n=16)
+    for x, y, z in ((-.27, .60, .06), (.02, .86, 0), (.29, .56, .08)): # three big daisies facing the camera
+        g.cyl("plain", (x * .2, .28, 0), (x, y, z - .05), .022, "#3f8f45", n=6); g.ball("plain", (x, y, z + .05), .075, "#ffc21f", 10, 7); [g.ball("plain", (x + .135 * math.cos(b), y + .135 * math.sin(b), z), .062, "#fffdf6", 8, 6) for b in np.arange(8) * PI / 4]
+    [g.ball("leaf", (.17 * math.cos(a), .33, .17 * math.sin(a)), .11, "#4a9a4a", 7, 5, .5) for a in (0, 2, 4)]; return g
 def hood(): g = Geo(); wb(g, "plain", 0, 0, .52, 1.22, .09, 1.06, "#ff8ab4", .04, .3); wb(g, "plain", 0, .08, .52, .12, .03, .9, "#fff0e0", .01); g.ball("plain", (0, .12, .98), .06, "#dfe6f0", 8, 6); return g
 def tractor():
     g = Geo(); C = "#4a9a4a"; wb(g, "plain", 0, .75, .8, .8, .75, 1.7, C, .08, .3); wb(g, "plain", 0, .8, 1.68, .66, .6, .05, "#dfe6f0", .02); wb(g, "plain", 0, .7, -.5, 1.1, .25, 1.2, C, .05); wb(g, "plain", 0, .95, -.75, .6, .14, .5, K, .04); wb(g, "plain", 0, 1.05, -1.0, .6, .5, .1, K, .04); swheel(g, 0, 1.55, -.1); g.cyl("plain", (0, .95, -.05), (0, 1.5, -.1), .04, K, n=7); g.cyl("plain", (.25, 1.5, 1.1), (.25, 2.3, 1.1), .06, K, n=9); lights(g, .3, 1.3, 1.68, .12)

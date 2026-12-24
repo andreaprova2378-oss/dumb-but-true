@@ -101,3 +101,9 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO 7,9 (era 7,6). PUBBLICO 7,8 (era 7,5). Corretti dopo il voto: tagli netti su "hours" e "champagne", auto grande dietro la folla, canottieri visti da sotto l'auto appesa. Non rivotati.
 - Restano: 187 parole (58 s), secondo 13-15 un po' fermo, scena del preside con tre fermi simili, tratteggio della strada poco chiaro.
 - Per la prossima volta: storia non storica; agenti A e B prima di disegnare; bugs e foglio di fermi PRIMA del rendering completo (qui un rendering interrotto e rifatto); 165 parole al massimo; usare almeno 4 oggetti del kit.
+
+## 24/12, 11:38-12:10: movewall (film muto)
+- RICERCATORE: 3 storie, Andrea ha scelto il muro. HOOK MASTER: veto sul testo, 4 riscritture prese tutte; poi si' sui fermi con 4 correzioni.
+- CREATORE: 13 modelli nuovi (due negozi in spaccato, muro su ruote, caveau), 32 inquadrature. Rendering 8 minuti.
+- CRITICO 7,4, PUBBLICO 6,5, sui fermi prima delle ultime correzioni: non rivotati. BUG: cartelli tagliati, forbici senza mano, scritta specchiata.
+- Per la prossima volta: cartelli controllati all'inizio E alla fine di ogni inquadratura (la camera che avanza li taglia); far VEDERE il cambiamento con camera ferma; meno inquadrature nello stesso ufficio.

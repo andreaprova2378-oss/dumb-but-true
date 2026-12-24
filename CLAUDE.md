@@ -68,6 +68,8 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - Same person in two shots = same clothes and hair.
 
 ## State on 23/12, 23:50
+- **`movewall` (24/12, invented: a baker moves the bank's wall one inch a night; ending: the guard does it to him): SILENT film delivered, waiting for Andrea's yes, then step 3 (voice), 8 (sound), final C/D/E, 11, 12.** Files: `movewall/script.txt`, `paper/videos/movewall.js`, `paper/city/movewall.py`. Stills: critic 7.4 (before the last fixes), audience 6.5 (before the last fixes). Measures: light 32.9, life 2.67%, pops 10 a minute. To touch in the final render: a bit more light, NEW OWNER sign cropped at the end of its shot, more gestures in the office shots.
+- Andrea, 24/12: do not search for copies when the story is invented by us.
 - `roof` (car on the roof): FINISHED with voice, delivered, proposed 26/12 16:30. Critic 7.9, audience 7.8 (before the last fixes). The airport idea is REJECTED by Andrea (he does not like the story; the 3D set stays usable). Next session: agent A brings 3 new candidates, chosen for tension, closer to a trickster with a plan than to a curious fact.
 - Delivered: `window` (3D animals, proposed 24/12 16:30), `harbour` (proposed 25/12 16:30, agents 7.1). Calendar of the others: `indice.py` on branch `scorta`.
 - **`chute` (parachute, first film of the new style) is the best of the channel: 5.5K views in 19 hours, 24/12 11:35, against 1-1.3K of its neighbours.** One film is not proof, but keep that style and shape: a contest where the wrong-looking one wins, a big visible danger, an everyday town.

@@ -32,8 +32,10 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 30/12 ore 13:30 | [This Country Deleted a Friday 📅🌴](#samoa) |
 | PROGRAMMATO 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
 | PROGRAMMATO 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
+| 30/12 ore 17:30 | [1 Skinny Guy vs the 40 Strongest Men in Town](#rope) |
 | PROGRAMMATO 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
 | PROGRAMMATO 31/12 ore 15:30 | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
+| 31/12 ore 17:30 | [Nobody Stops a Man With a Ladder](#ladder) |
 | PROGRAMMATO 31/12 ore 19:30 | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
 | PROGRAMMATO 31/12 ore 22:30 | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
 | PROGRAMMATO 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
@@ -857,6 +859,40 @@ frederick the great, potato king, potatoes, reverse psychology, legend, funny hi
 
 ---
 
+<a name="rope"></a>
+
+## 30/12 ore 17:30
+### 1 Skinny Guy vs the 40 Strongest Men in Town
+
+<img src="img/rope.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-25-rope.mp4)**
+
+Titolo
+```
+1 Skinny Guy vs the 40 Strongest Men in Town
+```
+Descrizione
+```
+He can't win this tug of war. He just has to hold on until noon. 🚂
+The story is made up, the effect is real: the Ringelmann effect. The more people pull a rope, the less each one pulls.
+Did you see the ending coming? 👀
+#shorts #animation #funny
+```
+Tag
+```
+tug of war, ringelmann effect, social loafing, group project, psychology, funny animation, animated story, plot twist, train, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+Who's the one doing nothing in your group project? 👇
+
+TIKTOK (caption + 5 hashtags)
+One skinny guy vs forty strongmen. Watch his foot. 🚂
+#tugofwar #groupproject #plottwist #animation #funnystory
+```
+
+---
+
 <a name="dance"></a>
 
 ## PROGRAMMATO 30/12 ore 22:30
@@ -909,6 +945,40 @@ True story: the Great Moon Hoax. (The professors running back and forth is how t
 Tag
 ```
 great moon hoax, bat people, moon, fake news, new york 1835, weird history, true story, history shorts, funny history, animation
+```
+
+---
+
+<a name="ladder"></a>
+
+## 31/12 ore 17:30
+### Nobody Stops a Man With a Ladder
+
+<img src="img/ladder.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-25-ladder.mp4)**
+
+Titolo
+```
+Nobody Stops a Man With a Ladder
+```
+Descrizione
+```
+He's breaking his brother out of prison... and the guard is holding the door. 🪜🚔
+The story is made up, the effect is real: authority bias. People trust the uniform, not the person.
+Would you have stopped him? 👀
+#shorts #animation #funny
+```
+Tag
+```
+authority bias, psychology, prison break, ladder trick, funny animation, animated story, plot twist, social engineering, hi vis vest, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+Be honest: would you have held the door too? 👇
+
+TIKTOK (caption + 5 hashtags)
+He broke into prison with a ladder. The guard held the door. 🪜
+#psychology #prisonbreak #plottwist #animation #funnystory
 ```
 
 ---

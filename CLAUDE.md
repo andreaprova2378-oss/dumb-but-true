@@ -80,6 +80,9 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - No second of black before the last joke: it looks like the end. The last picture stays about 1.3 s.
 - Same person in two shots = same clothes and hair.
 
+- **Round shapes, reindeer, sleigh, Santa (25/12, sheet `videos/zz_deer.js`):** `city/smooth.py` (`sl` `tube` `ell` `grid` = smooth loft, pipe, ball, sheet) for anything that must look rich; `sleigh.js` (`deer` `sled` `team`, gallop with real joints). Words on screen: `bang()` and `scr()` in `videos/santa.js` place them in screen coordinates, never cut.
+## State on 25/12, 14:50
+- **`santa`** (burglar becomes Santa): SILENT film sent to Andrea, must go out on 25/12 evening after his yes: voice, music, texts.
 ## State on 25/12, 13:15
 - **`ladder`** (the man with the ladder gets into prison, authority bias) and **`rope`** (one thin man against forty, his rope is tied to the noon train, Ringelmann): SILENT films sent to Andrea on 25/12, waiting for his opinion. No voice yet. After his yes: step 3 (voice) for the one he picks. Texts ready in `ladder/ladder.txt`, `rope/rope.txt`. Sets ready to use again: prison outside, corridor, cell block, cinema, stadium, vault; town square with wall and station, steam train, laundry yard, wedding, railway, classroom.
 ## State on 23/12, 23:50

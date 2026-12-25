@@ -139,3 +139,10 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - Misure: vita ladder 3,6%, rope 5,3% (letter 1,7, movewall 2,6; obiettivo 3,5); luce ladder circa 38, rope 49 (Rick 49,6); scatti ladder 18 al minuto (troppi: lampade e scala che gira), rope 3. Durata coi tempi finti: 60 e 56 s.
 - Trovato sul film finito, non sui fermi: le lampade di `ladder` lampeggiavano 12 volte al secondo. Mai sopra 3 al secondo (da' fastidio agli occhi).
 - Per la prossima volta: il pubblico scorre via alla spiegazione (18 s in ladder, 24 s in rope): farla durare meno di 4 s; copioni a 165 parole (questi 193 e 187); l'ultima battuta di ladder si legge male perche' la scala e' di punta.
+
+## santa (25/12, 14:02-14:50), film muto
+- HOOK MASTER: ganasce alla slitta 8, sciopero delle renne 7, ladro vestito da Babbo 10. Veto sul primo testo (182 parole), poi 161.
+- CREATORE: forme lisce (`city/smooth.py`), renne e slitta (`city/deer.py`, `sleigh.js`), costume da Babbo in `engine.js` (`top/hat: "santa"`, `sbeard`, `fake`, `boots`), 17 modelli di luoghi (`city/santa.py`). Rendering 12 minuti + 2 di pezzi.
+- CRITICO 6,6, PUBBLICO 7 sui fermi: notte troppo chiara, barba marrone = sembrava un altro, spiegazione della slitta. Corretti: lanterne, luna intera, leva STOP che si rompe, barba bianca, cartello SANTA WANTED. Non rivotati.
+- Misure: 49,7 s, vita 3,9%, luce 44,8, scatti 19 al minuto (obiettivo 8).
+- Per la prossima volta: gli oggetti piatti e grandi (televisore) coprono la faccia: tenerli sotto il mento gia' nella scaletta; `bang()` mette le scritte in coordinate dello schermo e non si tagliano piu'.

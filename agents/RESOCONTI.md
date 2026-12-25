@@ -130,3 +130,12 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - Misure: 58 s, luce 43,2, vita 1,6% (obiettivo 3,5), scatti 11 al minuto.
 - Per la prossima volta: scrivere nella scaletta UNA azione del corpo per inquadratura prima di disegnare; meno inquadrature "persona + foglio"; il riassunto a meta' (35-42 s) e' dove il pubblico scorre via.
 - Con la voce (24/12, 19:17-19:45): 622 crediti, 53,4 s, -14,3 LUFS, picco -2,7, vita 1,7%, scatti 10. Andrea sul muto: "buon video". BUG sul film finito: sacco dei soldi non toccato dalle mani, corretto. Il suono non e' stato ascoltato da nessuno prima di Andrea.
+
+## ladder e rope (25/12, 12:08-13:30), due film muti
+- Richiesta di Andrea: movimento, un'azione grande del corpo per inquadratura, decisa prima di disegnare. Niente fattoria, niente lettere.
+- HOOK MASTER: `ladder` si' con tagli; `rope` veto (se la fune e' legata a un treno fermo nessuno lo trascina: aggiunta la matassa di corda che si accorcia, e gli uomini si legano la fune ai polsi, cosi' non possono mollare).
+- CREATORE: motore dei corpi (`paper/body.js`): gambe libere, piegamenti, corpi grassi e magri, mani attaccate agli oggetti. 31 modelli nuovi. Rendering circa 10 minuti a film.
+- CRITICO: ladder 7,2 poi 7,6; rope 7,8 poi 8,1 (il voto piu' alto finora). PUBBLICO: ladder 7,5, rope 8, uguali nei due giri. Dopo il secondo voto corretti pavimento del caveau, YANK e BOOM (non rivotati).
+- Misure: vita ladder 3,6%, rope 5,3% (letter 1,7, movewall 2,6; obiettivo 3,5); luce ladder circa 38, rope 49 (Rick 49,6); scatti ladder 18 al minuto (troppi: lampade e scala che gira), rope 3. Durata coi tempi finti: 60 e 56 s.
+- Trovato sul film finito, non sui fermi: le lampade di `ladder` lampeggiavano 12 volte al secondo. Mai sopra 3 al secondo (da' fastidio agli occhi).
+- Per la prossima volta: il pubblico scorre via alla spiegazione (18 s in ladder, 24 s in rope): farla durare meno di 4 s; copioni a 165 parole (questi 193 e 187); l'ultima battuta di ladder si legge male perche' la scala e' di punta.

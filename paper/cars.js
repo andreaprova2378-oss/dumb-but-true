@@ -21,7 +21,7 @@ export const place = (c, x, z, ry = 0, { d = 0, steer = 0, brake = 0, roll = 0, 
 export const inCar = (c, x, y, z) => { c.updateMatrixWorld(true); return new THREE.Vector3(x, y, z).applyMatrix4(c.userData.b.matrixWorld); };
 
 /** 3D arm or leg (black tube) between two world points, bending towards `via`; call limbs() at the start of a frame */
-const LB = []; let ln = 0; const lm = new THREE.MeshBasicMaterial({ color: LINE }); export const limbs = () => { ln = 0; LB.forEach((m) => (m.visible = false)); };
+const LB = []; let ln = 0; const lm = new THREE.MeshBasicMaterial({ color: "#000000" }); export const limbs = () => { ln = 0; LB.forEach((m) => (m.visible = false)); };
 export const limb = (a, b, via, r = 0.021, hand = true) => { let m = LB[ln++]; if (!m) { m = new THREE.Mesh(new THREE.BufferGeometry(), lm); m.add(new THREE.Mesh(new THREE.SphereGeometry(1, 14, 10), lm)); scene.add(m); LB.push(m); } m.geometry.dispose(); m.geometry = new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(a, via, b), 12, r, 8); m.children[0].visible = hand; m.children[0].position.copy(b); m.children[0].scale.setScalar(r * 1.75); m.visible = true; };
 const WHEEL = { sedan: [0.4, 0.86, 0.34], suv: [0.4, 1.0, 0.37], van: [0.4, 1.08, 0.97] }, SIT = { sedan: [0.44, -0.28], suv: [0.58, -0.28], van: [0.7, 0.32] };
 /** a driver in the seat with both hands on the wheel (wave: one hand free, drawn on the card) */

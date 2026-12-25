@@ -226,7 +226,7 @@ const BITS = {
   flour: (g, o, b) => { g.fillStyle = "rgba(255,252,240,.85)"; for (const [x, y, a] of [[296, 520, 13], [318, 540, 7], [420, 600, 16], [400, 624, 7], [310, b - 70, 18], [336, b - 52, 8]]) { ell(g, x, y, a, a * 0.7, 0.4); g.fill(); } },
   pin: (g) => { btn(g, 300, 540, "#d8322f", 11); line(g, [[296, 540], [304, 540]], 3, "#fff"); },
 };
-const JOB = { shirt: ["pen", "name", "belt"], vest: ["chain", "square"], overalls: ["ruler", "patch", "stain"], uniform: ["badge", "radio", "keys"], blazer: ["pin"], gown: ["medal"], knit: ["patch"] };
+const JOB = { hivis: ["name", "radio"], shirt: ["pen", "name", "belt"], vest: ["chain", "square"], overalls: ["ruler", "patch", "stain"], uniform: ["badge", "radio", "keys"], blazer: ["pin"], gown: ["medal"], knit: ["patch"] };
 /** thing in the right hand (pose.item): drawn around the hand */
 const ITEM = {
   wrench: (g) => { line(g, [[0, 26], [0, -92]], 30); line(g, [[0, 26], [0, -92]], 17, "#aeb6c4"); g.beginPath(); g.moveTo(-30, -92); g.lineTo(-32, -136); g.lineTo(-13, -144); g.lineTo(-11, -114); g.lineTo(11, -114); g.lineTo(13, -144); g.lineTo(32, -136); g.lineTo(30, -92); g.quadraticCurveTo(0, -72, -30, -92); g.closePath(); ink(g, "#c8ced8", 7); },
@@ -255,6 +255,7 @@ const HATS = {
 };
 /** clothes drawn on the torso (x 238-462, y 440-bot, already clipped): one per job, so people are told apart by the body too. trim = second colour */
 const WARD = {
+  hivis: (g, o, b) => { seam(g, [[350, 480], [350, b]]); collar(g, mixc(o.topCol, "#ffffff", 0.35)); for (const s of [-1, 1]) { g.beginPath(); g.moveTo(350 + s * 150, 430); g.lineTo(350 + s * 58, 430); g.quadraticCurveTo(350 + s * 34, 540, 350 + s * 14, 600); g.lineTo(350 + s * 14, b + 20); g.lineTo(350 + s * 180, b + 20); g.closePath(); ink(g, o.trim ?? "#ffe21f", 8); g.save(); g.clip(); g.fillStyle = "#ff7a2a"; g.fillRect(180, 604, 340, 46); g.fillStyle = "#f4f8ff"; g.fillRect(180, 614, 340, 26); g.fillRect(350 + s * 78 - 13, 430, 26, 190); g.restore(); } },
   shirt: (g, o, b) => { seam(g, [[350, 500], [350, b]]); for (let k = 0; k < 3; k++) btn(g, 350, 560 + k * 58, "#fffaf0", 7); rr(g, 384, 548, 52, 56, 8); ink(g, null, 6); collar(g, o.trim ?? mixc(o.topCol, "#ffffff", 0.35)); },
   vest: (g, o, b) => { g.fillStyle = o.trim ?? "#fffaf0"; g.beginPath(); g.moveTo(268, 430); g.lineTo(350, 600); g.lineTo(432, 430); g.closePath(); g.fill(); seam(g, [[268, 430], [350, 600], [432, 430]], 9, LINE); seam(g, [[350, 600], [350, b]], 7, LINE); for (let k = 0; k < 3; k++) btn(g, 368, 628 + k * 36); collar(g, "#fffaf0"); if (o.tie) { g.beginPath(); g.moveTo(350, 500); g.lineTo(300, 476); g.lineTo(300, 524); g.closePath(); g.moveTo(350, 500); g.lineTo(400, 476); g.lineTo(400, 524); g.closePath(); ink(g, o.tie, 6); btn(g, 350, 500, o.tie, 11); } },
   overalls: (g, o, b) => { const c = o.trim ?? "#4a6ab0"; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(350 + s * 44, 560); g.lineTo(350 + s * 78, 430); g.strokeStyle = LINE; g.lineWidth = 34; g.stroke(); g.strokeStyle = c; g.lineWidth = 20; g.stroke(); } g.beginPath(); g.moveTo(286, 556); g.lineTo(414, 556); g.lineTo(424, 640); g.lineTo(520, 660); g.lineTo(520, b + 20); g.lineTo(180, b + 20); g.lineTo(180, 660); g.lineTo(276, 640); g.closePath(); ink(g, c, 8); rr(g, 318, 588, 64, 46, 8); ink(g, null, 6); for (const s of [-1, 1]) btn(g, 350 + s * 48, 568, "#ffd23c", 9); },
@@ -277,10 +278,11 @@ export const puppet = (g, o, p) => {
     if (o.shorts) { g.beginPath(); g.moveTo(350 + x * 0.8, 720); g.lineTo(350 + x * 0.88 + dx * 0.45, 822 - up * 0.45); g.strokeStyle = LINE; g.lineWidth = 104; g.stroke(); g.strokeStyle = o.shorts; g.lineWidth = 86; g.stroke(); }
     ell(g, 350 + x + dx + Math.sign(x) * 12, 940 - up, 56, 28); ink(g, o.shoes ?? "#3a2a3c");
   });
-  g.save(); if (st && UP < 1) { g.translate(350, 122); g.scale(UP, UP); g.translate(-350, -122); } g.translate(350, 760); g.rotate(lean + bow); g.translate(-350, -760);
+  const sq = (p.squat ?? 0) * 150, FAT = o.fat ?? 1, FX = 84 * (FAT - 1); // squat 0..1 bends the knees, feet [[dx, up], [dx, up]] = left and right foot anywhere, who.fat = width of the body
+  g.save(); g.translate(0, sq); if (st && UP < 1) { g.translate(350, 122); g.scale(UP, UP); g.translate(-350, -122); } g.translate(350, 760); g.rotate(lean + bow); g.translate(-350, -760);
   const arm = (side, a, f) => {
-    const x0 = 350 + side * 112, y0 = 505, a1 = side * a, x1 = x0 + Math.sin(a1) * 112, y1 = y0 + Math.cos(a1) * 112, a2 = side * (a + f), x2 = x1 + Math.sin(a2) * 112, y2 = y1 + Math.cos(a2) * 112;
-    if (st) { const xs = 350 + side * 84; g.beginPath(); g.moveTo(xs, y0); g.quadraticCurveTo(x1, y1, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24); if (p.rim) { g.strokeStyle = p.rim; g.lineWidth = 23; g.stroke(); } g.strokeStyle = LINE; g.lineWidth = 19; g.stroke(); ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 19, 19); ink(g, LINE, 0); return [x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24]; }
+    const x0 = 350 + side * (112 + FX), y0 = 505, a1 = side * a, x1 = x0 + Math.sin(a1) * 112, y1 = y0 + Math.cos(a1) * 112, a2 = side * (a + f), x2 = x1 + Math.sin(a2) * 112, y2 = y1 + Math.cos(a2) * 112;
+    if (st) { const xs = 350 + side * (84 + FX); g.beginPath(); g.moveTo(xs, y0); g.quadraticCurveTo(x1, y1, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24); if (p.rim) { g.strokeStyle = p.rim; g.lineWidth = 23; g.stroke(); } g.strokeStyle = LINE; g.lineWidth = FAT > 1.2 ? 30 : 19; g.stroke(); ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, FAT > 1.2 ? 27 : 19, FAT > 1.2 ? 27 : 19); ink(g, LINE, 0); return [x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24]; }
     ell(g, x2 + Math.sin(a2) * 24, y2 + Math.cos(a2) * 24, 36, 34); ink(g, skin);
     for (const [c, w] of [[LINE, 84], [mixc(top, "#5a2a6a", 0.1), 66]]) { g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.lineTo(x2, y2); g.strokeStyle = c; g.lineWidth = w; g.stroke(); }
     ell(g, x0, y0, 11, 11); ink(g, "#e9b94a", 5); // brass puppet pin
@@ -289,9 +291,10 @@ export const puppet = (g, o, p) => {
   if (p.fold || p.noArms) ; else { if (armL <= 1.2) arm(-1, armL, foreL); if (armR <= 1.2 && !p.frontR && !p.item) arm(1, armR, foreR); }
   // torso
   const bot = o.robe ? 940 : st ? 736 : 780, bw = o.robe ? 190 : st ? 112 : 158;
+  if (FAT !== 1) { g.save(); g.translate(350, 0); g.scale(FAT, 1); g.translate(-350, 0); }
   g.beginPath(); g.moveTo(268, 440); g.bezierCurveTo(215, 450, 212, 520, 350 - bw, bot - 30); g.quadraticCurveTo(350 - bw, bot, 350 - bw + 34, bot); g.lineTo(350 + bw - 34, bot); g.quadraticCurveTo(350 + bw, bot, 350 + bw, bot - 30); g.bezierCurveTo(488, 520, 485, 450, 432, 440); g.closePath(); ink(g, top);
   g.save(); g.clip();
-  if (p.back) { if (HAND && o.top === "overalls") { const c = o.trim ?? "#4a6ab0"; for (const [x, y] of [[-78, 78], [78, -78]]) { g.beginPath(); g.moveTo(350 + x, 430); g.lineTo(350 + y * 0.5, 650); g.strokeStyle = LINE; g.lineWidth = 34; g.stroke(); g.strokeStyle = c; g.lineWidth = 20; g.stroke(); } g.beginPath(); g.moveTo(180, 640); g.quadraticCurveTo(350, 612, 520, 640); g.lineTo(520, 760); g.lineTo(180, 760); g.closePath(); ink(g, c, 7); rr(g, 300, 664, 46, 44, 6); ink(g, null, 5); } if (HAND && o.top === "blazer") { seam(g, [[350, 470], [350, 740]], 8, LINE); seam(g, [[262, 470], [350, 452], [438, 470]], 16, o.trim ?? "#fffaf0"); } if (o.belt || o.top === "happi") { g.fillStyle = o.belt ?? "#3a3560"; g.fillRect(150, 640, 400, 58); } }
+  if (p.back) { if (!o.top && HAND) for (let k = 0; k < 6; k++) { g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(150, 470 + k * 62, 400, 24); } if (HAND && o.top === "overalls") { const c = o.trim ?? "#4a6ab0"; for (const [x, y] of [[-78, 78], [78, -78]]) { g.beginPath(); g.moveTo(350 + x, 430); g.lineTo(350 + y * 0.5, 650); g.strokeStyle = LINE; g.lineWidth = 34; g.stroke(); g.strokeStyle = c; g.lineWidth = 20; g.stroke(); } g.beginPath(); g.moveTo(180, 640); g.quadraticCurveTo(350, 612, 520, 640); g.lineTo(520, 760); g.lineTo(180, 760); g.closePath(); ink(g, c, 7); rr(g, 300, 664, 46, 44, 6); ink(g, null, 5); } if (o.top === "hivis") { g.fillStyle = o.trim ?? "#ffe21f"; g.fillRect(180, 430, 340, 330); g.fillStyle = "#ff7a2a"; g.fillRect(180, 604, 340, 46); g.fillStyle = "#f4f8ff"; g.fillRect(180, 614, 340, 26); for (const x of [272, 402]) g.fillRect(x, 430, 26, 180); } if (HAND && o.top === "blazer") { seam(g, [[350, 470], [350, 740]], 8, LINE); seam(g, [[262, 470], [350, 452], [438, 470]], 16, o.trim ?? "#fffaf0"); } if (o.belt || o.top === "happi") { g.fillStyle = o.belt ?? "#3a3560"; g.fillRect(150, 640, 400, 58); } }
   else if (o.top === "suit") {
     g.beginPath(); g.moveTo(290, 430); g.lineTo(350, 610); g.lineTo(410, 430); g.closePath(); ink(g, "#fff6e2", 7);
     g.beginPath(); g.moveTo(335, 455); g.lineTo(365, 455); g.lineTo(374, 570); g.lineTo(350, 602); g.lineTo(326, 570); g.closePath(); ink(g, o.tie ?? "#d8483a", 6);
@@ -312,10 +315,10 @@ export const puppet = (g, o, p) => {
   if (CLEAN && !p.back) { // volume: light side, dark side, shadow of the head on the chest
     const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createLinearGradient(350 + sx0 * 130, 0, 350 - sx0 * 130, 0); q.addColorStop(0, "rgba(255,246,220,.22)"); q.addColorStop(0.45, "rgba(40,16,60,0)"); q.addColorStop(1, "rgba(40,16,60,.46)"); g.fillStyle = q; g.fillRect(130, 420, 440, 540);
     g.fillStyle = "rgba(40,16,60,.34)"; ell(g, 350 - sx0 * 24, 440, 128, 46); g.fill(); }
-  g.restore();
+  g.restore(); if (FAT !== 1) g.restore();
   if (HAND && st && !o.noLegs && !p.cross && !o.robe) { // legs start inside the shirt, knees a little bent
     const kn = hashId(o.id) % 2 ? 1 : -1; g.save(); g.translate(350, 760); g.rotate(-(lean + bow)); g.translate(-350, -760); g.translate(350, 122); g.scale(1 / UP, 1 / UP); g.translate(-350, -122);
-    for (const [x, up, dx] of [[-42, L[0], sx], [42, L[1], -sx]]) { const hy = upY(712), fx = 350 + x + dx, fy = 942 - up, kx = 350 + x * 0.9 + dx * 0.75 + kn * (13 + (x * kn > 0 ? 8 : -5)) + up * 0.2, ky = (hy + fy) / 2 - up * 0.35; line(g, [[350 + x * 0.72, hy], [kx + kn * 3, ky, fx, fy]], 14); line(g, [[fx, fy], [fx + kn * 14, fy + 3, fx + kn * 27, fy + 1]], 15); } g.restore(); }
+    for (const [x, up, dx] of [[-42 * FAT, L[0], sx], [42 * FAT, L[1], -sx]]) { if (p.feet || sq) { const F = p.feet?.[x < 0 ? 0 : 1] ?? [0, 0], hx = 350 + x * 0.72, hy = upY(712), fx = 350 + x + F[0], fy = 942 - F[1] - sq, d = Math.hypot(fx - hx, fy - hy) || 1, b = Math.sqrt(Math.max(0, 262 ** 2 - d * d)) * 0.9, k = Math.sign(p.knee || x), nx = (fy - hy) / d, ny = -(fx - hx) / d, e = nx * k < 0 ? -1 : 1; line(g, [[hx, hy], [(hx + fx) / 2 + e * nx * b + kn * 6, (hy + fy) / 2 + e * ny * b, fx, fy]], FAT > 1.2 ? 20 : 14); line(g, [[fx, fy], [fx + k * 14, fy + 3, fx + k * 27, fy + 1]], FAT > 1.2 ? 20 : 15); continue; } const hy = upY(712), fx = 350 + x + dx, fy = 942 - up, kx = 350 + x * 0.9 + dx * 0.75 + kn * (13 + (x * kn > 0 ? 8 : -5)) + up * 0.2, ky = (hy + fy) / 2 - up * 0.35; line(g, [[350 + x * 0.72, hy], [kx + kn * 3, ky, fx, fy]], 14); line(g, [[fx, fy], [fx + kn * 14, fy + 3, fx + kn * 27, fy + 1]], 15); } g.restore(); }
   if (o.wrap && !p.back) { const [a, b2] = o.wrap; g.save(); g.beginPath(); g.moveTo(392, 470); g.lineTo(446, 474); g.lineTo(452, 640); g.lineTo(392, 640); g.closePath(); ink(g, a, 8); g.clip(); g.fillStyle = b2; for (let y = 500; y < 640; y += 48) g.fillRect(380, y, 90, 22); g.restore(); }
   // head
   g.save(); g.translate(350, 440); g.rotate(tilt); g.translate(-350, -440);
@@ -428,12 +431,12 @@ export const actor = (S, who, pos, pose = {}, o = {}) => {
   const p = {}, Q = L ? (d < size * 2.6 ? 96 : d < size * 6 ? 48 : 24) : 24; for (const k in pose) p[k] = typeof pose[k] === "number" ? Math.round(pose[k] * Q) / Q : pose[k];
   if (CLEAN && S.sunXY) p.sun = [(o.flip ? -1 : 1) * S.sunXY[0], S.sunXY[1]]; // face shade follows the sun, in steps so the redraws stay few
   const s = d < size * 2.2 ? 2 : d < size * 6 ? 1 : 0.5;
-  const t = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? ""), 700, 1000, (g) => puppet(g, who, p), 12, s);
+  const CW = o.wide ?? 700, t = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? "") + CW, CW, 1000, (g) => { g.translate((CW - 700) / 2, 0); puppet(g, who, p); }, 12, s);
   if (o.rim) { // light behind a dark shape: the same drawing in one colour, a finger wider. o.side -1 left, 1 right, missing = both
     const r = sticker("P" + (who.stick ?? STICK ? "s" : "") + who.id + JSON.stringify(p) + (o.key ?? "") + o.rim, 700, 1000, (g) => { puppet(g, who, p); g.globalCompositeOperation = "source-in"; g.fillStyle = o.rim; g.fillRect(-900, -900, 3000, 3000); }, 12, s), F = V(0, 0, 0); S.cam.getWorldDirection(F); camR.setFromMatrixColumn(S.cam.matrixWorld, 0);
     for (const k of o.side ? [o.side] : [-1, 1]) S.card(r, [pos[0] + camR.x * k * size * 0.013 + F.x * 0.03, pos[1] - size * 0.027 + (L?.dy ?? 0), pos[2] + camR.z * k * size * 0.013 + F.z * 0.03], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, full: o.full, shadow: false, lit: true }); }
   S.blob(pos[0], o.ground ?? pos[1], pos[2], size * 0.3, 0.45);
-  return S.card(t, [pos[0], pos[1] - size * 0.035 + (L?.dy ?? 0), pos[2]], size * 0.7 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { who: 1, flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, full: o.full, shadow: o.shadow, color: o.color ?? S.face });
+  return S.card(t, [pos[0], pos[1] - size * 0.035 + (L?.dy ?? 0), pos[2]], size * CW / 1000 / Math.sqrt(L?.sy ?? 1), size * (L?.sy ?? 1), { who: 1, flip: o.flip, rot: (o.rot ?? 0) + (L?.rot ?? 0) || o.rot, yaw: o.yaw, full: o.full, shadow: o.shadow, color: o.color ?? S.face });
 };
 /** world offset of the right hand for a pose with the default lean (to attach props) */
 export const handAt = ({ armR = 0.18, foreR = 0.1 }, size = 2, back = false) => { const a = armR + foreR; return [((112 + Math.sin(armR) * 112 + Math.sin(a) * 136) / 1000) * size, ((965 - 505 - Math.cos(armR) * 112 - Math.cos(a) * 136) / 1000 - 0.035 + 0.035) * size]; };

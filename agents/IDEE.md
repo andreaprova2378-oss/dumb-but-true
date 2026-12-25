@@ -202,3 +202,5 @@ Mai fatte da noi (controllati gli elenchi del repo). Copie su Shorts da controll
 3. **La tazza media che nessuno compra** (effetto esca): il barista la mette apposta. Storia di uno che scopre il trucco e prova a batterlo.
 4. **Il bottone del semaforo che non e' collegato a niente**: un uomo lo preme ogni giorno da anni, un tecnico apre la scatola. Da verificare citta' per citta'.
 5. **Raddoppia il prezzo per sbaglio e vende tutto** (gia' in lista, vale ancora).
+
+FATTE il 25/12 (inventate da noi): la scala che entra in prigione (`ladder`), il tiro alla fune contro il treno (`rope`).

@@ -9,6 +9,8 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
 | PROGRAMMATO 25/12 ore 13:30 | [Two Armies Stopped a War for Christmas 🎄⚽](#truce) |
 | PROGRAMMATO 25/12 ore 16:30 | [He Moved a Harbour With Light Bulbs](#harbour) |
+| 25/12 sera, da programmare | [He Robbed Santa... Then Couldn't Stop the Sleigh](#santa) |
+| Natale, da programmare | [Why He Gift-Wrapped His House Before the Bank Took It](#giftwrap) |
 | PROGRAMMATO 25/12 ore 19:30 | [People Actually Mailed Their Kids 📮👶](#babymail) |
 | PROGRAMMATO 25/12 ore 22:30 | [This Robot Beat Napoleon at Chess. In 1809. 🤖♟️](#robot) |
 | PROGRAMMATO 26/12 ore 13:30 | [He Robbed 2 Banks With Lemon Juice on His Face 🍋🏦](#lemon) |
@@ -183,6 +185,74 @@ magician, misdirection, history legend, ww2 decoy, alexandria harbour, jasper ma
 
 FIRST COMMENT (pin it)
 The rabbit is in almost every scene 🐇 How many times did you find it?
+```
+
+---
+
+<a name="santa"></a>
+
+## 25/12 sera, da programmare
+### He Robbed Santa... Then Couldn't Stop the Sleigh
+
+<img src="img/santa.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-25-santa.mp4)**
+
+Titolo
+```
+He Robbed Santa... Then Couldn't Stop the Sleigh
+```
+Descrizione
+```
+A burglar dresses as Santa to rob houses. Then the real one comes down the chimney. 🎅
+So he hides, waits, and steals the whole sleigh. The reindeer look a little too happy about it. 🦌
+The story is made up. Merry Christmas from Dumb But True!
+#shorts #christmas #animation
+```
+Tag
+```
+christmas, santa, santa claus, christmas story, funny animation, burglar santa, reindeer, sleigh, plot twist, animated story, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+Did you spot which reindeer knew from the start? 👇
+
+TIKTOK (caption + 5 hashtags)
+He stole Santa's sleigh. Nobody told him about the reindeer. 🎅🦌
+#christmas #santa #animation #storytime #plottwist
+```
+
+---
+
+<a name="giftwrap"></a>
+
+## Natale, da programmare
+### Why He Gift-Wrapped His House Before the Bank Took It
+
+<img src="img/giftwrap.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-25-giftwrap.mp4)**
+
+Titolo
+```
+Why He Gift-Wrapped His House Before the Bank Took It
+```
+Descrizione
+```
+At midnight the bank takes his house. So he gift-wraps it. The whole thing. 🎁
+The banker laughs so hard he drops his lobster. Then he reads the tag. 🦞
+The story is made up. Always read what you sign, even at Christmas.
+#shorts #christmas #animation
+```
+Tag
+```
+christmas, gift wrapping, banker, debt, bulldozer, funny animation, christmas story, plot twist, revenge story, animated story, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+Would you have signed for it? Be honest 👇
+
+TIKTOK (caption + 5 hashtags)
+The bank takes his house at midnight. So he gift-wraps it. 🎁🦞
+#christmas #animation #storytime #plottwist #revenge
 ```
 
 ---

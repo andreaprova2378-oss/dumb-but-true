@@ -83,6 +83,8 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - **Round shapes, reindeer, sleigh, Santa (25/12, sheet `videos/zz_deer.js`):** `city/smooth.py` (`sl` `tube` `ell` `grid` = smooth loft, pipe, ball, sheet) for anything that must look rich; `sleigh.js` (`deer` `sled` `team`, gallop with real joints). Words on screen: `bang()` and `scr()` in `videos/santa.js` place them in screen coordinates, never cut.
 ## State on 25/12, 14:50
 - **`santa`** (burglar becomes Santa): SILENT film sent to Andrea, must go out on 25/12 evening after his yes: voice, music, texts.
+- **`giftwrap`** (man gift-wraps his house, the banker signs for the debt): SILENT film sent to Andrea on 25/12, waits for his opinion; then voice, music, texts.
+- **Gift film tools (25/12):** 26 models in `city/gift.py` (test sheet `videos/zz_gift.js`); in `videos/giftwrap.js`: `keep(planeA, planeB)` makes paper appear or tear by cutting it with planes, `doz()` = bulldozer with tracks that really run, `cord()` = rope between points, `scatter()` = many sheets in the air. Before drawing, check that no post, lamp or gate stands between camera and face.
 ## State on 25/12, 13:15
 - **`ladder`** (the man with the ladder gets into prison, authority bias) and **`rope`** (one thin man against forty, his rope is tied to the noon train, Ringelmann): SILENT films sent to Andrea on 25/12, waiting for his opinion. No voice yet. After his yes: step 3 (voice) for the one he picks. Texts ready in `ladder/ladder.txt`, `rope/rope.txt`. Sets ready to use again: prison outside, corridor, cell block, cinema, stadium, vault; town square with wall and station, steam train, laundry yard, wedding, railway, classroom.
 ## State on 23/12, 23:50

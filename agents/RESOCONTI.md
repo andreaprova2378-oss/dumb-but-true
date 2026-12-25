@@ -146,3 +146,9 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO 6,6, PUBBLICO 7 sui fermi: notte troppo chiara, barba marrone = sembrava un altro, spiegazione della slitta. Corretti: lanterne, luna intera, leva STOP che si rompe, barba bianca, cartello SANTA WANTED. Non rivotati.
 - Misure: 49,7 s, vita 3,9%, luce 44,8, scatti 19 al minuto (obiettivo 8).
 - Per la prossima volta: gli oggetti piatti e grandi (televisore) coprono la faccia: tenerli sotto il mento gia' nella scaletta; `bang()` mette le scritte in coordinate dello schermo e non si tagliano piu'.
+
+## 25/12, giftwrap (secondo film di Natale)
+- CREATORE: 26 modelli (`city/gift.py`), carta tagliata da piani, ruspa con cingoli veri. Rendering 13 minuti, un giro solo.
+- CRITICO: bocciato per SEIZED tagliato; 6 correzioni fatte (villa, aragosta, fuga, strappo, risata, braccia sempre in alto). Non rivotato.
+- Misure: 49,7 s, vita 4,85%, luce 43,6, scatti 12 al minuto (obiettivo 8), massimo 2 salti di luce in 1 s, nessun fotogramma nero.
+- Per la prossima volta: al primo giro 15 inquadrature su 35 avevano pali, lampioni o cancelli davanti alla faccia.

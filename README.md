@@ -8,6 +8,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 24/12 ore 21:00 | [This Army School Had a RIOT Over Eggnog 🥛🎄](#eggnog) |
 | PROGRAMMATO 24/12 ore 22:30 | [How Did 4 Men Lift a 40-Ton Tank? 🎈](#ghost) |
 | PROGRAMMATO 25/12 ore 13:30 | [Two Armies Stopped a War for Christmas 🎄⚽](#truce) |
+| PRONTO 25/12, da programmare presto (Krampus va adesso) | [He Got Hunted by El Silbón, So He Called Krampus](#whistle) |
 | PROGRAMMATO 25/12 ore 16:30 | [He Moved a Harbour With Light Bulbs](#harbour) |
 | 25/12 sera, da programmare | [He Robbed Santa... Then Couldn't Stop the Sleigh](#santa) |
 | Natale, da programmare | [Why He Gift-Wrapped His House Before the Bank Took It](#giftwrap) |
@@ -157,6 +158,40 @@ True story: the Christmas truce of 1914, on parts of the Western Front. (The dia
 Tag
 ```
 christmas truce, 1914, world war 1, christmas story, true story, history shorts, football, silent night, weird history, animation
+```
+
+---
+
+<a name="whistle"></a>
+
+## PRONTO 25/12, da programmare presto (Krampus va adesso)
+### He Got Hunted by El Silbón, So He Called Krampus
+
+<img src="img/whistle.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-25-whistle.mp4)**
+
+Titolo
+```
+He Got Hunted by El Silbón, So He Called Krampus
+```
+Descrizione
+```
+El Silbón's whistle works backwards. Loud means far away. Quiet means run. 🎶💀
+He can't fight him. So he becomes the naughtiest man in town, on purpose, and leaves his home address. 🍩
+Two real legends (El Silbón from the plains of Venezuela and Colombia, Krampus from the Alps), one story we made up.
+#shorts #krampus #elsilbon
+```
+Tag
+```
+el silbon, krampus, el silbon vs krampus, krampus vs el silbon, the whistler, scary legends, folklore, urban legends, monsters, christmas horror, funny animation, animated story, cartoon story, plot twist, dumb but true
+
+FIRST COMMENT (pin it)
+Loud = safe. Quiet = run. How long would you last? 👇
+
+TIKTOK (caption + 5 hashtags)
+If the whistle gets quiet, he's behind you. So he called Krampus. 🎶👹
+#krampus #elsilbon #folklore #animation #storytime
 ```
 
 ---

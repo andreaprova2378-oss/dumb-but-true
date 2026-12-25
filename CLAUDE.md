@@ -45,6 +45,8 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 12. **Write down.** One line in REGISTRO, one per agent plus "per la prossima volta" in RESOCONTI, new lessons HERE (replace old lines, keep this page short). Commit and push `main`.
 
 ## Lessons that count most
+- **NEVER ALWAYS FRONTAL (Andrea, 25/12: "sempre scene frontali, vorrei piu' angolazioni e movimenti"): one angle AND one movement per shot.** Copy the `CAM` table at the end of `videos/whistle.js` (one line per shot: moment 0..1, position, look, fov; it overwrites the camera of the acts). Mix: from the floor looking up (giants), from above (bed, sack), side orbit, over the shoulder, slight `roll`. Never the same height twice in a row. Then check first and last frame of EVERY shot: with a moving camera the cuts are there. It raised life from 3.4% to 6.1% with 1 jerk a minute.
+- **Monsters bring their own sounds** (Andrea, 25/12): `whistle/audio/mix.py` has El Silbon's whistle, bones, bells, chains, roar, hoof. The leading sound gets its own track (`wst`), lowered less than the others under the voice; `DK` = how much each sentence lowers the effects.
 - **BODIES MOVE NOW (`paper/body.js`, 25/12; sheet `videos/zz_body.js`): use it in every film.** `hold(S, who, pos, pose, { L: [x,y,z], R: [...] }, o)` nails the hands to a thing of the 3D set (the arm stretches: keep the point within about 1 m, or it becomes a black beam). Poses: `squat` 0..1.25, `feet: [[dx, up], [dx, up]]` = legs anywhere, `knee`, big `lean` with `o.wide: 1200`, `o.rot` for falling or flying, `who.fat` 0.74 (thin) to 1.65 (giant). Ready actions: `run limbo duck haul`, `play(t, [[time, pose], ...])` melts one pose into the next. Write ONE BIG BODY ACTION PER SHOT in `<name>/SCRIPT.md` before drawing (examples: `ladder`, `rope`).
 - **First sheet of a film: `paper/sheetmid.sh <name> /tmp/x 8 235`** = two stills of every shot at once. Most mistakes are framing, and one round fixes them.
 - **Behind bars = drawn behind the bars**, head centred between two of them: in front he looks free. A long thing on a shoulder goes at y 1.12, not 1.35: higher it covers the faces.
@@ -81,6 +83,9 @@ Fix what B, C, D, E find before the final render; if the finished film scores be
 - Same person in two shots = same clothes and hair.
 
 - **Round shapes, reindeer, sleigh, Santa (25/12, sheet `videos/zz_deer.js`):** `city/smooth.py` (`sl` `tube` `ell` `grid` = smooth loft, pipe, ball, sheet) for anything that must look rich; `sleigh.js` (`deer` `sled` `team`, gallop with real joints). Words on screen: `bang()` and `scr()` in `videos/santa.js` place them in screen coordinates, never cut.
+- **TRAP on `scorta`:** never `git add -A` after `touch`ing the other mp4 names: on 25/12 the commit 337ab49 emptied 41 films (0 bytes, santa and giftwrap too; good copies in 98cc289 and older). Andrea knows and said it does not matter (already scheduled). `git add` ONLY your own files.
+## State on 25/12, 20:20
+- **`whistle`** (El Silbon against Krampus, on the trend; Andrea on the silent film: "va bene", but bugs and too frontal): FINISHED with voice, music and new angles, on `scorta`, NOT scheduled. Critic 7.7, audience 7. Texts in `whistle/whistle.txt`. Monsters ready to use again: `monsters.js`. He will send new reference videos in the next days: ask nothing, look at them when they come.
 ## State on 25/12, 14:50
 - **`santa`** (burglar becomes Santa): FINISHED with voice and music on 25/12, on `scorta`, not scheduled yet. Texts in `santa/santa.txt`.
 - **`giftwrap`** (man gift-wraps his house, the banker signs for the debt): FINISHED with voice and music on 25/12, on `scorta`, not scheduled yet. Texts in `giftwrap/giftwrap.txt`.

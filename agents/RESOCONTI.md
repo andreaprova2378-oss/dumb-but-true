@@ -164,3 +164,6 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - Misure: 53,4 s, vita 3,4%, luce 44, scatti 1 al minuto (giftwrap 11).
 - Mostri con articolazioni vere: `city/monst.py` + `paper/monsters.js`, foglio `videos/zz_monst.js`. Set: `city/whistle.py`.
 - Per la prossima volta: la camera da letto riempie circa il 47% dei fotogrammi (massimo 40); il primo mostro va mostrato entro 3 s; quando un trucco si paga alla fine, l'oggetto va piantato intero e leggibile all'inizio.
+
+- whistle, versione finale (25/12 20:20), dopo l'opinione di Andrea (bug, troppo frontale): 29 inquadrature con angolo e movimento propri. Vita 6,15%, scatti 1 al minuto, luce 42,5, -14,1 LUFS, picco -1,6. Critico 7,7 (era 7,4), pubblico 7 (prima delle ultime 8 correzioni). Il riconoscitore capisce le frasi sopra gli effetti (la 20 solo in parte). Il suono non l'ha ascoltato nessuno.
+- Per la prossima volta: gli ultimi 3 secondi sono quasi fermi; la testa capovolta (fot. 1070-1110) tocca la scritta; la stanza da letto e' ancora circa meta' film: due luoghi in piu'.

@@ -155,3 +155,5 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 
 - SUONO (santa e giftwrap, 25/12): due musiche nostre, effetti sui tempi del film. Il riconoscitore ha trovato 5 frasi coperte dagli effetti: abbassate. Nessuno ha ascoltato il risultato con le orecchie: aspettare il parere di Andrea.
 - Per la prossima volta: con la voce vera le durate cambiano di pochi decimi, ma un'inquadratura ("His car.") era scesa a 0,46 s: ricontrollare i fermi prima del rendering finale.
+
+- SUONO (ladder e rope, 25/12 16:27-17:20): 1236 crediti in tutto, 55,8 s e 52,8 s, -14,1 LUFS, picco -1,9 e -2,0. Vita ladder 3,7%, rope 5,5%; scatti ladder 18 al minuto (obiettivo 8), rope 2; luce ladder 37,8, rope 50. Con la voce vera la caduta del direttore dal cancello sarebbe rimasta a meta': anticipata. Critico e pubblico non hanno rivisto la versione con la voce; il suono non l'ha ascoltato nessuno prima di Andrea.

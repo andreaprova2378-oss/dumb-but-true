@@ -82,3 +82,4 @@ Il paracadute ha superato il gruppo di prova (1.100-1.500), gli altri no. E' l'u
 - `lastcar` (24/12), opinione di Andrea sul muto: "in generale bravo stai facendo passi da gigante"; da migliorare: chiesa sullo sfondo piu' dettagliata, panni stesi ancora 2D.
 - **Studio, 24/12 18:15 (views):** chute 9.736, nobel 3.975, jet 1.562, Pepsi jet 1.475, rat tails 1.450, bunny 1.396, bear 1.270, whale 1.299, lake 1.265, pig 1.256, Fudai wall 1.072, emu 138 (just out), movewall 0 (just out).
 - `letter` (24/12), opinione di Andrea sul muto: "buon video", si procede con la voce senza correzioni.
+- `ladder` e `rope` (25/12), Andrea dopo i muti: "vai procedi a fare i due audio e metterli su github" (nessuna correzione chiesta).

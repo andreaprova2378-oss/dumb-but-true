@@ -152,3 +152,6 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO: bocciato per SEIZED tagliato; 6 correzioni fatte (villa, aragosta, fuga, strappo, risata, braccia sempre in alto). Non rivotato.
 - Misure: 49,7 s, vita 4,85%, luce 43,6, scatti 12 al minuto (obiettivo 8), massimo 2 salti di luce in 1 s, nessun fotogramma nero.
 - Per la prossima volta: al primo giro 15 inquadrature su 35 avevano pali, lampioni o cancelli davanti alla faccia.
+
+- SUONO (santa e giftwrap, 25/12): due musiche nostre, effetti sui tempi del film. Il riconoscitore ha trovato 5 frasi coperte dagli effetti: abbassate. Nessuno ha ascoltato il risultato con le orecchie: aspettare il parere di Andrea.
+- Per la prossima volta: con la voce vera le durate cambiano di pochi decimi, ma un'inquadratura ("His car.") era scesa a 0,46 s: ricontrollare i fermi prima del rendering finale.

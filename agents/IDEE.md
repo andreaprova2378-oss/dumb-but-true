@@ -204,3 +204,9 @@ Mai fatte da noi (controllati gli elenchi del repo). Copie su Shorts da controll
 5. **Raddoppia il prezzo per sbaglio e vende tutto** (gia' in lista, vale ancora).
 
 FATTE il 25/12 (inventate da noi): la scala che entra in prigione (`ladder`), il tiro alla fune contro il treno (`rope`).
+
+# IDEE 26/12 sera: 3 storie NUOVE, inventate da noi (schema outlier: "perche' lo fa contro se stesso?"). Andrea deve scegliere
+Copie: nessuna trovata, ma le ricerche sono state deboli (risultati poco pertinenti). Ricontrollare quella scelta.
+1. **`plug` (consigliata).** "Every night, this fisherman drills a hole in his own boat." I pirati rubano una barca a notte. Tappa il buco con un tappo di zucchero: di notte la rubano, carica del loro bottino, lo zucchero si scioglie (orologio visibile, in sezione) e affondano a cento metri. All'alba lui si tuffa e prende l'oro. Tentativo che fallisce: il lucchetto, rubano anche quello. Finale: i pirati, senza piu' navi, comprano una barca... da lui; ultima immagine il trapano dietro la schiena. Parente di chute (84%). Accento: tappo rosso.
+2. **`glue`.** "This king is pouring glue on his own throne." Domani il generale gli ruba la corona. Si siede, trionfa, non si alza piu': comanda da seduto, la guerra parte senza di lui, il trono non passa dalla porta. Finale: "You wanted the throne. Keep it." e lo mettono fuori dal castello, trono compreso. Accento: secchio di colla verde.
+3. **`moustache`.** "This guard is drawing a moustache on a ten-million-dollar painting." Stanotte arrivano i ladri: prendono la copia perfetta e lasciano l'originale "rovinato". Finale: lava via i baffi, ma la fila era venuta per i baffi; li ridisegna. Quadro inventato, mai un'opera vera. Accento: pennarello rosso.

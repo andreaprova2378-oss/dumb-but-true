@@ -42,6 +42,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
 | PROGRAMMATO 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
 | PROGRAMMATO 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
+| 2/1 ore 17:30 | [He's Sawing the Only Bridge Into His Village](#sawbridge) |
 | USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | USCITO 24/12 | [He Stole a Bank One Inch at a Time](#movewall) |
@@ -1154,6 +1155,40 @@ True story: Frederic Tudor, the Ice King. (The dialogue is ours.)
 Tag
 ```
 frederic tudor, ice king, ice trade, history of ice, cold drinks, weird history, true story, history shorts, business story, funny history, animation
+```
+
+---
+
+<a name="sawbridge"></a>
+
+## 2/1 ore 17:30
+### He's Sawing the Only Bridge Into His Village
+
+<img src="img/sawbridge.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-26-sawbridge.mp4)**
+
+Titolo
+```
+He's Sawing the Only Bridge Into His Village
+```
+Descrizione
+```
+The tax man is coming with a golden piggy bank as tall as a church. So one shepherd grabs a saw... 🪚🐷
+A made-up cartoon story.
+Would you have cut the bridge? 👇
+#shorts #animation #story
+```
+Tag
+```
+bridge story, shepherd, tax man, golden piggy bank, clever trick, plot twist, funny animation, animated story, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+The king visits on Friday. How many beams should he saw this time? 👇
+
+TIKTOK (caption + 5 hashtags)
+He's sawing the only bridge into his own village. Wait for the pig. 🪚🐷
+#animation #storytime #plottwist #cartoon #cleverplan
 ```
 
 ---

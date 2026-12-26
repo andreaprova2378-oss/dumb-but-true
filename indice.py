@@ -11,7 +11,7 @@ QUANDO = {  # name: (order, text)
  "whistle": (1.6, "PRONTO 25/12, da programmare presto (Krampus va adesso)"),
  "santa": (1.8, "25/12 sera, da programmare"), "giftwrap": (1.9, "Natale, da programmare"),
  "letter": (11.5, "29/12 ore 17:30"), "rope": (14.5, "30/12 ore 17:30"), "ladder": (17.5, "31/12 ore 17:30"),
- "bats": (95, "RISERVA, non programmare"), "rats": (99, "NON CARICARE: storia già uscita il 21/12")}
+ "sawbridge": (23, "2/1 ore 17:30"), "bats": (95, "RISERVA, non programmare"), "rats": (99, "NON CARICARE: storia già uscita il 21/12")}
 URL = "https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/"
 def parse(t):
     p = re.split(r"(?m)^(?:TITOLO|TITLE|DESCRIZIONE|DESCRIPTION|TAGS?)\s*:?[ \t]*\n?", t); assert len(p) == 4, t[:80]

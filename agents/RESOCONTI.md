@@ -172,3 +172,6 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 - CRITICO 6,0 (harbour 7,2), PUBBLICO 6,5 sui fermi. Corretti: piano detto al secondo 19, primo piano sulla trave mancante, crollo piu' vicino, carrozza del re. Non rivotati.
 - Misure: 51 s, vita 3,87%, scatti 0 al minuto.
 - Per la prossima volta: far VEDERE il verbo (il salvadanaio 'mangia' ma non ha bocca); la minaccia deve avanzare anche durante le prove sul ponte.
+
+## 26/12, sawbridge (audio e consegna)
+Andrea sul film muto: "va bene, vai di audio"; il prossimo ancora meglio, con piu' dettagli, stile e carattere come i riferimenti; le teste li' non sono sempre tonde. Misure: -14 LUFS, picco -1,5, vita 3,94%, 0 scatti. CRITICO e PUBBLICO non ripassati sul film finito (immagini gia' approvate da Andrea). Per la prossima volta: teste di forme diverse.

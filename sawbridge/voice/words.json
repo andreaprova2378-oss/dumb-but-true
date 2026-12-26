@@ -1,1 +1,817 @@
-[{"word": "He's", "start": 0.02, "end": 0.202}, {"word": "sawing", "start": 0.222, "end": 0.576}, {"word": "through", "start": 0.596, "end": 0.795}, {"word": "the", "start": 0.815, "end": 0.992}, {"word": "only", "start": 1.012, "end": 1.354}, {"word": "bridge", "start": 1.374, "end": 1.568}, {"word": "into", "start": 1.588, "end": 1.93}, {"word": "his", "start": 1.95, "end": 2.127}, {"word": "own", "start": 2.147, "end": 2.324}, {"word": "village.", "start": 2.344, "end": 2.709}, {"word": "His", "start": 3.009, "end": 3.186}, {"word": "grandma", "start": 3.206, "end": 3.565}, {"word": "is", "start": 3.585, "end": 3.756}, {"word": "furious.", "start": 3.776, "end": 4.141}, {"word": "The", "start": 4.441, "end": 4.618}, {"word": "baker", "start": 4.638, "end": 4.986}, {"word": "is", "start": 5.006, "end": 5.177}, {"word": "in", "start": 5.197, "end": 5.368}, {"word": "tears.", "start": 5.388, "end": 5.582}, {"word": "But", "start": 5.882, "end": 6.059}, {"word": "nobody", "start": 6.079, "end": 6.592}, {"word": "has", "start": 6.612, "end": 6.789}, {"word": "looked", "start": 6.809, "end": 7.163}, {"word": "up", "start": 7.183, "end": 7.354}, {"word": "at", "start": 7.374, "end": 7.545}, {"word": "the", "start": 7.565, "end": 7.742}, {"word": "hill.", "start": 7.762, "end": 7.95}, {"word": "The", "start": 8.25, "end": 8.427}, {"word": "tax", "start": 8.447, "end": 8.623}, {"word": "man", "start": 8.643, "end": 8.82}, {"word": "is", "start": 8.84, "end": 9.011}, {"word": "coming.", "start": 9.031, "end": 9.391}, {"word": "And", "start": 9.691, "end": 9.867}, {"word": "this", "start": 9.887, "end": 10.07}, {"word": "time,", "start": 10.09, "end": 10.278}, {"word": "he", "start": 10.418, "end": 10.589}, {"word": "brought", "start": 10.609, "end": 10.808}, {"word": "the", "start": 10.828, "end": 11.005}, {"word": "pig.", "start": 11.025, "end": 11.207}, {"word": "A", "start": 11.507, "end": 11.673}, {"word": "golden", "start": 11.693, "end": 12.047}, {"word": "piggy", "start": 12.067, "end": 12.415}, {"word": "bank,", "start": 12.435, "end": 12.623}, {"word": "as", "start": 12.763, "end": 12.934}, {"word": "tall", "start": 12.954, "end": 13.136}, {"word": "as", "start": 13.156, "end": 13.328}, {"word": "a", "start": 13.348, "end": 13.513}, {"word": "church,", "start": 13.533, "end": 13.732}, {"word": "that", "start": 13.872, "end": 14.055}, {"word": "has", "start": 14.075, "end": 14.252}, {"word": "never", "start": 14.272, "end": 14.62}, {"word": "gone", "start": 14.64, "end": 14.822}, {"word": "home", "start": 14.842, "end": 15.024}, {"word": "hungry.", "start": 15.044, "end": 15.404}, {"word": "It", "start": 15.704, "end": 15.875}, {"word": "eats", "start": 15.895, "end": 16.077}, {"word": "coins,", "start": 16.097, "end": 16.291}, {"word": "then", "start": 16.431, "end": 16.613}, {"word": "sheep,", "start": 16.633, "end": 16.827}, {"word": "then", "start": 16.967, "end": 17.149}, {"word": "grandma's", "start": 17.169, "end": 17.54}, {"word": "wedding", "start": 17.56, "end": 17.919}, {"word": "ring.", "start": 17.939, "end": 18.127}, {"word": "So", "start": 18.427, "end": 18.598}, {"word": "the", "start": 18.618, "end": 18.795}, {"word": "shepherd", "start": 18.815, "end": 19.18}, {"word": "stops,", "start": 19.2, "end": 19.393}, {"word": "one", "start": 19.533, "end": 19.71}, {"word": "beam", "start": 19.73, "end": 19.912}, {"word": "early.", "start": 19.932, "end": 20.286}, {"word": "Now", "start": 20.586, "end": 20.763}, {"word": "it", "start": 20.783, "end": 20.954}, {"word": "holds", "start": 20.974, "end": 21.162}, {"word": "people,", "start": 21.182, "end": 21.381}, {"word": "but", "start": 21.521, "end": 21.698}, {"word": "not", "start": 21.718, "end": 21.895}, {"word": "pigs.", "start": 21.915, "end": 22.103}, {"word": "It", "start": 22.403, "end": 22.574}, {"word": "holds", "start": 22.594, "end": 22.782}, {"word": "grandma.", "start": 22.802, "end": 23.167}, {"word": "It", "start": 23.467, "end": 23.638}, {"word": "even", "start": 23.658, "end": 24.001}, {"word": "holds", "start": 24.021, "end": 24.209}, {"word": "the", "start": 24.229, "end": 24.405}, {"word": "baker.", "start": 24.425, "end": 24.779}, {"word": "\"Traitor,\"", "start": 25.079, "end": 25.455}, {"word": "says", "start": 25.475, "end": 25.657}, {"word": "the", "start": 25.677, "end": 25.854}, {"word": "baker.", "start": 25.874, "end": 26.228}, {"word": "Now", "start": 26.528, "end": 26.705}, {"word": "he", "start": 26.725, "end": 26.896}, {"word": "can", "start": 26.916, "end": 27.093}, {"word": "just", "start": 27.113, "end": 27.295}, {"word": "walk", "start": 27.315, "end": 27.497}, {"word": "in.", "start": 27.517, "end": 27.694}, {"word": "The", "start": 27.994, "end": 28.171}, {"word": "tax", "start": 28.191, "end": 28.368}, {"word": "man", "start": 28.388, "end": 28.565}, {"word": "thinks", "start": 28.585, "end": 28.778}, {"word": "so", "start": 28.798, "end": 28.969}, {"word": "too.", "start": 28.989, "end": 29.172}, {"word": "He", "start": 29.472, "end": 29.643}, {"word": "strolls", "start": 29.663, "end": 29.862}, {"word": "across,", "start": 29.882, "end": 30.241}, {"word": "perfectly", "start": 30.381, "end": 30.912}, {"word": "safe,", "start": 30.932, "end": 31.12}, {"word": "and", "start": 31.26, "end": 31.437}, {"word": "whistles", "start": 31.457, "end": 31.822}, {"word": "for", "start": 31.842, "end": 32.018}, {"word": "the", "start": 32.038, "end": 32.215}, {"word": "pig.", "start": 32.235, "end": 32.418}, {"word": "Big", "start": 32.718, "end": 32.894}, {"word": "mistake.", "start": 32.914, "end": 33.279}, {"word": "Remember", "start": 33.579, "end": 34.104}, {"word": "that", "start": 34.124, "end": 34.306}, {"word": "missing", "start": 34.326, "end": 34.686}, {"word": "beam?", "start": 34.706, "end": 34.894}, {"word": "It", "start": 35.194, "end": 35.365}, {"word": "cannot", "start": 35.385, "end": 35.738}, {"word": "hold", "start": 35.758, "end": 35.941}, {"word": "seven", "start": 35.961, "end": 36.309}, {"word": "years", "start": 36.329, "end": 36.517}, {"word": "of", "start": 36.537, "end": 36.708}, {"word": "other", "start": 36.728, "end": 37.076}, {"word": "people's", "start": 37.096, "end": 37.301}, {"word": "money.", "start": 37.321, "end": 37.674}, {"word": "CRACK!", "start": 37.974, "end": 38.168}, {"word": "The", "start": 38.468, "end": 38.645}, {"word": "pig", "start": 38.665, "end": 38.842}, {"word": "drops,", "start": 38.862, "end": 39.055}, {"word": "jams", "start": 39.195, "end": 39.378}, {"word": "between", "start": 39.398, "end": 39.757}, {"word": "the", "start": 39.777, "end": 39.954}, {"word": "cliffs,", "start": 39.974, "end": 40.173}, {"word": "and", "start": 40.313, "end": 40.49}, {"word": "splits", "start": 40.51, "end": 40.703}, {"word": "open.", "start": 40.723, "end": 41.071}, {"word": "Gold", "start": 41.371, "end": 41.554}, {"word": "everywhere.", "start": 41.574, "end": 42.275}, {"word": "Now", "start": 42.575, "end": 42.752}, {"word": "the", "start": 42.772, "end": 42.949}, {"word": "village", "start": 42.969, "end": 43.328}, {"word": "has", "start": 43.348, "end": 43.525}, {"word": "a", "start": 43.545, "end": 43.711}, {"word": "brand", "start": 43.731, "end": 43.919}, {"word": "new", "start": 43.939, "end": 44.115}, {"word": "bridge,", "start": 44.135, "end": 44.335}, {"word": "shaped", "start": 44.475, "end": 44.828}, {"word": "like", "start": 44.848, "end": 45.031}, {"word": "a", "start": 45.051, "end": 45.216}, {"word": "pig.", "start": 45.236, "end": 45.419}, {"word": "And", "start": 45.719, "end": 45.895}, {"word": "the", "start": 45.915, "end": 46.092}, {"word": "shepherd?", "start": 46.112, "end": 46.483}, {"word": "He's", "start": 46.783, "end": 46.965}, {"word": "sharpening", "start": 46.985, "end": 47.521}, {"word": "his", "start": 47.541, "end": 47.718}, {"word": "saw.", "start": 47.738, "end": 47.92}, {"word": "The", "start": 48.22, "end": 48.397}, {"word": "king", "start": 48.417, "end": 48.6}, {"word": "visits", "start": 48.62, "end": 48.973}, {"word": "on", "start": 48.993, "end": 49.164}, {"word": "Friday.", "start": 49.184, "end": 49.544}]
+[
+ {
+  "word": "He's",
+  "start": 0.02,
+  "end": 0.14
+ },
+ {
+  "word": "sawing",
+  "start": 0.16,
+  "end": 0.54
+ },
+ {
+  "word": "through",
+  "start": 0.56,
+  "end": 0.7
+ },
+ {
+  "word": "the",
+  "start": 0.72,
+  "end": 0.94
+ },
+ {
+  "word": "only",
+  "start": 0.96,
+  "end": 1.22
+ },
+ {
+  "word": "bridge",
+  "start": 1.24,
+  "end": 1.58
+ },
+ {
+  "word": "into",
+  "start": 1.6,
+  "end": 1.78
+ },
+ {
+  "word": "his",
+  "start": 1.8,
+  "end": 1.98
+ },
+ {
+  "word": "own",
+  "start": 2.0,
+  "end": 2.22
+ },
+ {
+  "word": "village.",
+  "start": 2.24,
+  "end": 2.746
+ },
+ {
+  "word": "His",
+  "start": 2.95,
+  "end": 3.06
+ },
+ {
+  "word": "grandma",
+  "start": 3.08,
+  "end": 3.58
+ },
+ {
+  "word": "is",
+  "start": 3.6,
+  "end": 3.785
+ },
+ {
+  "word": "furious.",
+  "start": 4.0,
+  "end": 4.566
+ },
+ {
+  "word": "The",
+  "start": 4.82,
+  "end": 4.87
+ },
+ {
+  "word": "baker",
+  "start": 4.88,
+  "end": 5.26
+ },
+ {
+  "word": "is",
+  "start": 5.28,
+  "end": 5.42
+ },
+ {
+  "word": "in",
+  "start": 5.44,
+  "end": 5.62
+ },
+ {
+  "word": "tears.",
+  "start": 5.64,
+  "end": 6.143
+ },
+ {
+  "word": "But",
+  "start": 6.35,
+  "end": 6.4
+ },
+ {
+  "word": "nobody",
+  "start": 6.36,
+  "end": 6.9
+ },
+ {
+  "word": "has",
+  "start": 6.92,
+  "end": 7.1
+ },
+ {
+  "word": "looked",
+  "start": 7.12,
+  "end": 7.3
+ },
+ {
+  "word": "up",
+  "start": 7.32,
+  "end": 7.46
+ },
+ {
+  "word": "at",
+  "start": 7.48,
+  "end": 7.54
+ },
+ {
+  "word": "the",
+  "start": 7.56,
+  "end": 7.66
+ },
+ {
+  "word": "hill.",
+  "start": 7.68,
+  "end": 7.946
+ },
+ {
+  "word": "The",
+  "start": 8.15,
+  "end": 8.233
+ },
+ {
+  "word": "tax",
+  "start": 8.253,
+  "end": 8.487
+ },
+ {
+  "word": "man",
+  "start": 8.507,
+  "end": 8.74
+ },
+ {
+  "word": "is",
+  "start": 8.76,
+  "end": 8.94
+ },
+ {
+  "word": "coming.",
+  "start": 8.96,
+  "end": 9.059
+ },
+ {
+  "word": "And",
+  "start": 9.112,
+  "end": 9.312
+ },
+ {
+  "word": "this",
+  "start": 9.422,
+  "end": 9.612
+ },
+ {
+  "word": "time,",
+  "start": 9.632,
+  "end": 10.012
+ },
+ {
+  "word": "he",
+  "start": 10.032,
+  "end": 10.089
+ },
+ {
+  "word": "brought",
+  "start": 10.272,
+  "end": 10.532
+ },
+ {
+  "word": "the",
+  "start": 10.552,
+  "end": 10.732
+ },
+ {
+  "word": "pig.",
+  "start": 10.752,
+  "end": 10.928
+ },
+ {
+  "word": "A",
+  "start": 11.222,
+  "end": 11.272
+ },
+ {
+  "word": "golden",
+  "start": 11.272,
+  "end": 11.732
+ },
+ {
+  "word": "piggy",
+  "start": 11.752,
+  "end": 12.092
+ },
+ {
+  "word": "bank,",
+  "start": 12.112,
+  "end": 12.238
+ },
+ {
+  "word": "as",
+  "start": 12.502,
+  "end": 12.662
+ },
+ {
+  "word": "tall",
+  "start": 12.732,
+  "end": 12.852
+ },
+ {
+  "word": "as",
+  "start": 12.872,
+  "end": 13.012
+ },
+ {
+  "word": "a",
+  "start": 13.032,
+  "end": 13.172
+ },
+ {
+  "word": "church,",
+  "start": 13.192,
+  "end": 13.572
+ },
+ {
+  "word": "that",
+  "start": 13.592,
+  "end": 13.732
+ },
+ {
+  "word": "has",
+  "start": 13.752,
+  "end": 13.972
+ },
+ {
+  "word": "never",
+  "start": 13.992,
+  "end": 14.332
+ },
+ {
+  "word": "gone",
+  "start": 14.352,
+  "end": 14.572
+ },
+ {
+  "word": "home",
+  "start": 14.592,
+  "end": 14.812
+ },
+ {
+  "word": "hungry.",
+  "start": 14.832,
+  "end": 15.108
+ },
+ {
+  "word": "It",
+  "start": 15.422,
+  "end": 15.472
+ },
+ {
+  "word": "eats",
+  "start": 15.432,
+  "end": 15.732
+ },
+ {
+  "word": "coins,",
+  "start": 15.752,
+  "end": 16.29
+ },
+ {
+  "word": "then",
+  "start": 16.392,
+  "end": 16.492
+ },
+ {
+  "word": "sheep,",
+  "start": 16.512,
+  "end": 16.894
+ },
+ {
+  "word": "then",
+  "start": 17.192,
+  "end": 17.252
+ },
+ {
+  "word": "grandma's",
+  "start": 17.272,
+  "end": 17.812
+ },
+ {
+  "word": "wedding",
+  "start": 17.832,
+  "end": 18.132
+ },
+ {
+  "word": "ring.",
+  "start": 18.152,
+  "end": 18.202
+ },
+ {
+  "word": "So",
+  "start": 18.248,
+  "end": 18.448
+ },
+ {
+  "word": "the",
+  "start": 18.558,
+  "end": 18.668
+ },
+ {
+  "word": "shepherd",
+  "start": 18.688,
+  "end": 19.108
+ },
+ {
+  "word": "stops,",
+  "start": 19.128,
+  "end": 19.599
+ },
+ {
+  "word": "one",
+  "start": 19.808,
+  "end": 19.948
+ },
+ {
+  "word": "beam",
+  "start": 19.968,
+  "end": 20.268
+ },
+ {
+  "word": "early.",
+  "start": 20.288,
+  "end": 20.503
+ },
+ {
+  "word": "Now",
+  "start": 20.828,
+  "end": 20.908
+ },
+ {
+  "word": "it",
+  "start": 20.928,
+  "end": 21.068
+ },
+ {
+  "word": "holds",
+  "start": 21.088,
+  "end": 21.373
+ },
+ {
+  "word": "people,",
+  "start": 21.488,
+  "end": 21.805
+ },
+ {
+  "word": "but",
+  "start": 22.078,
+  "end": 22.128
+ },
+ {
+  "word": "not",
+  "start": 22.088,
+  "end": 22.348
+ },
+ {
+  "word": "pigs.",
+  "start": 22.368,
+  "end": 22.831
+ },
+ {
+  "word": "It",
+  "start": 23.038,
+  "end": 23.088
+ },
+ {
+  "word": "holds",
+  "start": 23.048,
+  "end": 23.348
+ },
+ {
+  "word": "grandma.",
+  "start": 23.368,
+  "end": 23.747
+ },
+ {
+  "word": "It",
+  "start": 23.767,
+  "end": 23.817
+ },
+ {
+  "word": "even",
+  "start": 24.047,
+  "end": 24.267
+ },
+ {
+  "word": "holds",
+  "start": 24.287,
+  "end": 24.587
+ },
+ {
+  "word": "the",
+  "start": 24.607,
+  "end": 24.707
+ },
+ {
+  "word": "baker.",
+  "start": 24.727,
+  "end": 25.075
+ },
+ {
+  "word": "\"Traitor,\"",
+  "start": 25.247,
+  "end": 25.923
+ },
+ {
+  "word": "says",
+  "start": 26.177,
+  "end": 26.227
+ },
+ {
+  "word": "the",
+  "start": 26.247,
+  "end": 26.387
+ },
+ {
+  "word": "baker.",
+  "start": 26.407,
+  "end": 26.859
+ },
+ {
+  "word": "Now",
+  "start": 27.067,
+  "end": 27.147
+ },
+ {
+  "word": "he",
+  "start": 27.167,
+  "end": 27.307
+ },
+ {
+  "word": "can",
+  "start": 27.327,
+  "end": 27.467
+ },
+ {
+  "word": "just",
+  "start": 27.487,
+  "end": 27.707
+ },
+ {
+  "word": "walk",
+  "start": 27.727,
+  "end": 27.987
+ },
+ {
+  "word": "in.",
+  "start": 28.007,
+  "end": 28.168
+ },
+ {
+  "word": "The",
+  "start": 28.397,
+  "end": 28.447
+ },
+ {
+  "word": "tax",
+  "start": 28.407,
+  "end": 28.747
+ },
+ {
+  "word": "man",
+  "start": 28.767,
+  "end": 28.947
+ },
+ {
+  "word": "thinks",
+  "start": 28.967,
+  "end": 29.227
+ },
+ {
+  "word": "so",
+  "start": 29.247,
+  "end": 29.427
+ },
+ {
+  "word": "too.",
+  "start": 29.447,
+  "end": 29.68
+ },
+ {
+  "word": "He",
+  "start": 29.897,
+  "end": 29.947
+ },
+ {
+  "word": "strolls",
+  "start": 29.967,
+  "end": 30.307
+ },
+ {
+  "word": "across,",
+  "start": 30.327,
+  "end": 30.829
+ },
+ {
+  "word": "perfectly",
+  "start": 31.067,
+  "end": 31.467
+ },
+ {
+  "word": "safe,",
+  "start": 31.487,
+  "end": 31.787
+ },
+ {
+  "word": "and",
+  "start": 32.037,
+  "end": 32.087
+ },
+ {
+  "word": "whistles",
+  "start": 32.047,
+  "end": 32.507
+ },
+ {
+  "word": "for",
+  "start": 32.527,
+  "end": 32.627
+ },
+ {
+  "word": "the",
+  "start": 32.647,
+  "end": 32.747
+ },
+ {
+  "word": "pig.",
+  "start": 32.767,
+  "end": 32.992
+ },
+ {
+  "word": "Big",
+  "start": 33.207,
+  "end": 33.387
+ },
+ {
+  "word": "mistake.",
+  "start": 33.407,
+  "end": 33.82
+ },
+ {
+  "word": "Remember",
+  "start": 34.175,
+  "end": 34.385
+ },
+ {
+  "word": "that",
+  "start": 34.405,
+  "end": 34.545
+ },
+ {
+  "word": "missing",
+  "start": 34.565,
+  "end": 34.945
+ },
+ {
+  "word": "beam?",
+  "start": 34.965,
+  "end": 35.326
+ },
+ {
+  "word": "It",
+  "start": 35.505,
+  "end": 35.555
+ },
+ {
+  "word": "cannot",
+  "start": 35.565,
+  "end": 35.985
+ },
+ {
+  "word": "hold",
+  "start": 36.005,
+  "end": 36.305
+ },
+ {
+  "word": "seven",
+  "start": 36.325,
+  "end": 36.665
+ },
+ {
+  "word": "years",
+  "start": 36.685,
+  "end": 36.945
+ },
+ {
+  "word": "of",
+  "start": 36.965,
+  "end": 37.105
+ },
+ {
+  "word": "other",
+  "start": 37.125,
+  "end": 37.305
+ },
+ {
+  "word": "people's",
+  "start": 37.325,
+  "end": 37.705
+ },
+ {
+  "word": "money.",
+  "start": 37.725,
+  "end": 37.912
+ },
+ {
+  "word": "CRACK!",
+  "start": 38.205,
+  "end": 38.701
+ },
+ {
+  "word": "The",
+  "start": 38.905,
+  "end": 38.955
+ },
+ {
+  "word": "pig",
+  "start": 38.925,
+  "end": 39.225
+ },
+ {
+  "word": "drops,",
+  "start": 39.245,
+  "end": 39.751
+ },
+ {
+  "word": "jams",
+  "start": 39.995,
+  "end": 40.265
+ },
+ {
+  "word": "between",
+  "start": 40.285,
+  "end": 40.585
+ },
+ {
+  "word": "the",
+  "start": 40.605,
+  "end": 40.705
+ },
+ {
+  "word": "cliffs,",
+  "start": 40.725,
+  "end": 41.097
+ },
+ {
+  "word": "and",
+  "start": 41.125,
+  "end": 41.463
+ },
+ {
+  "word": "splits",
+  "start": 41.535,
+  "end": 41.785
+ },
+ {
+  "word": "open.",
+  "start": 41.805,
+  "end": 42.043
+ },
+ {
+  "word": "Gold",
+  "start": 42.365,
+  "end": 42.786
+ },
+ {
+  "word": "everywhere.",
+  "start": 42.845,
+  "end": 43.383
+ },
+ {
+  "word": "Now",
+  "start": 43.674,
+  "end": 43.724
+ },
+ {
+  "word": "the",
+  "start": 43.724,
+  "end": 43.904
+ },
+ {
+  "word": "village",
+  "start": 43.924,
+  "end": 44.264
+ },
+ {
+  "word": "has",
+  "start": 44.284,
+  "end": 44.384
+ },
+ {
+  "word": "a",
+  "start": 44.404,
+  "end": 44.544
+ },
+ {
+  "word": "brand",
+  "start": 44.564,
+  "end": 44.824
+ },
+ {
+  "word": "new",
+  "start": 44.844,
+  "end": 45.064
+ },
+ {
+  "word": "bridge,",
+  "start": 45.084,
+  "end": 45.482
+ },
+ {
+  "word": "shaped",
+  "start": 45.714,
+  "end": 45.904
+ },
+ {
+  "word": "like",
+  "start": 45.924,
+  "end": 46.024
+ },
+ {
+  "word": "a",
+  "start": 46.044,
+  "end": 46.144
+ },
+ {
+  "word": "pig.",
+  "start": 46.164,
+  "end": 46.415
+ },
+ {
+  "word": "And",
+  "start": 46.634,
+  "end": 46.684
+ },
+ {
+  "word": "the",
+  "start": 46.644,
+  "end": 46.784
+ },
+ {
+  "word": "shepherd?",
+  "start": 46.804,
+  "end": 47.297
+ },
+ {
+  "word": "He's",
+  "start": 47.484,
+  "end": 47.544
+ },
+ {
+  "word": "sharpening",
+  "start": 47.564,
+  "end": 48.064
+ },
+ {
+  "word": "his",
+  "start": 48.084,
+  "end": 48.264
+ },
+ {
+  "word": "saw.",
+  "start": 48.284,
+  "end": 48.507
+ },
+ {
+  "word": "The",
+  "start": 48.784,
+  "end": 48.834
+ },
+ {
+  "word": "king",
+  "start": 48.804,
+  "end": 49.064
+ },
+ {
+  "word": "visits",
+  "start": 49.084,
+  "end": 49.464
+ },
+ {
+  "word": "on",
+  "start": 49.484,
+  "end": 49.584
+ },
+ {
+  "word": "Friday.",
+  "start": 49.604,
+  "end": 49.98
+ }
+]

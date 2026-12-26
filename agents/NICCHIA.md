@@ -1,6 +1,16 @@
 # NICCHIA - rapporti dell'ANALISTA (il piu' nuovo in alto)
 Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19K, cibo) - Blipstory UCB4Ax6_lLQJyC5djKk-xNaA (11K, Roma antica) - AnimatedHistoryLore UCKCcSjZ6UA-bkonKyGiR6Bg (15,7K, media 415K a video) - whoopsworth UCoLUEWkmr3oPAQ6Xqz6qN2A (265) - Quiet Hero Films UCFyH_D5Gs1Gzg2BafuPB78Q (374) - Wait, That Happened? UCJv5fMpBm9RWxoVlPB3WUJg (195)
 
+**BIG list (rotazione, 2 al giorno):** @RicksClips3000 260K - @HazesClips 24,6K - @TheUntoldCapitalStory 2,9K - @AnimoAcid3D 1,8K - @zackdfilms 30M (3D, fatti strani) - curiousmotions 20K - Blipstory 11K - AnimatedHistoryLore 16K - TheStoryBehind 0,9K
+
+## 26/12 OUTLIER 2 (browser; letti titoli e views, video NON guardati)
+- Haze's Clips: "Why He Bent A Pipeline Into 1,000 Loops" 18M in 3 settimane, vicini fra 7K e 76K; "Why a glass skyscraper made the doormats smoke" 1,7M; "Why This Airport Roof Is Never Screwed Down Tight" 239K in 15 ore.
+- AnimoAcid: "A Million-Dollar Tunnel for One Gold Tooth" 4,4M, tutti i vicini fra 1K e 31K.
+- The Untold Capital: "Why He Scratched the Inside of His Own Gun" 3,8M, "Boiling Water Into His Rifle" 509K, "Sharpened His Bullets Like Pencils" 470K; da quando ripete lo schema fa 12K-500K, prima 1K-29K.
+- Zack: sotto i 3x nessuno; bene oggetti di tutti i giorni ("Airplane Bathrooms Have Ashtrays" 13M, "McDonald's As Organic Food" 13M).
+- SCHEMA che vince su 2 canali: "Why He [rovina] His Own [oggetto]". Occhio: "Drilled 2,000 Holes Into A Luxury Liner" 40K, quindi il buco nella nave da solo non basta: servono i ladri e il tappo.
+- Da rifare con stile nostro (fatti veri, da verificare e contare le copie): tubo piegato, grattacielo che brucia gli zerbini.
+
 ## 26/12 OUTLIER (vidIQ + pagina di Rick; letti titoli e numeri, video NON guardati)
 - Piccoli canali, storie di trucchi: "Why This Employee Begged His Boss for a 50% Pay Cut" 449K, 30x, 1:02 (TheStoryBehind, 879 iscritti); "He Paid a Bank $30,000 to Pull Off a $2 Million Heist" 126K, 82x, 1:02 (stesso canale); "He Bought a Cop Car for Just Two Parts" 366K, 7,7x, 0:57 (Kaboomerang TV, 1,6K); "The Cow That Gave Watered Milk" 86K, 57x, 0:58 (Curious World, 87); "Crossing a Desert on a Rowboat???" 176K, 6,1x, 1:04 (Wobble Works, 1K).
 - SCHEMA: qualcuno fa una cosa CONTRO il suo interesse o senza senso, detta con un oggetto o un numero preciso. La domanda e' "perche' mai?", la risposta e' il trucco. Durata 57-64 s.

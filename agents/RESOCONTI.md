@@ -167,3 +167,8 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 
 - whistle, versione finale (25/12 20:20), dopo l'opinione di Andrea (bug, troppo frontale): 29 inquadrature con angolo e movimento propri. Vita 6,15%, scatti 1 al minuto, luce 42,5, -14,1 LUFS, picco -1,6. Critico 7,7 (era 7,4), pubblico 7 (prima delle ultime 8 correzioni). Il riconoscitore capisce le frasi sopra gli effetti (la 20 solo in parte). Il suono non l'ha ascoltato nessuno.
 - Per la prossima volta: gli ultimi 3 secondi sono quasi fermi; la testa capovolta (fot. 1070-1110) tocca la scritta; la stanza da letto e' ancora circa meta' film: due luoghi in piu'.
+
+## 26/12, sawbridge (film muto intero)
+- CRITICO 6,0 (harbour 7,2), PUBBLICO 6,5 sui fermi. Corretti: piano detto al secondo 19, primo piano sulla trave mancante, crollo piu' vicino, carrozza del re. Non rivotati.
+- Misure: 51 s, vita 3,87%, scatti 0 al minuto.
+- Per la prossima volta: far VEDERE il verbo (il salvadanaio 'mangia' ma non ha bocca); la minaccia deve avanzare anche durante le prove sul ponte.

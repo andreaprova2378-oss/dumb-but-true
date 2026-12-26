@@ -45,16 +45,16 @@ def land():
         a = 2 * PI * k / 26; x, z = 104 * math.cos(a), 96 * math.sin(a)
         if x < 40: g.ball("leaf", (x, -10, z), R.uniform(24, 36), ["#6a9a6a", "#7aa86c", "#5a8a88"][k % 3], 16, 9, .8, .08, k)
     return g
-def deck():
+def deck(lo=-9, hi=9):
     g = Geo(); c = ["#b87a44", "#a86a3a", "#c48a50"]
     for i, z in enumerate((-.72, 0, .72)):
-        for k in range(4): a = -7.4 + 3.7 * k; wb(g, "wood", a + 1.85, -.24, z, 3.68, .24, .66, lite(c[(i + k) % 3], .05 * ((i * 3 + k) % 3)), .035, .32); [g.cyl("plain", (a + u, 0, z + v), (a + u, .02, z + v), .03, "#3a3440", n=8) for u in (.2, 3.5) for v in (-.2, .2)]
-    for x in np.arange(-7, 7.1, 1.75): g.cyl("wood", (x, -.36, -1.35), (x, -.36, 1.35), .13, "#7a4a2c", n=9); [(g.cyl("wood", (x, -.4, s * 1.2), (x, 1.02, s * 1.2), .075, "#8a5634", .06, n=8), g.ball("wood", (x, 1.03, s * 1.2), .10, "#c48a50", 8, 6)) for s in (-1, 1)]
+        for k in [k for k in range(4) if lo <= -7.4 + 3.7 * k + 1.85 <= hi]: a = -7.4 + 3.7 * k; wb(g, "wood", a + 1.85, -.24, z, 3.68, .24, .66, lite(c[(i + k) % 3], .05 * ((i * 3 + k) % 3)), .035, .32); [g.cyl("plain", (a + u, 0, z + v), (a + u, .02, z + v), .03, "#3a3440", n=8) for u in (.2, 3.5) for v in (-.2, .2)]
+    for x in [x for x in np.arange(-7, 7.1, 1.75) if lo <= x <= hi]: g.cyl("wood", (x, -.36, -1.35), (x, -.36, 1.35), .13, "#7a4a2c", n=9); [(g.cyl("wood", (x, -.4, s * 1.2), (x, 1.02, s * 1.2), .075, "#8a5634", .06, n=8), g.ball("wood", (x, 1.03, s * 1.2), .10, "#c48a50", 8, 6)) for s in (-1, 1)]
     for s in (-1, 1):
         for h in (.42, .86):
-            for x in np.arange(-7, 6.9, 1.75): tube(g, [(x, h, s * 1.2), (x + .87, h - .13, s * 1.2), (x + 1.75, h, s * 1.2)], .032, "#dcb878", 7, 4)
-        for q in (-1, 1): g.cyl("wood", (q * 6.9, -5.4, s * .9), (q * 2.4, -.4, s * .9), .15, "#7a4a2c", n=9)
-    for x, z in ((-3.4, .95), (2.2, -.95), (4.6, .9)): [g.ball("leaf", (x + .12 * k, .03, z), .09, "#7aa848", 6, 4, .5, .3, k) for k in range(4)]
+            for x in [x for x in np.arange(-7, 6.9, 1.75) if lo <= x + .87 <= hi]: tube(g, [(x, h, s * 1.2), (x + .87, h - .13, s * 1.2), (x + 1.75, h, s * 1.2)], .032, "#dcb878", 7, 4)
+        for q in [q for q in (-1, 1) if lo <= q * 4 <= hi]: g.cyl("wood", (q * 6.9, -5.4, s * .9), (q * 2.4, -.4, s * .9), .15, "#7a4a2c", n=9)
+    for x, z in [(x, z) for x, z in ((-3.4, .95), (2.2, -.95), (4.6, .9)) if lo <= x <= hi]: [g.ball("leaf", (x + .12 * k, .03, z), .09, "#7aa848", 6, 4, .5, .3, k) for k in range(4)]
     return g
 def saw():
     """blade along z from 0 to -1.15, teeth down at y 0, handle at z 0 .. .35"""
@@ -92,6 +92,6 @@ def sails():
     g.cyl("wood", (-.3, 0, 0), (.3, 0, 0), .24, "#c8483a", n=12); return g
 def loaf():
     g = Geo(); sl(g, [(-.42, .0, 0, .05, .05), (-.3, .02, 0, .15, .13), (0, .03, 0, .19, .17), (.3, .02, 0, .15, .13), (.42, 0, 0, .05, .05)], "#d8873a", 16, 4, "plain", belly=("#f0c078", .2)); [tube(g, [(x - .05, .16, -.10), (x, .205, 0), (x + .05, .16, .10)], .022, "#ffe2a8", 6, 4) for x in (-.24, -.08, .08, .24)]; return g
-M = dict(land=land, deck=deck, saw=saw, pig=pig, wheel=wheel, sails=sails, loaf=loaf)
+M = dict(land=land, deck=deck, saw=saw, pig=pig, wheel=wheel, sails=sails, loaf=loaf, deckw=lambda: deck(-9, 0), decke=lambda: deck(0, 9))
 if __name__ == "__main__":
     for n in sys.argv[1:] or M: A = M[n]().arrays(); bake(A, 14 if n == "land" else 22, 3 if n == "land" else .8, .74, skip=("bulb",)); save(A, "sb_" + n + ".bin")

@@ -65,3 +65,8 @@ Fonti: YouTube Studio di Andrea (dati fino al 25/12), video guida di WinkLore (3
 6. **Passaggi con panoramica mossa** (sfocatura di movimento) fra due luoghi, 3-4 per film.
 7. Stoffe con trama su cappello e maglia; ombra morbida sulla testa; contorno nero.
 Primo esercizio Blender: 10 secondi muti con i punti 1, 2, 3 e 6, accanto a un foglio di movewall.
+
+## Settimo riferimento (26/12, Andrea: "stile molto carino, per alcuni shorts potrebbe servirci"): MovieClipzz, bomba atomica a 30 cm
+Formato **"cosa ti succede se..."**, 117 s, 70 like dopo un giorno (stile bello, successo non provato). Tecnica da imparare: "tu" sei l'omino; un solo posto (deserto rosso, gru, cielo blu) riusato per tutto il film con oggetti nuovi; difese sempre piu' assurde (lastra, bunker, casco e guantoni); moviola "let's rewind"; oggetto ai raggi X con termometro che sale; camera al rallentatore con il numero dei fotogrammi; righello e cronometro giganti; parola chiave gialla nei sottotitoli; l'omino incontra se stesso di 1 secondo prima. Un set solo = costa meno da fare. Storie e omino sempre nostri.
+
+## Andrea sul test `sawbridge` (26/12): "molto meglio", ma vuole decidere il calendario prima di continuarlo.

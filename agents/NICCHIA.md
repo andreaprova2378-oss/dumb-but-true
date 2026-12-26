@@ -1,6 +1,13 @@
 # NICCHIA - rapporti dell'ANALISTA (il piu' nuovo in alto)
 Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19K, cibo) - Blipstory UCB4Ax6_lLQJyC5djKk-xNaA (11K, Roma antica) - AnimatedHistoryLore UCKCcSjZ6UA-bkonKyGiR6Bg (15,7K, media 415K a video) - whoopsworth UCoLUEWkmr3oPAQ6Xqz6qN2A (265) - Quiet Hero Films UCFyH_D5Gs1Gzg2BafuPB78Q (374) - Wait, That Happened? UCJv5fMpBm9RWxoVlPB3WUJg (195)
 
+## 26/12 OUTLIER (vidIQ + pagina di Rick; letti titoli e numeri, video NON guardati)
+- Piccoli canali, storie di trucchi: "Why This Employee Begged His Boss for a 50% Pay Cut" 449K, 30x, 1:02 (TheStoryBehind, 879 iscritti); "He Paid a Bank $30,000 to Pull Off a $2 Million Heist" 126K, 82x, 1:02 (stesso canale); "He Bought a Cop Car for Just Two Parts" 366K, 7,7x, 0:57 (Kaboomerang TV, 1,6K); "The Cow That Gave Watered Milk" 86K, 57x, 0:58 (Curious World, 87); "Crossing a Desert on a Rowboat???" 176K, 6,1x, 1:04 (Wobble Works, 1K).
+- SCHEMA: qualcuno fa una cosa CONTRO il suo interesse o senza senso, detta con un oggetto o un numero preciso. La domanda e' "perche' mai?", la risposta e' il trucco. Durata 57-64 s.
+- Rick (260K): ultimi 7 video, mediana 2,1M. Il nuovo "Why These Men Can't Go Outside For a Month" fa 4,7M (2,2x); armi e guerra sotto 1M ("Deadliest Sword Move" 836K, "Strangest Tree" 663K).
+- Canali seguiti: curiousmotions "Kim Jong Il Bought Ostriches" 6,1M (44x), "Satan Invented Coffee" 4,4M (15x); Blipstory "Women Problem" 3M (61x).
+- Canali nuovi da seguire: TheStoryBehind UCuRI2bH1O26ybni68kNrOww, Kaboomerang TV UCyd1aP4djUFS8WQcHYWkghw, Curious World UCAdpvtmjV60sE9DO8rsPhUA, Wobble Works UCa-V3T9L69eqphz8AIQ8mFw.
+
 ## 22/12 sera (guardati i canali col browser, crediti vidIQ finiti fino al 19/01)
 - Ricks Clips (@RicksClips3000): 254K iscritti, 152 video. I migliori: vaso dei terremoti 37M, binari 35M, lavoro in Giappone 19M, olio in tempesta 18M, idee nel dormiveglia 17M, montagne russe 16M, finestra giapponese 16M, cassieri 15M, campana 14M.
 - PIENO DI COPIONI: "They laughed at his invention" ha decine di canali nuovi tra 0 e 25K views; il vaso di Rick rifatto da altri: 1 view. Copiare le SUE storie non serve a niente.

@@ -175,3 +175,6 @@ Finiti e in scorta nello stile liscio: maple, ghost, robot, jack, rats (nuovi), 
 
 ## 26/12, sawbridge (audio e consegna)
 Andrea sul film muto: "va bene, vai di audio"; il prossimo ancora meglio, con piu' dettagli, stile e carattere come i riferimenti; le teste li' non sono sempre tonde. Misure: -14 LUFS, picco -1,5, vita 3,94%, 0 scatti. CRITICO e PUBBLICO non ripassati sul film finito (immagini gia' approvate da Andrea). Per la prossima volta: teste di forme diverse.
+
+## 26/12, studio 20 (nessun film nuovo)
+Andrea ha mandato la stessa storia del nostro `nobel` fatta da un altro canale. Per la prossima volta: applicare gli 8 punti di `miglioramento/20` e la prova dei 3-4 posti ricchi; scrivere accanto al voto quanti degli 8 ci sono.

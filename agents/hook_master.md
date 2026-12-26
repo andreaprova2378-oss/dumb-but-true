@@ -45,7 +45,8 @@ Ask Andrea (or vidIQ when there are credits) for "Viewed vs swiped away" and the
 ## Dalla sessione citta' (23/12, miglioramento/13_sessione_citta.md)
 - Il pericolo deve essere GIA' in movimento a 0,0 s e toccare quasi il protagonista entro 1,0 s. Se nei primi 12 fotogrammi (4 al secondo) 9 hanno la stessa inquadratura, bocciato.
 - Dopo il gancio non fermarsi: niente uomo che cammina e parla. La prima frase di contesto ha gia' il secondo guaio nel quadro.
-- Contare i luoghi nel copione: meno di 6 posti diversi = si riscrive.
+- Luoghi (prova dal 26/12, `miglioramento/20`; prima: minimo 6 posti): 3-4 posti ricchi, che cambiano a vista ogni 8 s circa. Stesso posto senza cambiamenti = si riscrive.
+- Veto anche se il copione non ha: minaccia che si avvicina in 3 gradini, un orologio che si vede, un tentativo ovvio che fallisce, ultima immagine = fotogramma 0 rovesciato.
 
 ## Da "The Empty Window" (23/12 sera)
 - Il gancio puo' mostrare subito la conseguenza assurda (secondo 3: tutta la folla che guarda in camera), mai il perche'.

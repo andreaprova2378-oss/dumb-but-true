@@ -42,7 +42,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
 | PROGRAMMATO 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
 | PROGRAMMATO 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
-| 2/1 ore 16:30 | [He Plugged His Own Boat With Candy](#plug) |
+| PROGRAMMATO 2/1 ore 16:30 | [He Plugged His Own Boat With Candy](#plug) |
 | 2/1 ore 17:30 | [He's Sawing the Only Bridge Into His Village](#sawbridge) |
 | USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
@@ -1162,7 +1162,7 @@ frederic tudor, ice king, ice trade, history of ice, cold drinks, weird history,
 
 <a name="plug"></a>
 
-## 2/1 ore 16:30
+## PROGRAMMATO 2/1 ore 16:30
 ### He Plugged His Own Boat With Candy
 
 <img src="img/plug.jpg" width="180">

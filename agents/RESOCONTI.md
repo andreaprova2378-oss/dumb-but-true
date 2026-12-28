@@ -178,3 +178,10 @@ Andrea sul film muto: "va bene, vai di audio"; il prossimo ancora meglio, con pi
 
 ## 26/12, studio 20 (nessun film nuovo)
 Andrea ha mandato la stessa storia del nostro `nobel` fatta da un altro canale. Per la prossima volta: applicare gli 8 punti di `miglioramento/20` e la prova dei 3-4 posti ricchi; scrivere accanto al voto quanti degli 8 ci sono.
+
+## 28/12, plug (film muto, in attesa del si' di Andrea)
+- Scelta: pescatore contro tubo piegato. HOOK MASTER 9/12 (11 stimati con il fotogramma 0 nuovo) contro 7; PUBBLICO 74% contro 48% visto stimato. Copie contate oggi nel browser: tubo circa 17 in 3 settimane; "ha bucato la sua barca" circa 10 in 4 settimane, nessuna con pirati e caramella. Gancio spostato dal buco alla CARAMELLA.
+- CRITICO sui fermi 7,1 e bocciato (scritte tagliate), poi 7,1 non bocciato sul film finito (harbour 7,2-7,3 con gli stessi occhi). PUBBLICO 6,5 sui primi fermi, NON rivotato dopo le correzioni.
+- Misure: 52,3 s, vita 3,16% (sotto 3,5), scatti 11 al minuto (sopra 8), luce 51, contrasto 21, nessun fotogramma nero. Rendering circa 11 minuti.
+- DA FARE con la voce: (1) caramella lucida e traslucida, piu' piccola, con carta strappata, cartello CANDY non coperto dal martello (fot. 95); (2) scioglimento: tre grandezze chiare, sciroppo, primo getto; (3) notte nel villaggio: camera bassa lungo la via, una luce calda forte, un terzo scuro; (4) trovare gli scatti.
+- Per la prossima volta: correzioni sempre in un file .py che stampa cosa non trova, mai `assert` a meta' (due giri di fermi buttati); collegare i comandi con && ; leggere i fogli solo dopo aver visto che lo script e' andato.

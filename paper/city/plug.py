@@ -44,6 +44,8 @@ def candy(): # ball with a white swirl, like a boiled sweet
     for i in range(a):
         t = i / (a - 1); V.append([(r * math.sin(PI * t) * math.cos(q), r * .94 * math.cos(PI * t), -r * math.sin(PI * t) * math.sin(q)) for q in np.linspace(0, 2 * PI, n + 1)]); C.append([srgb("#f0122c") + (srgb("#fff0ee") - srgb("#f0122c")) * sm((math.sin(5 * q + 7.0 * (t - .5)) - .62) / .14) * sm((min(t, 1 - t) - .03) / .05) for q in np.linspace(0, 2 * PI, n + 1)])
     grid(g, "gloss", V, np.array(C), ctr=[(0, 0, 0)] * a, wrap=True); return g
+def ends(): # the two twisted ends of the wrapper, along z
+    g = Geo(); [grid(g, "gloss", [[((.03 + .19 * u ** 1.1) * (1 + .16 * math.sin(9 * a)) * math.cos(a), (.03 + .19 * u ** 1.1) * (1 + .16 * math.sin(9 * a)) * math.sin(a), s * (.20 + .25 * u)) for a in np.linspace(0, 2 * PI, 73)] for u in np.linspace(0, 1, 9)], np.array([[srgb("#ff8c9c") if math.sin(9 * a) < -.2 else srgb("#fff6f2") for a in np.linspace(0, 2 * PI, 73)] for u in np.linspace(0, 1, 9)]), two=True) for s in (-1, 1)]; return g
 def wrap(): # the open wrapper: two fans joined by a crumpled band
     g = Geo(); f = lambda u, v: (u * .42, .05 * math.sin(v * 9) * abs(u) ** 1.2 + .03 * math.sin(u * 7 + v * 3), v * (.10 + .20 * abs(u) ** 1.4)); grid(g, "gloss", [[f(u, v) for v in np.linspace(-1, 1, 25)] for u in np.linspace(-1, 1, 21)], np.array([[srgb("#ff8a9a") if int((v + 1) * 6) % 2 else srgb("#fff4f0") for v in np.linspace(-1, 1, 25)] for u in np.linspace(-1, 1, 21)]), two=True); return g
 def ship():
@@ -101,7 +103,9 @@ def stall():
     for k in range(10): x = -1.8 + .36 * k; c = "#2a8ea0" if k % 2 else "#fff6e0"; q = [(x, 2.68, .95), (x + .36, 2.68, .95), (x + .36, 3.15, -.6), (x, 3.15, -.6)]; g.poly("plain", q, c, nv=(1, 3)); g.poly("plain", q[::-1], c); ell(g, (x + .18, 2.66, .95), (.18, .17, .02), c, 12, 7)
     return g
 def box_(): # tin of sweets
-    g = Geo(); g.cyl("plain", (0, 0, 0), (0, .42, 0), .34, "#fff2d6", n=26); [g.cyl("plain", (0, y, 0), (0, y + .05, 0), .35, "#f4c23c", n=26) for y in (0, .37)]; r = random.Random(3); [ell(g, (.24 * math.cos(a) * q, .44 + .05 * r.random(), .24 * math.sin(a) * q), .085, "#f0122c", 10, 7, "gloss") for a, q in ((r.uniform(0, 7), r.random() ** .5) for _ in range(12))]; return g
+    g = Geo(); g.cyl("plain", (0, 0, 0), (0, .42, 0), .34, "#fff2d6", n=26); [g.cyl("plain", (0, y, 0), (0, y + .05, 0), .35, "#f4c23c", n=26) for y in (0, .37)]; r = random.Random(3); [ell(g, (.24 * math.cos(a) * q, .44 + .05 * r.random(), .24 * math.sin(a) * q), .085, "#f0122c", 10, 7, "gloss") for a, q in ((r.uniform(0, 7), r.random() ** .5) for _ in range(12))]
+    for k in range(9): a = k * .7; x, y, z = .20 * math.cos(a) * (k % 3) / 2, .53 + .02 * (k % 2), .20 * math.sin(a) * (k % 3) / 2; q = k * 1.3; [g.cyl("plain", (x + o * .06 * math.cos(q), y, z + o * .06 * math.sin(q)), (x + o * .17 * math.cos(q), y + .02, z + o * .17 * math.sin(q)), .012, "#fff0ee", .062, n=9) for o in (-1, 1)]
+    return g
 def mallet(): g = Geo(); g.cyl("wood", (0, 0, 0), (.95, .0, 0), .035, "#c8904e", .045, n=9); g.cyl("wood", (.95, -.26, 0), (.95, .26, 0), .15, "#e0b070", n=16); [g.cyl("plain", (.95, y, 0), (.95, y + .06, 0), .158, "#5a6274", n=16) for y in (-.24, .18)]; return g
 def deep(): # what is under the water: only for the cutaway
     g = Geo(); r = random.Random(9); B = ["#1a5a78", "#236a86", "#2f7f96"]
@@ -153,6 +157,6 @@ def land():
     g.push(52, 7.5, -8); [g.cyl("plaster", (0, k * 2, 0), (0, k * 2 + 2, 0), 1.7 - .13 * k, "#fffaf0" if k % 2 else "#2a8ea0", 1.57 - .13 * k, n=18) for k in range(5)]; g.cyl("bulb", (0, 10.2, 0), (0, 11.6, 0), .8, "#fff0c0", n=12); g.cyl("plain", (0, 10, 0), (0, 10.2, 0), 1.4, "#3a3448", n=16); g.cyl("plain", (0, 11.6, 0), (0, 12.8, 0), 1.1, "#e8a83a", .1, n=14); g.pop()
     import os; s = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "letter.py")).read(); i = s.index("def tree("); ns = dict(globals()); exec(s[i:s.index("\ndef ", i + 5)], ns); [ns["tree"](g, x, z, q, H(x, z), ("#5f9a4e", "#86b554", "#4c8a5c"), 6) for x, z, q in ((-28, 14, 1.4), (-19.8, 21, 1.5), (2.4, 20, 1.5), (9.8, 21, 1.4), (23.6, 15, 1.4), (-6, 32, 1.8), (8, 33, 1.9), (28, 18, 1.6), (-31, 20, 1.7))]
     return g
-M = dict(land=land, boat=lambda: boatx(False), cut=lambda: boatx(True), candy=candy, wrap=wrap, ship=ship, chest=chest, tub=tub, foam=foam, lock=lock, chain=chain, post=post, key=key, cup=cup, hide=hide, stall=stall, box=box_, mallet=mallet, deep=deep)
+M = dict(land=land, boat=lambda: boatx(False), cut=lambda: boatx(True), candy=candy, ends=ends, wrap=wrap, ship=ship, chest=chest, tub=tub, foam=foam, lock=lock, chain=chain, post=post, key=key, cup=cup, hide=hide, stall=stall, box=box_, mallet=mallet, deep=deep)
 if __name__ == "__main__":
-    for n in sys.argv[1:] or M: R.seed(5); A = M[n]().arrays(); bake(A, 14 if n in ("land", "ship", "cup") else 22, 1.6 if n in ("land", "ship") else .5, .35 if n in ("candy", "wrap", "foam", "deep") else .72, skip=("bulb",)); save(A, "pl_" + n + ".bin")
+    for n in sys.argv[1:] or M: R.seed(5); A = M[n]().arrays(); bake(A, 14 if n in ("land", "ship", "cup") else 22, 1.6 if n in ("land", "ship") else .5, .35 if n in ("candy", "ends", "wrap", "foam", "deep") else .72, skip=("bulb",)); save(A, "pl_" + n + ".bin")

@@ -1,1 +1,852 @@
-[{"word": "This", "start": 0.02, "end": 0.202}, {"word": "fisherman", "start": 0.222, "end": 0.753}, {"word": "is", "start": 0.773, "end": 0.944}, {"word": "plugging", "start": 0.964, "end": 1.329}, {"word": "a", "start": 1.349, "end": 1.514}, {"word": "hole", "start": 1.534, "end": 1.717}, {"word": "in", "start": 1.737, "end": 1.908}, {"word": "his", "start": 1.928, "end": 2.105}, {"word": "own", "start": 2.125, "end": 2.302}, {"word": "boat", "start": 2.322, "end": 2.504}, {"word": "with", "start": 2.524, "end": 2.706}, {"word": "candy.", "start": 2.726, "end": 3.08}, {"word": "And", "start": 3.38, "end": 3.557}, {"word": "the", "start": 3.577, "end": 3.754}, {"word": "pirates", "start": 3.774, "end": 4.293}, {"word": "are", "start": 4.313, "end": 4.49}, {"word": "already", "start": 4.51, "end": 5.029}, {"word": "on", "start": 5.049, "end": 5.22}, {"word": "their", "start": 5.24, "end": 5.428}, {"word": "way.", "start": 5.448, "end": 5.631}, {"word": "Every", "start": 5.931, "end": 6.439}, {"word": "night,", "start": 6.459, "end": 6.652}, {"word": "they", "start": 6.792, "end": 6.975}, {"word": "rob", "start": 6.995, "end": 7.171}, {"word": "his", "start": 7.191, "end": 7.368}, {"word": "village,", "start": 7.388, "end": 7.753}, {"word": "and", "start": 7.893, "end": 8.07}, {"word": "steal", "start": 8.09, "end": 8.278}, {"word": "a", "start": 8.298, "end": 8.463}, {"word": "boat", "start": 8.483, "end": 8.666}, {"word": "to", "start": 8.686, "end": 8.857}, {"word": "carry", "start": 8.877, "end": 9.225}, {"word": "the", "start": 9.245, "end": 9.422}, {"word": "loot.", "start": 9.442, "end": 9.63}, {"word": "He", "start": 9.93, "end": 10.101}, {"word": "tried", "start": 10.121, "end": 10.309}, {"word": "a", "start": 10.329, "end": 10.495}, {"word": "lock.", "start": 10.515, "end": 10.703}, {"word": "They", "start": 11.003, "end": 11.185}, {"word": "stole", "start": 11.205, "end": 11.393}, {"word": "the", "start": 11.413, "end": 11.59}, {"word": "boat,", "start": 11.61, "end": 11.798}, {"word": "and", "start": 11.938, "end": 12.115}, {"word": "the", "start": 12.135, "end": 12.311}, {"word": "lock.", "start": 12.331, "end": 12.52}, {"word": "So", "start": 12.82, "end": 12.991}, {"word": "tonight", "start": 13.011, "end": 13.37}, {"word": "he", "start": 13.39, "end": 13.561}, {"word": "leaves", "start": 13.581, "end": 13.935}, {"word": "this", "start": 13.955, "end": 14.137}, {"word": "one", "start": 14.157, "end": 14.334}, {"word": "on", "start": 14.354, "end": 14.525}, {"word": "dry", "start": 14.545, "end": 14.722}, {"word": "sand,", "start": 14.742, "end": 14.93}, {"word": "ties", "start": 15.07, "end": 15.252}, {"word": "a", "start": 15.272, "end": 15.438}, {"word": "long", "start": 15.458, "end": 15.64}, {"word": "rope", "start": 15.66, "end": 15.843}, {"word": "underneath,", "start": 15.863, "end": 16.404}, {"word": "and", "start": 16.544, "end": 16.721}, {"word": "hides.", "start": 16.741, "end": 17.095}, {"word": "Midnight.", "start": 17.395, "end": 17.765}, {"word": "They", "start": 18.065, "end": 18.248}, {"word": "load", "start": 18.268, "end": 18.45}, {"word": "everything.", "start": 18.47, "end": 19.172}, {"word": "The", "start": 19.472, "end": 19.648}, {"word": "gold,", "start": 19.668, "end": 19.856}, {"word": "the", "start": 19.996, "end": 20.173}, {"word": "church", "start": 20.193, "end": 20.387}, {"word": "bell,", "start": 20.407, "end": 20.595}, {"word": "even", "start": 20.735, "end": 21.077}, {"word": "the", "start": 21.097, "end": 21.274}, {"word": "mayor's", "start": 21.294, "end": 21.493}, {"word": "bathtub.", "start": 21.513, "end": 21.878}, {"word": "The", "start": 22.178, "end": 22.355}, {"word": "captain", "start": 22.375, "end": 22.734}, {"word": "stops.", "start": 22.754, "end": 22.948}, {"word": "He", "start": 23.248, "end": 23.419}, {"word": "sniffs.", "start": 23.439, "end": 23.638}, {"word": "\"Strawberry,\"", "start": 23.938, "end": 24.491}, {"word": "he", "start": 24.511, "end": 24.682}, {"word": "says,", "start": 24.702, "end": 24.89}, {"word": "and", "start": 25.03, "end": 25.207}, {"word": "sits", "start": 25.227, "end": 25.409}, {"word": "right", "start": 25.429, "end": 25.617}, {"word": "on", "start": 25.637, "end": 25.809}, {"word": "the", "start": 25.829, "end": 26.005}, {"word": "candy.", "start": 26.025, "end": 26.379}, {"word": "Off", "start": 26.679, "end": 26.856}, {"word": "they", "start": 26.876, "end": 27.058}, {"word": "go.", "start": 27.078, "end": 27.255}, {"word": "But", "start": 27.555, "end": 27.732}, {"word": "the", "start": 27.752, "end": 27.929}, {"word": "sea", "start": 27.949, "end": 28.125}, {"word": "is", "start": 28.145, "end": 28.317}, {"word": "just", "start": 28.337, "end": 28.519}, {"word": "a", "start": 28.539, "end": 28.705}, {"word": "very", "start": 28.725, "end": 29.067}, {"word": "big", "start": 29.087, "end": 29.264}, {"word": "cup", "start": 29.284, "end": 29.461}, {"word": "of", "start": 29.481, "end": 29.652}, {"word": "tea.", "start": 29.672, "end": 29.854}, {"word": "And", "start": 30.154, "end": 30.331}, {"word": "candy", "start": 30.351, "end": 30.699}, {"word": "in", "start": 30.719, "end": 30.89}, {"word": "tea", "start": 30.91, "end": 31.087}, {"word": "doesn't", "start": 31.107, "end": 31.306}, {"word": "last.", "start": 31.326, "end": 31.514}, {"word": "It", "start": 31.814, "end": 31.986}, {"word": "gets", "start": 32.006, "end": 32.188}, {"word": "thin.", "start": 32.208, "end": 32.396}, {"word": "It", "start": 32.696, "end": 32.867}, {"word": "gets", "start": 32.887, "end": 33.07}, {"word": "thinner.", "start": 33.09, "end": 33.454}, {"word": "Pop.", "start": 33.754, "end": 33.937}, {"word": "They", "start": 34.237, "end": 34.419}, {"word": "bail", "start": 34.439, "end": 34.622}, {"word": "with", "start": 34.642, "end": 34.824}, {"word": "their", "start": 34.844, "end": 35.032}, {"word": "hats.", "start": 35.052, "end": 35.24}, {"word": "The", "start": 35.54, "end": 35.717}, {"word": "captain", "start": 35.737, "end": 36.096}, {"word": "bails", "start": 36.116, "end": 36.304}, {"word": "with", "start": 36.324, "end": 36.506}, {"word": "the", "start": 36.526, "end": 36.703}, {"word": "bathtub.", "start": 36.723, "end": 37.088}, {"word": "Down", "start": 37.388, "end": 37.57}, {"word": "goes", "start": 37.59, "end": 37.773}, {"word": "the", "start": 37.793, "end": 37.97}, {"word": "boat,", "start": 37.99, "end": 38.178}, {"word": "and", "start": 38.318, "end": 38.494}, {"word": "the", "start": 38.514, "end": 38.691}, {"word": "pirates", "start": 38.711, "end": 39.23}, {"word": "swim.", "start": 39.25, "end": 39.439}, {"word": "At", "start": 39.739, "end": 39.91}, {"word": "sunrise,", "start": 39.93, "end": 40.295}, {"word": "the", "start": 40.435, "end": 40.611}, {"word": "fisherman", "start": 40.631, "end": 41.162}, {"word": "pulls", "start": 41.182, "end": 41.37}, {"word": "his", "start": 41.39, "end": 41.567}, {"word": "rope,", "start": 41.587, "end": 41.775}, {"word": "and", "start": 41.915, "end": 42.091}, {"word": "up", "start": 42.111, "end": 42.283}, {"word": "comes", "start": 42.303, "end": 42.651}, {"word": "everything.", "start": 42.671, "end": 43.372}, {"word": "Now", "start": 43.672, "end": 43.849}, {"word": "the", "start": 43.869, "end": 44.046}, {"word": "village", "start": 44.066, "end": 44.425}, {"word": "hides", "start": 44.445, "end": 44.793}, {"word": "its", "start": 44.813, "end": 44.99}, {"word": "boats,", "start": 45.01, "end": 45.203}, {"word": "so", "start": 45.343, "end": 45.515}, {"word": "the", "start": 45.535, "end": 45.711}, {"word": "pirates", "start": 45.731, "end": 46.251}, {"word": "have", "start": 46.271, "end": 46.453}, {"word": "to", "start": 46.473, "end": 46.644}, {"word": "buy", "start": 46.664, "end": 46.841}, {"word": "one,", "start": 46.861, "end": 47.043}, {"word": "from", "start": 47.183, "end": 47.366}, {"word": "a", "start": 47.386, "end": 47.551}, {"word": "very", "start": 47.571, "end": 47.914}, {"word": "nice", "start": 47.934, "end": 48.116}, {"word": "old", "start": 48.136, "end": 48.313}, {"word": "man.", "start": 48.333, "end": 48.516}, {"word": "Strange,", "start": 48.816, "end": 49.02}, {"word": "though.", "start": 49.16, "end": 49.36}, {"word": "It", "start": 49.66, "end": 49.831}, {"word": "smells", "start": 49.851, "end": 50.044}, {"word": "like", "start": 50.064, "end": 50.247}, {"word": "strawberry.", "start": 50.267, "end": 50.808}]
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.14
+ },
+ {
+  "word": "fisherman",
+  "start": 0.16,
+  "end": 0.66
+ },
+ {
+  "word": "is",
+  "start": 0.68,
+  "end": 0.854
+ },
+ {
+  "word": "plugging",
+  "start": 0.96,
+  "end": 1.14
+ },
+ {
+  "word": "a",
+  "start": 1.16,
+  "end": 1.26
+ },
+ {
+  "word": "hole",
+  "start": 1.28,
+  "end": 1.5
+ },
+ {
+  "word": "in",
+  "start": 1.52,
+  "end": 1.62
+ },
+ {
+  "word": "his",
+  "start": 1.64,
+  "end": 1.82
+ },
+ {
+  "word": "own",
+  "start": 1.84,
+  "end": 2.06
+ },
+ {
+  "word": "boat",
+  "start": 2.08,
+  "end": 2.3
+ },
+ {
+  "word": "with",
+  "start": 2.32,
+  "end": 2.505
+ },
+ {
+  "word": "candy.",
+  "start": 2.63,
+  "end": 2.925
+ },
+ {
+  "word": "And",
+  "start": 3.0,
+  "end": 3.1
+ },
+ {
+  "word": "the",
+  "start": 3.12,
+  "end": 3.26
+ },
+ {
+  "word": "pirates",
+  "start": 3.28,
+  "end": 3.74
+ },
+ {
+  "word": "are",
+  "start": 3.76,
+  "end": 3.86
+ },
+ {
+  "word": "already",
+  "start": 3.88,
+  "end": 4.34
+ },
+ {
+  "word": "on",
+  "start": 4.36,
+  "end": 4.46
+ },
+ {
+  "word": "their",
+  "start": 4.48,
+  "end": 4.7
+ },
+ {
+  "word": "way.",
+  "start": 4.72,
+  "end": 4.898
+ },
+ {
+  "word": "Every",
+  "start": 5.15,
+  "end": 5.38
+ },
+ {
+  "word": "night,",
+  "start": 5.4,
+  "end": 5.725
+ },
+ {
+  "word": "they",
+  "start": 5.9,
+  "end": 5.95
+ },
+ {
+  "word": "rob",
+  "start": 5.96,
+  "end": 6.3
+ },
+ {
+  "word": "his",
+  "start": 6.32,
+  "end": 6.46
+ },
+ {
+  "word": "village,",
+  "start": 6.48,
+  "end": 6.895
+ },
+ {
+  "word": "and",
+  "start": 6.98,
+  "end": 7.03
+ },
+ {
+  "word": "steal",
+  "start": 7.04,
+  "end": 7.3
+ },
+ {
+  "word": "a",
+  "start": 7.32,
+  "end": 7.42
+ },
+ {
+  "word": "boat",
+  "start": 7.44,
+  "end": 7.66
+ },
+ {
+  "word": "to",
+  "start": 7.68,
+  "end": 7.82
+ },
+ {
+  "word": "carry",
+  "start": 7.84,
+  "end": 8.06
+ },
+ {
+  "word": "the",
+  "start": 8.08,
+  "end": 8.26
+ },
+ {
+  "word": "loot.",
+  "start": 8.28,
+  "end": 8.414
+ },
+ {
+  "word": "He",
+  "start": 8.7,
+  "end": 8.75
+ },
+ {
+  "word": "tried",
+  "start": 8.72,
+  "end": 8.96
+ },
+ {
+  "word": "a",
+  "start": 8.98,
+  "end": 9.1
+ },
+ {
+  "word": "lock.",
+  "start": 9.12,
+  "end": 9.354
+ },
+ {
+  "word": "They",
+  "start": 9.71,
+  "end": 9.76
+ },
+ {
+  "word": "stole",
+  "start": 9.76,
+  "end": 10.06
+ },
+ {
+  "word": "the",
+  "start": 10.08,
+  "end": 10.22
+ },
+ {
+  "word": "boat,",
+  "start": 10.24,
+  "end": 10.537
+ },
+ {
+  "word": "and",
+  "start": 10.81,
+  "end": 10.94
+ },
+ {
+  "word": "the",
+  "start": 10.96,
+  "end": 11.122
+ },
+ {
+  "word": "lock.",
+  "start": 11.2,
+  "end": 11.362
+ },
+ {
+  "word": "So",
+  "start": 11.383,
+  "end": 11.583
+ },
+ {
+  "word": "tonight",
+  "start": 11.694,
+  "end": 12.083
+ },
+ {
+  "word": "he",
+  "start": 12.103,
+  "end": 12.243
+ },
+ {
+  "word": "leaves",
+  "start": 12.263,
+  "end": 12.563
+ },
+ {
+  "word": "this",
+  "start": 12.583,
+  "end": 12.723
+ },
+ {
+  "word": "one",
+  "start": 12.743,
+  "end": 12.923
+ },
+ {
+  "word": "on",
+  "start": 12.943,
+  "end": 13.123
+ },
+ {
+  "word": "dry",
+  "start": 13.143,
+  "end": 13.443
+ },
+ {
+  "word": "sand,",
+  "start": 13.463,
+  "end": 13.805
+ },
+ {
+  "word": "ties",
+  "start": 14.073,
+  "end": 14.203
+ },
+ {
+  "word": "a",
+  "start": 14.223,
+  "end": 14.363
+ },
+ {
+  "word": "long",
+  "start": 14.383,
+  "end": 14.643
+ },
+ {
+  "word": "rope",
+  "start": 14.663,
+  "end": 14.923
+ },
+ {
+  "word": "underneath,",
+  "start": 14.943,
+  "end": 15.402
+ },
+ {
+  "word": "and",
+  "start": 15.583,
+  "end": 15.683
+ },
+ {
+  "word": "hides.",
+  "start": 15.703,
+  "end": 16.185
+ },
+ {
+  "word": "Midnight.",
+  "start": 16.383,
+  "end": 16.72
+ },
+ {
+  "word": "They",
+  "start": 17.048,
+  "end": 17.098
+ },
+ {
+  "word": "load",
+  "start": 17.078,
+  "end": 17.527
+ },
+ {
+  "word": "everything.",
+  "start": 17.558,
+  "end": 18.047
+ },
+ {
+  "word": "The",
+  "start": 18.268,
+  "end": 18.338
+ },
+ {
+  "word": "gold,",
+  "start": 18.358,
+  "end": 18.738
+ },
+ {
+  "word": "the",
+  "start": 18.758,
+  "end": 18.876
+ },
+ {
+  "word": "church",
+  "start": 19.038,
+  "end": 19.298
+ },
+ {
+  "word": "bell,",
+  "start": 19.318,
+  "end": 19.649
+ },
+ {
+  "word": "even",
+  "start": 19.838,
+  "end": 19.938
+ },
+ {
+  "word": "the",
+  "start": 19.958,
+  "end": 20.098
+ },
+ {
+  "word": "mayor's",
+  "start": 20.118,
+  "end": 20.498
+ },
+ {
+  "word": "bathtub.",
+  "start": 20.518,
+  "end": 20.974
+ },
+ {
+  "word": "The",
+  "start": 21.188,
+  "end": 21.238
+ },
+ {
+  "word": "captain",
+  "start": 21.198,
+  "end": 21.538
+ },
+ {
+  "word": "stops.",
+  "start": 21.558,
+  "end": 22.064
+ },
+ {
+  "word": "He",
+  "start": 22.288,
+  "end": 22.338
+ },
+ {
+  "word": "sniffs.",
+  "start": 22.318,
+  "end": 22.856
+ },
+ {
+  "word": "\"Strawberry,\"",
+  "start": 23.098,
+  "end": 23.594
+ },
+ {
+  "word": "he",
+  "start": 23.878,
+  "end": 23.978
+ },
+ {
+  "word": "says,",
+  "start": 23.998,
+  "end": 24.355
+ },
+ {
+  "word": "and",
+  "start": 24.598,
+  "end": 24.648
+ },
+ {
+  "word": "sits",
+  "start": 24.638,
+  "end": 24.978
+ },
+ {
+  "word": "right",
+  "start": 24.998,
+  "end": 25.258
+ },
+ {
+  "word": "on",
+  "start": 25.278,
+  "end": 25.338
+ },
+ {
+  "word": "the",
+  "start": 25.358,
+  "end": 25.498
+ },
+ {
+  "word": "candy.",
+  "start": 25.518,
+  "end": 25.731
+ },
+ {
+  "word": "Off",
+  "start": 26.018,
+  "end": 26.178
+ },
+ {
+  "word": "they",
+  "start": 26.198,
+  "end": 26.418
+ },
+ {
+  "word": "go.",
+  "start": 26.438,
+  "end": 26.587
+ },
+ {
+  "word": "But",
+  "start": 26.607,
+  "end": 26.698
+ },
+ {
+  "word": "the",
+  "start": 26.887,
+  "end": 27.067
+ },
+ {
+  "word": "sea",
+  "start": 27.087,
+  "end": 27.307
+ },
+ {
+  "word": "is",
+  "start": 27.327,
+  "end": 27.507
+ },
+ {
+  "word": "just",
+  "start": 27.527,
+  "end": 27.747
+ },
+ {
+  "word": "a",
+  "start": 27.767,
+  "end": 27.907
+ },
+ {
+  "word": "very",
+  "start": 27.927,
+  "end": 28.227
+ },
+ {
+  "word": "big",
+  "start": 28.247,
+  "end": 28.507
+ },
+ {
+  "word": "cup",
+  "start": 28.527,
+  "end": 28.747
+ },
+ {
+  "word": "of",
+  "start": 28.767,
+  "end": 28.867
+ },
+ {
+  "word": "tea.",
+  "start": 28.887,
+  "end": 29.134
+ },
+ {
+  "word": "And",
+  "start": 29.417,
+  "end": 29.507
+ },
+ {
+  "word": "candy",
+  "start": 29.527,
+  "end": 29.838
+ },
+ {
+  "word": "in",
+  "start": 29.858,
+  "end": 30.027
+ },
+ {
+  "word": "tea",
+  "start": 30.047,
+  "end": 30.307
+ },
+ {
+  "word": "doesn't",
+  "start": 30.327,
+  "end": 30.787
+ },
+ {
+  "word": "last.",
+  "start": 30.807,
+  "end": 31.109
+ },
+ {
+  "word": "It",
+  "start": 31.207,
+  "end": 31.307
+ },
+ {
+  "word": "gets",
+  "start": 31.327,
+  "end": 31.627
+ },
+ {
+  "word": "thin.",
+  "start": 31.647,
+  "end": 31.935
+ },
+ {
+  "word": "It",
+  "start": 32.007,
+  "end": 32.147
+ },
+ {
+  "word": "gets",
+  "start": 32.167,
+  "end": 32.503
+ },
+ {
+  "word": "thinner.",
+  "start": 32.577,
+  "end": 32.822
+ },
+ {
+  "word": "Pop.",
+  "start": 33.077,
+  "end": 33.264
+ },
+ {
+  "word": "They",
+  "start": 33.673,
+  "end": 33.753
+ },
+ {
+  "word": "bail",
+  "start": 33.773,
+  "end": 34.113
+ },
+ {
+  "word": "with",
+  "start": 34.133,
+  "end": 34.233
+ },
+ {
+  "word": "their",
+  "start": 34.253,
+  "end": 34.433
+ },
+ {
+  "word": "hats.",
+  "start": 34.453,
+  "end": 34.793
+ },
+ {
+  "word": "The",
+  "start": 34.813,
+  "end": 34.863
+ },
+ {
+  "word": "captain",
+  "start": 35.013,
+  "end": 35.433
+ },
+ {
+  "word": "bails",
+  "start": 35.453,
+  "end": 35.753
+ },
+ {
+  "word": "with",
+  "start": 35.773,
+  "end": 35.833
+ },
+ {
+  "word": "the",
+  "start": 35.853,
+  "end": 35.953
+ },
+ {
+  "word": "bathtub.",
+  "start": 35.973,
+  "end": 36.409
+ },
+ {
+  "word": "Down",
+  "start": 36.673,
+  "end": 36.833
+ },
+ {
+  "word": "goes",
+  "start": 36.853,
+  "end": 37.113
+ },
+ {
+  "word": "the",
+  "start": 37.133,
+  "end": 37.233
+ },
+ {
+  "word": "boat,",
+  "start": 37.253,
+  "end": 37.503
+ },
+ {
+  "word": "and",
+  "start": 37.533,
+  "end": 37.673
+ },
+ {
+  "word": "the",
+  "start": 37.693,
+  "end": 37.87
+ },
+ {
+  "word": "pirates",
+  "start": 37.963,
+  "end": 38.244
+ },
+ {
+  "word": "swim.",
+  "start": 38.293,
+  "end": 38.519
+ },
+ {
+  "word": "At",
+  "start": 38.733,
+  "end": 38.793
+ },
+ {
+  "word": "sunrise,",
+  "start": 38.813,
+  "end": 39.433
+ },
+ {
+  "word": "the",
+  "start": 39.453,
+  "end": 39.503
+ },
+ {
+  "word": "fisherman",
+  "start": 39.613,
+  "end": 40.073
+ },
+ {
+  "word": "pulls",
+  "start": 40.093,
+  "end": 40.393
+ },
+ {
+  "word": "his",
+  "start": 40.413,
+  "end": 40.593
+ },
+ {
+  "word": "rope,",
+  "start": 40.613,
+  "end": 40.872
+ },
+ {
+  "word": "and",
+  "start": 40.993,
+  "end": 41.113
+ },
+ {
+  "word": "up",
+  "start": 41.133,
+  "end": 41.353
+ },
+ {
+  "word": "comes",
+  "start": 41.373,
+  "end": 41.707
+ },
+ {
+  "word": "everything.",
+  "start": 41.733,
+  "end": 42.186
+ },
+ {
+  "word": "Now",
+  "start": 42.396,
+  "end": 42.446
+ },
+ {
+  "word": "the",
+  "start": 42.436,
+  "end": 42.656
+ },
+ {
+  "word": "village",
+  "start": 42.676,
+  "end": 43.096
+ },
+ {
+  "word": "hides",
+  "start": 43.116,
+  "end": 43.376
+ },
+ {
+  "word": "its",
+  "start": 43.396,
+  "end": 43.57
+ },
+ {
+  "word": "boats,",
+  "start": 43.636,
+  "end": 43.936
+ },
+ {
+  "word": "so",
+  "start": 43.956,
+  "end": 44.006
+ },
+ {
+  "word": "the",
+  "start": 44.116,
+  "end": 44.216
+ },
+ {
+  "word": "pirates",
+  "start": 44.236,
+  "end": 44.616
+ },
+ {
+  "word": "have",
+  "start": 44.636,
+  "end": 44.776
+ },
+ {
+  "word": "to",
+  "start": 44.796,
+  "end": 44.896
+ },
+ {
+  "word": "buy",
+  "start": 44.916,
+  "end": 45.176
+ },
+ {
+  "word": "one,",
+  "start": 45.196,
+  "end": 45.331
+ },
+ {
+  "word": "from",
+  "start": 45.626,
+  "end": 45.676
+ },
+ {
+  "word": "a",
+  "start": 45.676,
+  "end": 45.816
+ },
+ {
+  "word": "very",
+  "start": 45.836,
+  "end": 46.096
+ },
+ {
+  "word": "nice",
+  "start": 46.116,
+  "end": 46.456
+ },
+ {
+  "word": "old",
+  "start": 46.476,
+  "end": 46.696
+ },
+ {
+  "word": "man.",
+  "start": 46.716,
+  "end": 47.243
+ },
+ {
+  "word": "Strange,",
+  "start": 47.296,
+  "end": 47.576
+ },
+ {
+  "word": "though.",
+  "start": 47.596,
+  "end": 47.849
+ },
+ {
+  "word": "It",
+  "start": 47.916,
+  "end": 48.056
+ },
+ {
+  "word": "smells",
+  "start": 48.076,
+  "end": 48.496
+ },
+ {
+  "word": "like",
+  "start": 48.516,
+  "end": 48.656
+ },
+ {
+  "word": "strawberry.",
+  "start": 48.676,
+  "end": 49.199
+ }
+]

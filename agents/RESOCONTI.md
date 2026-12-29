@@ -193,3 +193,10 @@ Andrea ha mandato la stessa storia del nostro `nobel` fatta da un altro canale. 
 - Il riconoscitore non capiva tre frasi sotto la musica, anche l'ultima battuta: abbassati musica ed effetti li'. Nuovo `agents/orecchio.py`.
 - Difetti rimasti: sabbia vuota in basso nelle scene di notte; la vasca copre il capitano quando svuota; vita bassa.
 - Per la prossima volta: (1) camminata nuova PRIMA di scrivere il film; (2) vita sopra 3,5%; (3) orecchio.py prima del rendering; (4) guardare il culmine a tutto schermo gia' sui fermi.
+
+## 29/12, tre film insieme: nine, glue, test20
+- Andrea ha chiesto 3 film finiti con la voce subito e programmati, senza passare dal muto. Fatto: 3/1, 4/1, 5/1 ore 16:30.
+- Misure: nine 50,2 s, vita 1,65%, scatti 11, luce 38; glue 47,3 s, vita 2,1%, scatti 14, luce 42; test20 45,8 s, vita 3,7%, scatti 10, luce 39. Tutti -14 LUFS, picco -1,6, nessun nero. Vita sotto 3,5 in nine e glue: e' il difetto piu' grosso.
+- PUBBLICO: nine si perde verso 18 s (le quattro porte, stesso corridoio); test20 verso 9 s (specchio, sedile, cintura = tre inquadrature simili).
+- orecchio.py dice "NOTHING" sui pezzi lunghi anche con musica bassa: riprovare UNA frase alla volta prima di abbassare tutto.
+- Per la prossima volta: (1) in ogni inquadratura una cosa che si muove davvero, non solo la camera (vita sopra 3,5); (2) mai tre inquadrature simili di fila; (3) terreno vuoto in basso negli esterni di glue: erba e sassi vicino alla camera; (4) contare i dati dei tre il giorno dopo: quale gancio tiene.

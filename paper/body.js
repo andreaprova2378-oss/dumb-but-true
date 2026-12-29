@@ -14,6 +14,15 @@ export const mix = (a, b, k) => { const r = {}; for (const n of new Set([...Obje
 export const play = (t, K, d = 0.16) => { let i = 0; while (i < K.length - 1 && t >= K[i + 1][0]) i++; if (!i) return K[0][1]; const x = clamp((t - K[i][0]) / (K[i][2] ?? d)), c = 1.4; return x >= 1 ? K[i][1] : mix(K[i - 1][1], K[i][1], 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2); };
 /** running / striding legs. ph = phase (metres * 4.2 or t * 11), d = 1 to screen right, -1 left, k = size of the step */
 export const run = (ph, d = 1, k = 1) => { const f = (a) => [Math.round(d * 95 * k * sin(a) / 3) * 3, Math.round(max(0, 70 * k * cos(a)) / 3) * 3]; return { feet: [f(ph), f(ph + PI)], knee: d }; };
+/** the walk of 29/12: feet stay planted (stride matched to the ground), body goes up and down, arms opposite to the legs.
+ * dist = metres walked since the start of the shot (hold it to stop), d = 1 to screen right, -1 left. o: size of the actor, run 0/1, k = length of the step, arms: false leaves them free */
+export const walk = (dist, d = 1, { size = 2, run = 0, k = 1, arms = true, lean } = {}) => {
+  const A = (run ? 128 : 92) * k, duty = run ? 0.4 : 0.6, p = dist / (2 * A / 1000 * size / duty), fr = (x) => x - Math.floor(x), r3 = (x) => Math.round(x / 3) * 3;
+  const foot = (q) => { if (q < duty) { const v = q / duty; return [r3(d * A * (1 - 2 * v)), r3(v > 0.8 ? (v - 0.8) * (run ? 110 : 60) : 0)]; } const v = (q - duty) / (1 - duty); return [r3(d * A * (2 * smooth(v) - 1)), r3((run ? 118 : 50) * sin(PI * v ** 0.75) + (run ? 22 : 12) * (1 - v))]; };
+  const c = cos(2 * PI * p), sw = run ? 0.85 : 0.42, b = cos(4 * PI * (p - (run ? 0.2 : 0.04)));
+  return { feet: [foot(fr(p)), foot(fr(p + 0.5))], knee: d, squat: run ? 0.20 + 0.13 * b : 0.11 + 0.07 * b, lean: lean ?? d * (run ? 0.17 : 0.05), tilt: -d * 0.02 + 0.025 * c, ...(arms ? { armL: d * sw * c, armR: d * sw * c, foreL: run ? -d * 1.25 : -d * 0.3, foreR: run ? d * 1.25 : d * 0.3 } : {}) }; };
+/** the same walk seen from the front or the back: feet lift one at a time, weight goes from side to side */
+export const walkF = (dist, { size = 2, run = 0, arms = true } = {}) => { const p = dist / (0.62 * size / 2 * (run ? 1.7 : 1)), s = sin(2 * PI * p), h = run ? 85 : 42, up = (x) => Math.round(max(0, x) * h / 3) * 3; return { feet: [[6, up(s)], [-6, up(-s)]], squat: 0.10 + 0.05 * abs(s), lean: 0.045 * s, tilt: -0.03 * s, ...(arms ? { armL: 0.22 + 0.10 * s, armR: 0.22 - 0.10 * s, foreL: run ? 1.0 : 0.15, foreR: run ? 1.0 : 0.15 } : {}) }; };
 /** limbo: bends backwards under something, d = where the head goes */
 export const limbo = (d, k = 1) => ({ lean: d * 0.95 * k, squat: 0.55 * k, feet: [[-20 - 40 * k, 0], [20 + 40 * k, 0]], tilt: -d * 0.25 * k, armL: 0.18 + 1.1 * k, armR: 0.18 + 1.1 * k, foreL: 0.4 * k, foreR: 0.4 * k });
 /** duck: a deep crouch, hands on the head */

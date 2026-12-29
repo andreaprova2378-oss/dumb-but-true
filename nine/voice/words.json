@@ -1,0 +1,797 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.248
+ },
+ {
+  "word": "bellboy",
+  "start": 0.268,
+  "end": 0.62
+ },
+ {
+  "word": "is",
+  "start": 0.64,
+  "end": 0.78
+ },
+ {
+  "word": "turning",
+  "start": 0.8,
+  "end": 1.06
+ },
+ {
+  "word": "room",
+  "start": 1.08,
+  "end": 1.34
+ },
+ {
+  "word": "six",
+  "start": 1.36,
+  "end": 1.66
+ },
+ {
+  "word": "into",
+  "start": 1.68,
+  "end": 1.9
+ },
+ {
+  "word": "room",
+  "start": 1.92,
+  "end": 2.18
+ },
+ {
+  "word": "nine.",
+  "start": 2.2,
+  "end": 2.399
+ },
+ {
+  "word": "And",
+  "start": 2.74,
+  "end": 2.79
+ },
+ {
+  "word": "three",
+  "start": 2.8,
+  "end": 3.18
+ },
+ {
+  "word": "very",
+  "start": 3.2,
+  "end": 3.5
+ },
+ {
+  "word": "bad",
+  "start": 3.52,
+  "end": 3.82
+ },
+ {
+  "word": "men",
+  "start": 3.84,
+  "end": 4.02
+ },
+ {
+  "word": "are",
+  "start": 4.04,
+  "end": 4.18
+ },
+ {
+  "word": "already",
+  "start": 4.2,
+  "end": 4.62
+ },
+ {
+  "word": "in",
+  "start": 4.64,
+  "end": 4.7
+ },
+ {
+  "word": "the",
+  "start": 4.72,
+  "end": 4.82
+ },
+ {
+  "word": "elevator.",
+  "start": 4.84,
+  "end": 5.249
+ },
+ {
+  "word": "They",
+  "start": 5.55,
+  "end": 5.6
+ },
+ {
+  "word": "want",
+  "start": 5.6,
+  "end": 5.74
+ },
+ {
+  "word": "the",
+  "start": 5.76,
+  "end": 5.9
+ },
+ {
+  "word": "old",
+  "start": 5.92,
+  "end": 6.1
+ },
+ {
+  "word": "lady",
+  "start": 6.12,
+  "end": 6.34
+ },
+ {
+  "word": "in",
+  "start": 6.36,
+  "end": 6.5
+ },
+ {
+  "word": "room",
+  "start": 6.52,
+  "end": 6.82
+ },
+ {
+  "word": "six,",
+  "start": 6.84,
+  "end": 7.226
+ },
+ {
+  "word": "and",
+  "start": 7.32,
+  "end": 7.46
+ },
+ {
+  "word": "her",
+  "start": 7.48,
+  "end": 7.66
+ },
+ {
+  "word": "diamond.",
+  "start": 7.68,
+  "end": 8.024
+ },
+ {
+  "word": "He",
+  "start": 8.38,
+  "end": 8.43
+ },
+ {
+  "word": "knocks.",
+  "start": 8.44,
+  "end": 8.798
+ },
+ {
+  "word": "She",
+  "start": 8.818,
+  "end": 8.893
+ },
+ {
+  "word": "can't",
+  "start": 9.138,
+  "end": 9.398
+ },
+ {
+  "word": "hear",
+  "start": 9.418,
+  "end": 9.598
+ },
+ {
+  "word": "a",
+  "start": 9.618,
+  "end": 9.759
+ },
+ {
+  "word": "thing.",
+  "start": 9.848,
+  "end": 10.035
+ },
+ {
+  "word": "He",
+  "start": 10.098,
+  "end": 10.238
+ },
+ {
+  "word": "calls",
+  "start": 10.258,
+  "end": 10.558
+ },
+ {
+  "word": "the",
+  "start": 10.578,
+  "end": 10.678
+ },
+ {
+  "word": "police.",
+  "start": 10.698,
+  "end": 11.15
+ },
+ {
+  "word": "Nobody",
+  "start": 11.368,
+  "end": 11.678
+ },
+ {
+  "word": "picks",
+  "start": 11.698,
+  "end": 12.038
+ },
+ {
+  "word": "up.",
+  "start": 12.058,
+  "end": 12.167
+ },
+ {
+  "word": "So",
+  "start": 12.458,
+  "end": 12.508
+ },
+ {
+  "word": "he",
+  "start": 12.498,
+  "end": 12.638
+ },
+ {
+  "word": "pulls",
+  "start": 12.658,
+  "end": 12.998
+ },
+ {
+  "word": "out",
+  "start": 13.018,
+  "end": 13.238
+ },
+ {
+  "word": "one",
+  "start": 13.258,
+  "end": 13.478
+ },
+ {
+  "word": "little",
+  "start": 13.498,
+  "end": 13.758
+ },
+ {
+  "word": "nail,",
+  "start": 13.778,
+  "end": 14.139
+ },
+ {
+  "word": "and",
+  "start": 14.328,
+  "end": 14.378
+ },
+ {
+  "word": "the",
+  "start": 14.338,
+  "end": 14.478
+ },
+ {
+  "word": "six",
+  "start": 14.498,
+  "end": 14.798
+ },
+ {
+  "word": "falls",
+  "start": 14.818,
+  "end": 15.118
+ },
+ {
+  "word": "upside",
+  "start": 15.138,
+  "end": 15.558
+ },
+ {
+  "word": "down.",
+  "start": 15.578,
+  "end": 15.805
+ },
+ {
+  "word": "Ding.",
+  "start": 16.068,
+  "end": 16.531
+ },
+ {
+  "word": "Room",
+  "start": 16.758,
+  "end": 16.958
+ },
+ {
+  "word": "five.",
+  "start": 16.978,
+  "end": 17.289
+ },
+ {
+  "word": "Room",
+  "start": 17.638,
+  "end": 17.878
+ },
+ {
+  "word": "nine.",
+  "start": 17.898,
+  "end": 18.152
+ },
+ {
+  "word": "Room",
+  "start": 18.436,
+  "end": 18.606
+ },
+ {
+  "word": "seven.",
+  "start": 18.626,
+  "end": 19.023
+ },
+ {
+  "word": "Room",
+  "start": 19.216,
+  "end": 19.474
+ },
+ {
+  "word": "eight.",
+  "start": 19.506,
+  "end": 19.874
+ },
+ {
+  "word": "Room...",
+  "start": 20.066,
+  "end": 20.5
+ },
+ {
+  "word": "nine?",
+  "start": 20.736,
+  "end": 21.174
+ },
+ {
+  "word": "Two",
+  "start": 21.426,
+  "end": 21.526
+ },
+ {
+  "word": "nines,",
+  "start": 21.546,
+  "end": 22.185
+ },
+ {
+  "word": "and",
+  "start": 22.296,
+  "end": 22.346
+ },
+ {
+  "word": "no",
+  "start": 22.346,
+  "end": 22.646
+ },
+ {
+  "word": "six.",
+  "start": 22.666,
+  "end": 23.142
+ },
+ {
+  "word": "The",
+  "start": 23.336,
+  "end": 23.386
+ },
+ {
+  "word": "boss",
+  "start": 23.346,
+  "end": 23.606
+ },
+ {
+  "word": "does",
+  "start": 23.626,
+  "end": 23.846
+ },
+ {
+  "word": "the",
+  "start": 23.866,
+  "end": 24.006
+ },
+ {
+  "word": "math.",
+  "start": 24.026,
+  "end": 24.178
+ },
+ {
+  "word": "It",
+  "start": 24.546,
+  "end": 24.596
+ },
+ {
+  "word": "takes",
+  "start": 24.586,
+  "end": 24.846
+ },
+ {
+  "word": "a",
+  "start": 24.866,
+  "end": 25.006
+ },
+ {
+  "word": "while.",
+  "start": 25.026,
+  "end": 25.184
+ },
+ {
+  "word": "He",
+  "start": 25.204,
+  "end": 25.254
+ },
+ {
+  "word": "grabs",
+  "start": 25.484,
+  "end": 25.824
+ },
+ {
+  "word": "the",
+  "start": 25.844,
+  "end": 25.984
+ },
+ {
+  "word": "old",
+  "start": 26.004,
+  "end": 26.144
+ },
+ {
+  "word": "lady's",
+  "start": 26.164,
+  "end": 26.504
+ },
+ {
+  "word": "door.",
+  "start": 26.524,
+  "end": 26.735
+ },
+ {
+  "word": "Then",
+  "start": 26.994,
+  "end": 27.044
+ },
+ {
+  "word": "somebody",
+  "start": 27.044,
+  "end": 27.504
+ },
+ {
+  "word": "giggles,",
+  "start": 27.524,
+  "end": 27.974
+ },
+ {
+  "word": "behind",
+  "start": 28.074,
+  "end": 28.224
+ },
+ {
+  "word": "the",
+  "start": 28.244,
+  "end": 28.384
+ },
+ {
+  "word": "other",
+  "start": 28.404,
+  "end": 28.624
+ },
+ {
+  "word": "one.",
+  "start": 28.644,
+  "end": 28.694
+ },
+ {
+  "word": "\"That's",
+  "start": 28.984,
+  "end": 29.264
+ },
+ {
+  "word": "her,\"",
+  "start": 29.284,
+  "end": 29.599
+ },
+ {
+  "word": "he",
+  "start": 29.834,
+  "end": 29.884
+ },
+ {
+  "word": "whispers.",
+  "start": 29.844,
+  "end": 30.476
+ },
+ {
+  "word": "They",
+  "start": 30.654,
+  "end": 30.744
+ },
+ {
+  "word": "kick",
+  "start": 30.764,
+  "end": 30.984
+ },
+ {
+  "word": "it",
+  "start": 31.004,
+  "end": 31.184
+ },
+ {
+  "word": "down.",
+  "start": 31.204,
+  "end": 31.413
+ },
+ {
+  "word": "SURPRISE!",
+  "start": 31.744,
+  "end": 32.468
+ },
+ {
+  "word": "It's",
+  "start": 32.674,
+  "end": 32.724
+ },
+ {
+  "word": "the",
+  "start": 32.724,
+  "end": 32.824
+ },
+ {
+  "word": "police",
+  "start": 32.844,
+  "end": 33.184
+ },
+ {
+  "word": "chief's",
+  "start": 33.204,
+  "end": 33.504
+ },
+ {
+  "word": "birthday.",
+  "start": 33.524,
+  "end": 34.001
+ },
+ {
+  "word": "And",
+  "start": 34.234,
+  "end": 34.344
+ },
+ {
+  "word": "all",
+  "start": 34.364,
+  "end": 34.584
+ },
+ {
+  "word": "forty",
+  "start": 34.604,
+  "end": 34.984
+ },
+ {
+  "word": "cops",
+  "start": 35.004,
+  "end": 35.304
+ },
+ {
+  "word": "were",
+  "start": 35.324,
+  "end": 35.464
+ },
+ {
+  "word": "hiding",
+  "start": 35.484,
+  "end": 35.784
+ },
+ {
+  "word": "in",
+  "start": 35.804,
+  "end": 35.944
+ },
+ {
+  "word": "room",
+  "start": 35.964,
+  "end": 36.224
+ },
+ {
+  "word": "nine.",
+  "start": 36.244,
+  "end": 36.484
+ },
+ {
+  "word": "So",
+  "start": 36.784,
+  "end": 36.834
+ },
+ {
+  "word": "that's",
+  "start": 36.804,
+  "end": 37.144
+ },
+ {
+  "word": "why",
+  "start": 37.164,
+  "end": 37.264
+ },
+ {
+  "word": "nobody",
+  "start": 37.284,
+  "end": 37.704
+ },
+ {
+  "word": "picked",
+  "start": 37.724,
+  "end": 38.024
+ },
+ {
+  "word": "up.",
+  "start": 38.044,
+  "end": 38.124
+ },
+ {
+  "word": "The",
+  "start": 38.284,
+  "end": 38.464
+ },
+ {
+  "word": "old",
+  "start": 38.484,
+  "end": 38.664
+ },
+ {
+  "word": "lady",
+  "start": 38.684,
+  "end": 38.944
+ },
+ {
+  "word": "sleeps",
+  "start": 38.964,
+  "end": 39.304
+ },
+ {
+  "word": "through",
+  "start": 39.324,
+  "end": 39.541
+ },
+ {
+  "word": "everything.",
+  "start": 39.564,
+  "end": 39.894
+ },
+ {
+  "word": "But",
+  "start": 40.344,
+  "end": 40.394
+ },
+ {
+  "word": "nobody",
+  "start": 40.364,
+  "end": 40.864
+ },
+ {
+  "word": "ever",
+  "start": 40.884,
+  "end": 41.104
+ },
+ {
+  "word": "fixed",
+  "start": 41.124,
+  "end": 41.424
+ },
+ {
+  "word": "the",
+  "start": 41.444,
+  "end": 41.584
+ },
+ {
+  "word": "nail.",
+  "start": 41.604,
+  "end": 41.789
+ },
+ {
+  "word": "So",
+  "start": 41.809,
+  "end": 41.859
+ },
+ {
+  "word": "when",
+  "start": 42.119,
+  "end": 42.229
+ },
+ {
+  "word": "the",
+  "start": 42.249,
+  "end": 42.429
+ },
+ {
+  "word": "cops",
+  "start": 42.449,
+  "end": 42.669
+ },
+ {
+  "word": "order",
+  "start": 42.689,
+  "end": 43.065
+ },
+ {
+  "word": "forty",
+  "start": 43.149,
+  "end": 43.414
+ },
+ {
+  "word": "pizzas,",
+  "start": 43.434,
+  "end": 43.948
+ },
+ {
+  "word": "to",
+  "start": 44.069,
+  "end": 44.119
+ },
+ {
+  "word": "room",
+  "start": 44.089,
+  "end": 44.349
+ },
+ {
+  "word": "nine,",
+  "start": 44.369,
+  "end": 44.787
+ },
+ {
+  "word": "they",
+  "start": 44.989,
+  "end": 45.039
+ },
+ {
+  "word": "never",
+  "start": 45.049,
+  "end": 45.389
+ },
+ {
+  "word": "arrive.",
+  "start": 45.409,
+  "end": 45.769
+ },
+ {
+  "word": "In",
+  "start": 46.069,
+  "end": 46.119
+ },
+ {
+  "word": "the",
+  "start": 46.089,
+  "end": 46.189
+ },
+ {
+  "word": "morning,",
+  "start": 46.209,
+  "end": 46.664
+ },
+ {
+  "word": "the",
+  "start": 46.849,
+  "end": 46.909
+ },
+ {
+  "word": "old",
+  "start": 46.929,
+  "end": 47.149
+ },
+ {
+  "word": "lady",
+  "start": 47.169,
+  "end": 47.429
+ },
+ {
+  "word": "opens",
+  "start": 47.449,
+  "end": 47.789
+ },
+ {
+  "word": "her",
+  "start": 47.809,
+  "end": 47.989
+ },
+ {
+  "word": "door.",
+  "start": 48.009,
+  "end": 48.206
+ },
+ {
+  "word": "Breakfast.",
+  "start": 48.419,
+  "end": 48.858
+ }
+]

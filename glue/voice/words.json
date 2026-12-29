@@ -1,0 +1,802 @@
+[
+ {
+  "word": "Why",
+  "start": 0.02,
+  "end": 0.07
+ },
+ {
+  "word": "is",
+  "start": 0.04,
+  "end": 0.22
+ },
+ {
+  "word": "this",
+  "start": 0.24,
+  "end": 0.54
+ },
+ {
+  "word": "king",
+  "start": 0.61,
+  "end": 0.7
+ },
+ {
+  "word": "pouring",
+  "start": 0.72,
+  "end": 1.18
+ },
+ {
+  "word": "glue",
+  "start": 1.2,
+  "end": 1.5
+ },
+ {
+  "word": "all",
+  "start": 1.52,
+  "end": 1.7
+ },
+ {
+  "word": "over",
+  "start": 1.72,
+  "end": 1.94
+ },
+ {
+  "word": "his",
+  "start": 1.96,
+  "end": 2.1
+ },
+ {
+  "word": "own",
+  "start": 2.12,
+  "end": 2.375
+ },
+ {
+  "word": "throne?",
+  "start": 2.47,
+  "end": 2.712
+ },
+ {
+  "word": "Because",
+  "start": 2.92,
+  "end": 3.1
+ },
+ {
+  "word": "his",
+  "start": 3.12,
+  "end": 3.3
+ },
+ {
+  "word": "brother",
+  "start": 3.32,
+  "end": 3.62
+ },
+ {
+  "word": "is",
+  "start": 3.64,
+  "end": 3.78
+ },
+ {
+  "word": "coming",
+  "start": 3.8,
+  "end": 4.06
+ },
+ {
+  "word": "to",
+  "start": 4.08,
+  "end": 4.18
+ },
+ {
+  "word": "steal",
+  "start": 4.2,
+  "end": 4.54
+ },
+ {
+  "word": "it.",
+  "start": 4.56,
+  "end": 4.61
+ },
+ {
+  "word": "With",
+  "start": 4.92,
+  "end": 5.02
+ },
+ {
+  "word": "an",
+  "start": 5.04,
+  "end": 5.18
+ },
+ {
+  "word": "army.",
+  "start": 5.2,
+  "end": 5.579
+ },
+ {
+  "word": "His",
+  "start": 5.91,
+  "end": 5.98
+ },
+ {
+  "word": "knights",
+  "start": 6.0,
+  "end": 6.3
+ },
+ {
+  "word": "want",
+  "start": 6.32,
+  "end": 6.468
+ },
+ {
+  "word": "to",
+  "start": 6.488,
+  "end": 6.599
+ },
+ {
+  "word": "fight.",
+  "start": 6.67,
+  "end": 6.813
+ },
+ {
+  "word": "He",
+  "start": 6.92,
+  "end": 7.1
+ },
+ {
+  "word": "sends",
+  "start": 7.12,
+  "end": 7.42
+ },
+ {
+  "word": "them",
+  "start": 7.44,
+  "end": 7.66
+ },
+ {
+  "word": "home.",
+  "start": 7.68,
+  "end": 7.748
+ },
+ {
+  "word": "The",
+  "start": 7.768,
+  "end": 7.818
+ },
+ {
+  "word": "gate",
+  "start": 8.048,
+  "end": 8.308
+ },
+ {
+  "word": "is",
+  "start": 8.328,
+  "end": 8.508
+ },
+ {
+  "word": "locked.",
+  "start": 8.528,
+  "end": 8.8
+ },
+ {
+  "word": "He",
+  "start": 9.138,
+  "end": 9.188
+ },
+ {
+  "word": "unlocks",
+  "start": 9.168,
+  "end": 9.668
+ },
+ {
+  "word": "it.",
+  "start": 9.688,
+  "end": 9.78
+ },
+ {
+  "word": "Then",
+  "start": 10.018,
+  "end": 10.068
+ },
+ {
+  "word": "he",
+  "start": 10.088,
+  "end": 10.228
+ },
+ {
+  "word": "leaves",
+  "start": 10.248,
+  "end": 10.468
+ },
+ {
+  "word": "his",
+  "start": 10.488,
+  "end": 10.701
+ },
+ {
+  "word": "crown",
+  "start": 10.798,
+  "end": 10.988
+ },
+ {
+  "word": "on",
+  "start": 11.008,
+  "end": 11.068
+ },
+ {
+  "word": "the",
+  "start": 11.088,
+  "end": 11.308
+ },
+ {
+  "word": "armrest,",
+  "start": 11.328,
+  "end": 11.781
+ },
+ {
+  "word": "and",
+  "start": 11.948,
+  "end": 11.998
+ },
+ {
+  "word": "hides",
+  "start": 12.008,
+  "end": 12.308
+ },
+ {
+  "word": "behind",
+  "start": 12.328,
+  "end": 12.628
+ },
+ {
+  "word": "the",
+  "start": 12.648,
+  "end": 12.788
+ },
+ {
+  "word": "curtain.",
+  "start": 12.808,
+  "end": 13.005
+ },
+ {
+  "word": "Boom.",
+  "start": 13.313,
+  "end": 13.564
+ },
+ {
+  "word": "The",
+  "start": 13.643,
+  "end": 13.843
+ },
+ {
+  "word": "brother",
+  "start": 13.883,
+  "end": 14.223
+ },
+ {
+  "word": "walks",
+  "start": 14.243,
+  "end": 14.663
+ },
+ {
+  "word": "right",
+  "start": 14.683,
+  "end": 14.943
+ },
+ {
+  "word": "in.",
+  "start": 14.963,
+  "end": 15.11
+ },
+ {
+  "word": "He",
+  "start": 15.423,
+  "end": 15.473
+ },
+ {
+  "word": "puts",
+  "start": 15.443,
+  "end": 15.703
+ },
+ {
+  "word": "on",
+  "start": 15.723,
+  "end": 15.823
+ },
+ {
+  "word": "the",
+  "start": 15.843,
+  "end": 15.983
+ },
+ {
+  "word": "crown.",
+  "start": 16.003,
+  "end": 16.309
+ },
+ {
+  "word": "The",
+  "start": 16.503,
+  "end": 16.628
+ },
+ {
+  "word": "throne",
+  "start": 16.743,
+  "end": 16.943
+ },
+ {
+  "word": "looks",
+  "start": 16.963,
+  "end": 17.263
+ },
+ {
+  "word": "a",
+  "start": 17.283,
+  "end": 17.463
+ },
+ {
+  "word": "little",
+  "start": 17.483,
+  "end": 17.823
+ },
+ {
+  "word": "shiny.",
+  "start": 17.843,
+  "end": 18.324
+ },
+ {
+  "word": "\"Nice,\"",
+  "start": 18.643,
+  "end": 19.265
+ },
+ {
+  "word": "he",
+  "start": 19.413,
+  "end": 19.463
+ },
+ {
+  "word": "says.",
+  "start": 19.483,
+  "end": 19.914
+ },
+ {
+  "word": "And",
+  "start": 20.123,
+  "end": 20.173
+ },
+ {
+  "word": "he",
+  "start": 20.163,
+  "end": 20.383
+ },
+ {
+  "word": "sits.",
+  "start": 20.403,
+  "end": 20.819
+ },
+ {
+  "word": "The",
+  "start": 21.019,
+  "end": 21.069
+ },
+ {
+  "word": "whole",
+  "start": 21.079,
+  "end": 21.419
+ },
+ {
+  "word": "army",
+  "start": 21.439,
+  "end": 21.859
+ },
+ {
+  "word": "cheers.",
+  "start": 21.879,
+  "end": 22.405
+ },
+ {
+  "word": "Then",
+  "start": 22.649,
+  "end": 22.699
+ },
+ {
+  "word": "he",
+  "start": 22.679,
+  "end": 22.779
+ },
+ {
+  "word": "tries",
+  "start": 22.799,
+  "end": 23.099
+ },
+ {
+  "word": "to",
+  "start": 23.119,
+  "end": 23.259
+ },
+ {
+  "word": "stand",
+  "start": 23.279,
+  "end": 23.579
+ },
+ {
+  "word": "up.",
+  "start": 23.599,
+  "end": 23.725
+ },
+ {
+  "word": "Ten",
+  "start": 23.969,
+  "end": 24.179
+ },
+ {
+  "word": "men",
+  "start": 24.199,
+  "end": 24.459
+ },
+ {
+  "word": "pull.",
+  "start": 24.479,
+  "end": 24.706
+ },
+ {
+  "word": "A",
+  "start": 24.969,
+  "end": 25.019
+ },
+ {
+  "word": "horse",
+  "start": 25.039,
+  "end": 25.379
+ },
+ {
+  "word": "pulls.",
+  "start": 25.399,
+  "end": 25.747
+ },
+ {
+  "word": "He",
+  "start": 25.969,
+  "end": 26.019
+ },
+ {
+  "word": "could",
+  "start": 25.999,
+  "end": 26.179
+ },
+ {
+  "word": "take",
+  "start": 26.199,
+  "end": 26.379
+ },
+ {
+  "word": "off",
+  "start": 26.399,
+  "end": 26.579
+ },
+ {
+  "word": "his",
+  "start": 26.599,
+  "end": 26.738
+ },
+ {
+  "word": "pants.",
+  "start": 26.759,
+  "end": 27.177
+ },
+ {
+  "word": "But",
+  "start": 27.399,
+  "end": 27.449
+ },
+ {
+  "word": "his",
+  "start": 27.439,
+  "end": 27.696
+ },
+ {
+  "word": "whole",
+  "start": 27.799,
+  "end": 27.979
+ },
+ {
+  "word": "army",
+  "start": 27.999,
+  "end": 28.379
+ },
+ {
+  "word": "is",
+  "start": 28.399,
+  "end": 28.579
+ },
+ {
+  "word": "watching.",
+  "start": 28.599,
+  "end": 28.947
+ },
+ {
+  "word": "And",
+  "start": 28.977,
+  "end": 29.177
+ },
+ {
+  "word": "that's",
+  "start": 29.217,
+  "end": 29.597
+ },
+ {
+  "word": "when",
+  "start": 29.617,
+  "end": 29.717
+ },
+ {
+  "word": "the",
+  "start": 29.737,
+  "end": 29.877
+ },
+ {
+  "word": "king",
+  "start": 29.897,
+  "end": 30.117
+ },
+ {
+  "word": "walks",
+  "start": 30.137,
+  "end": 30.517
+ },
+ {
+  "word": "out,",
+  "start": 30.537,
+  "end": 30.74
+ },
+ {
+  "word": "smiling,",
+  "start": 30.817,
+  "end": 31.357
+ },
+ {
+  "word": "with",
+  "start": 31.377,
+  "end": 31.517
+ },
+ {
+  "word": "a",
+  "start": 31.537,
+  "end": 31.717
+ },
+ {
+  "word": "giant",
+  "start": 31.737,
+  "end": 32.165
+ },
+ {
+  "word": "pile",
+  "start": 32.247,
+  "end": 32.397
+ },
+ {
+  "word": "of",
+  "start": 32.417,
+  "end": 32.557
+ },
+ {
+  "word": "paper.",
+  "start": 32.577,
+  "end": 32.758
+ },
+ {
+  "word": "Taxes.",
+  "start": 33.147,
+  "end": 33.64
+ },
+ {
+  "word": "Complaints.",
+  "start": 33.887,
+  "end": 34.459
+ },
+ {
+  "word": "Eight",
+  "start": 34.666,
+  "end": 34.806
+ },
+ {
+  "word": "hundred",
+  "start": 34.826,
+  "end": 35.166
+ },
+ {
+  "word": "signatures",
+  "start": 35.186,
+  "end": 35.806
+ },
+ {
+  "word": "a",
+  "start": 35.826,
+  "end": 35.966
+ },
+ {
+  "word": "day.",
+  "start": 35.986,
+  "end": 36.216
+ },
+ {
+  "word": "You",
+  "start": 36.496,
+  "end": 36.546
+ },
+ {
+  "word": "see,",
+  "start": 36.546,
+  "end": 36.887
+ },
+ {
+  "word": "he's",
+  "start": 37.066,
+  "end": 37.126
+ },
+ {
+  "word": "been",
+  "start": 37.146,
+  "end": 37.286
+ },
+ {
+  "word": "trying",
+  "start": 37.306,
+  "end": 37.526
+ },
+ {
+  "word": "to",
+  "start": 37.546,
+  "end": 37.646
+ },
+ {
+  "word": "quit",
+  "start": 37.666,
+  "end": 37.886
+ },
+ {
+  "word": "this",
+  "start": 37.906,
+  "end": 38.086
+ },
+ {
+  "word": "job",
+  "start": 38.106,
+  "end": 38.366
+ },
+ {
+  "word": "for",
+  "start": 38.386,
+  "end": 38.57
+ },
+ {
+  "word": "thirty",
+  "start": 38.666,
+  "end": 38.966
+ },
+ {
+  "word": "years.",
+  "start": 38.986,
+  "end": 39.403
+ },
+ {
+  "word": "But",
+  "start": 39.586,
+  "end": 39.636
+ },
+ {
+  "word": "everybody",
+  "start": 39.626,
+  "end": 40.246
+ },
+ {
+  "word": "runs,",
+  "start": 40.266,
+  "end": 40.606
+ },
+ {
+  "word": "when",
+  "start": 40.626,
+  "end": 40.766
+ },
+ {
+  "word": "they",
+  "start": 40.786,
+  "end": 40.926
+ },
+ {
+  "word": "see",
+  "start": 40.946,
+  "end": 41.086
+ },
+ {
+  "word": "the",
+  "start": 41.106,
+  "end": 41.233
+ },
+ {
+  "word": "paperwork.",
+  "start": 41.253,
+  "end": 41.586
+ },
+ {
+  "word": "Now",
+  "start": 41.826,
+  "end": 41.966
+ },
+ {
+  "word": "he's",
+  "start": 41.986,
+  "end": 42.246
+ },
+ {
+  "word": "at",
+  "start": 42.266,
+  "end": 42.366
+ },
+ {
+  "word": "the",
+  "start": 42.386,
+  "end": 42.486
+ },
+ {
+  "word": "beach.",
+  "start": 42.506,
+  "end": 42.857
+ },
+ {
+  "word": "He",
+  "start": 43.086,
+  "end": 43.136
+ },
+ {
+  "word": "finds",
+  "start": 43.106,
+  "end": 43.406
+ },
+ {
+  "word": "a",
+  "start": 43.426,
+  "end": 43.606
+ },
+ {
+  "word": "lovely",
+  "start": 43.626,
+  "end": 43.966
+ },
+ {
+  "word": "little",
+  "start": 43.986,
+  "end": 44.246
+ },
+ {
+  "word": "chair.",
+  "start": 44.266,
+  "end": 44.502
+ },
+ {
+  "word": "And",
+  "start": 44.525,
+  "end": 44.725
+ },
+ {
+  "word": "he",
+  "start": 44.805,
+  "end": 44.945
+ },
+ {
+  "word": "checks",
+  "start": 44.965,
+  "end": 45.265
+ },
+ {
+  "word": "it",
+  "start": 45.285,
+  "end": 45.385
+ },
+ {
+  "word": "for",
+  "start": 45.405,
+  "end": 45.585
+ },
+ {
+  "word": "glue.",
+  "start": 45.605,
+  "end": 45.783
+ }
+]

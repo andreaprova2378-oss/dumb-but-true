@@ -3,6 +3,11 @@ Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19
 
 **BIG list (rotazione, 2 al giorno):** @RicksClips3000 260K - @HazesClips 24,6K - @TheUntoldCapitalStory 2,9K - @AnimoAcid3D 1,8K - @zackdfilms 30M (3D, fatti strani) - curiousmotions 20K - Blipstory 11K - AnimatedHistoryLore 16K - TheStoryBehind 0,9K
 
+## 29/12 OUTLIER (browser; letti titoli, miniature e views, video NON guardati)
+- Ricks Clips 269K iscritti, 157 video. Nuovi: "The Upside Down Helicopter Test" 34K appena uscito, "He Faked Passing Out To Avoid The Bill" 307K. Forti: "Why These Men Can't Go Outside For a Month" 9,3M, "The Emperor's Biggest Fear" 9M.
+- Haze's: tubo piegato 18M, zerbini 2,6M, tetto dell'aeroporto 965K. Untold Capital: "Beat His Brand-New Gun With a Hammer" 1,1M. AnimoAcid: dente d'oro 5,2M. TheStoryBehind: "$10 Million Scam" 2M.
+- SCHEMA confermato: "perche' rovina il SUO oggetto?" e il paradosso dei soldi. Noi: 36 iscritti, rope 5,1K, lemon 5,5K, umbrella 4,7K, whistle 3,2K, window 3K, lastcar 2,9K.
+
 ## 26/12 OUTLIER 2 (browser; letti titoli e views, video NON guardati)
 - Haze's Clips: "Why He Bent A Pipeline Into 1,000 Loops" 18M in 3 settimane, vicini fra 7K e 76K; "Why a glass skyscraper made the doormats smoke" 1,7M; "Why This Airport Roof Is Never Screwed Down Tight" 239K in 15 ore.
 - AnimoAcid: "A Million-Dollar Tunnel for One Gold Tooth" 4,4M, tutti i vicini fra 1K e 31K.

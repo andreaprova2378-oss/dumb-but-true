@@ -44,6 +44,9 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
 | PROGRAMMATO 2/1 ore 16:30 | [He Plugged His Own Boat With Candy](#plug) |
 | 2/1 ore 17:30 | [He's Sawing the Only Bridge Into His Village](#sawbridge) |
+| PROGRAMMATO 3/1 ore 16:30 | [He Turned Room 6 Into Room 9](#nine) |
+| PROGRAMMATO 4/1 ore 16:30 | [Why This King Poured Glue On His Own Throne](#glue) |
+| PROGRAMMATO 5/1 ore 16:30 | [He Took His Driving Test With Two Bank Robbers](#test20) |
 | USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | USCITO 24/12 | [He Stole a Bank One Inch at a Time](#movewall) |
@@ -1224,6 +1227,108 @@ The king visits on Friday. How many beams should he saw this time? 👇
 TIKTOK (caption + 5 hashtags)
 He's sawing the only bridge into his own village. Wait for the pig. 🪚🐷
 #animation #storytime #plottwist #cartoon #cleverplan
+```
+
+---
+
+<a name="nine"></a>
+
+## PROGRAMMATO 3/1 ore 16:30
+### He Turned Room 6 Into Room 9
+
+<img src="img/nine.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-03-nine.mp4)**
+
+Titolo
+```
+He Turned Room 6 Into Room 9
+```
+Descrizione
+```
+Three very bad men want the old lady in room six. The bellboy has one nail, one number and about ten seconds. 🛎️
+This story is made up. Please do not renumber your hotel.
+Who was giggling in there? 👀
+#shorts #animation #storytime
+```
+Tag
+```
+hotel story, bellboy, clever trick, surprise party, police, funny animation, animated story, plot twist, cartoon story, room 6, room 9, dumb but true
+
+FIRST COMMENT (pin it)
+Forty pizzas and nobody called the front desk 🍕 When did you guess who was in room nine? 👇
+
+TIKTOK (caption + 5 hashtags)
+One nail. One number. Worst night of their lives. 🛎️
+#hotel #animation #storytime #plottwist #funny
+```
+
+---
+
+<a name="glue"></a>
+
+## PROGRAMMATO 4/1 ore 16:30
+### Why This King Poured Glue On His Own Throne
+
+<img src="img/glue.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-04-glue.mp4)**
+
+Titolo
+```
+Why This King Poured Glue On His Own Throne
+```
+Descrizione
+```
+His brother is coming to steal the throne. With an army. So the king opens the door and makes it... a little shiny. 👑
+This story is made up. Please do not glue your relatives.
+Would you take the job? 🖊️
+#shorts #animation #king
+```
+Tag
+```
+king, throne, medieval story, clever trick, funny animation, animated story, plot twist, cartoon story, smart king, glue, dumb but true
+
+FIRST COMMENT (pin it)
+Free kingdom. Eight hundred signatures a day. Who wants it? 👇
+
+TIKTOK (caption + 5 hashtags)
+He glued his own throne. Then he unlocked the front door. 👑
+#king #animation #storytime #plottwist #medieval
+```
+
+---
+
+<a name="test20"></a>
+
+## PROGRAMMATO 5/1 ore 16:30
+### He Took His Driving Test With Two Bank Robbers
+
+<img src="img/test20.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-05-test20.mp4)**
+
+Titolo
+```
+He Took His Driving Test With Two Bank Robbers
+```
+Descrizione
+```
+Every cop in the city is behind him. The sign says twenty. So he does nineteen. 🚗
+This story is made up. Please wear your seatbelt.
+Would you have stopped at the yellow light? 🟡
+#shorts #animation #drivingtest
+```
+Tag
+```
+driving test, bank robbers, getaway driver, student driver, funny animation, animated story, plot twist, cartoon story, police chase, dumb but true
+
+FIRST COMMENT (pin it)
+99 out of 100. How many tries did YOU need? 👇
+
+TIKTOK (caption + 5 hashtags)
+The slowest getaway in history. 🚗💨
+#drivingtest #animation #storytime #plottwist #funny
 ```
 
 ---

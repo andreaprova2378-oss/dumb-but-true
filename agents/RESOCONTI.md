@@ -201,3 +201,9 @@ Andrea ha mandato la stessa storia del nostro `nobel` fatta da un altro canale. 
 - orecchio.py dice "NOTHING" sui pezzi lunghi anche con musica bassa: riprovare UNA frase alla volta prima di abbassare tutto.
 - Per la prossima volta: (1) in ogni inquadratura una cosa che si muove davvero, non solo la camera (vita sopra 3,5); (2) mai tre inquadrature simili di fila; (3) terreno vuoto in basso negli esterni di glue: erba e sassi vicino alla camera; (4) contare i dati dei tre il giorno dopo: quale gancio tiene.
 - ANDREA sui tre film (29/12): stare piu' attenti ai bug, persone che si mescolano con gli oggetti, gambe che passano attraverso. Per la prossima volta: controllo compenetrazioni a grandezza piena PRIMA del rendering e sul film finito (regola in cima alle lezioni di CLAUDE.md).
+
+## 29/12 sera, quattro film MUTI: toll, snowcar, dragon, balloon
+- Andrea: 4 video nuovi muti, belli, senza bug, paesaggi curati, storie che prendono. Consegnati, su `scorta`, non programmati: aspettano il suo parere e poi la voce.
+- Agenti (hook master, critico, pubblico, cacciatore) NON chiamati e ricerca dei competitor NON fatta: controlli fatti da chi ha scritto i film (fogli, `bugs`, misure). Nessun voto.
+- Misure: toll 49,8 s vita 2,0 scatti 5; snowcar 50,6 s vita 2,9 scatti 0; dragon 49,9 s vita 2,7 scatti 11; balloon 49,0 s vita 3,3 scatti 0. Vita ancora sotto 3,5.
+- Per la prossima volta: calcolare la larghezza visibile prima di scrivere la camera; braccia alzate a 2,85 se c'e' un vicino; scritte davanti a travi e corde; il montante della cesta davanti a una faccia si vede solo a grandezza piena.

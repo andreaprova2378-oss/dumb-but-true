@@ -60,3 +60,5 @@
 | 29/12 | glue — Why This King Poured Glue On His Own Throne (inventata) — sala del trono, castello, esercito, cavallo, spiaggia 3D | ElevenLabs v4 Mark - Normal (526 crediti) | FINITO, PROGRAMMATO 4/1 ore 16:30 | hook 11; critico 6,8 sui fermi, 13 difetti corretti, non rivotato | - |
 | 29/12 | test20 — He Took His Driving Test With Two Bank Robbers (inventata) — citta', macchina con interni, polizia, cella 3D | ElevenLabs v4 Mark - Normal (524 crediti) | FINITO, PROGRAMMATO 5/1 ore 16:30 | hook 11; critico 6,5 sui fermi, poi corretto; pubblico 7 sul finito | - |
 | 29/12 sera | toll, snowcar, dragon, balloon — quattro film MUTI (storie inventate) | nessuna, da fare (Mark) | FINITI MUTI, su scorta, NON programmati, in attesa di Andrea | non votati | - |
+
+- 29/12 notte: `hook` (amo dritto, leggenda cinese), `river` (il fiume venduto, leggenda coreana di Kim Seon-dal), `whisky` (Hans Island, vera), `owntree` (l'albero che possiede se stesso, Athens, vera con atto mai trovato), `beavers` (otto castori di Brdy, vera): MUTI, stile nuovo, non programmati.

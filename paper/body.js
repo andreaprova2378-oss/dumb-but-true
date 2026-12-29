@@ -1,5 +1,5 @@
 // Big body actions (25/12): hands that really hold a thing of the 3D set, poses that melt into each other, a few ready actions. Sheet: videos/zz_body.js
-import { THREE, V, actor, lerp, clamp, smooth } from "./engine.js"; import { limb } from "./cars.js";
+import { THREE, V, actor, lerp, clamp, smooth } from "./engine.js"; import { limb, sleeve } from "./cars.js";
 const { sin, cos, PI, abs, max, min } = Math, UP = 0.79, U = new THREE.Vector3(0, 1, 0);
 /** world point of (bx, by) of the drawing (700 x 1000, soles 965) for an actor of size `size` at pos */
 export const bodyAt = (S, pos, pose, o, bx, by) => { const size = o.size ?? 2, c = S.cam.position, n = new THREE.Vector3(c.x - pos[0], 0, c.z - pos[2]).normalize(), r = new THREE.Vector3(n.z, 0, -n.x), a = (pose.lean ?? 0) + (pose.bow ?? 0), x = bx - 350, y = by - 760, X = x * cos(a) - y * sin(a), Y = x * sin(a) + y * cos(a);
@@ -7,7 +7,7 @@ export const bodyAt = (S, pos, pose, o, bx, by) => { const size = o.size ?? 2, c
 /** actor whose hands are nailed to world points: to = { L: [x, y, z], R: [x, y, z] }, L = screen left. A missing hand hangs as armL / foreL say */
 export const hold = (S, who, pos, pose, to = {}, o = {}) => { const m = actor(S, who, pos, { ...pose, noArms: 1 }, { live: false, ...o }); if (S.rec) return m; const fat = who.fat ?? 1, r = (fat > 1.2 ? 0.026 : 0.0165) * (o.size ?? 2) / 1.95;
   for (const [k, s] of [["L", -1], ["R", 1]]) { const a = bodyAt(S, pos, pose, o, 350 + s * 80 * fat, 508); let b = to[k] && V(...to[k]); if (!b) { const A = pose["arm" + k] ?? 0.18, F = A + (pose["fore" + k] ?? 0.1); b = bodyAt(S, pos, pose, o, 350 + s * (80 * fat + 120 * sin(A) + 130 * sin(F)), 508 + 120 * cos(A) + 130 * cos(F)); }
-    const L = 0.215 * (o.size ?? 2), d = a.distanceTo(b), v = a.clone().lerp(b, 0.5); v.y -= Math.sqrt(max(0, (L * L - d * d) / 2)) * 0.9 + 0.03; limb(a, b, v, r); } return m; };
+    const L = 0.215 * (o.size ?? 2), d = a.distanceTo(b), v = a.clone().lerp(b, 0.5); v.y -= Math.sqrt(max(0, (L * L - d * d) / 2)) * 0.9 + 0.03; who.sleeve ? sleeve(a, b, v, r * 1.55, who.sleeve, who.tint ?? "#fffaf0") : limb(a, b, v, r); } return m; };
 /** pose between two poses, numbers melt, faces change at the middle */
 export const mix = (a, b, k) => { const r = {}; for (const n of new Set([...Object.keys(a), ...Object.keys(b)])) { const x = a[n], y = b[n]; r[n] = n === "feet" ? [0, 1].map((i) => [0, 1].map((j) => Math.round(lerp(x?.[i][j] ?? 0, y?.[i][j] ?? 0, k) / 3) * 3)) : typeof (x ?? y) === "number" ? lerp(x ?? (n.startsWith("arm") ? 0.18 : n.startsWith("fore") ? 0.1 : 0), y ?? (n.startsWith("arm") ? 0.18 : n.startsWith("fore") ? 0.1 : 0), k) : k < 0.5 ? x : y; } return r; };
 /** keyed poses: [[t, pose], ...], each change lasts d seconds with a small overshoot */

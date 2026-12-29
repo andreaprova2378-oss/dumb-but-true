@@ -207,3 +207,8 @@ Andrea ha mandato la stessa storia del nostro `nobel` fatta da un altro canale. 
 - Agenti (hook master, critico, pubblico, cacciatore) NON chiamati e ricerca dei competitor NON fatta: controlli fatti da chi ha scritto i film (fogli, `bugs`, misure). Nessun voto.
 - Misure: toll 49,8 s vita 2,0 scatti 5; snowcar 50,6 s vita 2,9 scatti 0; dragon 49,9 s vita 2,7 scatti 11; balloon 49,0 s vita 3,3 scatti 0. Vita ancora sotto 3,5.
 - Per la prossima volta: calcolare la larghezza visibile prima di scrivere la camera; braccia alzate a 2,85 se c'e' un vicino; scritte davanti a travi e corde; il montante della cesta davanti a una faccia si vede solo a grandezza piena.
+
+## 29/12 notte, cinque film MUTI nello stile nuovo: hook, river, whisky, owntree, beavers
+- Andrea ha mandato due riferimenti e ha chiesto gambe vere e ambiente vivo, poi altri 3-4 video. Fatti gli strumenti `lush.js east.js valley.js arctic.js town.js` e le gambe in `engine.js`.
+- Agenti NON chiamati, copie dei concorrenti NON cercate: controlli fatti da chi ha scritto i film (fogli, `bugs`, misure). Nessun voto.
+- Per la prossima volta: (1) sentire Andrea su gambe e stile prima di altri film; (2) piu' azione del corpo nei dialoghi (`river` 3,2); (3) fogli grandi delle scene con due persone ai bordi: quasi tutte le correzioni sono state facce tagliate.

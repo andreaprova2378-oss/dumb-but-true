@@ -1,3 +1,6 @@
+# PER DOMANI 30/12 (3 film nuovi CON voce, chiesti da Andrea il 29/12 sera)
+Uno e' su Capodanno: si fa per primo e si programma per il 31/12 o l'1/1. Le storie di `toll`, `snowcar`, `dragon`, `balloon` (29/12 sera, muti) NON si rifanno e non si toccano. Per i paesaggi usare `paper/nature.js` (esempi: i quattro film di ieri sera). Non usare di nuovo: pupazzo di neve, drago, mongolfiera, casello, re, polizia in borghese.
+
 # Stato e storia dei film (spostato da CLAUDE.md il 26/12). Aprire solo per ritrovare un set, uno strumento o i testi di un film.
 
 ## State on 25/12, 20:20

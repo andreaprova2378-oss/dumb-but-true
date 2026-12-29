@@ -47,6 +47,10 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 3/1 ore 16:30 | [He Turned Room 6 Into Room 9](#nine) |
 | PROGRAMMATO 4/1 ore 16:30 | [Why This King Poured Glue On His Own Throne](#glue) |
 | PROGRAMMATO 5/1 ore 16:30 | [He Took His Driving Test With Two Bank Robbers](#test20) |
+| MUTO, aspetta la voce | [Everybody Pays This Gate In The Middle Of Nowhere 🐪](#toll) |
+| MUTO, aspetta la voce | [He Ran Over Her Snowman Every Day. So She Moved It ⛄](#snowcar) |
+| MUTO, aspetta la voce | [This Knight Kills The Same Dragon Every Sunday 🐉](#dragon) |
+| MUTO, aspetta la voce | [This Balloon Was Falling. Then I Saw His Left Hand 🎈](#balloon) |
 | USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | USCITO 24/12 | [He Stole a Bank One Inch at a Time](#movewall) |
@@ -1329,6 +1333,142 @@ FIRST COMMENT (pin it)
 TIKTOK (caption + 5 hashtags)
 The slowest getaway in history. 🚗💨
 #drivingtest #animation #storytime #plottwist #funny
+```
+
+---
+
+<a name="toll"></a>
+
+## MUTO, aspetta la voce
+### Everybody Pays This Gate In The Middle Of Nowhere 🐪
+
+<img src="img/toll.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-29-toll.mp4)**
+
+Titolo
+```
+Everybody Pays This Gate In The Middle Of Nowhere 🐪
+```
+Descrizione
+```
+He built a toll gate in the desert. No wall, no road. You can just walk around it. So why does everybody pay? 🏜️
+This story is made up. Please do not tax the desert.
+Would you have paid? 👇
+#shorts #animation #storytime
+```
+Tag
+```
+desert, toll gate, psychology, clever trick, king, funny animation, animated story, plot twist, cartoon story, ducks, smart old man, dumb but true
+
+FIRST COMMENT (pin it)
+Be honest: would you walk around it? 🦆
+
+TIKTOK (caption + 5 hashtags)
+You can walk around this gate. Nobody does. 🐪
+#psychology #animation #storytime #plottwist #desert
+```
+
+---
+
+<a name="snowcar"></a>
+
+## MUTO, aspetta la voce
+### He Ran Over Her Snowman Every Day. So She Moved It ⛄
+
+<img src="img/snowcar.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-29-snowcar.mp4)**
+
+Titolo
+```
+He Ran Over Her Snowman Every Day. So She Moved It ⛄
+```
+Descrizione
+```
+Every morning he drives over an old lady's snowman. On purpose. So one night she builds the biggest one of her life... somewhere else. 🚗
+This story is made up. Please check the road, not only the snowman.
+When did you get it? 👇
+#shorts #animation #revenge
+```
+Tag
+```
+snowman, revenge story, old lady, rich man, frozen lake, clever trick, funny animation, animated story, plot twist, cartoon story, winter, dumb but true
+
+FIRST COMMENT (pin it)
+He checked the snowman. He never checked the road. ⛄
+
+TIKTOK (caption + 5 hashtags)
+He checked the snowman. Not the road. ⛄🚗
+#revenge #animation #storytime #plottwist #snowman
+```
+
+---
+
+<a name="dragon"></a>
+
+## MUTO, aspetta la voce
+### This Knight Kills The Same Dragon Every Sunday 🐉
+
+<img src="img/dragon.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-29-dragon.mp4)**
+
+Titolo
+```
+This Knight Kills The Same Dragon Every Sunday 🐉
+```
+Descrizione
+```
+Every Sunday, at three o'clock, he kills a dragon. It's always the same dragon. And then the king wants the head. 👑
+This story is made up. No dragon was hurt. He got 50%.
+Who was the smartest one here? 👇
+#shorts #animation #dragon
+```
+Tag
+```
+dragon, knight, king, medieval story, scam, clever trick, funny animation, animated story, plot twist, cartoon story, mustache, dumb but true
+
+FIRST COMMENT (pin it)
+Who deserves the bigger cut: the knight or the dragon? 🐉
+
+TIKTOK (caption + 5 hashtags)
+Same knight. Same dragon. Every Sunday. 🐉
+#dragon #animation #storytime #plottwist #medieval
+```
+
+---
+
+<a name="balloon"></a>
+
+## MUTO, aspetta la voce
+### This Balloon Was Falling. Then I Saw His Left Hand 🎈
+
+<img src="img/balloon.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-29-balloon.mp4)**
+
+Titolo
+```
+This Balloon Was Falling. Then I Saw His Left Hand 🎈
+```
+Descrizione
+```
+The balloon is falling, so everybody throws something overboard. But look at the pilot's left hand. 👀
+This story is made up. Please do not throw your tuba.
+Did you see the string before he told you? 👇
+#shorts #animation #scam
+```
+Tag
+```
+hot air balloon, scam, con man, undercover police, clever trick, funny animation, animated story, plot twist, cartoon story, gold chest, pilot, dumb but true
+
+FIRST COMMENT (pin it)
+He even had sandbags outside. Did you notice? 🎈
+
+TIKTOK (caption + 5 hashtags)
+Look at the pilot's left hand. 🎈👀
+#scam #animation #storytime #plottwist #balloon
 ```
 
 ---

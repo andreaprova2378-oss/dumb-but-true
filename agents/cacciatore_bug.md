@@ -10,3 +10,11 @@ Lavora PRIMA del rendering, e una seconda volta sul film finito. Non da' voti: d
    - lo stesso personaggio ha gli stessi vestiti dell'inquadratura prima?
 3. Sul film finito: `agents/misura_vita.py` per gli scatti, poi guardare 6 fotogrammi di fila (uno ogni 2) attorno a ogni scatto segnalato.
 4. **Fotogrammi neri:** controllare la luminosita' media di TUTTI i fotogrammi del film finito (`ffmpeg -i film.mp4 -vf blackdetect=d=0.03:pix_th=0.10 -an -f null -`). In `roof` la camera entrava nell'auto per 4 fotogrammi: nei fermi a meta' inquadratura non si vedeva. Per ogni inquadratura guardare anche il PRIMO fotogramma, non solo quello in mezzo.
+
+## Compenetrazioni (Andrea, 29/12: "gambe che passano attraverso"): la prima cosa da cercare
+Per ogni inquadratura con una persona vicina a un oggetto guarda primo, medio e ultimo fotogramma A GRANDEZZA PIENA (non i fogli piccoli) e rispondi si' o no:
+1. Una gamba, un braccio o il corpo entra in sedia, tavolo, porta, auto, muro, gradino o terreno?
+2. Manca un pezzo di gamba o di braccio, o ne galleggia uno staccato?
+3. Chi cammina attraversa un oggetto o un'altra persona?
+4. Due persone si fondono, o un braccio passa sopra una faccia?
+Un solo "si'" = VETO: si corregge e si riguarda la stessa inquadratura prima di consegnare.

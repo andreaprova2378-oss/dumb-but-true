@@ -200,3 +200,4 @@ Andrea ha mandato la stessa storia del nostro `nobel` fatta da un altro canale. 
 - PUBBLICO: nine si perde verso 18 s (le quattro porte, stesso corridoio); test20 verso 9 s (specchio, sedile, cintura = tre inquadrature simili).
 - orecchio.py dice "NOTHING" sui pezzi lunghi anche con musica bassa: riprovare UNA frase alla volta prima di abbassare tutto.
 - Per la prossima volta: (1) in ogni inquadratura una cosa che si muove davvero, non solo la camera (vita sopra 3,5); (2) mai tre inquadrature simili di fila; (3) terreno vuoto in basso negli esterni di glue: erba e sassi vicino alla camera; (4) contare i dati dei tre il giorno dopo: quale gancio tiene.
+- ANDREA sui tre film (29/12): stare piu' attenti ai bug, persone che si mescolano con gli oggetti, gambe che passano attraverso. Per la prossima volta: controllo compenetrazioni a grandezza piena PRIMA del rendering e sul film finito (regola in cima alle lezioni di CLAUDE.md).

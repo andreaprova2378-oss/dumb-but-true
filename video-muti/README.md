@@ -14,6 +14,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Put a Cork in a Volcano for a Wedding](#cork) |
 | MUTO, aspetta la voce | [He Sold a River That Wasn't His](#river) |
 | MUTO, aspetta la voce | [He Fishes With a Straight Hook. On Purpose.](#hook) |
+| MUTO, aspetta la voce | [He Steals the Sun From the Next Village Every Morning](#mirror) |
 | MUTO, aspetta la voce | [This Tree Owns Itself](#owntree) |
 | MUTO, aspetta la voce | [8 Beavers Did What a Government Couldn't](#beavers) |
 | MUTO, aspetta la voce | [Two Countries Went to War With Whisky](#whisky) |
@@ -374,6 +375,40 @@ Would you pull the cart for more than 800 steps?
 TIKTOK
 He never wanted a fish. He wanted a king.
 #legend #fishing #storytime #animation #china
+```
+
+---
+
+<a name="mirror"></a>
+
+## MUTO, aspetta la voce
+### He Steals the Sun From the Next Village Every Morning
+
+<img src="../img/mirror.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-mirror.mp4)**
+
+Titolo
+```
+He Steals the Sun From the Next Village Every Morning
+```
+Descrizione
+```
+His village never sees the sun, so he takes the neighbors' one. They send a detective.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+sun,mirror,village,winter,neighbors,detective,rivalry,curtains,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+One mirror or forty?
+
+TIKTOK
+The rooster was the first one to notice.
+#neighbors #storytime #animation #sun #plottwist
 ```
 
 ---

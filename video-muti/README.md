@@ -18,6 +18,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [This Tree Owns Itself](#owntree) |
 | MUTO, aspetta la voce | [She Thinks This Yeti Is Her Nephew Kevin](#yeti) |
 | MUTO, aspetta la voce | [8 Beavers Did What a Government Couldn't](#beavers) |
+| MUTO, aspetta la voce | [Lost in the Jungle for 3 Years, 20 Feet From a Hotel](#castaway) |
 | MUTO, aspetta la voce | [Two Countries Went to War With Whisky](#whisky) |
 | MUTO, aspetta la voce | [Why He Painted His Donkey Like a Zebra](#zebra) |
 | MUTO, aspetta la voce | [Why He Hid 30 Barrels Under His House](#float) |
@@ -512,6 +513,40 @@ Should we give the beavers a permit, yes or no?
 TIKTOK
 No plan. No permit. No money. Just beavers.
 #beavers #nature #funfacts #animation #animals
+```
+
+---
+
+<a name="castaway"></a>
+
+## MUTO, aspetta la voce
+### Lost in the Jungle for 3 Years, 20 Feet From a Hotel
+
+<img src="../img/castaway.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-castaway.mp4)**
+
+Titolo
+```
+Lost in the Jungle for 3 Years, 20 Feet From a Hotel
+```
+Descrizione
+```
+He eats worms and talks to a coconut. The guests watch him from the balcony.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+castaway,jungle,survival,hotel,lost,breakfast,secret,free food,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you tell him about the hotel?
+
+TIKTOK
+Table six knows everything.
+#survival #jungle #hotel #storytime #plottwist
 ```
 
 ---

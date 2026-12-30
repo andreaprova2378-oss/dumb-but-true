@@ -41,13 +41,14 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 31/12 ore 22:30 | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
 | PROGRAMMATO 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
 | PROGRAMMATO 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
-| 1/1 ore 01:30 (da confermare) | [He Won't Let It Be Midnight 🕛🎆](#midnight) |
+| PROGRAMMATO 1/1 ore 01:30 | [He Won't Let It Be Midnight 🕛🎆](#midnight) |
 | PROGRAMMATO 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
 | PROGRAMMATO 2/1 ore 16:30 | [He Plugged His Own Boat With Candy](#plug) |
 | 2/1 ore 17:30 | [He's Sawing the Only Bridge Into His Village](#sawbridge) |
 | PROGRAMMATO 3/1 ore 16:30 | [He Turned Room 6 Into Room 9](#nine) |
 | PROGRAMMATO 4/1 ore 16:30 | [Why This King Poured Glue On His Own Throne](#glue) |
 | PROGRAMMATO 5/1 ore 16:30 | [He Took His Driving Test With Two Bank Robbers](#test20) |
+| 6/1 ore 16:30 (da confermare) | [He Turned His Smallest Sheep Into a Wolf 🐺🐑](#wolfsheep) |
 | MUTO, aspetta la voce | [Everybody Pays This Gate In The Middle Of Nowhere 🐪](#toll) |
 | MUTO, aspetta la voce | [He Ran Over Her Snowman Every Day. So She Moved It ⛄](#snowcar) |
 | MUTO, aspetta la voce | [This Knight Kills The Same Dragon Every Sunday 🐉](#dragon) |
@@ -1147,7 +1148,7 @@ gregor macgregor, poyais, fake country, biggest scam, con man, weird history, tr
 
 <a name="midnight"></a>
 
-## 1/1 ore 01:30 (da confermare)
+## PROGRAMMATO 1/1 ore 01:30
 ### He Won't Let It Be Midnight 🕛🎆
 
 <img src="img/midnight.jpg" width="180">
@@ -1373,6 +1374,40 @@ FIRST COMMENT (pin it)
 TIKTOK (caption + 5 hashtags)
 The slowest getaway in history. 🚗💨
 #drivingtest #animation #storytime #plottwist #funny
+```
+
+---
+
+<a name="wolfsheep"></a>
+
+## 6/1 ore 16:30 (da confermare)
+### He Turned His Smallest Sheep Into a Wolf 🐺🐑
+
+<img src="img/wolfsheep.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-06-wolfsheep.mp4)**
+
+Titolo
+```
+He Turned His Smallest Sheep Into a Wolf 🐺🐑
+```
+Descrizione
+```
+Every night the wolves take one sheep. So tonight he gives them a new wolf: an old fur coat, a brush and grandma's false teeth. 🦷
+This story is made up. Please do not dress your sheep.
+When did you guess what's for dinner? 🌱
+#shorts #animation #wolf
+```
+Tag
+```
+wolf, sheep, wolf in sheep's clothing, sheep in wolf's clothing, shepherd, funny animals, funny animation, animated story, plot twist, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+Grandma would like her teeth back 🦷 Who is the real boss here? 👇
+
+TIKTOK (caption + 5 hashtags)
+The smallest sheep. The strictest boss. 🐑
+#wolf #sheep #animation #storytime #plottwist
 ```
 
 ---

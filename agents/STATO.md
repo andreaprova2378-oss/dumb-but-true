@@ -1,5 +1,5 @@
-# PER DOMANI 30/12 (3 film nuovi CON voce, chiesti da Andrea il 29/12 sera)
-Uno e' su Capodanno: si fa per primo e si programma per il 31/12 o l'1/1. Le storie di `toll`, `snowcar`, `dragon`, `balloon` (29/12 sera, muti) NON si rifanno e non si toccano. Per i paesaggi usare `paper/nature.js` (esempi: i quattro film di ieri sera). Non usare di nuovo: pupazzo di neve, drago, mongolfiera, casello, re, polizia in borghese, pescatore con l'amo dritto, fiume venduto, guerra del whisky, albero che possiede se stesso, castori. **Da stanotte lo stile e' quello nuovo: leggere `miglioramento/21_natura_viva.md` e partire da `paper/videos/hook.js`** (gambe vere, foglie, acqua, folla).
+# PER LA PROSSIMA VOLTA (scritto il 30/12 mattina)
+Fatti e programmati oggi `midnight`, `wolfsheep`, `clamp`: non rifare orologio fermato, pecora travestita, carro armato multato. Metricool e' pieno fino a fine gennaio e i crediti ElevenLabs (circa 490) non bastano per un'altra voce fino al 22/1: fino ad allora film muti su `scorta`, o la voce gratis se Andrea la sceglie (`miglioramento/22_voce_gratis.md`). I nove film muti del 29 e 30/12 aspettano ancora il parere di Andrea.
 
 # Stato e storia dei film (spostato da CLAUDE.md il 26/12). Aprire solo per ritrovare un set, uno strumento o i testi di un film.
 

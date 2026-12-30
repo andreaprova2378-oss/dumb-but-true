@@ -216,3 +216,9 @@ Andrea ha mandato la stessa storia del nostro `nobel` fatta da un altro canale. 
 ## 30/12 notte: hook, river, whisky, owntree, beavers (muti)
 Critico: river 7.4, hook 7.1, whisky 6.3. Cacciatore di bug: pali, canna e tazze davanti alle facce, pala dell'elicottero staccata, scritte tagliate. Corretti e renderizzati di nuovo (hook si apre ora sull'amo dritto gigante).
 **Per la prossima volta:** bug hunter e critico sui fermi PRIMA del rendering; mai tre volte la stessa inquadratura per un gesto ripetuto (whisky); cercare le copie dei concorrenti prima di dare la voce (beavers soprattutto).
+
+## 30/12 mattina: midnight, wolfsheep, clamp (con voce, fatti da soli su richiesta di Andrea)
+- HOOK MASTER sui tre copioni: midnight 10, wolfsheep 10 ("la storia e il finale migliori"), clamp 9 con veto, passato dopo aver messo la scadenza "until sunset" e "he pays in tanks". Copie NON cercate (storie inventate da noi).
+- CACCIATORE + CRITICO (sonnet, un agente solo per film, sui fermi prima del rendering): midnight 6 storia e 5 look, wolfsheep 6 e 5,5, clamp 6 e 6. Corretti quasi tutti i difetti veri; NON rivotati. PUBBLICO non chiamato.
+- Misure: midnight 55,3 s, vita 3,65, 1 scatto; wolfsheep 53,8 s, vita 2,4, 6 scatti; clamp: vedi REGISTRO. Tutti -14 LUFS, picco sotto -1,5. Il riconoscitore capisce la voce sopra la musica; nessuno ha ascoltato il suono.
+- Per la prossima volta: (1) la voce PRIMA del film quando deve uscire finito; (2) guardare il film finito con un foglio a 1,5 fotogrammi al secondo: ha trovato una scritta e una faccia tagliate che i fermi non mostravano; (3) in un primo piano con due persone, se una esce dal quadro toglierla o allargare; (4) braccia oltre 0,75 m diventano pali: abbassare la cosa da toccare, non allungare il braccio; (5) notte blu con animali blu: una lampada calda vicino al protagonista.

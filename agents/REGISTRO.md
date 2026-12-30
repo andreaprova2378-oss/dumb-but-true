@@ -62,3 +62,6 @@
 | 29/12 sera | toll, snowcar, dragon, balloon — quattro film MUTI (storie inventate) | nessuna, da fare (Mark) | FINITI MUTI, su scorta, NON programmati, in attesa di Andrea | non votati | - |
 
 - 29/12 notte: `hook` (amo dritto, leggenda cinese), `river` (il fiume venduto, leggenda coreana di Kim Seon-dal), `whisky` (Hans Island, vera), `owntree` (l'albero che possiede se stesso, Athens, vera con atto mai trovato), `beavers` (otto castori di Brdy, vera): MUTI, stile nuovo, non programmati.
+
+| 30/12 | midnight — He Won't Let It Be Midnight (inventata; Capodanno) — piazza d'inverno, torre con orologio, treno 3D | ElevenLabs v4 Mark - Normal (566 crediti) | FINITO, PROGRAMMATO 1/1 ore 01:30 |
+| 30/12 | wolfsheep — He Turned His Smallest Sheep Into a Wolf (inventata) — recinto, montagna, vetta, lupi e pecore 3D | ElevenLabs v4 Mark - Normal (528 crediti) | FINITO, PROGRAMMATO 6/1 ore 16:30 |

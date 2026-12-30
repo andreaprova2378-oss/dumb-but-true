@@ -1,0 +1,767 @@
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.14
+ },
+ {
+  "word": "old",
+  "start": 0.16,
+  "end": 0.42
+ },
+ {
+  "word": "lady",
+  "start": 0.44,
+  "end": 0.7
+ },
+ {
+  "word": "is",
+  "start": 0.72,
+  "end": 0.86
+ },
+ {
+  "word": "giving",
+  "start": 0.88,
+  "end": 1.1
+ },
+ {
+  "word": "a",
+  "start": 1.12,
+  "end": 1.22
+ },
+ {
+  "word": "tank",
+  "start": 1.24,
+  "end": 1.54
+ },
+ {
+  "word": "a",
+  "start": 1.56,
+  "end": 1.679
+ },
+ {
+  "word": "parking",
+  "start": 1.76,
+  "end": 2.06
+ },
+ {
+  "word": "ticket.",
+  "start": 2.08,
+  "end": 2.412
+ },
+ {
+  "word": "And",
+  "start": 2.52,
+  "end": 2.62
+ },
+ {
+  "word": "the",
+  "start": 2.64,
+  "end": 2.78
+ },
+ {
+  "word": "tank",
+  "start": 2.8,
+  "end": 3.14
+ },
+ {
+  "word": "doesn't",
+  "start": 3.16,
+  "end": 3.58
+ },
+ {
+  "word": "like",
+  "start": 3.6,
+  "end": 3.82
+ },
+ {
+  "word": "it.",
+  "start": 3.84,
+  "end": 3.89
+ },
+ {
+  "word": "The",
+  "start": 4.15,
+  "end": 4.2
+ },
+ {
+  "word": "general",
+  "start": 4.16,
+  "end": 4.517
+ },
+ {
+  "word": "has",
+  "start": 4.537,
+  "end": 4.727
+ },
+ {
+  "word": "until",
+  "start": 4.747,
+  "end": 5.02
+ },
+ {
+  "word": "sunset",
+  "start": 5.04,
+  "end": 5.5
+ },
+ {
+  "word": "to",
+  "start": 5.52,
+  "end": 5.62
+ },
+ {
+  "word": "take",
+  "start": 5.64,
+  "end": 5.82
+ },
+ {
+  "word": "the",
+  "start": 5.84,
+  "end": 5.98
+ },
+ {
+  "word": "whole",
+  "start": 6.0,
+  "end": 6.3
+ },
+ {
+  "word": "town.",
+  "start": 6.32,
+  "end": 6.53
+ },
+ {
+  "word": "But",
+  "start": 6.551,
+  "end": 6.751
+ },
+ {
+  "word": "he",
+  "start": 6.791,
+  "end": 6.931
+ },
+ {
+  "word": "parked",
+  "start": 6.951,
+  "end": 7.211
+ },
+ {
+  "word": "in",
+  "start": 7.231,
+  "end": 7.331
+ },
+ {
+  "word": "a",
+  "start": 7.351,
+  "end": 7.451
+ },
+ {
+  "word": "no",
+  "start": 7.471,
+  "end": 7.651
+ },
+ {
+  "word": "parking",
+  "start": 7.671,
+  "end": 8.091
+ },
+ {
+  "word": "zone.",
+  "start": 8.111,
+  "end": 8.305
+ },
+ {
+  "word": "He",
+  "start": 8.611,
+  "end": 8.731
+ },
+ {
+  "word": "laughs.",
+  "start": 8.751,
+  "end": 9.247
+ },
+ {
+  "word": "He",
+  "start": 9.451,
+  "end": 9.501
+ },
+ {
+  "word": "eats",
+  "start": 9.471,
+  "end": 9.731
+ },
+ {
+  "word": "the",
+  "start": 9.751,
+  "end": 9.931
+ },
+ {
+  "word": "ticket.",
+  "start": 9.951,
+  "end": 10.246
+ },
+ {
+  "word": "So",
+  "start": 10.501,
+  "end": 10.611
+ },
+ {
+  "word": "she",
+  "start": 10.631,
+  "end": 10.851
+ },
+ {
+  "word": "writes",
+  "start": 10.871,
+  "end": 11.171
+ },
+ {
+  "word": "another",
+  "start": 11.191,
+  "end": 11.491
+ },
+ {
+  "word": "one.",
+  "start": 11.511,
+  "end": 11.606
+ },
+ {
+  "word": "For",
+  "start": 11.971,
+  "end": 12.021
+ },
+ {
+  "word": "eating",
+  "start": 11.991,
+  "end": 12.331
+ },
+ {
+  "word": "the",
+  "start": 12.351,
+  "end": 12.491
+ },
+ {
+  "word": "ticket.",
+  "start": 12.511,
+  "end": 12.838
+ },
+ {
+  "word": "Forward!",
+  "start": 13.131,
+  "end": 13.554
+ },
+ {
+  "word": "he",
+  "start": 13.574,
+  "end": 13.632
+ },
+ {
+  "word": "screams.",
+  "start": 13.894,
+  "end": 14.465
+ },
+ {
+  "word": "But",
+  "start": 14.494,
+  "end": 14.634
+ },
+ {
+  "word": "the",
+  "start": 14.654,
+  "end": 14.794
+ },
+ {
+  "word": "tank",
+  "start": 14.814,
+  "end": 15.114
+ },
+ {
+  "word": "doesn't",
+  "start": 15.134,
+  "end": 15.514
+ },
+ {
+  "word": "move.",
+  "start": 15.534,
+  "end": 15.775
+ },
+ {
+  "word": "She",
+  "start": 16.114,
+  "end": 16.164
+ },
+ {
+  "word": "put",
+  "start": 16.134,
+  "end": 16.274
+ },
+ {
+  "word": "a",
+  "start": 16.294,
+  "end": 16.434
+ },
+ {
+  "word": "little",
+  "start": 16.454,
+  "end": 16.674
+ },
+ {
+  "word": "yellow",
+  "start": 16.694,
+  "end": 17.078
+ },
+ {
+  "word": "clamp",
+  "start": 17.184,
+  "end": 17.394
+ },
+ {
+  "word": "on",
+  "start": 17.414,
+  "end": 17.553
+ },
+ {
+  "word": "it.",
+  "start": 17.574,
+  "end": 17.774
+ },
+ {
+  "word": "Ten",
+  "start": 17.854,
+  "end": 18.114
+ },
+ {
+  "word": "soldiers",
+  "start": 18.134,
+  "end": 18.634
+ },
+ {
+  "word": "push.",
+  "start": 18.654,
+  "end": 18.987
+ },
+ {
+  "word": "Fifty",
+  "start": 19.324,
+  "end": 19.594
+ },
+ {
+  "word": "soldiers",
+  "start": 19.614,
+  "end": 20.074
+ },
+ {
+  "word": "push.",
+  "start": 20.094,
+  "end": 20.431
+ },
+ {
+  "word": "Something",
+  "start": 20.664,
+  "end": 20.914
+ },
+ {
+  "word": "breaks.",
+  "start": 20.934,
+  "end": 21.469
+ },
+ {
+  "word": "It's",
+  "start": 21.714,
+  "end": 21.834
+ },
+ {
+  "word": "not",
+  "start": 21.854,
+  "end": 21.994
+ },
+ {
+  "word": "the",
+  "start": 22.014,
+  "end": 22.154
+ },
+ {
+  "word": "clamp.",
+  "start": 22.174,
+  "end": 22.567
+ },
+ {
+  "word": "Fine,",
+  "start": 22.944,
+  "end": 23.325
+ },
+ {
+  "word": "says",
+  "start": 23.584,
+  "end": 23.634
+ },
+ {
+  "word": "the",
+  "start": 23.654,
+  "end": 23.794
+ },
+ {
+  "word": "general.",
+  "start": 23.814,
+  "end": 24.215
+ },
+ {
+  "word": "I'll",
+  "start": 24.434,
+  "end": 24.544
+ },
+ {
+  "word": "pay.",
+  "start": 24.564,
+  "end": 24.886
+ },
+ {
+  "word": "But",
+  "start": 24.924,
+  "end": 25.064
+ },
+ {
+  "word": "the",
+  "start": 25.084,
+  "end": 25.264
+ },
+ {
+  "word": "office",
+  "start": 25.284,
+  "end": 25.624
+ },
+ {
+  "word": "is",
+  "start": 25.644,
+  "end": 25.824
+ },
+ {
+  "word": "closed.",
+  "start": 25.844,
+  "end": 26.124
+ },
+ {
+  "word": "It's",
+  "start": 26.504,
+  "end": 26.664
+ },
+ {
+  "word": "lunch.",
+  "start": 26.684,
+  "end": 27.097
+ },
+ {
+  "word": "At",
+  "start": 27.304,
+  "end": 27.424
+ },
+ {
+  "word": "two,",
+  "start": 27.444,
+  "end": 27.744
+ },
+ {
+  "word": "he",
+  "start": 27.764,
+  "end": 27.879
+ },
+ {
+  "word": "takes",
+  "start": 27.964,
+  "end": 28.224
+ },
+ {
+  "word": "a",
+  "start": 28.244,
+  "end": 28.344
+ },
+ {
+  "word": "number.",
+  "start": 28.364,
+  "end": 28.555
+ },
+ {
+  "word": "At",
+  "start": 28.864,
+  "end": 29.005
+ },
+ {
+  "word": "three,",
+  "start": 29.094,
+  "end": 29.264
+ },
+ {
+  "word": "he",
+  "start": 29.284,
+  "end": 29.504
+ },
+ {
+  "word": "needs",
+  "start": 29.524,
+  "end": 29.784
+ },
+ {
+  "word": "a",
+  "start": 29.804,
+  "end": 29.904
+ },
+ {
+  "word": "form.",
+  "start": 29.924,
+  "end": 30.192
+ },
+ {
+  "word": "At",
+  "start": 30.434,
+  "end": 30.582
+ },
+ {
+  "word": "four,",
+  "start": 30.704,
+  "end": 30.904
+ },
+ {
+  "word": "he",
+  "start": 30.924,
+  "end": 31.029
+ },
+ {
+  "word": "needs",
+  "start": 31.124,
+  "end": 31.384
+ },
+ {
+  "word": "a",
+  "start": 31.404,
+  "end": 31.504
+ },
+ {
+  "word": "photo.",
+  "start": 31.524,
+  "end": 31.885
+ },
+ {
+  "word": "Outside,",
+  "start": 32.114,
+  "end": 32.735
+ },
+ {
+  "word": "all",
+  "start": 32.814,
+  "end": 32.944
+ },
+ {
+  "word": "his",
+  "start": 32.964,
+  "end": 33.184
+ },
+ {
+  "word": "other",
+  "start": 33.204,
+  "end": 33.464
+ },
+ {
+  "word": "tanks",
+  "start": 33.484,
+  "end": 33.824
+ },
+ {
+  "word": "get",
+  "start": 33.844,
+  "end": 33.984
+ },
+ {
+  "word": "tickets.",
+  "start": 34.004,
+  "end": 34.451
+ },
+ {
+  "word": "By",
+  "start": 34.67,
+  "end": 34.72
+ },
+ {
+  "word": "sunset,",
+  "start": 34.72,
+  "end": 35.354
+ },
+ {
+  "word": "the",
+  "start": 35.55,
+  "end": 35.6
+ },
+ {
+  "word": "general",
+  "start": 35.56,
+  "end": 35.98
+ },
+ {
+  "word": "owes",
+  "start": 36.0,
+  "end": 36.34
+ },
+ {
+  "word": "nine",
+  "start": 36.36,
+  "end": 36.7
+ },
+ {
+  "word": "million.",
+  "start": 36.72,
+  "end": 37.145
+ },
+ {
+  "word": "He",
+  "start": 37.43,
+  "end": 37.48
+ },
+ {
+  "word": "doesn't",
+  "start": 37.44,
+  "end": 37.82
+ },
+ {
+  "word": "have",
+  "start": 37.84,
+  "end": 38.06
+ },
+ {
+  "word": "nine",
+  "start": 38.08,
+  "end": 38.34
+ },
+ {
+  "word": "million.",
+  "start": 38.36,
+  "end": 38.568
+ },
+ {
+  "word": "So",
+  "start": 39.01,
+  "end": 39.18
+ },
+ {
+  "word": "he",
+  "start": 39.2,
+  "end": 39.38
+ },
+ {
+  "word": "pays",
+  "start": 39.4,
+  "end": 39.7
+ },
+ {
+  "word": "in",
+  "start": 39.72,
+  "end": 39.86
+ },
+ {
+  "word": "tanks.",
+  "start": 39.88,
+  "end": 40.249
+ },
+ {
+  "word": "And",
+  "start": 40.269,
+  "end": 40.342
+ },
+ {
+  "word": "the",
+  "start": 40.509,
+  "end": 40.729
+ },
+ {
+  "word": "whole",
+  "start": 40.749,
+  "end": 41.049
+ },
+ {
+  "word": "army",
+  "start": 41.069,
+  "end": 41.489
+ },
+ {
+  "word": "walks",
+  "start": 41.509,
+  "end": 41.849
+ },
+ {
+  "word": "home.",
+  "start": 41.869,
+  "end": 41.998
+ },
+ {
+  "word": "The",
+  "start": 42.109,
+  "end": 42.249
+ },
+ {
+  "word": "next",
+  "start": 42.269,
+  "end": 42.569
+ },
+ {
+  "word": "morning,",
+  "start": 42.589,
+  "end": 42.929
+ },
+ {
+  "word": "the",
+  "start": 42.949,
+  "end": 43.129
+ },
+ {
+  "word": "old",
+  "start": 43.149,
+  "end": 43.369
+ },
+ {
+  "word": "lady",
+  "start": 43.389,
+  "end": 43.689
+ },
+ {
+  "word": "drives",
+  "start": 43.709,
+  "end": 44.009
+ },
+ {
+  "word": "to",
+  "start": 44.029,
+  "end": 44.169
+ },
+ {
+  "word": "work.",
+  "start": 44.189,
+  "end": 44.32
+ },
+ {
+  "word": "And",
+  "start": 44.669,
+  "end": 44.719
+ },
+ {
+  "word": "she",
+  "start": 44.709,
+  "end": 44.905
+ },
+ {
+  "word": "parks",
+  "start": 44.925,
+  "end": 45.329
+ },
+ {
+  "word": "wherever",
+  "start": 45.349,
+  "end": 45.769
+ },
+ {
+  "word": "she",
+  "start": 45.789,
+  "end": 46.049
+ },
+ {
+  "word": "wants.",
+  "start": 46.069,
+  "end": 46.405
+ }
+]

@@ -48,6 +48,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [This Bank Pays a Guard to Sleep](#sleepguard) |
 | MUTO, aspetta la voce | [He Hid the Top of His Skyscraper Inside It](#spire) |
 | MUTO, aspetta la voce | [The Floor That Was Built to Scream](#squeakfloor) |
+| MUTO, aspetta la voce | [Why This Grandma Poured Oil Into a Storm](#stormoil) |
 
 ---
 
@@ -1543,4 +1544,38 @@ Did you see the ending coming?
 TIKTOK
 He crossed the loudest floor in the country without a sound. Wrong move.
 #japan #ninja #thief #storytime #plottwist
+```
+
+---
+
+<a name="stormoil"></a>
+
+## MUTO, aspetta la voce
+### Why This Grandma Poured Oil Into a Storm
+
+<img src="../img/stormoil.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-stormoil.mp4)**
+
+Titolo
+```
+Why This Grandma Poured Oil Into a Storm
+```
+Descrizione
+```
+Three boats, waves taller than the church, and one grandma with all her olive oil.
+Storm oil is real, the grandma is ours.
+
+#shorts #animation #story
+```
+Tag
+```
+storm oil,oil on water,waves,storm,grandma,fishing boat,sailors,sea,physics,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you have stopped her?
+
+TIKTOK
+The whole village thought she'd lost her mind. Then the sea went flat.
+#storm #ocean #grandma #storytime #animation
 ```

@@ -38,8 +38,10 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Sawed the Ice Around His Own House](#icedisc) |
 | MUTO, aspetta la voce | [They Locked Up the Man Who Woke the Mountain](#drum) |
 | MUTO, aspetta la voce | [10 Years. One Knot Every Night.](#knots) |
+| MUTO, aspetta la voce | [The Bus Stop Where No Bus Ever Comes](#busstop) |
 | MUTO, aspetta la voce | [He Sold the Same Pigeon 41 Times](#pigeon) |
 | MUTO, aspetta la voce | [This Bank Pays a Guard to Sleep](#sleepguard) |
+| MUTO, aspetta la voce | [He Hid the Top of His Skyscraper Inside It](#spire) |
 
 ---
 
@@ -1199,6 +1201,40 @@ Ten years. Three thousand knots. Nobody asked the right question.
 
 ---
 
+<a name="busstop"></a>
+
+## MUTO, aspetta la voce
+### The Bus Stop Where No Bus Ever Comes
+
+<img src="../img/busstop.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-busstop.mp4)**
+
+Titolo
+```
+The Bus Stop Where No Bus Ever Comes
+```
+Descrizione
+```
+The bench is real, the sign is real. But no bus has ever stopped there, and that's the whole idea.
+Bus stops like this really exist. The characters are invented.
+
+#shorts #animation #story
+```
+Tag
+```
+bus stop,nursing home,grandma,nurse,kindness,memory,true idea,emotional story,wholesome,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Who would you sit next to?
+
+TIKTOK
+No bus has ever stopped here. It still takes everybody home.
+#busstop #grandma #wholesome #storytime #animation
+```
+
+---
+
 <a name="pigeon"></a>
 
 ## MUTO, aspetta la voce
@@ -1263,4 +1299,38 @@ Would you have kept your shoes on?
 TIKTOK
 Ten guards got robbed. The one who sleeps never did.
 #bank #heist #robbers #storytime #animation
+```
+
+---
+
+<a name="spire"></a>
+
+## MUTO, aspetta la voce
+### He Hid the Top of His Skyscraper Inside It
+
+<img src="../img/spire.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-spire.mp4)**
+
+Titolo
+```
+He Hid the Top of His Skyscraper Inside It
+```
+Descrizione
+```
+Two best friends, two towers, and one of them stopped two feet too early. On purpose.
+Inspired by a real skyscraper race. The characters are invented.
+
+#shorts #animation #story
+```
+Tag
+```
+skyscraper,tallest building,new york,race,secret,spire,1920s,rivals,architecture,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you have opened the champagne?
+
+TIKTOK
+He lost by two feet. Then he opened the roof.
+#skyscraper #rivals #architecture #storytime #animation
 ```

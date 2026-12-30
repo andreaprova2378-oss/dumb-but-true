@@ -23,3 +23,8 @@ Andrea: "meglio ma non ancora on point"; drago e rana "facevano schifo", anche p
 In questo browser NESSUN video di YouTube parte (provato anche con altri, embed, anteprima): servono il suo Chrome collegato, una registrazione dello schermo, o vidIQ `vidiq_watch_shortform_content` (10 crediti a video, 20 gratis al giorno da mezzanotte UTC).
 **Fatto:** (1) `agents/scolpisci.py`: disegno -> scultura 3D vera (rana e testa di drago ottime; botte e tazza no: il retro esce rotto, farle con le forme semplici). Disegni che riescono: un oggetto solo, pieno, di profilo o di tre quarti, sfondo grigio chiaro. `sculpt(glb, "car")` = metallo lucido. Girare verso la camera il lato disegnato, il retro e' molle. (2) Facce tonde: in `pure` occhi e bocca scivolano sulla palla con `look`/`lookY` (usare 0,8-1), ombra viola, guance. (3) Camera che gira di 25-35 gradi in ogni inquadratura, un oggetto grande vicino alla camera, un mezzo busto D 2,2-2,5. Vita misurata 5,0 (Rick 3,8-5,5).
 **Manca:** trama sui vestiti, corpi inclinati e teste piegate, sfocatura di movimento, fondi con profondita' vera quando la camera gira molto.
+
+# Da fare il 31/12 (Andrea, 30/12 21:56: "domani migliora"; i video di riferimento "se mai te li mando")
+1. Se manda una registrazione: guardarla a 12 fotogrammi al secondo (camera, inclinazione dei corpi, durata delle pose, tagli) PRIMA di disegnare. Se no: `vidiq_daily_credits_claim` e poi `vidiq_watch_shortform_content` su y4y1wfOIo3M e TRUkQ1wbV2E (10 crediti l'uno).
+2. Trama disegnata su cappelli e vestiti. 3. Corpi inclinati, teste piegate. 4. Sfocatura nei movimenti veloci. 5. Fondi a 2-3 piani, non un quadro solo.
+6. Terza prova da 11 s in `paper/videos/zz_newlook.js`, il suo si', e poi `goldwall` intero.

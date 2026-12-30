@@ -38,6 +38,8 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Sawed the Ice Around His Own House](#icedisc) |
 | MUTO, aspetta la voce | [They Locked Up the Man Who Woke the Mountain](#drum) |
 | MUTO, aspetta la voce | [10 Years. One Knot Every Night.](#knots) |
+| MUTO, aspetta la voce | [He Sold the Same Pigeon 41 Times](#pigeon) |
+| MUTO, aspetta la voce | [This Bank Pays a Guard to Sleep](#sleepguard) |
 
 ---
 
@@ -1193,4 +1195,72 @@ So what was it for?
 TIKTOK
 Ten years. Three thousand knots. Nobody asked the right question.
 #rope #cliff #storytime #animation #plottwist
+```
+
+---
+
+<a name="pigeon"></a>
+
+## MUTO, aspetta la voce
+### He Sold the Same Pigeon 41 Times
+
+<img src="../img/pigeon.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-pigeon.mp4)**
+
+Titolo
+```
+He Sold the Same Pigeon 41 Times
+```
+Descrizione
+```
+Two coins, beautiful bird. And every evening, she flies back home. Until one evening.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+pigeon,homing pigeon,scam,market,little girl,button,home,emotional story,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Was it really about the money?
+
+TIKTOK
+She always came back for dinner. Until she didn't.
+#pigeon #scam #wholesome #storytime #plottwist
+```
+
+---
+
+<a name="sleepguard"></a>
+
+## MUTO, aspetta la voce
+### This Bank Pays a Guard to Sleep
+
+<img src="../img/sleepguard.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-sleepguard.mp4)**
+
+Titolo
+```
+This Bank Pays a Guard to Sleep
+```
+Descrizione
+```
+The bank next door has ten guards, all awake, with dogs. It blew up on Tuesday.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+bank,guard,sleeping guard,robbers,heist,socks,tacks,psychology,funny,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you have kept your shoes on?
+
+TIKTOK
+Ten guards got robbed. The one who sleeps never did.
+#bank #heist #robbers #storytime #animation
 ```

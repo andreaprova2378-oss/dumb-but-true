@@ -19,7 +19,9 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [She Thinks This Yeti Is Her Nephew Kevin](#yeti) |
 | MUTO, aspetta la voce | [8 Beavers Did What a Government Couldn't](#beavers) |
 | MUTO, aspetta la voce | [Lost in the Jungle for 3 Years, 20 Feet From a Hotel](#castaway) |
+| MUTO, aspetta la voce | [This Lighthouse Is Not for Ships](#nightlight) |
 | MUTO, aspetta la voce | [Two Countries Went to War With Whisky](#whisky) |
+| MUTO, aspetta la voce | [The Police Are Eating Lunch Under the Thief](#statue) |
 | MUTO, aspetta la voce | [Why He Painted His Donkey Like a Zebra](#zebra) |
 | MUTO, aspetta la voce | [Why He Hid 30 Barrels Under His House](#float) |
 | MUTO, aspetta la voce | [Why She Puts On Giant Feet Every Night](#giant) |
@@ -558,6 +560,40 @@ Table six knows everything.
 
 ---
 
+<a name="nightlight"></a>
+
+## MUTO, aspetta la voce
+### This Lighthouse Is Not for Ships
+
+<img src="../img/nightlight.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-nightlight.mp4)**
+
+Titolo
+```
+This Lighthouse Is Not for Ships
+```
+Descrizione
+```
+No ship has passed in forty years, but the old man turns on the light every single night. Then a clerk turns it off.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+lighthouse,sea monster,night light,afraid of the dark,king,clerk,wholesome,ocean,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Do you sleep with the light on?
+
+TIKTOK
+Never turn off this lighthouse.
+#lighthouse #seamonster #wholesome #storytime #animation
+```
+
+---
+
 <a name="whisky"></a>
 
 ## MUTO, aspetta la voce
@@ -588,6 +624,40 @@ Which bottle would you leave on the rock?
 TIKTOK
 The politest war in history.
 #canada #denmark #history #animation #funfacts
+```
+
+---
+
+<a name="statue"></a>
+
+## MUTO, aspetta la voce
+### The Police Are Eating Lunch Under the Thief
+
+<img src="../img/statue.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-statue.mp4)**
+
+Titolo
+```
+The Police Are Eating Lunch Under the Thief
+```
+Descrizione
+```
+He had ten seconds to hide, so he became a statue. Then people started to like him.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+thief,statue,police,heist,museum,crown,hiding,necklace,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+How long could you stay still?
+
+TIKTOK
+He has to sneeze since Tuesday.
+#heist #statue #thief #storytime #animation
 ```
 
 ---

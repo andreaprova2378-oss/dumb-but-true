@@ -16,6 +16,11 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [Why He Painted His Donkey Like a Zebra](#zebra) |
 | MUTO, aspetta la voce | [Why He Hid 30 Barrels Under His House](#float) |
 | MUTO, aspetta la voce | [Why She Puts On Giant Feet Every Night](#giant) |
+| DA DECIDERE | [They Locked Up the Man Who Woke the Mountain](#drum) |
+| DA DECIDERE | [He Sawed the Ice Around His Own House](#icedisc) |
+| DA DECIDERE | [10 Years. One Knot Every Night.](#knots) |
+| DA DECIDERE | [Why He Put a Giant Rock on His Own Roof](#rock) |
+| DA DECIDERE | [Why He Smashed His Own House Before the Wave](#wave) |
 
 ---
 
@@ -423,4 +428,174 @@ What would you leave outside to scare an army?
 TIKTOK
 Probably a bear, said the general.
 #giant #footprints #storytime #animation #snow
+```
+
+---
+
+<a name="drum"></a>
+
+## DA DECIDERE
+### They Locked Up the Man Who Woke the Mountain
+
+<img src="../img/drum.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-drum.mp4)**
+
+Titolo
+```
+They Locked Up the Man Who Woke the Mountain
+```
+Descrizione
+```
+Every morning at six, he bangs a giant drum under a mountain of snow. So the mayor locks him up. Big mistake.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+avalanche,snow,mountain,drum,mayor,village,winter,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Whatever you do, do not sneeze.
+
+TIKTOK
+Seven days of silence. Then his nose started to itch.
+#snow #avalanche #storytime #animation #winter
+```
+
+---
+
+<a name="icedisc"></a>
+
+## DA DECIDERE
+### He Sawed the Ice Around His Own House
+
+<img src="../img/icedisc.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-icedisc.mp4)**
+
+Titolo
+```
+He Sawed the Ice Around His Own House
+```
+Descrizione
+```
+Every spring, the frozen river breaks and takes the houses. His neighbors use chains. He just cuts a circle.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+ice disc,frozen river,ice,winter,house,neighbors,saw,clever idea,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you live in a house that never stops turning?
+
+TIKTOK
+They used chains. He used a circle.
+#ice #winter #storytime #animation #satisfying
+```
+
+---
+
+<a name="knots"></a>
+
+## DA DECIDERE
+### 10 Years. One Knot Every Night.
+
+<img src="../img/knots.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-knots.mp4)**
+
+Titolo
+```
+10 Years. One Knot Every Night.
+```
+Descrizione
+```
+Every night, for ten years, he ties one knot. The whole village laughs. Then the mountain moves.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+rope,knots,cliff,mountain,village,10 years,patience,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+So what was it for?
+
+TIKTOK
+Ten years. Three thousand knots. Nobody asked the right question.
+#rope #cliff #storytime #animation #plottwist
+```
+
+---
+
+<a name="rock"></a>
+
+## DA DECIDERE
+### Why He Put a Giant Rock on His Own Roof
+
+<img src="../img/rock.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-rock.mp4)**
+
+Titolo
+```
+Why He Put a Giant Rock on His Own Roof
+```
+Descrizione
+```
+The biggest storm ever is coming. His neighbor uses a thousand nails. He uses one giant rock.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+storm,roof,rock,neighbor,nails,house,funny story,animated story,storytime,cartoon,plot twist,dumb but true
+
+FIRST COMMENT
+Rock or nails? Choose carefully.
+
+TIKTOK
+One rock. A thousand nails. One very bad night.
+#storm #neighbor #storytime #animation #funny
+```
+
+---
+
+<a name="wave"></a>
+
+## DA DECIDERE
+### Why He Smashed His Own House Before the Wave
+
+<img src="../img/wave.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-wave.mp4)**
+
+Titolo
+```
+Why He Smashed His Own House Before the Wave
+```
+Descrizione
+```
+A giant wave is coming. His neighbor bricks up every door and window. He takes a hammer to his own walls.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+tsunami,giant wave,house,beach,neighbor,hammer,survival,funny story,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Not one drop got in. He was right.
+
+TIKTOK
+He smashed every wall downstairs. The neighbor laughed.
+#wave #beach #storytime #animation #neighbor
 ```

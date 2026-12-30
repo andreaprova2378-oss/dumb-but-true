@@ -12,6 +12,7 @@ Andrea, 30/12: "I am not sure I like these new arms and legs, improve the models
 **New balloons (`fx.js`):** `burst` = double star with dots and jumping letters for loud noises, `puffW(S, "tip", p, w, rot)` = little cloud for soft ones. Keep them within 0.3 m of where the camera looks, or they are cut at the edge (first cause of fixes tonight).
 **`import * as K from "../kit10.js"` = one import for everything** (all kits plus `sit rest snore ouch vaultG carpet shoeG dynaG`); start from `videos/pigeon.js` or `busstop.js`. A film that imports it is drawn with the final light already on: `./muto.sh <film>` only joins the pieces (10 s) and writes mp4 and contact sheet in `/home/claude/fin/`.
 **Traps:** never `put()` an object made with `w()` (its place then depends on the piece being drawn): use `add()`; `vc(g)` returns a NEW geometry, keep the returned one; `M({ metal: [] })` with an empty list crashes; `flakes`, `petals`, `panel`: look at the signature first.
+**Sitting or kneeling on the ground:** `squat: 1.2, feet: [[-52, 0], [48, 0]]` with y = the floor, never a body pushed below y 0: the ground cuts the feet (found in three finished films, half an hour lost).
 **Publishing on `scorta`:** clone with `git clone --filter=blob:none --no-checkout --single-branch --branch scorta <url> <folder>` (half a second), never `--depth` there; two films a push.
 
 ## State on 30/12, night: TWELVE SILENT FILMS WITH THE NEW LANDSCAPES (it wins over every look rule below)

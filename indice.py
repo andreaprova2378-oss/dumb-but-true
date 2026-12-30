@@ -12,17 +12,20 @@ QUANDO = {  # name: (order, text)
  "santa": (1.8, "25/12 sera, da programmare"), "giftwrap": (1.9, "Natale, da programmare"),
  "letter": (11.5, "29/12 ore 17:30"), "rope": (14.5, "30/12 ore 17:30"), "ladder": (17.5, "31/12 ore 17:30"),
  "plug": (22.9, "PROGRAMMATO 2/1 ore 16:30"), "sawbridge": (23, "2/1 ore 17:30"), "nine": (24, "PROGRAMMATO 3/1 ore 16:30"), "glue": (25, "PROGRAMMATO 4/1 ore 16:30"), "test20": (26, "PROGRAMMATO 5/1 ore 16:30"), "midnight": (21.5, "PROGRAMMATO 1/1 ore 01:30"), "wolfsheep": (27, "PROGRAMMATO 6/1 ore 16:30"), "clamp": (28, "PROGRAMMATO 7/1 ore 16:30"), "toll": (30, "MUTO, aspetta la voce"), "snowcar": (31, "MUTO, aspetta la voce"), "dragon": (32, "MUTO, aspetta la voce"), "balloon": (33, "MUTO, aspetta la voce"), "river": (34, "MUTO, aspetta la voce"), "zebra": (39, "MUTO, aspetta la voce"), "float": (40, "MUTO, aspetta la voce"), "giant": (41, "MUTO, aspetta la voce"), "hook": (35, "MUTO, aspetta la voce"), "owntree": (36, "MUTO, aspetta la voce"), "beavers": (37, "MUTO, aspetta la voce"), "whisky": (38, "MUTO, aspetta la voce"), "bats": (95, "RISERVA, non programmare"), "rats": (99, "NON CARICARE: storia già uscita il 21/12")}
-URL = "https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/"
 def parse(t):
     p = re.split(r"(?m)^(?:TITOLO|TITLE|DESCRIZIONE|DESCRIPTION|TAGS?)\s*:?[ \t]*\n?", t); assert len(p) == 4, t[:80]
     return [x.strip() for x in p[1:]]
-os.makedirs("img", exist_ok=True); rows = []
-for f in sorted(os.listdir("scorta")):
-    if not f.endswith(".mp4"): continue
-    b = f[:-4]; n = b[11:]; o, q = QUANDO.get(n, (50, "DA DECIDERE")); im = f"img/{n}.jpg"
-    if not os.path.exists(im): subprocess.run(["ffmpeg", "-v", "error", "-ss", "1.2", "-i", "scorta/" + f, "-frames:v", "1", "-vf", "scale=240:-1", "-q:v", "4", im], check=True)
-    rows.append((o, n, q, f, im, *parse(open(f"scorta/{b}.txt").read())))
-rows.sort(); out = ["# Video pronti", "", "Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel riquadro. Contenuti alterati o sintetici: **No**.", "", "| Quando | Video |", "|---|---|"]
-out += [f"| {q} | [{t}](#{n}) |" for _, n, q, _, _, t, _, _ in rows]
-for _, n, q, f, im, t, d, g in rows: out += ["", "---", "", f'<a name="{n}"></a>', "", f"## {q}", f"### {t}", "", f'<img src="{im}" width="180">', "", f"**[⬇️ Scarica il video]({URL}{f})**", "", "Titolo", "```", t, "```", "Descrizione", "```", d, "```", "Tag", "```", g, "```"]
-open("README.md", "w").write("\n".join(out) + "\n"); print(len(rows), "video")
+os.makedirs("img", exist_ok=True)
+def page(folder, title, out_file, up=""):  # silent films live in video-muti/: git mv them to scorta/ when they get a voice
+    url = "https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/" + folder + "/"; rows = []
+    for f in sorted(os.listdir(folder)):
+        if not f.endswith(".mp4"): continue
+        b = f[:-4]; n = b[11:]; o, q = QUANDO.get(n, (50, "DA DECIDERE")); im = f"img/{n}.jpg"
+        if not os.path.exists(im): subprocess.run(["ffmpeg", "-v", "error", "-ss", "1.2", "-i", f"{folder}/{f}", "-frames:v", "1", "-vf", "scale=240:-1", "-q:v", "4", im], check=True)
+        rows.append((o, n, q, f, im, *parse(open(f"{folder}/{b}.txt").read())))
+    rows.sort(); out = [f"# {title}", "", "Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel riquadro. Contenuti alterati o sintetici: **No**.", ""]
+    if folder == "scorta": out += ["**[Video muti, in attesa della voce](video-muti/README.md)**", ""]
+    out += ["| Quando | Video |", "|---|---|"] + [f"| {q} | [{t}](#{n}) |" for _, n, q, _, _, t, _, _ in rows]
+    for _, n, q, f, im, t, d, g in rows: out += ["", "---", "", f'<a name="{n}"></a>', "", f"## {q}", f"### {t}", "", f'<img src="{up}{im}" width="180">', "", f"**[⬇️ Scarica il video]({url}{f})**", "", "Titolo", "```", t, "```", "Descrizione", "```", d, "```", "Tag", "```", g, "```"]
+    open(out_file, "w").write("\n".join(out) + "\n"); print(folder, len(rows), "video")
+page("scorta", "Video pronti", "README.md"); page("video-muti", "Video muti", "video-muti/README.md", "../")

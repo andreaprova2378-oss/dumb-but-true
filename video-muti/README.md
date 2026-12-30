@@ -16,10 +16,20 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [Why He Painted His Donkey Like a Zebra](#zebra) |
 | MUTO, aspetta la voce | [Why He Hid 30 Barrels Under His House](#float) |
 | MUTO, aspetta la voce | [Why She Puts On Giant Feet Every Night](#giant) |
+| DA DECIDERE | [Why This Mailman Walks Backwards in the Desert](#backwards) |
+| DA DECIDERE | [This Fisherman Catches Clouds and Sells the Rain](#cloudnet) |
+| DA DECIDERE | [Why He Puts His Head in a T-Rex Every Morning](#dentist) |
 | DA DECIDERE | [They Locked Up the Man Who Woke the Mountain](#drum) |
+| DA DECIDERE | [He Became a Frog to Avoid Taxes](#frogtax) |
 | DA DECIDERE | [He Sawed the Ice Around His Own House](#icedisc) |
+| DA DECIDERE | [This Village Insults a Dragon Every Winter](#insult) |
+| DA DECIDERE | [Pirates Buried Gold on 12 Islands. All 12 Disappeared.](#islands) |
 | DA DECIDERE | [10 Years. One Knot Every Night.](#knots) |
+| DA DECIDERE | [The Kraken Sinks Every Ship Except This One](#krakensong) |
+| DA DECIDERE | [He Turns Off a Waterfall With One Lever](#lever) |
 | DA DECIDERE | [Why He Put a Giant Rock on His Own Roof](#rock) |
+| DA DECIDERE | [He Went to War on a Giant Snail](#snail) |
+| DA DECIDERE | [The Royal Food Taster Dies 3 Times a Week](#taster) |
 | DA DECIDERE | [Why He Smashed His Own House Before the Wave](#wave) |
 
 ---
@@ -432,6 +442,108 @@ Probably a bear, said the general.
 
 ---
 
+<a name="backwards"></a>
+
+## DA DECIDERE
+### Why This Mailman Walks Backwards in the Desert
+
+<img src="../img/backwards.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-backwards.mp4)**
+
+Titolo
+```
+Why This Mailman Walks Backwards in the Desert
+```
+Descrizione
+```
+Every bandit wants his bag. They all follow his footprints. That is the plan.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+desert,mailman,bandits,footprints,gold,trick,police,western,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Did you guess where the footprints went?
+
+TIKTOK
+Forty bandits followed his footprints. Bad idea.
+#desert #bandits #trick #storytime #animation
+```
+
+---
+
+<a name="cloudnet"></a>
+
+## DA DECIDERE
+### This Fisherman Catches Clouds and Sells the Rain
+
+<img src="../img/cloudnet.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-cloudnet.mp4)**
+
+Titolo
+```
+This Fisherman Catches Clouds and Sells the Rain
+```
+Descrizione
+```
+He has one rule: never buy the black one. Then the king walks in.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+clouds,fisherman,rain,king,storm,shop,sky,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you buy the black one?
+
+TIKTOK
+One rule in the shop: never buy the black one.
+#clouds #fisherman #king #storytime #animation
+```
+
+---
+
+<a name="dentist"></a>
+
+## DA DECIDERE
+### Why He Puts His Head in a T-Rex Every Morning
+
+<img src="../img/dentist.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-dentist.mp4)**
+
+Titolo
+```
+Why He Puts His Head in a T-Rex Every Morning
+```
+Descrizione
+```
+It ate his boss. It ate his neighbor. It never eats him. He has one secret.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+t-rex,dinosaur,dentist,caveman,jungle,tooth,job,prehistoric,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you hire the assistant?
+
+TIKTOK
+The only dentist in the world has one very important rule.
+#trex #dinosaur #dentist #storytime #animation
+```
+
+---
+
 <a name="drum"></a>
 
 ## DA DECIDERE
@@ -462,6 +574,40 @@ Whatever you do, do not sneeze.
 TIKTOK
 Seven days of silence. Then his nose started to itch.
 #snow #avalanche #storytime #animation #winter
+```
+
+---
+
+<a name="frogtax"></a>
+
+## DA DECIDERE
+### He Became a Frog to Avoid Taxes
+
+<img src="../img/frogtax.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-frogtax.mp4)**
+
+Titolo
+```
+He Became a Frog to Avoid Taxes
+```
+Descrizione
+```
+The law says one coin for every person. It says nothing about frogs.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+frog,taxes,witch,king,magic,kingdom,loophole,fairy tale,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+How many frogs would you kiss for one coin?
+
+TIKTOK
+The law says nothing about frogs.
+#frog #taxes #witch #storytime #animation
 ```
 
 ---
@@ -500,6 +646,74 @@ They used chains. He used a circle.
 
 ---
 
+<a name="insult"></a>
+
+## DA DECIDERE
+### This Village Insults a Dragon Every Winter
+
+<img src="../img/insult.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-insult.mp4)**
+
+Titolo
+```
+This Village Insults a Dragon Every Winter
+```
+Descrizione
+```
+The snow is ten meters deep. So the mayor climbs the hill with a list of insults.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+dragon,village,snow,winter,mayor,insult,fire,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+What did grandma whisper?
+
+TIKTOK
+It worked every year. Until the dragon started working on himself.
+#dragon #winter #fantasy #storytime #animation
+```
+
+---
+
+<a name="islands"></a>
+
+## DA DECIDERE
+### Pirates Buried Gold on 12 Islands. All 12 Disappeared.
+
+<img src="../img/islands.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-islands.mp4)**
+
+Titolo
+```
+Pirates Buried Gold on 12 Islands. All 12 Disappeared.
+```
+Descrizione
+```
+They buried their gold on an island. Then the island opened one eye.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+pirates,treasure,gold,island,turtle,sea,treasure map,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+When did you notice the eye?
+
+TIKTOK
+Twelve islands. Twelve maps. Zero gold. Only the cabin boy knows why.
+#pirates #treasure #turtle #storytime #animation
+```
+
+---
+
 <a name="knots"></a>
 
 ## DA DECIDERE
@@ -534,6 +748,74 @@ Ten years. Three thousand knots. Nobody asked the right question.
 
 ---
 
+<a name="krakensong"></a>
+
+## DA DECIDERE
+### The Kraken Sinks Every Ship Except This One
+
+<img src="../img/krakensong.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-krakensong.mp4)**
+
+Titolo
+```
+The Kraken Sinks Every Ship Except This One
+```
+Descrizione
+```
+The other captains bought bigger cannons. This one hired the worst singer in the world.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+kraken,ship,captain,sea monster,singer,ocean,octopus,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would your singing scare the kraken?
+
+TIKTOK
+Eight arms, two ears and one terrible singer.
+#kraken #seamonster #singing #storytime #animation
+```
+
+---
+
+<a name="lever"></a>
+
+## DA DECIDERE
+### He Turns Off a Waterfall With One Lever
+
+<img src="../img/lever.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-lever.mp4)**
+
+Titolo
+```
+He Turns Off a Waterfall With One Lever
+```
+Descrizione
+```
+The king steals the lever to win a war. The old man is not even worried.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+waterfall,lever,king,wizard,war,river,giant,trick,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+What would you do with that lever?
+
+TIKTOK
+The king stole the lever. The old man just smiled.
+#waterfall #king #wizard #storytime #animation
+```
+
+---
+
 <a name="rock"></a>
 
 ## DA DECIDERE
@@ -564,6 +846,74 @@ Rock or nails? Choose carefully.
 TIKTOK
 One rock. A thousand nails. One very bad night.
 #storm #neighbor #storytime #animation #funny
+```
+
+---
+
+<a name="snail"></a>
+
+## DA DECIDERE
+### He Went to War on a Giant Snail
+
+<img src="../img/snail.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-snail.mp4)**
+
+Titolo
+```
+He Went to War on a Giant Snail
+```
+Descrizione
+```
+Everyone else took a donkey. He took the slowest animal in the kingdom. Then they reached the wall.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+snail,knight,castle,medieval,siege,war,king,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+How would YOU train a snail?
+
+TIKTOK
+The whole kingdom laughed at the snail. The wall did not.
+#knight #snail #medieval #storytime #animation
+```
+
+---
+
+<a name="taster"></a>
+
+## DA DECIDERE
+### The Royal Food Taster Dies 3 Times a Week
+
+<img src="../img/taster.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-taster.mp4)**
+
+Titolo
+```
+The Royal Food Taster Dies 3 Times a Week
+```
+Descrizione
+```
+The poison is always in the best dish. Nobody asks why.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+king,food taster,poison,cake,castle,medieval,trick,dinner,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+When did the king find out?
+
+TIKTOK
+Monday: chicken. Dead. Tuesday: chocolate cake. Very dead.
+#king #food #medieval #storytime #animation
 ```
 
 ---

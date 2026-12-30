@@ -212,3 +212,5 @@ Copie: nessuna trovata, ma le ricerche sono state deboli (risultati poco pertine
 3. **`moustache`.** "This guard is drawing a moustache on a ten-million-dollar painting." Stanotte arrivano i ladri: prendono la copia perfetta e lasciano l'originale "rovinato". Finale: lava via i baffi, ma la fila era venuta per i baffi; li ridisegna. Quadro inventato, mai un'opera vera. Accento: pennarello rosso.
 
 FATTE il 29/12: `nine` (il 6 che diventa 9), `glue` (la 2 qui sopra, con finale nuovo: il re voleva licenziarsi), `test20` (esame di guida coi rapinatori). `moustache` BRUCIATA: 3 copie vicine in pochi giorni.
+
+BRUCIATE (copie contate il 30/12): contrabbandiere di asini (9), la luna rastrellata (13), pagare l'odore del pane (15).

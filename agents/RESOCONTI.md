@@ -222,3 +222,7 @@ Critico: river 7.4, hook 7.1, whisky 6.3. Cacciatore di bug: pali, canna e tazze
 - CACCIATORE + CRITICO (sonnet, un agente solo per film, sui fermi prima del rendering): midnight 6 storia e 5 look, wolfsheep 6 e 5,5, clamp 6 e 6. Corretti quasi tutti i difetti veri; NON rivotati. PUBBLICO non chiamato.
 - Misure: midnight 55,3 s, vita 3,65, 1 scatto; wolfsheep 53,8 s, vita 2,4, 6 scatti; clamp 48,3 s, vita 1,74, 1 scatto. Tutti -14 LUFS, picco fra -1,6 e -1,3. Il riconoscitore capisce la voce sopra la musica; nessuno ha ascoltato il suono.
 - Per la prossima volta: (1) la voce PRIMA del film quando deve uscire finito; (2) guardare il film finito con un foglio a 1,5 fotogrammi al secondo: ha trovato una scritta e una faccia tagliate che i fermi non mostravano; (3) in un primo piano con due persone, se una esce dal quadro toglierla o allargare; (4) braccia oltre 0,75 m diventano pali: abbassare la cosa da toccare, non allungare il braccio; (5) notte blu con animali blu: una lampada calda vicino al protagonista.
+
+## 30/12 mezzogiorno: zebra, float, giant (muti)
+Ricercatore (sonnet): tre leggende scartate per troppe copie; outlier del giorno: persona o oggetto comune che fa una cosa assurda ("Why He Bent A Pipeline Into 1,000 Loops" 18M). Critico, pubblico e cacciatore di bug come agent separati NON usati: controllo fatto da chi ha disegnato, su fermi grandi prima del rendering.
+**Per la prossima volta:** contare le copie prima di costruire i modelli; far votare i tre film a critico e pubblico prima di pagare la voce; suoni e musica ancora da fare.

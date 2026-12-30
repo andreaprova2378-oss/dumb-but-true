@@ -66,3 +66,5 @@
 | 30/12 | midnight — He Won't Let It Be Midnight (inventata; Capodanno) — piazza d'inverno, torre con orologio, treno 3D | ElevenLabs v4 Mark - Normal (566 crediti) | FINITO, PROGRAMMATO 1/1 ore 01:30 |
 | 30/12 | wolfsheep — He Turned His Smallest Sheep Into a Wolf (inventata) — recinto, montagna, vetta, lupi e pecore 3D | ElevenLabs v4 Mark - Normal (528 crediti) | FINITO, PROGRAMMATO 6/1 ore 16:30 |
 | 30/12 | clamp — She Gave a Tank a Parking Ticket (inventata) — la stessa piazza d'estate, carri armati, ufficio multe 3D | ElevenLabs v4 Mark - Normal (488 crediti) | FINITO, PROGRAMMATO 7/1 ore 16:30 | 48,3 s, vita 1,74 (bassa: scene ferme allo sportello), 1 scatto |
+
+- 30/12 mezzogiorno: `zebra` (l'asino dipinto da zebra), `float` (la casa che scappa dalla banca), `giant` (le impronte e il calzino del gigante): MUTI, stile nuovo, inventate da noi, non programmati.

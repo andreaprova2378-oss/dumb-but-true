@@ -212,3 +212,7 @@ Andrea ha mandato la stessa storia del nostro `nobel` fatta da un altro canale. 
 - Andrea ha mandato due riferimenti e ha chiesto gambe vere e ambiente vivo, poi altri 3-4 video. Fatti gli strumenti `lush.js east.js valley.js arctic.js town.js` e le gambe in `engine.js`.
 - Agenti NON chiamati, copie dei concorrenti NON cercate: controlli fatti da chi ha scritto i film (fogli, `bugs`, misure). Nessun voto.
 - Per la prossima volta: (1) sentire Andrea su gambe e stile prima di altri film; (2) piu' azione del corpo nei dialoghi (`river` 3,2); (3) fogli grandi delle scene con due persone ai bordi: quasi tutte le correzioni sono state facce tagliate.
+
+## 30/12 notte: hook, river, whisky, owntree, beavers (muti)
+Critico: river 7.4, hook 7.1, whisky 6.3. Cacciatore di bug: pali, canna e tazze davanti alle facce, pala dell'elicottero staccata, scritte tagliate. Corretti e renderizzati di nuovo (hook si apre ora sull'amo dritto gigante).
+**Per la prossima volta:** bug hunter e critico sui fermi PRIMA del rendering; mai tre volte la stessa inquadratura per un gesto ripetuto (whisky); cercare le copie dei concorrenti prima di dare la voce (beavers soprattutto).

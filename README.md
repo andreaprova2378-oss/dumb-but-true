@@ -48,7 +48,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 3/1 ore 16:30 | [He Turned Room 6 Into Room 9](#nine) |
 | PROGRAMMATO 4/1 ore 16:30 | [Why This King Poured Glue On His Own Throne](#glue) |
 | PROGRAMMATO 5/1 ore 16:30 | [He Took His Driving Test With Two Bank Robbers](#test20) |
-| 6/1 ore 16:30 (da confermare) | [He Turned His Smallest Sheep Into a Wolf 🐺🐑](#wolfsheep) |
+| PROGRAMMATO 6/1 ore 16:30 | [He Turned His Smallest Sheep Into a Wolf 🐺🐑](#wolfsheep) |
 | MUTO, aspetta la voce | [Everybody Pays This Gate In The Middle Of Nowhere 🐪](#toll) |
 | MUTO, aspetta la voce | [He Ran Over Her Snowman Every Day. So She Moved It ⛄](#snowcar) |
 | MUTO, aspetta la voce | [This Knight Kills The Same Dragon Every Sunday 🐉](#dragon) |
@@ -1380,7 +1380,7 @@ The slowest getaway in history. 🚗💨
 
 <a name="wolfsheep"></a>
 
-## 6/1 ore 16:30 (da confermare)
+## PROGRAMMATO 6/1 ore 16:30
 ### He Turned His Smallest Sheep Into a Wolf 🐺🐑
 
 <img src="img/wolfsheep.jpg" width="180">

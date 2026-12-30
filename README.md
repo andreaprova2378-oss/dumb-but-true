@@ -51,6 +51,11 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Ran Over Her Snowman Every Day. So She Moved It ⛄](#snowcar) |
 | MUTO, aspetta la voce | [This Knight Kills The Same Dragon Every Sunday 🐉](#dragon) |
 | MUTO, aspetta la voce | [This Balloon Was Falling. Then I Saw His Left Hand 🎈](#balloon) |
+| MUTO, aspetta la voce | [He Sold a River That Wasn't His](#river) |
+| MUTO, aspetta la voce | [He Fishes With a Straight Hook. On Purpose.](#hook) |
+| MUTO, aspetta la voce | [This Tree Owns Itself](#owntree) |
+| MUTO, aspetta la voce | [8 Beavers Did What a Government Couldn't](#beavers) |
+| MUTO, aspetta la voce | [Two Countries Went to War With Whisky](#whisky) |
 | USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | USCITO 24/12 | [He Stole a Bank One Inch at a Time](#movewall) |
@@ -1469,6 +1474,176 @@ He even had sandbags outside. Did you notice? 🎈
 TIKTOK (caption + 5 hashtags)
 Look at the pilot's left hand. 🎈👀
 #scam #animation #storytime #plottwist #balloon
+```
+
+---
+
+<a name="river"></a>
+
+## MUTO, aspetta la voce
+### He Sold a River That Wasn't His
+
+<img src="img/river.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-30-river.mp4)**
+
+Titolo
+```
+He Sold a River That Wasn't His
+```
+Descrizione
+```
+Every morning people take water from the river for free. One man finds a way to sell it. The whole river.
+Inspired by the Korean folk hero Kim Seon-dal, told our way.
+
+#shorts #animation #story
+```
+Tag
+```
+kim seon-dal,korean legend,sold a river,scam story,trickster,con man,animated story,storytime,cartoon,funny,dumb but true
+
+FIRST COMMENT
+What would you sell that isn't yours?
+
+TIKTOK
+He paid them two coins each. Then he sold the river.
+#scam #korea #storytime #animation #trickster
+```
+
+---
+
+<a name="hook"></a>
+
+## MUTO, aspetta la voce
+### He Fishes With a Straight Hook. On Purpose.
+
+<img src="img/hook.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-30-hook.mp4)**
+
+Titolo
+```
+He Fishes With a Straight Hook. On Purpose.
+```
+Descrizione
+```
+An old man fishes for years with a straight hook, no bait, and the hook isn't even in the water. Everybody laughs. Then a king comes to look.
+An old Chinese legend about Jiang Ziya, told our way.
+
+#shorts #animation #story
+```
+Tag
+```
+chinese legend,jiang ziya,straight hook,fishing story,king,patience,animated story,storytime,cartoon,funny history,dumb but true
+
+FIRST COMMENT
+Would you pull the cart for more than 800 steps?
+
+TIKTOK
+He never wanted a fish. He wanted a king.
+#legend #fishing #storytime #animation #china
+```
+
+---
+
+<a name="owntree"></a>
+
+## MUTO, aspetta la voce
+### This Tree Owns Itself
+
+<img src="img/owntree.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-30-owntree.mp4)**
+
+Titolo
+```
+This Tree Owns Itself
+```
+Descrizione
+```
+A man loved one oak so much that he gave it to itself. When it fell, its son inherited everything.
+The Tree That Owns Itself stands in Athens, Georgia. The original paper was never found, but the town still respects it.
+
+#shorts #animation #story
+```
+Tag
+```
+tree that owns itself,athens georgia,oak tree,weird facts,nature,history,animated story,cartoon,funny,dumb but true
+
+FIRST COMMENT
+Who would you leave your house to: a person or a tree?
+
+TIKTOK
+He has never paid rent.
+#tree #georgia #funfacts #animation #history
+```
+
+---
+
+<a name="beavers"></a>
+
+## MUTO, aspetta la voce
+### 8 Beavers Did What a Government Couldn't
+
+<img src="img/beavers.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-30-beavers.mp4)**
+
+Titolo
+```
+8 Beavers Did What a Government Couldn't
+```
+Descrizione
+```
+Seven years of paperwork for one dam. Then eight beavers showed up.
+It happened in the Brdy region, Czech Republic, reported in 2025. The last scene is our joke.
+
+#shorts #animation #story
+```
+Tag
+```
+beavers,beaver dam,czech republic,brdy,government,paperwork,funny animals,nature,animated story,cartoon,dumb but true
+
+FIRST COMMENT
+Should we give the beavers a permit, yes or no?
+
+TIKTOK
+No plan. No permit. No money. Just beavers.
+#beavers #nature #funfacts #animation #animals
+```
+
+---
+
+<a name="whisky"></a>
+
+## MUTO, aspetta la voce
+### Two Countries Went to War With Whisky
+
+<img src="img/whisky.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-30-whisky.mp4)**
+
+Titolo
+```
+Two Countries Went to War With Whisky
+```
+Descrizione
+```
+Canada and Denmark fought over one tiny rock for almost fifty years. Nobody was hurt. Everybody was a little drunk.
+The story of Hans Island and the Whisky War (1984-2022). The seal is ours.
+
+#shorts #animation #story
+```
+Tag
+```
+whisky war,hans island,canada denmark,funny war,greenland,arctic,border,history,animated story,cartoon,dumb but true
+
+FIRST COMMENT
+Which bottle would you leave on the rock?
+
+TIKTOK
+The politest war in history.
+#canada #denmark #history #animation #funfacts
 ```
 
 ---

@@ -9,7 +9,9 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [They Parked a Flying Village Above the King](#skytown) |
 | MUTO, aspetta la voce | [He Ran Over Her Snowman Every Day. So She Moved It ⛄](#snowcar) |
 | MUTO, aspetta la voce | [This Knight Kills The Same Dragon Every Sunday 🐉](#dragon) |
+| MUTO, aspetta la voce | [He Painted a Tunnel to Stop the Gold Train](#tunnel) |
 | MUTO, aspetta la voce | [This Balloon Was Falling. Then I Saw His Left Hand 🎈](#balloon) |
+| MUTO, aspetta la voce | [He Put a Cork in a Volcano for a Wedding](#cork) |
 | MUTO, aspetta la voce | [He Sold a River That Wasn't His](#river) |
 | MUTO, aspetta la voce | [He Fishes With a Straight Hook. On Purpose.](#hook) |
 | MUTO, aspetta la voce | [This Tree Owns Itself](#owntree) |
@@ -206,6 +208,40 @@ Same knight. Same dragon. Every Sunday. 🐉
 
 ---
 
+<a name="tunnel"></a>
+
+## MUTO, aspetta la voce
+### He Painted a Tunnel to Stop the Gold Train
+
+<img src="../img/tunnel.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-tunnel.mp4)**
+
+Titolo
+```
+He Painted a Tunnel to Stop the Gold Train
+```
+Descrizione
+```
+The train stops one inch from the wall, everybody laughs, and nobody looks at the last wagon.
+An original cartoon story about misdirection.
+
+#shorts #animation #story
+```
+Tag
+```
+psychology,misdirection,train,gold,heist,painter,wild west,jail,escape,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Did you look at the last wagon?
+
+TIKTOK
+They laughed so hard they forgot the gold.
+#misdirection #heist #storytime #animation #plottwist
+```
+
+---
+
 <a name="balloon"></a>
 
 ## MUTO, aspetta la voce
@@ -236,6 +272,40 @@ He even had sandbags outside. Did you notice? 🎈
 TIKTOK (caption + 5 hashtags)
 Look at the pilot's left hand. 🎈👀
 #scam #animation #storytime #plottwist #balloon
+```
+
+---
+
+<a name="cork"></a>
+
+## MUTO, aspetta la voce
+### He Put a Cork in a Volcano for a Wedding
+
+<img src="../img/cork.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-cork.mp4)**
+
+Titolo
+```
+He Put a Cork in a Volcano for a Wedding
+```
+Descrizione
+```
+Three hits with the hammer and the smoke stops. Then his bathtub starts to boil.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+volcano,cork,wedding,father of the bride,island,lava,beach,bad idea,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you sit on it?
+
+TIKTOK
+He just wanted one quiet wedding.
+#volcano #wedding #storytime #animation #badidea
 ```
 
 ---

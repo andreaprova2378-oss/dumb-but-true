@@ -27,7 +27,7 @@ else if (mode === "bugs") { // runs every shot dry (no drawing): people that tel
   R.sort((a, b) => a[0] - b[0]).forEach((r) => console.log(String(r[0]).padStart(5), r[1].padEnd(26), r[2])); console.log(R.length, "warnings"); }
 else if (mode === "stills") { fs.mkdirSync(a[1], { recursive: true }); for (const f of a[0].split(",")) { const t0 = Date.now(); fs.writeFileSync(`${a[1]}/${f.padStart(4, "0")}.jpg`, await shot(+f)); console.log(f, Date.now() - t0, "ms"); } }
 else {
-  const [from, to, out] = [+a[0], +a[1], a[2]], tmp = out.replace(/\.mp4$/, ".tmp.mp4"), ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-r", "30", "-i", "-", "-c:v", "libx264", "-crf", "17", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-vf", "scale=out_color_matrix=bt709:out_range=tv", tmp], { stdio: ["pipe", "inherit", "inherit"] });
+  const [from, to, out] = [+a[0], +a[1], a[2]], tmp = out.replace(/\.mp4$/, ".tmp.mp4"), ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-r", "30", "-i", "-", "-c:v", "libx264", "-crf", "17", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-vf", (js.includes("kit10") || fs.readFileSync(`${here}/videos/${name}.js`, "utf8").includes("kit10.js") ? "eq=gamma=1.12:saturation=0.92," : "") + "scale=out_color_matrix=bt709:out_range=tv", tmp], { stdio: ["pipe", "inherit", "inherit"] });
   for (let f = from; f < to; f++) if (!ff.stdin.write(await shot(f))) await new Promise((r) => ff.stdin.once("drain", r));
   ff.stdin.end(); const c = await new Promise((r) => ff.on("exit", r)); if (c) process.exitCode = 1; else fs.renameSync(tmp, out);
 }

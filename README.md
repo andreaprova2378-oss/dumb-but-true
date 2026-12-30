@@ -49,6 +49,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 4/1 ore 16:30 | [Why This King Poured Glue On His Own Throne](#glue) |
 | PROGRAMMATO 5/1 ore 16:30 | [He Took His Driving Test With Two Bank Robbers](#test20) |
 | PROGRAMMATO 6/1 ore 16:30 | [He Turned His Smallest Sheep Into a Wolf 🐺🐑](#wolfsheep) |
+| PROGRAMMATO 7/1 ore 16:30 | [She Gave a Tank a Parking Ticket 🅿️](#clamp) |
 | MUTO, aspetta la voce | [Everybody Pays This Gate In The Middle Of Nowhere 🐪](#toll) |
 | MUTO, aspetta la voce | [He Ran Over Her Snowman Every Day. So She Moved It ⛄](#snowcar) |
 | MUTO, aspetta la voce | [This Knight Kills The Same Dragon Every Sunday 🐉](#dragon) |
@@ -1408,6 +1409,40 @@ Grandma would like her teeth back 🦷 Who is the real boss here? 👇
 TIKTOK (caption + 5 hashtags)
 The smallest sheep. The strictest boss. 🐑
 #wolf #sheep #animation #storytime #plottwist
+```
+
+---
+
+<a name="clamp"></a>
+
+## PROGRAMMATO 7/1 ore 16:30
+### She Gave a Tank a Parking Ticket 🅿️
+
+<img src="img/clamp.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-07-clamp.mp4)**
+
+Titolo
+```
+She Gave a Tank a Parking Ticket 🅿️
+```
+Descrizione
+```
+An army comes to take the whole town. The general parks in a no parking zone. Big mistake. 🎟️
+This story is made up. Please do not eat your parking tickets.
+What would you do with 41 tanks? 🌸
+#shorts #animation #funny
+```
+Tag
+```
+parking ticket, no parking, tank, wheel clamp, old lady, general, army, funny animation, animated story, plot twist, dumb but true
+
+FIRST COMMENT (pin it)
+Eating a ticket: $100. Losing your army: priceless 🎟️ Did she go too far? 👇
+
+TIKTOK (caption + 5 hashtags)
+Never park here. Not even in a tank. 🅿️
+#parking #funny #animation #storytime #plottwist
 ```
 
 ---

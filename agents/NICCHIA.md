@@ -3,6 +3,12 @@ Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19
 
 **BIG list (rotazione, 2 al giorno):** @RicksClips3000 260K - @HazesClips 24,6K - @TheUntoldCapitalStory 2,9K - @AnimoAcid3D 1,8K - @zackdfilms 30M (3D, fatti strani) - curiousmotions 20K - Blipstory 11K - AnimatedHistoryLore 16K - TheStoryBehind 0,9K
 
+## 30/12 CANALI PICCOLI (browser; letti titoli, views, qualche descrizione; video NON guardati)
+- ESPLOSI: StickPeak @StickPeakAnimation (1,09K, 13 video) "10 Years. One Hammer." 1,6M in 5 giorni, vicini 2K-45K; Bob Clips @clipswithbob (656, 26 video) "Why He Drilled a Hole in a Cracked Bridge?!" 1,1M in 3 settimane, vicini 1,5K-30K; disk·exe @diskexe (265) "Why He Thanked the Man Who Cut His Rope" 121K; Larrly @LarrlyAnimation (460) "They Left Him in the Storm. Then They Needed His Light." 105K.
+- BUONE STORIE, POCHI NUMERI: Story Clips "Why He Shoots Peas At Windows At 4 AM" 1,6K; Built That Way "He Let the Sea Into His Own Farm" 1K; Laughingstock "30-Foot Wall Guarding Nothing" 1,2K; Lorelet "She Smashed Her Own Shop Window" 3,8K. Oggetto piccolo o nessun pericolo al primo fotogramma.
+- SCHEMA: gesto assurdo su un oggetto GRANDE e proprio; titolo "Why he..." o "numero + oggetto"; la risposta e' un meccanismo. Lo stesso Bob fa 1,5K col paracadute bucato: tema gia' copiato = morto.
+- BRUCIATE: sasso ogni giorno (4+), buco nella diga (10+), affondare la propria barca (5+), buca dipinta (6).
+
 ## 29/12 OUTLIER (browser; letti titoli, miniature e views, video NON guardati)
 - Ricks Clips 269K iscritti, 157 video. Nuovi: "The Upside Down Helicopter Test" 34K appena uscito, "He Faked Passing Out To Avoid The Bill" 307K. Forti: "Why These Men Can't Go Outside For a Month" 9,3M, "The Emperor's Biggest Fear" 9M.
 - Haze's: tubo piegato 18M, zerbini 2,6M, tetto dell'aeroporto 965K. Untold Capital: "Beat His Brand-New Gun With a Hammer" 1,1M. AnimoAcid: dente d'oro 5,2M. TheStoryBehind: "$10 Million Scam" 2M.

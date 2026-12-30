@@ -1,0 +1,5 @@
+// sheet of start.js: house whole, in pieces, flat; wave, boulder, cow
+import { stage, SKY, O, hs, waveG, boulder, cowG, land, C, mixC, GROUND, M, SP } from "../start.js"; import WORDS from "../../rock/voice/words.json";
+const { put, pool, w, place, shot, add, T, END, done } = stage(WORDS), H = [hs({ nails: 60 }), hs({ wall: "#a8d0e8", snow: 1 }), hs({ flat: 1, wall: "#f0a890" })].map(add), WV = add(waveG((k) => mixC("#14609c", "#7ae0e8", k))), BO = add(boulder()), CO = add(cowG()); w(land(() => 0, () => C("#7ab84a"), { map: GROUND }));
+shot([0, 0], [5, 0], SKY.day, [[0, 3, 17], [0, 2, 0], 60, [3, 3, 17], [0, 2, 0], 60], (S, t) => { place(); H.forEach((h, i) => { h.home(); put(h, [-4.6 + 4.6 * i, 0, -1.5 * i], 0.2); }); H[1].only("frame", "bk", "lf", "rt", "roof"); put(BO, [-2, 0.8, 4.5]); put(CO, [1.6, 0, 4.5], 0.4); put(WV, [0, 0, -24], 0, [1, 12, 8]); }, O);
+shot([5, 0], END, SKY.storm, [[0, 3, 12], [0, 2, 0], 60], (S, t) => { place(); put(H[0], [0, 0, 0], -0.5); H[0].roof.position.y = 4; }, O); done();

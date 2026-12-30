@@ -226,3 +226,7 @@ Critico: river 7.4, hook 7.1, whisky 6.3. Cacciatore di bug: pali, canna e tazze
 ## 30/12 mezzogiorno: zebra, float, giant (muti)
 Ricercatore (sonnet): tre leggende scartate per troppe copie; outlier del giorno: persona o oggetto comune che fa una cosa assurda ("Why He Bent A Pipeline Into 1,000 Loops" 18M). Critico, pubblico e cacciatore di bug come agent separati NON usati: controllo fatto da chi ha disegnato, su fermi grandi prima del rendering.
 **Per la prossima volta:** contare le copie prima di costruire i modelli; far votare i tre film a critico e pubblico prima di pagare la voce; suoni e musica ancora da fare.
+
+## 30/12 pomeriggio: rock, wave, icedisc, drum, knots (muti)
+RICERCATORE (sonnet) sui canali piccoli: vedi NICCHIA 30/12; copie contate, da 0 a 3 per storia (una ricerca ciascuna). Hook master, critico, pubblico e cacciatore separati NON usati: controllo di chi ha disegnato, sui fermi prima del rendering e sul film finito.
+**Per la prossima volta:** partire da `start.js`; far votare i cinque film prima di pagare la voce; suoni e musica da fare; con la voce vera ricontrollare le inquadrature corte.

@@ -68,3 +68,5 @@
 | 30/12 | clamp — She Gave a Tank a Parking Ticket (inventata) — la stessa piazza d'estate, carri armati, ufficio multe 3D | ElevenLabs v4 Mark - Normal (488 crediti) | FINITO, PROGRAMMATO 7/1 ore 16:30 | 48,3 s, vita 1,74 (bassa: scene ferme allo sportello), 1 scatto |
 
 - 30/12 mezzogiorno: `zebra` (l'asino dipinto da zebra), `float` (la casa che scappa dalla banca), `giant` (le impronte e il calzino del gigante): MUTI, stile nuovo, inventate da noi, non programmati.
+
+- 30/12 pomeriggio: `rock` (masso sul tetto), `wave` (onda gigante, casa sfondata), `icedisc` (cerchio nel ghiaccio), `drum` (tamburo e valanga), `knots` (un nodo a notte per dieci anni): MUTI, inventate da noi, non programmati.

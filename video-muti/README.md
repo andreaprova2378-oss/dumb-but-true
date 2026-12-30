@@ -41,6 +41,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [They Locked Up the Man Who Woke the Mountain](#drum) |
 | MUTO, aspetta la voce | [10 Years. One Knot Every Night.](#knots) |
 | MUTO, aspetta la voce | [The Bus Stop Where No Bus Ever Comes](#busstop) |
+| MUTO, aspetta la voce | [The Jar Everyone Laughed At](#dragonjar) |
 | MUTO, aspetta la voce | [The Glass That Scared a King](#flexglass) |
 | MUTO, aspetta la voce | [Why He Cut Gaps Into a Brand New Railroad](#gaps) |
 | MUTO, aspetta la voce | [He Shot Gold Into an Empty Mine](#goldwall) |
@@ -1306,6 +1307,40 @@ Who would you sit next to?
 TIKTOK
 No bus has ever stopped here. It still takes everybody home.
 #busstop #grandma #wholesome #storytime #animation
+```
+
+---
+
+<a name="dragonjar"></a>
+
+## MUTO, aspetta la voce
+### The Jar Everyone Laughed At
+
+<img src="../img/dragonjar.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-dragonjar.mp4)**
+
+Titolo
+```
+The Jar Everyone Laughed At
+```
+Descrizione
+```
+Eight dragons, eight frogs, and a ball that fell for no reason. Three days later, a messenger arrived.
+Based on an old Chinese account, told with our own characters.
+
+#shorts #animation #story
+```
+Tag
+```
+earthquake,dragon jar,seismoscope,ancient china,emperor,frogs,invention,dragons,ancient technology,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Which way is your frog looking?
+
+TIKTOK
+They laughed at his jar for three days. Then someone knocked.
+#china #earthquake #dragon #storytime #animation
 ```
 
 ---

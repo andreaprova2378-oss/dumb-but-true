@@ -20,7 +20,8 @@ QUANDO = {  # name: (order, text)
  "flexglass": (60, "MUTO, aspetta la voce"),
  "goldwall": (60, "MUTO, aspetta la voce"),
  "gaps": (60, "MUTO, aspetta la voce"),
- "stormoil": (60, "MUTO, aspetta la voce")}
+ "stormoil": (60, "MUTO, aspetta la voce"),
+ "dragonjar": (60, "MUTO, aspetta la voce")}
 def parse(t):
     p = re.split(r"(?m)^(?:TITOLO|TITLE|DESCRIZIONE|DESCRIPTION|TAGS?)\s*:?[ \t]*\n?", t); assert len(p) == 4, t[:80]
     return [x.strip() for x in p[1:]]

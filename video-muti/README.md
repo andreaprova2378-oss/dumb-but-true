@@ -42,6 +42,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Sold the Same Pigeon 41 Times](#pigeon) |
 | MUTO, aspetta la voce | [This Bank Pays a Guard to Sleep](#sleepguard) |
 | MUTO, aspetta la voce | [He Hid the Top of His Skyscraper Inside It](#spire) |
+| MUTO, aspetta la voce | [The Floor That Was Built to Scream](#squeakfloor) |
 
 ---
 
@@ -1333,4 +1334,38 @@ Would you have opened the champagne?
 TIKTOK
 He lost by two feet. Then he opened the roof.
 #skyscraper #rivals #architecture #storytime #animation
+```
+
+---
+
+<a name="squeakfloor"></a>
+
+## MUTO, aspetta la voce
+### The Floor That Was Built to Scream
+
+<img src="../img/squeakfloor.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-squeakfloor.mp4)**
+
+Titolo
+```
+The Floor That Was Built to Scream
+```
+Descrizione
+```
+The best thief in the country trained for a year to cross it without a sound. That was the problem.
+These floors really exist in Japan, the characters are invented.
+
+#shorts #animation #story
+```
+Tag
+```
+nightingale floor,japan,castle,thief,ninja,floor,squeak,guards,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Did you see the ending coming?
+
+TIKTOK
+He crossed the loudest floor in the country without a sound. Wrong move.
+#japan #ninja #thief #storytime #plottwist
 ```

@@ -231,3 +231,7 @@ Ricercatore (sonnet): tre leggende scartate per troppe copie; outlier del giorno
 RICERCATORE (sonnet) sui canali piccoli: vedi NICCHIA 30/12; copie contate, da 0 a 3 per storia (una ricerca ciascuna). Hook master, critico, pubblico e cacciatore separati NON usati: controllo di chi ha disegnato, sui fermi prima del rendering e sul film finito.
 **Per la prossima volta:** partire da `start.js`; far votare i cinque film prima di pagare la voce; suoni e musica da fare; con la voce vera ricontrollare le inquadrature corte.
 Misure: rock 52,7 s vita 2,8; wave 49 s 2,2; icedisc 52 s 3,3; drum 53 s 2,4; knots 51 s 3,0. Tutte sotto 4,5. Nuvole che tagliano il cielo con la camera verso l'alto: `stage(..., { clear: [env] })`. Rendering: 15 minuti a film se non si disegnano fermi insieme, 27 altrimenti.
+
+## 30/12 sera: dieci muti in posti nuovi (snail, islands, krakensong, dentist, insult, backwards, frogtax, cloudnet, lever, taster)
+Andrea: ambienti, creature e mestieri nuovi, tanti test. Kit nuovo `fable.js`. Agenti NON usati, copie NON cercate: controllo di chi ha disegnato, su fermi di ogni inquadratura prima del rendering.
+**Per la prossima volta:** sentire Andrea su quali dei dieci mondi tenere; far votare i film prima della voce; suoni e musica da fare.

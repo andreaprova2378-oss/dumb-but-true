@@ -86,3 +86,5 @@ Il paracadute ha superato il gruppo di prova (1.100-1.500), gli altri no. E' l'u
 - `whistle` (25/12), Andrea sul muto: "va bene ma ci sono un po' di bug, poi sempre scene frontali, vorrei piu' angolazioni e movimenti"; nell'audio vuole il fischio e i suoni tipici dei mostri. Mandera' nuovi video di riferimento.
 - `plug` (28/12), Andrea sul muto: "non mi piace molto quando camminano, segnatelo per la prossima volta di migliorare la camminata, per il resto abbastanza bene".
 - **Pagina pubblica, 28/12 19:13:** 34 iscritti, 37 video; muro della banca 30K, chute 14K, lemon 5,4K, "21 Skinny Guy" 5,1K, nobel 3,9K; ultimi: lastcar 374, wrongway 748 (appena usciti). Ora migliore secondo Metricool: circa le 16 (15-17).
+
+- **Pagina pubblica, 30/12 13:20:** 38 iscritti, 42 video. Muro banca 30K, chute 14K, lastcar 7,5K, umbrella 5,9K, lemon 5,5K, rope 5,1K, whistle 3,3K, window 3,1K, coffee 2,8K, eggnog 2,2K. Fatti storici famosi quasi tutti 1-1,5K; storie inventate con un furbo e un piano 5-30K.

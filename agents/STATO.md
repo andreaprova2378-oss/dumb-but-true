@@ -1,3 +1,4 @@
+# PER LA PROSSIMA VOLTA: vedi lo stato in cima a CLAUDE.md (30/12 sera).
 # PER LA PROSSIMA VOLTA (scritto il 30/12)
 Muti nuovi, storie nostre: `zebra`, `float`, `giant` (in tutto dodici film muti in attesa del parere di Andrea). Non rifare: asino zebra e nonne, casa sui barili, impronte del gigante.
 Fatti e programmati oggi `midnight`, `wolfsheep`, `clamp`: non rifare orologio fermato, pecora travestita, carro armato multato. Metricool e' pieno fino a fine gennaio e i crediti ElevenLabs (circa 490) non bastano per un'altra voce fino al 22/1: fino ad allora film muti su `scorta`, o la voce gratis se Andrea la sceglie (`miglioramento/22_voce_gratis.md`). I nove film muti del 29 e 30/12 aspettano ancora il parere di Andrea.

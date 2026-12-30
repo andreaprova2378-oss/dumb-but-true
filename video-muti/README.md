@@ -12,6 +12,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Painted a Tunnel to Stop the Gold Train](#tunnel) |
 | MUTO, aspetta la voce | [This Balloon Was Falling. Then I Saw His Left Hand 🎈](#balloon) |
 | MUTO, aspetta la voce | [He Put a Cork in a Volcano for a Wedding](#cork) |
+| MUTO, aspetta la voce | [He Built the Pyramid Upside Down](#pyramid) |
 | MUTO, aspetta la voce | [He Sold a River That Wasn't His](#river) |
 | MUTO, aspetta la voce | [He Fishes With a Straight Hook. On Purpose.](#hook) |
 | MUTO, aspetta la voce | [He Steals the Sun From the Next Village Every Morning](#mirror) |
@@ -24,7 +25,9 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [The Police Are Eating Lunch Under the Thief](#statue) |
 | MUTO, aspetta la voce | [Why He Painted His Donkey Like a Zebra](#zebra) |
 | MUTO, aspetta la voce | [Why He Hid 30 Barrels Under His House](#float) |
+| MUTO, aspetta la voce | [The Best Echo in the World Is a Man Named Carl](#echo) |
 | MUTO, aspetta la voce | [Why She Puts On Giant Feet Every Night](#giant) |
+| MUTO, aspetta la voce | [He Sold the King the Same Fish 300 Times](#goldfish) |
 | MUTO, aspetta la voce | [He Went to War on a Giant Snail](#snail) |
 | MUTO, aspetta la voce | [Pirates Buried Gold on 12 Islands. All 12 Disappeared.](#islands) |
 | MUTO, aspetta la voce | [The Kraken Sinks Every Ship Except This One](#krakensong) |
@@ -321,6 +324,40 @@ Would you sit on it?
 TIKTOK
 He just wanted one quiet wedding.
 #volcano #wedding #storytime #animation #badidea
+```
+
+---
+
+<a name="pyramid"></a>
+
+## MUTO, aspetta la voce
+### He Built the Pyramid Upside Down
+
+<img src="../img/pyramid.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-pyramid.mp4)**
+
+Titolo
+```
+He Built the Pyramid Upside Down
+```
+Descrizione
+```
+Twenty years, ten thousand workers, and the plan was the wrong way up. The pharaoh arrives in one hour.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+pyramid,pharaoh,egypt,architect,mistake,desert,excuse,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+What would you have told the pharaoh?
+
+TIKTOK
+Twenty years of work. One small mistake.
+#egypt #pyramid #storytime #animation #fail
 ```
 
 ---
@@ -733,6 +770,40 @@ The paper says house. This is a boat.
 
 ---
 
+<a name="echo"></a>
+
+## MUTO, aspetta la voce
+### The Best Echo in the World Is a Man Named Carl
+
+<img src="../img/echo.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-echo.mp4)**
+
+Titolo
+```
+The Best Echo in the World Is a Man Named Carl
+```
+Descrizione
+```
+He sits behind a rock and repeats everything. Then a professor asks the mountain what time it is.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+echo,mountain,secret,tourists,village,professor,fake,scam,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+What would you ask the mountain?
+
+TIKTOK
+Do not ask this mountain what time it is.
+#echo #mountain #storytime #animation #funnystory
+```
+
+---
+
 <a name="giant"></a>
 
 ## MUTO, aspetta la voce
@@ -763,6 +834,40 @@ What would you leave outside to scare an army?
 TIKTOK
 Probably a bear, said the general.
 #giant #footprints #storytime #animation #snow
+```
+
+---
+
+<a name="goldfish"></a>
+
+## MUTO, aspetta la voce
+### He Sold the King the Same Fish 300 Times
+
+<img src="../img/goldfish.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-goldfish.mp4)**
+
+Titolo
+```
+He Sold the King the Same Fish 300 Times
+```
+Descrizione
+```
+Every night the golden fish swims home. Every morning the king buys it again.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+king,goldfish,scam,fisherman,trained fish,clever plan,police,gold,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you have told the king?
+
+TIKTOK
+One fish. Three hundred sales.
+#scam #goldfish #storytime #animation #plottwist
 ```
 
 ---

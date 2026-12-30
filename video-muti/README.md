@@ -42,6 +42,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [10 Years. One Knot Every Night.](#knots) |
 | MUTO, aspetta la voce | [The Bus Stop Where No Bus Ever Comes](#busstop) |
 | MUTO, aspetta la voce | [The Glass That Scared a King](#flexglass) |
+| MUTO, aspetta la voce | [Why He Cut Gaps Into a Brand New Railroad](#gaps) |
 | MUTO, aspetta la voce | [He Shot Gold Into an Empty Mine](#goldwall) |
 | MUTO, aspetta la voce | [He Sold the Same Pigeon 41 Times](#pigeon) |
 | MUTO, aspetta la voce | [This Bank Pays a Guard to Sleep](#sleepguard) |
@@ -1338,6 +1339,40 @@ Would you have told him the recipe?
 TIKTOK
 He invented a glass that never breaks. It was the worst day of his life.
 #glass #king #legend #storytime #animation
+```
+
+---
+
+<a name="gaps"></a>
+
+## MUTO, aspetta la voce
+### Why He Cut Gaps Into a Brand New Railroad
+
+<img src="../img/gaps.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-gaps.mp4)**
+
+Titolo
+```
+Why He Cut Gaps Into a Brand New Railroad
+```
+Descrizione
+```
+A gap every forty feet. The mayor laughed, and built the perfect railroad next to it. Then came summer.
+The science is real, the characters are invented.
+
+#shorts #animation #story
+```
+Tag
+```
+railroad,train,gaps in rails,thermal expansion,steel,summer heat,engineering,mayor,tea,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+At what second did you understand it?
+
+TIKTOK
+Everybody laughed at the gaps. Then it got hot.
+#train #railroad #engineering #storytime #animation
 ```
 
 ---

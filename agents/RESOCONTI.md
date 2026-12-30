@@ -235,3 +235,8 @@ Misure: rock 52,7 s vita 2,8; wave 49 s 2,2; icedisc 52 s 3,3; drum 53 s 2,4; kn
 ## 30/12 sera: dieci muti in posti nuovi (snail, islands, krakensong, dentist, insult, backwards, frogtax, cloudnet, lever, taster)
 Andrea: ambienti, creature e mestieri nuovi, tanti test. Kit nuovo `fable.js`. Agenti NON usati, copie NON cercate: controllo di chi ha disegnato, su fermi di ogni inquadratura prima del rendering.
 **Per la prossima volta:** sentire Andrea su quali dei dieci mondi tenere; far votare i film prima della voce; suoni e musica da fare.
+
+## 30/12 notte: dodici muti con i paesaggi nuovi (border, skytown, tunnel, cork, pyramid, mirror, yeti, castaway, nightlight, statue, echo, goldfish)
+Andrea: paesaggi non gli piacciono, analisi del canale, uno simile al video da 30K. Paesaggi dipinti da Blender (`scape.py`), persone grandi, cartelli gialli.
+REVISORE unico (sonnet: bug + pubblico + voti) sui fogli di sette film prima del rendering. Voti hook/storia/look: statue 8/9/7, yeti 8/9/7, nightlight 7/9/7, castaway 6/9/6, cork 6/8/6, pyramid 6/8/5, mirror 5/7/6. Corretti dopo: apertura di cork (si vede il cratere), pyramid (si vede tutta), mirror (cartello STOLEN SUN, specchi nella scena dei raggi), coda del gallo, colore del mostro, vecchio fuori dalla stanza del faro. NON rivotati. Border, skytown, tunnel, echo e goldfish visti solo da chi li ha fatti.
+**Per la prossima volta:** (1) il revisore sui fogli prima della fila di rendering, per tutti; (2) apertura = la cosa strana INTERA + una faccia grande davanti; (3) in due nel quadro D 5 almeno, quasi tutte le correzioni sono state persone tagliate; (4) contare le copie dei concorrenti prima della voce; (5) suoni e musica da fare.

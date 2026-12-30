@@ -1,0 +1,10 @@
+// Painted world (study 24): hand painted textures and backdrops made with agents/dipingi.py, put on simple 3D shapes. The detail is in the picture, not in the mesh.
+import * as THREE from "three"; import { wmat, image } from "./world.js"; import { vc } from "./start.js";
+/** uv in metres by the side each face looks at; s = metres of one repeat */
+export const tuv = (g, s = 2) => { g = g.index ? g.toNonIndexed() : g; g.computeVertexNormals(); const p = g.attributes.position, n = g.attributes.normal, U = []; for (let i = 0; i < p.count; i += 3) { const a = Math.abs(n.getX(i) + n.getX(i + 1) + n.getX(i + 2)), b = Math.abs(n.getY(i) + n.getY(i + 1) + n.getY(i + 2)), c = Math.abs(n.getZ(i) + n.getZ(i + 1) + n.getZ(i + 2)); for (let k = i; k < i + 3; k++) { const x = p.getX(k), y = p.getY(k), z = p.getZ(k); U.push(...(b > a && b > c ? [x / s, -z / s] : a > c ? [z / s, y / s] : [x / s, y / s])); } } g.setAttribute("uv", new THREE.Float32BufferAttribute(U, 2)); return g; };
+/** textured mesh; s = metres per repeat (0 = keep the uv of the geometry), tint = colour or (x, y, z) => colour */
+export const skin = (geo, src, s = 2, tint = "#ffffff") => { const m = new THREE.Mesh(vc(s ? tuv(geo, s) : geo, tint), wmat(src, "", "#ffffff", { side: THREE.DoubleSide })); m.castShadow = m.receiveShadow = true; return m; };
+/** painted backdrop, unlit, w metres wide (3:2), never in the fog. col darkens or colours it */
+export const drop = (src, w, [x, y, z], ry = 0, col = "#ffffff") => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, w / 1.5), new THREE.MeshBasicMaterial({ map: image(src, false), color: col, fog: false })); m.position.set(x, y, z); m.rotation.y = ry; return m; };
+/** painted cut-out prop (png with alpha), h metres tall, foot at y 0 */
+export const cut = (src, w, h, col = "#ffffff") => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h).translate(0, h / 2, 0), new THREE.MeshBasicMaterial({ map: image(src, false), color: col, transparent: true, alphaTest: 0.5, side: THREE.DoubleSide, fog: false })); m.castShadow = true; return m; };

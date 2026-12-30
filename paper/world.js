@@ -9,7 +9,7 @@ export const WU = { uNight: { value: 0 }, uSkyA: { value: new THREE.Color("#cfe8
 const MATS = new Map();
 /** kind: "" matt, "glass" window, "lit" window that glows at night, "bulb", "car" glossy paint, "pane" see-through car glass, "chrome" */
 export const wmat = (map, kind = "", col = "#ffffff", o = {}) => { const key = map + kind + col + JSON.stringify(o); if (MATS.has(key)) return MATS.get(key);
-  const m = new THREE.MeshLambertMaterial({ map: map ? image(SRC[map] ?? map, !o.once) : null, vertexColors: o.vc ?? true, color: col, side: o.side ?? THREE.FrontSide, transparent: kind === "pane" || !!o.alpha, opacity: kind === "pane" ? 0.32 : 1, alphaTest: o.alpha ? 0.4 : 0, depthWrite: kind !== "pane" });
+  const m = new THREE.MeshLambertMaterial({ map: map ? image(SRC[map] ?? map, !o.once) : null, vertexColors: o.vc ?? true, color: col, side: o.side ?? THREE.FrontSide, transparent: kind === "pane" || !!o.alpha || !!o.fade, opacity: kind === "pane" ? 0.32 : 1, alphaTest: o.alpha ? 0.4 : o.fade ? 0.02 : 0, depthWrite: kind !== "pane" });
   const K = { "": 0, glass: 1, lit: 2, bulb: 3, car: 4, pane: 5, chrome: 6, cloth: 7, tint: 8 }[kind]; m.onBeforeCompile = (s) => { Object.assign(s.uniforms, WU);
     s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vP; varying vec3 vN;").replace("#include <project_vertex>", `#include <project_vertex>
       { vec4 q = vec4(transformed, 1.); vec3 n = objectNormal;

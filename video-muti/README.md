@@ -39,6 +39,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [They Locked Up the Man Who Woke the Mountain](#drum) |
 | MUTO, aspetta la voce | [10 Years. One Knot Every Night.](#knots) |
 | MUTO, aspetta la voce | [The Bus Stop Where No Bus Ever Comes](#busstop) |
+| MUTO, aspetta la voce | [The Glass That Scared a King](#flexglass) |
 | MUTO, aspetta la voce | [He Sold the Same Pigeon 41 Times](#pigeon) |
 | MUTO, aspetta la voce | [This Bank Pays a Guard to Sleep](#sleepguard) |
 | MUTO, aspetta la voce | [He Hid the Top of His Skyscraper Inside It](#spire) |
@@ -1232,6 +1233,40 @@ Who would you sit next to?
 TIKTOK
 No bus has ever stopped here. It still takes everybody home.
 #busstop #grandma #wholesome #storytime #animation
+```
+
+---
+
+<a name="flexglass"></a>
+
+## MUTO, aspetta la voce
+### The Glass That Scared a King
+
+<img src="../img/flexglass.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-flexglass.mp4)**
+
+Titolo
+```
+The Glass That Scared a King
+```
+Descrizione
+```
+He dropped a glass on the king's floor, and it bounced. Everybody cheered. The king didn't.
+An old Roman legend, retold with our own characters.
+
+#shorts #animation #story
+```
+Tag
+```
+unbreakable glass,flexible glass,king,gold,sand,legend,ancient rome,invention,lost invention,phone screen,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you have told him the recipe?
+
+TIKTOK
+He invented a glass that never breaks. It was the worst day of his life.
+#glass #king #legend #storytime #animation
 ```
 
 ---

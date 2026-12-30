@@ -40,6 +40,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [10 Years. One Knot Every Night.](#knots) |
 | MUTO, aspetta la voce | [The Bus Stop Where No Bus Ever Comes](#busstop) |
 | MUTO, aspetta la voce | [The Glass That Scared a King](#flexglass) |
+| MUTO, aspetta la voce | [He Shot Gold Into an Empty Mine](#goldwall) |
 | MUTO, aspetta la voce | [He Sold the Same Pigeon 41 Times](#pigeon) |
 | MUTO, aspetta la voce | [This Bank Pays a Guard to Sleep](#sleepguard) |
 | MUTO, aspetta la voce | [He Hid the Top of His Skyscraper Inside It](#spire) |
@@ -1267,6 +1268,40 @@ Would you have told him the recipe?
 TIKTOK
 He invented a glass that never breaks. It was the worst day of his life.
 #glass #king #legend #storytime #animation
+```
+
+---
+
+<a name="goldwall"></a>
+
+## MUTO, aspetta la voce
+### He Shot Gold Into an Empty Mine
+
+<img src="../img/goldwall.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-goldwall.mp4)**
+
+Titolo
+```
+He Shot Gold Into an Empty Mine
+```
+Descrizione
+```
+One bang, and a worthless mine looks like Christmas. He sold it to a sweet old lady. Big mistake.
+The trick is real, the characters are invented.
+
+#shorts #animation #story
+```
+Tag
+```
+gold mine,gold rush,scam,con man,old lady,shotgun,mine salting,wild west,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+When did you start to suspect her?
+
+TIKTOK
+Never sell an empty gold mine to a sweet old lady.
+#gold #scam #wildwest #storytime #plottwist
 ```
 
 ---

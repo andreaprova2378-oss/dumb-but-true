@@ -59,6 +59,9 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [This Tree Owns Itself](#owntree) |
 | MUTO, aspetta la voce | [8 Beavers Did What a Government Couldn't](#beavers) |
 | MUTO, aspetta la voce | [Two Countries Went to War With Whisky](#whisky) |
+| MUTO, aspetta la voce | [Why He Painted His Donkey Like a Zebra](#zebra) |
+| MUTO, aspetta la voce | [Why He Hid 30 Barrels Under His House](#float) |
+| MUTO, aspetta la voce | [Why She Puts On Giant Feet Every Night](#giant) |
 | USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | USCITO 24/12 | [He Stole a Bank One Inch at a Time](#movewall) |
@@ -1749,6 +1752,108 @@ Which bottle would you leave on the rock?
 TIKTOK
 The politest war in history.
 #canada #denmark #history #animation #funfacts
+```
+
+---
+
+<a name="zebra"></a>
+
+## MUTO, aspetta la voce
+### Why He Painted His Donkey Like a Zebra
+
+<img src="img/zebra.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-30-zebra.mp4)**
+
+Titolo
+```
+Why He Painted His Donkey Like a Zebra
+```
+Descrizione
+```
+The king's bridge has one rule: every donkey pays a gold coin. So one man bought a bucket of black paint.
+An original cartoon story: zebras, tigers, very big chickens, and forty grandmas with very long ears.
+
+#shorts #animation #story
+```
+Tag
+```
+donkey,zebra,king,loophole,tax,funny story,animated story,storytime,cartoon,trickster,animals,dumb but true
+
+FIRST COMMENT
+What would you dress your donkey as?
+
+TIKTOK
+The guard checked the book. Nothing about zebras.
+#donkey #zebra #storytime #animation #loophole
+```
+
+---
+
+<a name="float"></a>
+
+## MUTO, aspetta la voce
+### Why He Hid 30 Barrels Under His House
+
+<img src="img/float.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-30-float.mp4)**
+
+Titolo
+```
+Why He Hid 30 Barrels Under His House
+```
+Descrizione
+```
+On Sunday, the bank is coming to take his house. He has one week, a hammer, and a lot of barrels.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+house,bank,barrels,floating house,river,loophole,revenge,funny story,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Is it a house or a boat? Be the judge.
+
+TIKTOK
+The paper says house. This is a boat.
+#house #bank #storytime #animation #revenge
+```
+
+---
+
+<a name="giant"></a>
+
+## MUTO, aspetta la voce
+### Why She Puts On Giant Feet Every Night
+
+<img src="img/giant.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-30-giant.mp4)**
+
+Titolo
+```
+Why She Puts On Giant Feet Every Night
+```
+Descrizione
+```
+A thousand soldiers are camped behind the hill. One girl has two wooden feet, one very big sock, and a plan.
+An original cartoon story. Wait for the owner of the sock.
+
+#shorts #animation #story
+```
+Tag
+```
+giant,footprints,army,village,snow,clever girl,bluff,funny story,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+What would you leave outside to scare an army?
+
+TIKTOK
+Probably a bear, said the general.
+#giant #footprints #storytime #animation #snow
 ```
 
 ---

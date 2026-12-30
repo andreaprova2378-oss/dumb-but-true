@@ -41,6 +41,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 31/12 ore 22:30 | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
 | PROGRAMMATO 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
 | PROGRAMMATO 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
+| 1/1 ore 01:30 (da confermare) | [He Won't Let It Be Midnight 🕛🎆](#midnight) |
 | PROGRAMMATO 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
 | PROGRAMMATO 2/1 ore 16:30 | [He Plugged His Own Boat With Candy](#plug) |
 | 2/1 ore 17:30 | [He's Sawing the Only Bridge Into His Village](#sawbridge) |
@@ -1140,6 +1141,40 @@ True story: Gregor MacGregor and the Poyais scheme. (The dialogue is ours.)
 Tag
 ```
 gregor macgregor, poyais, fake country, biggest scam, con man, weird history, true story, history shorts, funny history, animation
+```
+
+---
+
+<a name="midnight"></a>
+
+## 1/1 ore 01:30 (da confermare)
+### He Won't Let It Be Midnight 🕛🎆
+
+<img src="img/midnight.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-01-midnight.mp4)**
+
+Titolo
+```
+He Won't Let It Be Midnight 🕛🎆
+```
+Descrizione
+```
+At midnight, the banker takes his house. Midnight on the town clock. So he climbs up and holds the hand. 🕛
+This story is made up. Please do not hang on your town clock. Happy New Year!
+Who would you call to hold the other hand? 🎆
+#shorts #animation #newyear
+```
+Tag
+```
+new year, happy new year, new years eve, countdown, midnight, clock tower, new year 2027, funny animation, animated story, plot twist, dumb but true
+
+FIRST COMMENT (pin it)
+The band is still holding that note 🎺 What would you stop the clock for? 👇
+
+TIKTOK (caption + 5 hashtags)
+3... 2... 1... 1... 1? 🕛
+#newyear #newyearseve #animation #storytime #plottwist
 ```
 
 ---

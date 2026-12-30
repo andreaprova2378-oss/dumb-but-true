@@ -4,7 +4,9 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 
 | Quando | Video |
 |---|---|
+| MUTO, aspetta la voce | [He Steals One Step of the Country Next Door Every Night](#border) |
 | MUTO, aspetta la voce | [Everybody Pays This Gate In The Middle Of Nowhere 🐪](#toll) |
+| MUTO, aspetta la voce | [They Parked a Flying Village Above the King](#skytown) |
 | MUTO, aspetta la voce | [He Ran Over Her Snowman Every Day. So She Moved It ⛄](#snowcar) |
 | MUTO, aspetta la voce | [This Knight Kills The Same Dragon Every Sunday 🐉](#dragon) |
 | MUTO, aspetta la voce | [This Balloon Was Falling. Then I Saw His Left Hand 🎈](#balloon) |
@@ -16,21 +18,55 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [Why He Painted His Donkey Like a Zebra](#zebra) |
 | MUTO, aspetta la voce | [Why He Hid 30 Barrels Under His House](#float) |
 | MUTO, aspetta la voce | [Why She Puts On Giant Feet Every Night](#giant) |
-| DA DECIDERE | [Why This Mailman Walks Backwards in the Desert](#backwards) |
-| DA DECIDERE | [This Fisherman Catches Clouds and Sells the Rain](#cloudnet) |
-| DA DECIDERE | [Why He Puts His Head in a T-Rex Every Morning](#dentist) |
-| DA DECIDERE | [They Locked Up the Man Who Woke the Mountain](#drum) |
-| DA DECIDERE | [He Became a Frog to Avoid Taxes](#frogtax) |
-| DA DECIDERE | [He Sawed the Ice Around His Own House](#icedisc) |
-| DA DECIDERE | [This Village Insults a Dragon Every Winter](#insult) |
-| DA DECIDERE | [Pirates Buried Gold on 12 Islands. All 12 Disappeared.](#islands) |
-| DA DECIDERE | [10 Years. One Knot Every Night.](#knots) |
-| DA DECIDERE | [The Kraken Sinks Every Ship Except This One](#krakensong) |
-| DA DECIDERE | [He Turns Off a Waterfall With One Lever](#lever) |
-| DA DECIDERE | [Why He Put a Giant Rock on His Own Roof](#rock) |
-| DA DECIDERE | [He Went to War on a Giant Snail](#snail) |
-| DA DECIDERE | [The Royal Food Taster Dies 3 Times a Week](#taster) |
-| DA DECIDERE | [Why He Smashed His Own House Before the Wave](#wave) |
+| MUTO, aspetta la voce | [He Went to War on a Giant Snail](#snail) |
+| MUTO, aspetta la voce | [Pirates Buried Gold on 12 Islands. All 12 Disappeared.](#islands) |
+| MUTO, aspetta la voce | [The Kraken Sinks Every Ship Except This One](#krakensong) |
+| MUTO, aspetta la voce | [Why He Puts His Head in a T-Rex Every Morning](#dentist) |
+| MUTO, aspetta la voce | [This Village Insults a Dragon Every Winter](#insult) |
+| MUTO, aspetta la voce | [Why This Mailman Walks Backwards in the Desert](#backwards) |
+| MUTO, aspetta la voce | [He Became a Frog to Avoid Taxes](#frogtax) |
+| MUTO, aspetta la voce | [This Fisherman Catches Clouds and Sells the Rain](#cloudnet) |
+| MUTO, aspetta la voce | [He Turns Off a Waterfall With One Lever](#lever) |
+| MUTO, aspetta la voce | [The Royal Food Taster Dies 3 Times a Week](#taster) |
+| MUTO, aspetta la voce | [Why He Put a Giant Rock on His Own Roof](#rock) |
+| MUTO, aspetta la voce | [Why He Smashed His Own House Before the Wave](#wave) |
+| MUTO, aspetta la voce | [He Sawed the Ice Around His Own House](#icedisc) |
+| MUTO, aspetta la voce | [They Locked Up the Man Who Woke the Mountain](#drum) |
+| MUTO, aspetta la voce | [10 Years. One Knot Every Night.](#knots) |
+
+---
+
+<a name="border"></a>
+
+## MUTO, aspetta la voce
+### He Steals One Step of the Country Next Door Every Night
+
+<img src="../img/border.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-border.mp4)**
+
+Titolo
+```
+He Steals One Step of the Country Next Door Every Night
+```
+Descrizione
+```
+The guard counts one hundred steps every morning. It is always one hundred. That is the trick.
+An original cartoon story about shifting baselines.
+
+#shorts #animation #story
+```
+Tag
+```
+psychology,shifting baselines,border,farmer,king,palace,clever plan,trick,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+At what night would you have noticed?
+
+TIKTOK
+Every night he moves the border one step. Nobody notices.
+#psychology #storytime #animation #plottwist #funnystory
+```
 
 ---
 
@@ -64,6 +100,40 @@ Be honest: would you walk around it? 🦆
 TIKTOK (caption + 5 hashtags)
 You can walk around this gate. Nobody does. 🐪
 #psychology #animation #storytime #plottwist #desert
+```
+
+---
+
+<a name="skytown"></a>
+
+## MUTO, aspetta la voce
+### They Parked a Flying Village Above the King
+
+<img src="../img/skytown.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-skytown.mp4)**
+
+Titolo
+```
+They Parked a Flying Village Above the King
+```
+Descrizione
+```
+The king took everything from them, even the stairs. So one night they cut the rope.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+flying island,village,king,taxes,revenge,sky,castle,clever plan,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+How many bags of gold would you ask for?
+
+TIKTOK
+The king taxed the wrong village.
+#revenge #storytime #animation #king #plottwist
 ```
 
 ---
@@ -442,417 +512,9 @@ Probably a bear, said the general.
 
 ---
 
-<a name="backwards"></a>
-
-## DA DECIDERE
-### Why This Mailman Walks Backwards in the Desert
-
-<img src="../img/backwards.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-backwards.mp4)**
-
-Titolo
-```
-Why This Mailman Walks Backwards in the Desert
-```
-Descrizione
-```
-Every bandit wants his bag. They all follow his footprints. That is the plan.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-desert,mailman,bandits,footprints,gold,trick,police,western,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-Did you guess where the footprints went?
-
-TIKTOK
-Forty bandits followed his footprints. Bad idea.
-#desert #bandits #trick #storytime #animation
-```
-
----
-
-<a name="cloudnet"></a>
-
-## DA DECIDERE
-### This Fisherman Catches Clouds and Sells the Rain
-
-<img src="../img/cloudnet.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-cloudnet.mp4)**
-
-Titolo
-```
-This Fisherman Catches Clouds and Sells the Rain
-```
-Descrizione
-```
-He has one rule: never buy the black one. Then the king walks in.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-clouds,fisherman,rain,king,storm,shop,sky,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-Would you buy the black one?
-
-TIKTOK
-One rule in the shop: never buy the black one.
-#clouds #fisherman #king #storytime #animation
-```
-
----
-
-<a name="dentist"></a>
-
-## DA DECIDERE
-### Why He Puts His Head in a T-Rex Every Morning
-
-<img src="../img/dentist.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-dentist.mp4)**
-
-Titolo
-```
-Why He Puts His Head in a T-Rex Every Morning
-```
-Descrizione
-```
-It ate his boss. It ate his neighbor. It never eats him. He has one secret.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-t-rex,dinosaur,dentist,caveman,jungle,tooth,job,prehistoric,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-Would you hire the assistant?
-
-TIKTOK
-The only dentist in the world has one very important rule.
-#trex #dinosaur #dentist #storytime #animation
-```
-
----
-
-<a name="drum"></a>
-
-## DA DECIDERE
-### They Locked Up the Man Who Woke the Mountain
-
-<img src="../img/drum.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-drum.mp4)**
-
-Titolo
-```
-They Locked Up the Man Who Woke the Mountain
-```
-Descrizione
-```
-Every morning at six, he bangs a giant drum under a mountain of snow. So the mayor locks him up. Big mistake.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-avalanche,snow,mountain,drum,mayor,village,winter,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-Whatever you do, do not sneeze.
-
-TIKTOK
-Seven days of silence. Then his nose started to itch.
-#snow #avalanche #storytime #animation #winter
-```
-
----
-
-<a name="frogtax"></a>
-
-## DA DECIDERE
-### He Became a Frog to Avoid Taxes
-
-<img src="../img/frogtax.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-frogtax.mp4)**
-
-Titolo
-```
-He Became a Frog to Avoid Taxes
-```
-Descrizione
-```
-The law says one coin for every person. It says nothing about frogs.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-frog,taxes,witch,king,magic,kingdom,loophole,fairy tale,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-How many frogs would you kiss for one coin?
-
-TIKTOK
-The law says nothing about frogs.
-#frog #taxes #witch #storytime #animation
-```
-
----
-
-<a name="icedisc"></a>
-
-## DA DECIDERE
-### He Sawed the Ice Around His Own House
-
-<img src="../img/icedisc.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-icedisc.mp4)**
-
-Titolo
-```
-He Sawed the Ice Around His Own House
-```
-Descrizione
-```
-Every spring, the frozen river breaks and takes the houses. His neighbors use chains. He just cuts a circle.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-ice disc,frozen river,ice,winter,house,neighbors,saw,clever idea,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-Would you live in a house that never stops turning?
-
-TIKTOK
-They used chains. He used a circle.
-#ice #winter #storytime #animation #satisfying
-```
-
----
-
-<a name="insult"></a>
-
-## DA DECIDERE
-### This Village Insults a Dragon Every Winter
-
-<img src="../img/insult.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-insult.mp4)**
-
-Titolo
-```
-This Village Insults a Dragon Every Winter
-```
-Descrizione
-```
-The snow is ten meters deep. So the mayor climbs the hill with a list of insults.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-dragon,village,snow,winter,mayor,insult,fire,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-What did grandma whisper?
-
-TIKTOK
-It worked every year. Until the dragon started working on himself.
-#dragon #winter #fantasy #storytime #animation
-```
-
----
-
-<a name="islands"></a>
-
-## DA DECIDERE
-### Pirates Buried Gold on 12 Islands. All 12 Disappeared.
-
-<img src="../img/islands.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-islands.mp4)**
-
-Titolo
-```
-Pirates Buried Gold on 12 Islands. All 12 Disappeared.
-```
-Descrizione
-```
-They buried their gold on an island. Then the island opened one eye.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-pirates,treasure,gold,island,turtle,sea,treasure map,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-When did you notice the eye?
-
-TIKTOK
-Twelve islands. Twelve maps. Zero gold. Only the cabin boy knows why.
-#pirates #treasure #turtle #storytime #animation
-```
-
----
-
-<a name="knots"></a>
-
-## DA DECIDERE
-### 10 Years. One Knot Every Night.
-
-<img src="../img/knots.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-knots.mp4)**
-
-Titolo
-```
-10 Years. One Knot Every Night.
-```
-Descrizione
-```
-Every night, for ten years, he ties one knot. The whole village laughs. Then the mountain moves.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-rope,knots,cliff,mountain,village,10 years,patience,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-So what was it for?
-
-TIKTOK
-Ten years. Three thousand knots. Nobody asked the right question.
-#rope #cliff #storytime #animation #plottwist
-```
-
----
-
-<a name="krakensong"></a>
-
-## DA DECIDERE
-### The Kraken Sinks Every Ship Except This One
-
-<img src="../img/krakensong.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-krakensong.mp4)**
-
-Titolo
-```
-The Kraken Sinks Every Ship Except This One
-```
-Descrizione
-```
-The other captains bought bigger cannons. This one hired the worst singer in the world.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-kraken,ship,captain,sea monster,singer,ocean,octopus,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-Would your singing scare the kraken?
-
-TIKTOK
-Eight arms, two ears and one terrible singer.
-#kraken #seamonster #singing #storytime #animation
-```
-
----
-
-<a name="lever"></a>
-
-## DA DECIDERE
-### He Turns Off a Waterfall With One Lever
-
-<img src="../img/lever.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-lever.mp4)**
-
-Titolo
-```
-He Turns Off a Waterfall With One Lever
-```
-Descrizione
-```
-The king steals the lever to win a war. The old man is not even worried.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-waterfall,lever,king,wizard,war,river,giant,trick,plot twist,animated story,storytime,cartoon,dumb but true
-
-FIRST COMMENT
-What would you do with that lever?
-
-TIKTOK
-The king stole the lever. The old man just smiled.
-#waterfall #king #wizard #storytime #animation
-```
-
----
-
-<a name="rock"></a>
-
-## DA DECIDERE
-### Why He Put a Giant Rock on His Own Roof
-
-<img src="../img/rock.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-rock.mp4)**
-
-Titolo
-```
-Why He Put a Giant Rock on His Own Roof
-```
-Descrizione
-```
-The biggest storm ever is coming. His neighbor uses a thousand nails. He uses one giant rock.
-An original cartoon story.
-
-#shorts #animation #story
-```
-Tag
-```
-storm,roof,rock,neighbor,nails,house,funny story,animated story,storytime,cartoon,plot twist,dumb but true
-
-FIRST COMMENT
-Rock or nails? Choose carefully.
-
-TIKTOK
-One rock. A thousand nails. One very bad night.
-#storm #neighbor #storytime #animation #funny
-```
-
----
-
 <a name="snail"></a>
 
-## DA DECIDERE
+## MUTO, aspetta la voce
 ### He Went to War on a Giant Snail
 
 <img src="../img/snail.jpg" width="180">
@@ -884,9 +546,281 @@ The whole kingdom laughed at the snail. The wall did not.
 
 ---
 
+<a name="islands"></a>
+
+## MUTO, aspetta la voce
+### Pirates Buried Gold on 12 Islands. All 12 Disappeared.
+
+<img src="../img/islands.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-islands.mp4)**
+
+Titolo
+```
+Pirates Buried Gold on 12 Islands. All 12 Disappeared.
+```
+Descrizione
+```
+They buried their gold on an island. Then the island opened one eye.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+pirates,treasure,gold,island,turtle,sea,treasure map,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+When did you notice the eye?
+
+TIKTOK
+Twelve islands. Twelve maps. Zero gold. Only the cabin boy knows why.
+#pirates #treasure #turtle #storytime #animation
+```
+
+---
+
+<a name="krakensong"></a>
+
+## MUTO, aspetta la voce
+### The Kraken Sinks Every Ship Except This One
+
+<img src="../img/krakensong.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-krakensong.mp4)**
+
+Titolo
+```
+The Kraken Sinks Every Ship Except This One
+```
+Descrizione
+```
+The other captains bought bigger cannons. This one hired the worst singer in the world.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+kraken,ship,captain,sea monster,singer,ocean,octopus,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would your singing scare the kraken?
+
+TIKTOK
+Eight arms, two ears and one terrible singer.
+#kraken #seamonster #singing #storytime #animation
+```
+
+---
+
+<a name="dentist"></a>
+
+## MUTO, aspetta la voce
+### Why He Puts His Head in a T-Rex Every Morning
+
+<img src="../img/dentist.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-dentist.mp4)**
+
+Titolo
+```
+Why He Puts His Head in a T-Rex Every Morning
+```
+Descrizione
+```
+It ate his boss. It ate his neighbor. It never eats him. He has one secret.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+t-rex,dinosaur,dentist,caveman,jungle,tooth,job,prehistoric,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you hire the assistant?
+
+TIKTOK
+The only dentist in the world has one very important rule.
+#trex #dinosaur #dentist #storytime #animation
+```
+
+---
+
+<a name="insult"></a>
+
+## MUTO, aspetta la voce
+### This Village Insults a Dragon Every Winter
+
+<img src="../img/insult.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-insult.mp4)**
+
+Titolo
+```
+This Village Insults a Dragon Every Winter
+```
+Descrizione
+```
+The snow is ten meters deep. So the mayor climbs the hill with a list of insults.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+dragon,village,snow,winter,mayor,insult,fire,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+What did grandma whisper?
+
+TIKTOK
+It worked every year. Until the dragon started working on himself.
+#dragon #winter #fantasy #storytime #animation
+```
+
+---
+
+<a name="backwards"></a>
+
+## MUTO, aspetta la voce
+### Why This Mailman Walks Backwards in the Desert
+
+<img src="../img/backwards.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-backwards.mp4)**
+
+Titolo
+```
+Why This Mailman Walks Backwards in the Desert
+```
+Descrizione
+```
+Every bandit wants his bag. They all follow his footprints. That is the plan.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+desert,mailman,bandits,footprints,gold,trick,police,western,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Did you guess where the footprints went?
+
+TIKTOK
+Forty bandits followed his footprints. Bad idea.
+#desert #bandits #trick #storytime #animation
+```
+
+---
+
+<a name="frogtax"></a>
+
+## MUTO, aspetta la voce
+### He Became a Frog to Avoid Taxes
+
+<img src="../img/frogtax.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-frogtax.mp4)**
+
+Titolo
+```
+He Became a Frog to Avoid Taxes
+```
+Descrizione
+```
+The law says one coin for every person. It says nothing about frogs.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+frog,taxes,witch,king,magic,kingdom,loophole,fairy tale,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+How many frogs would you kiss for one coin?
+
+TIKTOK
+The law says nothing about frogs.
+#frog #taxes #witch #storytime #animation
+```
+
+---
+
+<a name="cloudnet"></a>
+
+## MUTO, aspetta la voce
+### This Fisherman Catches Clouds and Sells the Rain
+
+<img src="../img/cloudnet.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-cloudnet.mp4)**
+
+Titolo
+```
+This Fisherman Catches Clouds and Sells the Rain
+```
+Descrizione
+```
+He has one rule: never buy the black one. Then the king walks in.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+clouds,fisherman,rain,king,storm,shop,sky,fantasy,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you buy the black one?
+
+TIKTOK
+One rule in the shop: never buy the black one.
+#clouds #fisherman #king #storytime #animation
+```
+
+---
+
+<a name="lever"></a>
+
+## MUTO, aspetta la voce
+### He Turns Off a Waterfall With One Lever
+
+<img src="../img/lever.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-lever.mp4)**
+
+Titolo
+```
+He Turns Off a Waterfall With One Lever
+```
+Descrizione
+```
+The king steals the lever to win a war. The old man is not even worried.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+waterfall,lever,king,wizard,war,river,giant,trick,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+What would you do with that lever?
+
+TIKTOK
+The king stole the lever. The old man just smiled.
+#waterfall #king #wizard #storytime #animation
+```
+
+---
+
 <a name="taster"></a>
 
-## DA DECIDERE
+## MUTO, aspetta la voce
 ### The Royal Food Taster Dies 3 Times a Week
 
 <img src="../img/taster.jpg" width="180">
@@ -918,9 +852,43 @@ Monday: chicken. Dead. Tuesday: chocolate cake. Very dead.
 
 ---
 
+<a name="rock"></a>
+
+## MUTO, aspetta la voce
+### Why He Put a Giant Rock on His Own Roof
+
+<img src="../img/rock.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-rock.mp4)**
+
+Titolo
+```
+Why He Put a Giant Rock on His Own Roof
+```
+Descrizione
+```
+The biggest storm ever is coming. His neighbor uses a thousand nails. He uses one giant rock.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+storm,roof,rock,neighbor,nails,house,funny story,animated story,storytime,cartoon,plot twist,dumb but true
+
+FIRST COMMENT
+Rock or nails? Choose carefully.
+
+TIKTOK
+One rock. A thousand nails. One very bad night.
+#storm #neighbor #storytime #animation #funny
+```
+
+---
+
 <a name="wave"></a>
 
-## DA DECIDERE
+## MUTO, aspetta la voce
 ### Why He Smashed His Own House Before the Wave
 
 <img src="../img/wave.jpg" width="180">
@@ -948,4 +916,106 @@ Not one drop got in. He was right.
 TIKTOK
 He smashed every wall downstairs. The neighbor laughed.
 #wave #beach #storytime #animation #neighbor
+```
+
+---
+
+<a name="icedisc"></a>
+
+## MUTO, aspetta la voce
+### He Sawed the Ice Around His Own House
+
+<img src="../img/icedisc.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-icedisc.mp4)**
+
+Titolo
+```
+He Sawed the Ice Around His Own House
+```
+Descrizione
+```
+Every spring, the frozen river breaks and takes the houses. His neighbors use chains. He just cuts a circle.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+ice disc,frozen river,ice,winter,house,neighbors,saw,clever idea,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Would you live in a house that never stops turning?
+
+TIKTOK
+They used chains. He used a circle.
+#ice #winter #storytime #animation #satisfying
+```
+
+---
+
+<a name="drum"></a>
+
+## MUTO, aspetta la voce
+### They Locked Up the Man Who Woke the Mountain
+
+<img src="../img/drum.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-drum.mp4)**
+
+Titolo
+```
+They Locked Up the Man Who Woke the Mountain
+```
+Descrizione
+```
+Every morning at six, he bangs a giant drum under a mountain of snow. So the mayor locks him up. Big mistake.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+avalanche,snow,mountain,drum,mayor,village,winter,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Whatever you do, do not sneeze.
+
+TIKTOK
+Seven days of silence. Then his nose started to itch.
+#snow #avalanche #storytime #animation #winter
+```
+
+---
+
+<a name="knots"></a>
+
+## MUTO, aspetta la voce
+### 10 Years. One Knot Every Night.
+
+<img src="../img/knots.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-knots.mp4)**
+
+Titolo
+```
+10 Years. One Knot Every Night.
+```
+Descrizione
+```
+Every night, for ten years, he ties one knot. The whole village laughs. Then the mountain moves.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+rope,knots,cliff,mountain,village,10 years,patience,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+So what was it for?
+
+TIKTOK
+Ten years. Three thousand knots. Nobody asked the right question.
+#rope #cliff #storytime #animation #plottwist
 ```

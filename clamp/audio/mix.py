@@ -14,7 +14,7 @@ for b, m, d in MA[:12]: M(clar(m - 12, d * .23), A(27) + b * .115, .5); M(tuba(m
 # ---- effects
 def idle(d): return engine(d, 48, 50)
 def servo(d): n = int(d * SR); f = np.linspace(210, 330, n); return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)), 1500) * env(n, .05, .1) * .16
-P(idle(A(4)), 0, .35); P(clank(700), .62, .9); P(chomp(), .62, .7); P(paper_rip(.1), .35, .4); P(servo(1.0), A(1) - .05, 1.0); P(clank(300), A(1) + .95, .9)
+P(idle(A(4)), 0, .35); P(clank(700), .43, .9); P(chomp(), .43, .7); P(paper_rip(.1), .28, .4); P(servo(1.0), A(1) - .05, 1.0); P(clank(300), A(1) + .95, .9)
 [P(stamp(), t, .4) for t in np.arange(A(2), A(3), .304)]; P(engine(A(3) - A(2), 60, 62), A(2), .6); P(ding(), A(3, 5), .7); P(boing(), A(3, 5) + .1, .3)
 [P(ya(.16, 190 + 15 * (k % 2), 150), A(4) + .08 + .17 * k, .6) for k in range(4)]; P(paper_rip(.2), A(5, 1), .8); [P(chomp(), A(5, 1) + .12 * k, .8) for k in range(6)]; P(gag_snd(.3), A(5, 3) + .1, .5)
 [P(chalk(), t, .8) for t in np.arange(A(6) + .05, A(7) - .15, .10)]; P(paper_rip(.18), A(7) - .12, .9); P(ding(), A(7, 3) + .3, .4)

@@ -16,6 +16,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Fishes With a Straight Hook. On Purpose.](#hook) |
 | MUTO, aspetta la voce | [He Steals the Sun From the Next Village Every Morning](#mirror) |
 | MUTO, aspetta la voce | [This Tree Owns Itself](#owntree) |
+| MUTO, aspetta la voce | [She Thinks This Yeti Is Her Nephew Kevin](#yeti) |
 | MUTO, aspetta la voce | [8 Beavers Did What a Government Couldn't](#beavers) |
 | MUTO, aspetta la voce | [Two Countries Went to War With Whisky](#whisky) |
 | MUTO, aspetta la voce | [Why He Painted His Donkey Like a Zebra](#zebra) |
@@ -443,6 +444,40 @@ Who would you leave your house to: a person or a tree?
 TIKTOK
 He has never paid rent.
 #tree #georgia #funfacts #animation #history
+```
+
+---
+
+<a name="yeti"></a>
+
+## MUTO, aspetta la voce
+### She Thinks This Yeti Is Her Nephew Kevin
+
+<img src="../img/yeti.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-30-yeti.mp4)**
+
+Titolo
+```
+She Thinks This Yeti Is Her Nephew Kevin
+```
+Descrizione
+```
+He came to eat her. She gave him soup, a haircut and a sweater. Then the real Kevin knocks.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+yeti,grandma,nephew,kevin,soup,sweater,monster,wholesome,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Who is the real Kevin for you?
+
+TIKTOK
+She lost her glasses in October.
+#yeti #grandma #wholesome #storytime #animation
 ```
 
 ---

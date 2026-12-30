@@ -1,0 +1,57 @@
+diff --git a/tsr/models/isosurface.py b/tsr/models/isosurface.py
+index 076321b..7ab5913 100644
+--- a/tsr/models/isosurface.py
++++ b/tsr/models/isosurface.py
+@@ -3,7 +3,10 @@ from typing import Callable, Optional, Tuple
+ import numpy as np
+ import torch
+ import torch.nn as nn
+-from torchmcubes import marching_cubes
++import numpy as np
++from skimage.measure import marching_cubes as _mc
++def marching_cubes(v, t):
++    p, f, _, _ = _mc(v.detach().cpu().numpy(), t); return torch.from_numpy(p[:, ::-1].copy()).float(), torch.from_numpy(f.copy()).long()
+ 
+ 
+ class IsosurfaceHelper(nn.Module):
+diff --git a/tsr/system.py b/tsr/system.py
+index bcdb69b..0ca2238 100644
+--- a/tsr/system.py
++++ b/tsr/system.py
+@@ -67,7 +67,13 @@ class TSR(BaseModule):
+         OmegaConf.resolve(cfg)
+         model = cls(cfg)
+         ckpt = torch.load(weight_path, map_location="cpu")
+-        model.load_state_dict(ckpt)
++        
++        R = [("image_tokenizer.model.encoder.layer.", "image_tokenizer.model.layers."), (".attention.attention.query.", ".attention.q_proj."), (".attention.attention.key.", ".attention.k_proj."), (".attention.attention.value.", ".attention.v_proj."), (".attention.output.dense.", ".attention.o_proj."), (".intermediate.dense.", ".mlp.fc1."), (".output.dense.", ".mlp.fc2.")]
++        def rn(k):
++            if k.startswith("image_tokenizer.model.encoder"):
++                for a, b in R: k = k.replace(a, b)
++            return k
++        model.load_state_dict({rn(k): v for k, v in ckpt.items()})
+         return model
+ 
+     def configure(self):
+diff --git a/tsr/utils.py b/tsr/utils.py
+index 9758f2e..72988d0 100644
+--- a/tsr/utils.py
++++ b/tsr/utils.py
+@@ -7,7 +7,7 @@ from typing import Any, Callable, Dict, List, Optional, Tuple, Union
+ import imageio
+ import numpy as np
+ import PIL.Image
+-import rembg
++rembg = None
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+@@ -401,7 +401,7 @@ def get_spherical_cameras(
+ 
+ def remove_background(
+     image: PIL.Image.Image,
+-    rembg_session: Any = None,
++    rembg_session=None,
+     force: bool = False,
+     **rembg_kwargs,
+ ) -> PIL.Image.Image:

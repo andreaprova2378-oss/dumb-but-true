@@ -185,6 +185,7 @@ const line = (g, pts, w = 9, c = LINE) => { g.beginPath(); g.moveTo(...pts[0]); 
 /** face of setCast("stick", 2): never symmetric (one brow higher, crooked mouth off centre), pupils slide under a lid that stays still.
  *  eyes open half angry wide happy closed squeeze | mouth flat smile smirk frown press half teeth o open laugh grit | who.bags = tired, who.brows = thickness */
 const handFace = (g, o, skin, eyes, brow, mouth, look, lookY) => {
+  if (PURE) { const k = clamp(look, -1.2, 1.2), j = clamp(lookY, -1.2, 1.2); g.translate(350 + k * 46, 300 + j * 20); g.scale(1.13 - 0.17 * Math.abs(k), 1.13 - 0.07 * Math.abs(j)); g.translate(-350, -300); g.fillStyle = "rgba(255,130,120,.34)"; for (const q of [-1, 1]) { ell(g, 350 + q * 104, 356, 25, 15); g.fill(); } look *= 0.45; lookY *= 0.45; }
   const h = hashId(o.id), sd = h % 2 ? 1 : -1, ex = 48 + h % 5, ey = 298, px = look * 20, py = lookY * 11, fat = o.brows ?? 0.85 + (h % 6) * 0.1, calm = Math.max(0, 1 - Math.abs(brow) * 1.6);
   for (const s of [-1, 1]) { const x = 350 + s * ex;
     if (eyes === "happy") line(g, [[x - 25, ey + 8], [x, ey - 30, x + 25, ey + 8]], 11);
@@ -395,7 +396,7 @@ export const puppet = (g, o, p) => {
   if (!st) for (const s of [-1, 1]) { ell(g, 350 + s * 166, 318, 34, 40); ink(g, skin); }
   g.beginPath(); g.moveTo(190, 280); g.bezierCurveTo(190, 120, 510, 120, 510, 280); g.bezierCurveTo(522, 400, 460, 462, 350, 462); g.bezierCurveTo(240, 462, 178, 400, 190, 280); g.closePath(); if (st && HAND) handHead(g, o.id, skin, o.head); else { if (st) ell(g, 350, 290, 170, 168); ink(g, skin, st ? 12 : 9); }
   g.save(); g.clip();
-  if (CLEAN) { const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createRadialGradient(350 + sx0 * 62, 290 - sy0 * 62, 70, 350 + sx0 * 26, 284 - sy0 * 26, 206); q.addColorStop(0, "rgba(255,255,255,.5)"); q.addColorStop(0.62, "rgba(200,170,170,0)"); q.addColorStop(1, "rgba(150,120,150,.36)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else { g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); } g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
+  if (PURE) { const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createRadialGradient(350 + sx0 * 78, 290 - sy0 * 78, 90, 350 + sx0 * 40, 290 - sy0 * 40, 232); q.addColorStop(0, "rgba(255,255,255,.55)"); q.addColorStop(0.5, "rgba(210,200,240,0)"); q.addColorStop(0.78, "rgba(130,120,205,.34)"); q.addColorStop(1, "rgba(84,72,170,.62)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else if (CLEAN) { const [sx0, sy0] = p.sun ?? [-0.6, 0.7], q = g.createRadialGradient(350 + sx0 * 62, 290 - sy0 * 62, 70, 350 + sx0 * 26, 284 - sy0 * 26, 206); q.addColorStop(0, "rgba(255,255,255,.5)"); q.addColorStop(0.62, "rgba(200,170,170,0)"); q.addColorStop(1, "rgba(150,120,150,.36)"); g.fillStyle = q; g.fillRect(150, 80, 400, 400); } else { g.fillStyle = "rgba(120,30,70,.10)"; ell(g, 500, 330, 90, 190); g.fill(); } g.fillStyle = "rgba(255,255,255,.16)"; ell(g, 250, 210, 90, 60, -0.5); g.fill();
   g.restore();
   g.fillStyle = `rgba(235,95,90,${st ? 0 : 0.38})`; for (const s of [-1, 1]) { ell(g, 350 + s * 108 + look * 6, 372, 34, 24); g.fill(); }
   if (o.freckles && !p.back) { g.fillStyle = "rgba(190,90,50,.75)"; for (const s of [-1, 1]) for (const [x, y] of [[96, 366], [118, 378], [104, 392]]) { ell(g, 350 + s * x + look * 14, y, 6, 6); g.fill(); } }
@@ -447,6 +448,7 @@ export const puppet = (g, o, p) => {
   g.save(); if (p.slide || p.up) { const U = p.up ?? 0; g.translate(350 + look * (p.slide ? 34 : 24), 300 + (p.slide ? lookY * 15 : 0) - 74 * U); g.scale(1 - 0.10 * Math.abs(look), 1 - 0.20 * U); g.translate(-350, -300); }
   if (o.mask) { g.beginPath(); g.moveTo(184, 282); g.quadraticCurveTo(350, 252, 516, 282); g.lineTo(516, 336); g.quadraticCurveTo(430, 366, 350, 334); g.quadraticCurveTo(270, 366, 184, 336); g.closePath(); g.fillStyle = LINE; g.fill(); }
   const mx = 350 + look * 14, my = 412;
+  if (PURE) g.save();
   if (HAND && st && !o.mask) handFace(g, o, skin, eyes, brow, mouth, look, lookY); else {
   const eyeInk = o.mask ? "#fffaf0" : LINE;
   const ex = 64, ey = 312, lx = look * 17, ly = lookY * 12;
@@ -482,6 +484,7 @@ export const puppet = (g, o, p) => {
   if (p.puff) for (const s of [-1, 1]) { ell(g, 350 + s * 104 + look * 10, 388, 50, 44); g.fillStyle = mixc(skin, "#ff7a8a", 0.35); g.fill(); g.lineWidth = 8; g.beginPath(); g.arc(350 + s * 104 + look * 10, 388, 46, s > 0 ? -0.9 : 2.3, s > 0 ? 1.6 : 4.0); g.stroke(); }
   if (o.sbeard) santaStache(g, o.sbeard); if (o.fake) fakeBeard(g);
   if (o.moustache && !o.sbeard) { for (const s of [-1, 1]) { g.beginPath(); g.moveTo(mx, 382); g.bezierCurveTo(mx + s * 34, 366, mx + s * 62, 384, mx + s * 74, 402); g.bezierCurveTo(mx + s * 40, 408, mx + s * 12, 404, mx, 396); g.closePath(); ink(g, o.moustache, 6); } }
+  if (PURE) g.restore();
   g.restore();
   if (p.sweat) { g.beginPath(); g.moveTo(520, 180); g.quadraticCurveTo(552, 236, 520, 240); g.quadraticCurveTo(488, 236, 520, 180); ink(g, "#9fdcf5", 6); }
   if (p.tear) { for (const s of [-1, 1]) { ell(g, 350 + s * 70, 366, 10, 15); ink(g, "#9fdcf5", 5); } }

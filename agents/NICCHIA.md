@@ -1,7 +1,16 @@
 # NICCHIA - rapporti dell'ANALISTA (il piu' nuovo in alto)
 Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19K, cibo) - Blipstory UCB4Ax6_lLQJyC5djKk-xNaA (11K, Roma antica) - AnimatedHistoryLore UCKCcSjZ6UA-bkonKyGiR6Bg (15,7K, media 415K a video) - whoopsworth UCoLUEWkmr3oPAQ6Xqz6qN2A (265) - Quiet Hero Films UCFyH_D5Gs1Gzg2BafuPB78Q (374) - Wait, That Happened? UCJv5fMpBm9RWxoVlPB3WUJg (195)
 
-**BIG list (rotazione, 2 al giorno):** @RicksClips3000 260K - @HazesClips 24,6K - @TheUntoldCapitalStory 2,9K - @AnimoAcid3D 1,8K - @zackdfilms 30M (3D, fatti strani) - curiousmotions 20K - Blipstory 11K - AnimatedHistoryLore 16K - TheStoryBehind 0,9K
+**BIG list (rotazione, 2 al giorno):** @RicksClips3000 260K - @HazesClips 24,6K - @TheUntoldCapitalStory 2,9K - @AnimoAcid3D 1,8K - @zackdfilms 30M (3D, fatti strani) - curiousmotions 20K - Blipstory 11K - TheStoryBehind 0,9K
+
+# 31/12 OUTLIER 3 (visti in movimento nel Chrome di Andrea: li' i video partono)
+**Solo stickman, i 3D realistici non ci interessano (Andrea, 31/12).** Rick dal 25/12 alterna: 2 stickman (10,2M e 4,5M) e 5 in 3D realistico (18M, 3,7M, tre sotto 0,75M).
+- **Rick stickman:** "tu" + lavoro assurdo + regola che non puoi rompere, pericolo nella prima frase, il perche' solo nell'ultima. 56-63 s, un'inquadratura nuova ogni 2 s circa. "The Worst Job On The Highway", "Why These Men Can't Go Outside For a Month".
+- **AnimoAcid** "A Million-Dollar Tunnel for One Gold Tooth" 5,6M (gli altri quasi tutti sotto 50K): rovina la sua unica cosa preziosa, poi aspetta seduto; il piano si capisce alla fine.
+- **Haze** (2,6M, 1M) e **Untold Capital** (1,8M): gesto stupido, rivale che ride, i fatti gli danno ragione. Untold lo ripete sempre: 1 video su 22 sopra il milione.
+- **SENZA VOCE, canali minuscoli:** Stick To It (8,5K iscritti) "The Box Only Opens From the Inside" 6,3M in 4 giorni; Emberstep (3,4K) "He Never Asked Who Kept the Lights On" 2,3M in 2 giorni; Stick your story (5,6K) 2,7M. Una metafora che si vede tutta dal fotogramma 0 (casa tagliata a meta', papa' che pedala in cantina per la luce), una riga di testo alla fine. Lotteria: Emberstep 4 su 16 sopra il milione, 9 sotto 31K. Prima prova nostra: `lastplank`.
+- **Monetizzazione:** support.google.com/youtube/answer/1311392: non guadagnano le storie con lo stesso schema e lo stesso finale, e il rischio e' per tutto il canale. Cambiare spesso finale, posto e forma.
+- AnimatedHistoryLore: tolto dalla lista (video che nega l'Olocausto).
 
 ## 30/12 CANALI PICCOLI (browser; letti titoli, views, qualche descrizione; video NON guardati)
 - ESPLOSI: StickPeak @StickPeakAnimation (1,09K, 13 video) "10 Years. One Hammer." 1,6M in 5 giorni, vicini 2K-45K; Bob Clips @clipswithbob (656, 26 video) "Why He Drilled a Hole in a Cracked Bridge?!" 1,1M in 3 settimane, vicini 1,5K-30K; disk·exe @diskexe (265) "Why He Thanked the Man Who Cut His Rope" 121K; Larrly @LarrlyAnimation (460) "They Left Him in the Storm. Then They Needed His Light." 105K.

@@ -43,6 +43,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Sawed the Ice Around His Own House](#icedisc) |
 | MUTO, aspetta la voce | [They Locked Up the Man Who Woke the Mountain](#drum) |
 | MUTO, aspetta la voce | [10 Years. One Knot Every Night.](#knots) |
+| MUTO, aspetta il parere di Andrea | [He Burned His Own House, Plank by Plank](#lastplank) |
 | MUTO, aspetta la voce | [The Bus Stop Where No Bus Ever Comes](#busstop) |
 | MUTO, aspetta la voce | [The Jar Everyone Laughed At](#dragonjar) |
 | MUTO, aspetta la voce | [The Glass That Scared a King](#flexglass) |
@@ -1378,6 +1379,40 @@ So what was it for?
 TIKTOK
 Ten years. Three thousand knots. Nobody asked the right question.
 #rope #cliff #storytime #animation #plottwist
+```
+
+---
+
+<a name="lastplank"></a>
+
+## MUTO, aspetta il parere di Andrea
+### He Burned His Own House, Plank by Plank
+
+<img src="../img/lastplank.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2026-12-31-lastplank.mp4)**
+
+Titolo
+```
+He Burned His Own House, Plank by Plank
+```
+Descrizione
+```
+The wood box is empty, the storm is not over, and somebody is still out there. So the old man burns his front door.
+An original cartoon story without a single word: a lighthouse, two mugs, and one plank he cannot burn.
+
+#shorts #animation #story
+```
+Tag
+```
+lighthouse,storm,father and son,animated story,silent film,no words,cartoon,ship,emotional story,storytime,sea,dumb but true
+
+FIRST COMMENT
+At what second did you understand why?
+
+TIKTOK
+He kept one plank. Look at what is on it.
+#lighthouse #animation #storytime #fatherandson #sea
 ```
 
 ---

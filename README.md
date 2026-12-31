@@ -36,22 +36,22 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
 | 30/12 ore 17:30 | [1 Skinny Guy vs the 40 Strongest Men in Town](#rope) |
 | PROGRAMMATO 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
-| PROGRAMMATO 30/12 ore 22:30 | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
-| PROGRAMMATO 31/12 ore 15:30 | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
-| 31/12 ore 17:30 | [Nobody Stops a Man With a Ladder](#ladder) |
-| PROGRAMMATO 31/12 ore 19:30 | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
-| PROGRAMMATO 31/12 ore 22:30 | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
-| PROGRAMMATO 1/1 ore 15:30 | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
-| PROGRAMMATO 1/1 ore 19:30 | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
+| PROGRAMMATO 31/12 ore 19:30 | [He Turned Room 6 Into Room 9](#nine) |
 | PROGRAMMATO 1/1 ore 01:30 | [He Won't Let It Be Midnight 🕛🎆](#midnight) |
-| PROGRAMMATO 1/1 ore 22:30 | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
+| PROGRAMMATO 1/1 ore 16:30 | [Why This King Poured Glue On His Own Throne](#glue) |
+| PROGRAMMATO 2/1 | [Nobody Stops a Man With a Ladder](#ladder) |
 | PROGRAMMATO 2/1 ore 16:30 | [He Plugged His Own Boat With Candy](#plug) |
-| 2/1 ore 17:30 | [He's Sawing the Only Bridge Into His Village](#sawbridge) |
-| PROGRAMMATO 3/1 ore 16:30 | [He Turned Room 6 Into Room 9](#nine) |
-| PROGRAMMATO 4/1 ore 16:30 | [Why This King Poured Glue On His Own Throne](#glue) |
+| PROGRAMMATO 3/1 | [He's Sawing the Only Bridge Into His Village](#sawbridge) |
 | PROGRAMMATO 5/1 ore 16:30 | [He Took His Driving Test With Two Bank Robbers](#test20) |
 | PROGRAMMATO 6/1 ore 16:30 | [He Turned His Smallest Sheep Into a Wolf 🐺🐑](#wolfsheep) |
 | PROGRAMMATO 7/1 ore 16:30 | [She Gave a Tank a Parking Ticket 🅿️](#clamp) |
+| NON USCITO il 30/12 (limite Metricool), da ricaricare | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
+| BOZZA su Metricool, da programmare | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
+| BOZZA su Metricool, da programmare | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
+| BOZZA su Metricool, da programmare | [Two Cities Went to War Over a Bucket 🪣⚔️](#bucket) |
+| BOZZA su Metricool, da programmare | [They Put a Dead Pope on Trial 💀⚖️](#deadpope) |
+| BOZZA su Metricool, da programmare | [He Sold a Country That Didn't Exist 🏝️💰](#fakeland) |
+| BOZZA su Metricool, da programmare | [Everyone Laughed When He Sold Ice to the Tropics 🧊🌴](#icedrink) |
 | USCITO 22/12 | [They Blew Up a Whale. Then It Rained Whale. 🐋💥](#whale) |
 | USCITO 23/12 | [They Drilled One Hole. The Whole Lake Disappeared. 🌀](#lake) |
 | USCITO 24/12 | [He Stole a Bank One Inch at a Time](#movewall) |
@@ -938,204 +938,36 @@ frederick the great, potato king, potatoes, reverse psychology, legend, funny hi
 
 ---
 
-<a name="dance"></a>
-
-## PROGRAMMATO 30/12 ore 22:30
-### This Whole City Couldn't Stop Dancing 💃😭
-
-<img src="img/dance.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-dance.mp4)**
-
-Titolo
-```
-This Whole City Couldn't Stop Dancing 💃😭
-```
-Descrizione
-```
-In 1518 a woman in Strasbourg started dancing in the street... and couldn't stop. Within a week, thirty people were dancing with her. The doctors had a cure: more dancing.
-
-True story: the Dancing Plague of 1518. Some accounts say up to 400 people joined in, and nobody knows for sure why it started.
-
-#shorts #history #truestory #dancingplague #animation
-```
-Tag
-```
-dancing plague, strasbourg 1518, weird history, true story, history shorts, funny history, mystery, animation, medieval, unsolved
-```
-
----
-
-<a name="moon"></a>
-
-## PROGRAMMATO 31/12 ore 15:30
-### This Newspaper Found Bat People on the Moon 🦇🌙
-
-<img src="img/moon.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-moon.mp4)**
-
-Titolo
-```
-This Newspaper Found Bat People on the Moon 🦇🌙
-```
-Descrizione
-```
-In 1835 a New York newspaper announced that an astronomer had found life on the Moon: poppies, tiny bison, walking beavers... and people with bat wings. And readers believed it.
-
-True story: the Great Moon Hoax. (The professors running back and forth is how the story goes.)
-
-#shorts #history #truestory #moon #fakenews #animation
-```
-Tag
-```
-great moon hoax, bat people, moon, fake news, new york 1835, weird history, true story, history shorts, funny history, animation
-```
-
----
-
-<a name="ladder"></a>
-
-## 31/12 ore 17:30
-### Nobody Stops a Man With a Ladder
-
-<img src="img/ladder.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-25-ladder.mp4)**
-
-Titolo
-```
-Nobody Stops a Man With a Ladder
-```
-Descrizione
-```
-He's breaking his brother out of prison... and the guard is holding the door. 🪜🚔
-The story is made up, the effect is real: authority bias. People trust the uniform, not the person.
-Would you have stopped him? 👀
-#shorts #animation #funny
-```
-Tag
-```
-authority bias, psychology, prison break, ladder trick, funny animation, animated story, plot twist, social engineering, hi vis vest, cartoon story, dumb but true
-
-FIRST COMMENT (pin it)
-Be honest: would you have held the door too? 👇
-
-TIKTOK (caption + 5 hashtags)
-He broke into prison with a ladder. The guard held the door. 🪜
-#psychology #prisonbreak #plottwist #animation #funnystory
-```
-
----
-
-<a name="norton"></a>
+<a name="nine"></a>
 
 ## PROGRAMMATO 31/12 ore 19:30
-### He Declared Himself Emperor of America. They Let Him. 👑🇺🇸
+### He Turned Room 6 Into Room 9
 
-<img src="img/norton.jpg" width="180">
+<img src="img/nine.jpg" width="180">
 
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-norton.mp4)**
-
-Titolo
-```
-He Declared Himself Emperor of America. They Let Him. 👑🇺🇸
-```
-Descrizione
-```
-In 1859 a bankrupt man told a San Francisco newspaper that he was now the Emperor of the United States. They printed it, and the whole city played along: restaurants took his homemade money and the police saluted him.
-
-True story: Emperor Norton I. About 10,000 people came to his funeral.
-
-#shorts #history #truestory #sanfrancisco #animation
-```
-Tag
-```
-emperor norton, emperor of the united states, san francisco, weird history, true story, history shorts, funny history, wholesome, animation
-```
-
----
-
-<a name="bucket"></a>
-
-## PROGRAMMATO 31/12 ore 22:30
-### Two Cities Went to War Over a Bucket 🪣⚔️
-
-<img src="img/bucket.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-bucket.mp4)**
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-03-nine.mp4)**
 
 Titolo
 ```
-Two Cities Went to War Over a Bucket 🪣⚔️
+He Turned Room 6 Into Room 9
 ```
 Descrizione
 ```
-Italy, 1325. As the legend goes, soldiers from Modena stole a bucket from a well in Bologna. Bologna wanted it back... and sent 32,000 men.
-
-The battle of Zappolino really happened, and the bucket is still in Modena. The real reasons for the war were older and more complicated (popes, emperors, castles), and many historians think the bucket was taken after the battle.
-
-#shorts #history #italy #medieval #animation
+Three very bad men want the old lady in room six. The bellboy has one nail, one number and about ten seconds. 🛎️
+This story is made up. Please do not renumber your hotel.
+Who was giggling in there? 👀
+#shorts #animation #storytime
 ```
 Tag
 ```
-war of the bucket, modena, bologna, zappolino 1325, medieval history, weird history, funny history, history shorts, italy, legend, animation
-```
+hotel story, bellboy, clever trick, surprise party, police, funny animation, animated story, plot twist, cartoon story, room 6, room 9, dumb but true
 
----
+FIRST COMMENT (pin it)
+Forty pizzas and nobody called the front desk 🍕 When did you guess who was in room nine? 👇
 
-<a name="deadpope"></a>
-
-## PROGRAMMATO 1/1 ore 15:30
-### They Put a Dead Pope on Trial 💀⚖️
-
-<img src="img/deadpope.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-deadpope.mp4)**
-
-Titolo
-```
-They Put a Dead Pope on Trial 💀⚖️
-```
-Descrizione
-```
-Rome, 897. The new pope hated the old pope so much that he had him dug up, dressed in his best robes and put on trial. There was even a lawyer.
-
-True story: the Cadaver Synod, the trial of Pope Formosus. (The dialogue is ours.)
-
-#shorts #history #truestory #rome #animation
-```
-Tag
-```
-cadaver synod, pope formosus, dead pope trial, weird history, true story, medieval, rome, history shorts, dark history, funny history, animation
-```
-
----
-
-<a name="fakeland"></a>
-
-## PROGRAMMATO 1/1 ore 19:30
-### He Sold a Country That Didn't Exist 🏝️💰
-
-<img src="img/fakeland.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-fakeland.mp4)**
-
-Titolo
-```
-He Sold a Country That Didn't Exist 🏝️💰
-```
-Descrizione
-```
-London, 1821. A soldier arrives with a map, a flag and a 350-page guidebook to a wonderful country called Poyais. There was just one small problem.
-
-True story: Gregor MacGregor and the Poyais scheme. (The dialogue is ours.)
-
-#shorts #history #truestory #scam #animation
-```
-Tag
-```
-gregor macgregor, poyais, fake country, biggest scam, con man, weird history, true story, history shorts, funny history, animation
+TIKTOK (caption + 5 hashtags)
+One nail. One number. Worst night of their lives. 🛎️
+#hotel #animation #storytime #plottwist #funny
 ```
 
 ---
@@ -1174,30 +1006,70 @@ TIKTOK (caption + 5 hashtags)
 
 ---
 
-<a name="icedrink"></a>
+<a name="glue"></a>
 
-## PROGRAMMATO 1/1 ore 22:30
-### Everyone Laughed When He Sold Ice to the Tropics 🧊🌴
+## PROGRAMMATO 1/1 ore 16:30
+### Why This King Poured Glue On His Own Throne
 
-<img src="img/icedrink.jpg" width="180">
+<img src="img/glue.jpg" width="180">
 
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-icedrink.mp4)**
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-04-glue.mp4)**
 
 Titolo
 ```
-Everyone Laughed When He Sold Ice to the Tropics 🧊🌴
+Why This King Poured Glue On His Own Throne
 ```
 Descrizione
 ```
-1806. A man fills a ship with ice and sails it to a hot island. It goes exactly as you think. Then he learns two tricks, and your drink is never the same again.
-
-True story: Frederic Tudor, the Ice King. (The dialogue is ours.)
-
-#shorts #history #truestory #ice #animation
+His brother is coming to steal the throne. With an army. So the king opens the door and makes it... a little shiny. 👑
+This story is made up. Please do not glue your relatives.
+Would you take the job? 🖊️
+#shorts #animation #king
 ```
 Tag
 ```
-frederic tudor, ice king, ice trade, history of ice, cold drinks, weird history, true story, history shorts, business story, funny history, animation
+king, throne, medieval story, clever trick, funny animation, animated story, plot twist, cartoon story, smart king, glue, dumb but true
+
+FIRST COMMENT (pin it)
+Free kingdom. Eight hundred signatures a day. Who wants it? 👇
+
+TIKTOK (caption + 5 hashtags)
+He glued his own throne. Then he unlocked the front door. 👑
+#king #animation #storytime #plottwist #medieval
+```
+
+---
+
+<a name="ladder"></a>
+
+## PROGRAMMATO 2/1
+### Nobody Stops a Man With a Ladder
+
+<img src="img/ladder.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-25-ladder.mp4)**
+
+Titolo
+```
+Nobody Stops a Man With a Ladder
+```
+Descrizione
+```
+He's breaking his brother out of prison... and the guard is holding the door. 🪜🚔
+The story is made up, the effect is real: authority bias. People trust the uniform, not the person.
+Would you have stopped him? 👀
+#shorts #animation #funny
+```
+Tag
+```
+authority bias, psychology, prison break, ladder trick, funny animation, animated story, plot twist, social engineering, hi vis vest, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+Be honest: would you have held the door too? 👇
+
+TIKTOK (caption + 5 hashtags)
+He broke into prison with a ladder. The guard held the door. 🪜
+#psychology #prisonbreak #plottwist #animation #funnystory
 ```
 
 ---
@@ -1238,7 +1110,7 @@ He plugged his own boat with candy. Then he let the pirates steal it. 🍬🏴�
 
 <a name="sawbridge"></a>
 
-## 2/1 ore 17:30
+## PROGRAMMATO 3/1
 ### He's Sawing the Only Bridge Into His Village
 
 <img src="img/sawbridge.jpg" width="180">
@@ -1266,74 +1138,6 @@ The king visits on Friday. How many beams should he saw this time? 👇
 TIKTOK (caption + 5 hashtags)
 He's sawing the only bridge into his own village. Wait for the pig. 🪚🐷
 #animation #storytime #plottwist #cartoon #cleverplan
-```
-
----
-
-<a name="nine"></a>
-
-## PROGRAMMATO 3/1 ore 16:30
-### He Turned Room 6 Into Room 9
-
-<img src="img/nine.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-03-nine.mp4)**
-
-Titolo
-```
-He Turned Room 6 Into Room 9
-```
-Descrizione
-```
-Three very bad men want the old lady in room six. The bellboy has one nail, one number and about ten seconds. 🛎️
-This story is made up. Please do not renumber your hotel.
-Who was giggling in there? 👀
-#shorts #animation #storytime
-```
-Tag
-```
-hotel story, bellboy, clever trick, surprise party, police, funny animation, animated story, plot twist, cartoon story, room 6, room 9, dumb but true
-
-FIRST COMMENT (pin it)
-Forty pizzas and nobody called the front desk 🍕 When did you guess who was in room nine? 👇
-
-TIKTOK (caption + 5 hashtags)
-One nail. One number. Worst night of their lives. 🛎️
-#hotel #animation #storytime #plottwist #funny
-```
-
----
-
-<a name="glue"></a>
-
-## PROGRAMMATO 4/1 ore 16:30
-### Why This King Poured Glue On His Own Throne
-
-<img src="img/glue.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-04-glue.mp4)**
-
-Titolo
-```
-Why This King Poured Glue On His Own Throne
-```
-Descrizione
-```
-His brother is coming to steal the throne. With an army. So the king opens the door and makes it... a little shiny. 👑
-This story is made up. Please do not glue your relatives.
-Would you take the job? 🖊️
-#shorts #animation #king
-```
-Tag
-```
-king, throne, medieval story, clever trick, funny animation, animated story, plot twist, cartoon story, smart king, glue, dumb but true
-
-FIRST COMMENT (pin it)
-Free kingdom. Eight hundred signatures a day. Who wants it? 👇
-
-TIKTOK (caption + 5 hashtags)
-He glued his own throne. Then he unlocked the front door. 👑
-#king #animation #storytime #plottwist #medieval
 ```
 
 ---
@@ -1436,6 +1240,202 @@ Eating a ticket: $100. Losing your army: priceless 🎟️ Did she go too far? �
 TIKTOK (caption + 5 hashtags)
 Never park here. Not even in a tank. 🅿️
 #parking #funny #animation #storytime #plottwist
+```
+
+---
+
+<a name="dance"></a>
+
+## NON USCITO il 30/12 (limite Metricool), da ricaricare
+### This Whole City Couldn't Stop Dancing 💃😭
+
+<img src="img/dance.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-dance.mp4)**
+
+Titolo
+```
+This Whole City Couldn't Stop Dancing 💃😭
+```
+Descrizione
+```
+In 1518 a woman in Strasbourg started dancing in the street... and couldn't stop. Within a week, thirty people were dancing with her. The doctors had a cure: more dancing.
+
+True story: the Dancing Plague of 1518. Some accounts say up to 400 people joined in, and nobody knows for sure why it started.
+
+#shorts #history #truestory #dancingplague #animation
+```
+Tag
+```
+dancing plague, strasbourg 1518, weird history, true story, history shorts, funny history, mystery, animation, medieval, unsolved
+```
+
+---
+
+<a name="moon"></a>
+
+## BOZZA su Metricool, da programmare
+### This Newspaper Found Bat People on the Moon 🦇🌙
+
+<img src="img/moon.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-moon.mp4)**
+
+Titolo
+```
+This Newspaper Found Bat People on the Moon 🦇🌙
+```
+Descrizione
+```
+In 1835 a New York newspaper announced that an astronomer had found life on the Moon: poppies, tiny bison, walking beavers... and people with bat wings. And readers believed it.
+
+True story: the Great Moon Hoax. (The professors running back and forth is how the story goes.)
+
+#shorts #history #truestory #moon #fakenews #animation
+```
+Tag
+```
+great moon hoax, bat people, moon, fake news, new york 1835, weird history, true story, history shorts, funny history, animation
+```
+
+---
+
+<a name="norton"></a>
+
+## BOZZA su Metricool, da programmare
+### He Declared Himself Emperor of America. They Let Him. 👑🇺🇸
+
+<img src="img/norton.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-norton.mp4)**
+
+Titolo
+```
+He Declared Himself Emperor of America. They Let Him. 👑🇺🇸
+```
+Descrizione
+```
+In 1859 a bankrupt man told a San Francisco newspaper that he was now the Emperor of the United States. They printed it, and the whole city played along: restaurants took his homemade money and the police saluted him.
+
+True story: Emperor Norton I. About 10,000 people came to his funeral.
+
+#shorts #history #truestory #sanfrancisco #animation
+```
+Tag
+```
+emperor norton, emperor of the united states, san francisco, weird history, true story, history shorts, funny history, wholesome, animation
+```
+
+---
+
+<a name="bucket"></a>
+
+## BOZZA su Metricool, da programmare
+### Two Cities Went to War Over a Bucket 🪣⚔️
+
+<img src="img/bucket.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-bucket.mp4)**
+
+Titolo
+```
+Two Cities Went to War Over a Bucket 🪣⚔️
+```
+Descrizione
+```
+Italy, 1325. As the legend goes, soldiers from Modena stole a bucket from a well in Bologna. Bologna wanted it back... and sent 32,000 men.
+
+The battle of Zappolino really happened, and the bucket is still in Modena. The real reasons for the war were older and more complicated (popes, emperors, castles), and many historians think the bucket was taken after the battle.
+
+#shorts #history #italy #medieval #animation
+```
+Tag
+```
+war of the bucket, modena, bologna, zappolino 1325, medieval history, weird history, funny history, history shorts, italy, legend, animation
+```
+
+---
+
+<a name="deadpope"></a>
+
+## BOZZA su Metricool, da programmare
+### They Put a Dead Pope on Trial 💀⚖️
+
+<img src="img/deadpope.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-deadpope.mp4)**
+
+Titolo
+```
+They Put a Dead Pope on Trial 💀⚖️
+```
+Descrizione
+```
+Rome, 897. The new pope hated the old pope so much that he had him dug up, dressed in his best robes and put on trial. There was even a lawyer.
+
+True story: the Cadaver Synod, the trial of Pope Formosus. (The dialogue is ours.)
+
+#shorts #history #truestory #rome #animation
+```
+Tag
+```
+cadaver synod, pope formosus, dead pope trial, weird history, true story, medieval, rome, history shorts, dark history, funny history, animation
+```
+
+---
+
+<a name="fakeland"></a>
+
+## BOZZA su Metricool, da programmare
+### He Sold a Country That Didn't Exist 🏝️💰
+
+<img src="img/fakeland.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-fakeland.mp4)**
+
+Titolo
+```
+He Sold a Country That Didn't Exist 🏝️💰
+```
+Descrizione
+```
+London, 1821. A soldier arrives with a map, a flag and a 350-page guidebook to a wonderful country called Poyais. There was just one small problem.
+
+True story: Gregor MacGregor and the Poyais scheme. (The dialogue is ours.)
+
+#shorts #history #truestory #scam #animation
+```
+Tag
+```
+gregor macgregor, poyais, fake country, biggest scam, con man, weird history, true story, history shorts, funny history, animation
+```
+
+---
+
+<a name="icedrink"></a>
+
+## BOZZA su Metricool, da programmare
+### Everyone Laughed When He Sold Ice to the Tropics 🧊🌴
+
+<img src="img/icedrink.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2026-12-22-icedrink.mp4)**
+
+Titolo
+```
+Everyone Laughed When He Sold Ice to the Tropics 🧊🌴
+```
+Descrizione
+```
+1806. A man fills a ship with ice and sails it to a hot island. It goes exactly as you think. Then he learns two tricks, and your drink is never the same again.
+
+True story: Frederic Tudor, the Ice King. (The dialogue is ours.)
+
+#shorts #history #truestory #ice #animation
+```
+Tag
+```
+frederic tudor, ice king, ice trade, history of ice, cold drinks, weird history, true story, history shorts, business story, funny history, animation
 ```
 
 ---

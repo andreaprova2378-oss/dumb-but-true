@@ -1,0 +1,587 @@
+"""The models of the 3D world: ground, grass, flowers, trees, castle, houses, windmill, hedges, far hills, woods, mountains, clouds, signs. scena.py runs this file; a new model = a new function here."""
+import bpy, sys, os, math, time
+import numpy as np
+from mathutils import Vector
+
+SC, PCT, SPP, OUT = sys.argv[sys.argv.index("--") + 1:][:4]
+SC, PCT, SPP = int(SC), int(PCT), int(SPP)
+HERE = os.path.dirname(os.path.abspath(__file__))
+SUNSET = SC == 3
+rng = np.random.default_rng(7)
+bpy.ops.wm.read_factory_settings(use_empty=True)
+scene = bpy.context.scene
+col = scene.collection
+
+
+def rgb(h, a=1.0):
+    c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    return tuple(x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c) + (a,)
+
+
+# ---------- materiali
+def mat(name, h, rough=0.75, noise=0.0, scale=4.0, wood=False):
+    m = bpy.data.materials.get(name)
+    if m:
+        return m
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Specular IOR Level"].default_value = 0.25
+    c = rgb(h)
+    if noise:
+        tc = nt.nodes.new("ShaderNodeTexCoord")
+        mp = nt.nodes.new("ShaderNodeMapping")
+        mp.inputs["Scale"].default_value = (scale * 5, scale * 5, scale * 0.5) if wood else (scale,) * 3
+        n = nt.nodes.new("ShaderNodeTexNoise")
+        n.inputs["Detail"].default_value = 3
+        r = nt.nodes.new("ShaderNodeValToRGB")
+        r.color_ramp.elements[0].position, r.color_ramp.elements[1].position = 0.35, 0.65
+        r.color_ramp.elements[0].color = tuple(x * (1 - noise) for x in c[:3]) + (1,)
+        r.color_ramp.elements[1].color = tuple(min(1, x * (1 + noise)) for x in c[:3]) + (1,)
+        nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+        nt.links.new(mp.outputs[0], n.inputs["Vector"])
+        nt.links.new(n.outputs[0], r.inputs[0])
+        nt.links.new(r.outputs[0], b.inputs["Base Color"])
+    else:
+        b.inputs["Base Color"].default_value = c
+    return m
+
+
+def vcol_mat(name):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    a = m.node_tree.nodes.new("ShaderNodeVertexColor")
+    a.layer_name = "Col"
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = 0.9
+    b.inputs["Specular IOR Level"].default_value = 0.1
+    m.node_tree.links.new(a.outputs[0], b.inputs["Base Color"])
+    return m
+
+
+def ink_mat():
+    m = bpy.data.materials.new("INK")
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    geo, lp = nt.nodes.new("ShaderNodeNewGeometry"), nt.nodes.new("ShaderNodeLightPath")
+    inv, mx = nt.nodes.new("ShaderNodeMath"), nt.nodes.new("ShaderNodeMath")
+    inv.operation, mx.operation = "SUBTRACT", "MAXIMUM"
+    inv.inputs[0].default_value = 1
+    nt.links.new(lp.outputs["Is Camera Ray"], inv.inputs[1])
+    nt.links.new(geo.outputs["Backfacing"], mx.inputs[0])
+    nt.links.new(inv.outputs[0], mx.inputs[1])
+    em, tr = nt.nodes.new("ShaderNodeEmission"), nt.nodes.new("ShaderNodeBsdfTransparent")
+    em.inputs[0].default_value = rgb("1b1220")
+    mix, out = nt.nodes.new("ShaderNodeMixShader"), nt.nodes.new("ShaderNodeOutputMaterial")
+    nt.links.new(mx.outputs[0], mix.inputs[0])
+    nt.links.new(em.outputs[0], mix.inputs[1])
+    nt.links.new(tr.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs[0])
+    return m
+
+
+INK = ink_mat()
+
+
+def ink(o, t=0.025):
+    o.data.materials.append(INK)
+    s = o.modifiers.new("ink", "SOLIDIFY")
+    s.thickness, s.offset, s.use_flip_normals = t, 1, True
+    s.material_offset = len(o.data.materials) - 1
+    s.use_rim = False
+    return o
+
+
+def mesh(name, v, f, m=None, smooth=False):
+    me = bpy.data.meshes.new(name)
+    me.from_pydata([tuple(x) for x in v], [], f)
+    me.update()
+    o = bpy.data.objects.new(name, me)
+    col.objects.link(o)
+    if m:
+        me.materials.append(m)
+    if smooth:
+        me.polygons.foreach_set("use_smooth", [True] * len(me.polygons))
+    return o
+
+
+def act(m, name=None, bevel=0.0, line=0.025, smooth=False):
+    o = bpy.context.object
+    if name:
+        o.name = name
+    o.data.materials.append(m)
+    if smooth:
+        o.data.polygons.foreach_set("use_smooth", [True] * len(o.data.polygons))
+    if bevel:
+        b = o.modifiers.new("bev", "BEVEL")
+        b.width, b.segments = bevel, 2
+    if line:
+        ink(o, line)
+    return o
+
+
+def box(x, y, z, sx, sy, sz, m, bevel=0.03, line=0.022, rot=(0, 0, 0)):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(x, y, z), rotation=rot)
+    o = bpy.context.object
+    o.scale = (sx, sy, sz)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    return act(m, bevel=bevel, line=line)
+
+
+def cyl(x, y, z, r1, r2, h, m, line=0.03, n=20, rot=(0, 0, 0)):
+    bpy.ops.mesh.primitive_cone_add(vertices=n, radius1=r1, radius2=r2, depth=h, location=(x, y, z), rotation=rot)
+    return act(m, line=line, smooth=False)
+
+
+def ball(x, y, z, r, m, line=0.03, sq=(1, 1, 1), sub=3):
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=sub, radius=r, location=(x, y, z))
+    o = bpy.context.object
+    o.scale = sq
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    return act(m, line=line, smooth=True)
+
+
+# ---------- terreno
+def ss(x, a, b):
+    t = np.clip((x - a) / (b - a), 0, 1)
+    return t * t * (3 - 2 * t)
+
+
+def path_x(y):
+    if SC == 2:
+        return -0.62 + 2.3 * np.sin(np.clip(y, 0, 60) * 0.17) * ss(y, -0.5, 4.5)
+    return 0.25 * np.sin(y * 0.35)
+
+
+def height(x, y):
+    x, y = np.asarray(x, float), np.asarray(y, float)
+    back = -1 if SC == 3 else 1
+    d = y * back
+    hill = ss(d, 5, 30) * (4.6 if SC == 2 else 3.4)
+    roll = ss(np.hypot(x, d), 7, 24) * (0.9 * np.sin(x * 0.22 + 0.8) + 0.6 * np.sin(y * 0.2 + x * 0.1))
+    return hill + roll + 0.03 * np.sin(x * 2.1) * np.sin(y * 1.7)
+
+
+def ground():
+    nx, ny = 330, 230
+    xs = np.linspace(-1, 1, nx); xs = 36 * np.sign(xs) * np.abs(xs) ** 1.9
+    ys = np.linspace(-1, 1, ny); ys = 46 * np.sign(ys) * np.abs(ys) ** 1.7
+    X, Y = np.meshgrid(xs, ys)
+    Z = height(X, Y)
+    v = np.column_stack([X.ravel(), Y.ravel(), Z.ravel()])
+    i = np.arange(nx * ny).reshape(ny, nx)
+    f = np.column_stack([i[:-1, :-1].ravel(), i[:-1, 1:].ravel(), i[1:, 1:].ravel(), i[1:, :-1].ravel()])
+    o = mesh("ground", v, f.tolist(), vcol_mat("GROUND"), True)
+    n = 0.5 + 0.25 * np.sin(X * 0.9 + np.sin(Y * 0.7) * 1.5) + 0.25 * np.sin(Y * 1.1 + X * 0.3)
+    g1, g2 = np.array(rgb("5fa52c")[:3]), np.array(rgb("8cc83e")[:3])
+    c = g1 + (g2 - g1) * n[..., None]
+    w = 0.85 + 0.12 * np.sin(Y * 2.3) + 0.08 * np.sin(Y * 5.1)
+    p = 1 - ss(np.abs(X - path_x(Y)), w * 0.90, w * 1.02)
+    d1 = np.array(rgb("d9954f")[:3]) * (0.92 + 0.1 * np.sin(X * 7) * np.sin(Y * 5))[..., None]
+    c = c + (d1 - c) * p[..., None]
+    a = o.data.color_attributes.new("Col", "FLOAT_COLOR", "POINT")
+    a.data.foreach_set("color", np.column_stack([c.reshape(-1, 3), np.ones(nx * ny)]).ravel())
+
+
+def grass(cam, n=42000):
+    th = rng.uniform(-0.55, 0.55, n)
+    r = 1.6 + 24 * rng.random(n) ** 1.6
+    cy = math.copysign(1, -cam.y)
+    x, y = cam.x + r * np.sin(th), cam.y + cy * r * np.cos(th)
+    k = np.abs(x - path_x(y)) > 0.85 + 0.25 * rng.random(n)
+    k &= ~((np.abs(x) < 1.0) & (np.abs(y) < 0.35))
+    x, y, r = x[k], y[k], r[k]
+    n = len(x)
+    z = height(x, y)
+    h = rng.uniform(0.10, 0.24, n) * (1 + 0.5 * (rng.random(n) > 0.93))
+    w = 0.012 + 0.0016 * r
+    a = rng.uniform(-0.6, 0.6, n)
+    lx, ly = rng.normal(0, 0.06, n), rng.normal(0, 0.05, n)
+    v = np.empty((n, 3, 3))
+    v[:, 0] = np.column_stack([x - w * np.cos(a), y - w * np.sin(a), z - 0.02])
+    v[:, 1] = np.column_stack([x + w * np.cos(a), y + w * np.sin(a), z - 0.02])
+    v[:, 2] = np.column_stack([x + lx, y + ly, z + h])
+    o = mesh("grass", v.reshape(-1, 3), np.arange(3 * n).reshape(-1, 3).tolist(), vcol_mat("GRASS"))
+    pal = np.array([rgb(q)[:3] for q in ("6db52f", "8fd043", "b4dc4a", "4f9a2a")])
+    base = pal[rng.integers(0, 4, n)]
+    c = np.ones((n, 3, 4))
+    c[:, 0, :3] = c[:, 1, :3] = base * 0.55
+    c[:, 2, :3] = base * 1.15
+    at = o.data.color_attributes.new("Col", "FLOAT_COLOR", "POINT")
+    at.data.foreach_set("color", c.ravel())
+
+
+def flowers(cam, n=130):
+    mats = [mat("fl" + h, h) for h in ("ff5a4a", "ffd23a", "ffffff", "b06be0")]
+    protos = []
+    for m in mats:
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.055, location=(0, 0, -50))
+        protos.append(act(m, line=0.012).data)
+    cy = math.copysign(1, -cam.y)
+    for _ in range(n):
+        t, r = rng.uniform(-0.45, 0.45), rng.uniform(3, 15)
+        x, y = cam.x + r * math.sin(t), cam.y + cy * r * math.cos(t)
+        if abs(x - float(path_x(np.array(y)))) < 1.2 or (abs(x) < 1.0 and abs(y) < 0.5):
+            continue
+        o = bpy.data.objects.new("fl", protos[int(rng.integers(0, 4))])
+        o.location = (x, y, float(height(x, y)) + rng.uniform(0.16, 0.26))
+        o.scale = (1, 1, 0.6)
+        col.objects.link(o)
+
+
+def tree(x, y, s=1.0, hue="4f9e34"):
+    z = float(height(x, y))
+    cyl(x, y, z + 0.9 * s, 0.26 * s, 0.17 * s, 1.9 * s, mat("trunk", "7a4526", noise=0.25, wood=True), 0.035)
+    m = mat("leaf" + hue, hue, noise=0.18, scale=1.6)
+    for dx, dy, dz, r in ((0, 0, 2.7, 1.15), (-0.85, 0.1, 2.2, 0.8), (0.85, -0.1, 2.3, 0.85), (0.2, -0.3, 3.5, 0.75)):
+        ball(x + dx * s, y + dy * s, z + dz * s, r * s, m, 0.045)
+
+
+HAZE = "f0a070" if SUNSET else "a9d8f2"
+B = -1 if SC == 3 else 1          # verso dello sfondo
+
+
+def hz(h, k):
+    a, b = rgb(h), rgb(HAZE)
+    return tuple(a[i] * (1 - k) + b[i] * k for i in range(3))
+
+
+def hexof(c):
+    f = lambda x: 12.92 * x if x <= 0.0031308 else 1.055 * x ** (1 / 2.4) - 0.055
+    return "".join("%02x" % int(max(0, min(1, f(x))) * 255) for x in c)
+
+
+def lathe(x, y, z, prof, m, line=0.05, n=28):
+    v, f = [], []
+    for r, h in prof:
+        for i in range(n):
+            a = 2 * math.pi * i / n
+            v.append((r * math.cos(a), r * math.sin(a), h))
+    for j in range(len(prof) - 1):
+        for i in range(n):
+            k = (i + 1) % n
+            f.append((j * n + i, j * n + k, (j + 1) * n + k, (j + 1) * n + i))
+    o = mesh("lathe", v, f, m)
+    o.location = (x, y, z)
+    return ink(o, line) if line else o
+
+
+def bake(o):
+    """mesh con inchiostro gia' applicato, da istanziare"""
+    dg = bpy.context.evaluated_depsgraph_get()
+    me = bpy.data.meshes.new_from_object(o.evaluated_get(dg))
+    bpy.data.objects.remove(o)
+    return me
+
+
+def put(me, x, y, z, s=1.0, rz=0.0):
+    o = bpy.data.objects.new("i", me)
+    o.location, o.scale, o.rotation_euler = (x, y, z), (s, s, s), (0, 0, rz)
+    col.objects.link(o)
+    return o
+
+
+def castle(x, y, s=1.0):
+    z = float(height(x, y)) - 0.2
+    st = mat("st1", "e2cfae", noise=0.10, scale=1.0)
+    st2 = mat("st2", "c7ac8c", noise=0.12, scale=1.0)
+    rf, rf2 = mat("rf", "6a4fb0", noise=0.12, scale=1.5), mat("rf2", "8a6ad0")
+    dk, warm, gold = mat("win", "4a3048"), mat("wwin", "ffcf5a"), mat("gold", "ffd24a", 0.3)
+    flag, gate = mat("flag", "e23a34"), mat("gate", "7a4526", noise=0.3, wood=True)
+    warm.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = rgb("ffb93a")
+    warm.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 1.6 if SUNSET else 0.25
+    fr = -B                              # lato verso la camera
+    r2 = np.random.default_rng(3)
+    P = lambda dx, dy, dz: (x + dx * s, y - fr * -dy * s if False else y + fr * dy * s, z + dz * s)
+
+    def window(dx, dy, dz, w=0.2, h=0.42, m=None):
+        px, py, pz = P(dx, dy, dz)
+        box(px, py, pz, (w + 0.12) * s, 0.10 * s, (h + 0.12) * s, st2, 0.02, 0.025)
+        box(px, py + fr * 0.04 * s, pz, w * s, 0.10 * s, h * s, m or warm, 0.0, 0.0)
+        cyl(px, py + fr * 0.04 * s, pz + h / 2 * s, w / 2 * s, w / 2 * s, 0.10 * s, m or warm, 0.0, 14, (math.pi / 2, 0, 0))
+
+    def bricks(dx, dy, w, z0, z1, n, r=None):
+        for _ in range(n):
+            u = r2.uniform(-w, w)
+            d = dy if r is None else dy + math.sqrt(max(0, r * r - u * u)) - 0.03
+            px, py, pz = P(dx + u, d, r2.uniform(z0, z1))
+            a = 0 if r is None else -fr * math.asin(max(-1, min(1, u / r))) * -1
+            box(px, py, pz, r2.uniform(0.24, 0.4) * s, 0.09 * s, 0.15 * s, st2, 0.02, 0.012, (0, 0, a))
+
+    def tower(dx, dy, r, h, roof, win=1, pen=True):
+        px, py, pz = P(dx, dy, 0)
+        lathe(px, py, pz, [(a * r * s, b * s) for a, b in ((1.3, -0.8), (1.12, 0.35), (1.0, 0.9), (0.94, h - 0.75), (1.24, h - 0.35), (1.24, h))], st, 0.05)
+        lathe(px, py, pz + (h - 1.05) * s, [(r * 1.02 * s, 0), (r * 1.06 * s, 0.08 * s), (r * 1.02 * s, 0.16 * s)], st2, 0.02)
+        k = 9
+        for i in range(k):
+            a = 2 * math.pi * i / k + 0.2
+            box(px + 1.14 * r * s * math.cos(a), py + 1.14 * r * s * math.sin(a), pz + (h + 0.13) * s, 0.24 * s, 0.24 * s, 0.32 * s, st, 0.02, 0.03, (0, 0, a))
+        q = [(1.12, 0.0), (0.93, roof * 0.16), (0.60, roof * 0.42), (0.27, roof * 0.74), (0.03, roof)]
+        lathe(px, py, pz + (h + 0.12) * s, [(a * r * s, b * s) for a, b in q], rf, 0.05)
+        for a, b in ((0.80, 0.26), (0.45, 0.56)):
+            lathe(px, py, pz + (h + 0.12 + roof * b) * s, [(a * r * 1.05 * s, -0.05 * s), (a * r * 1.0 * s, 0.07 * s)], rf2, 0.018)
+        top = pz + (h + 0.12 + roof) * s
+        ball(px, py, top, 0.09 * s, gold, 0.02, sub=2)
+        if pen:
+            cyl(px, py, top + 0.42 * s, 0.025 * s, 0.025 * s, 0.8 * s, gate, 0.012, 8)
+            o = mesh("pen", [(0, 0, 0.42), (0.95, 0, 0.20), (0.62, 0, 0.12), (0.92, 0, -0.06), (0, 0, 0.0)], [(0, 1, 2), (0, 2, 4), (2, 3, 4)], flag)
+            o.location, o.scale = (px, py, top + 0.38 * s), (s, s, s)
+            ink(o, 0.03)
+        for i in range(win):
+            window(dx, dy + r * 0.97, h * (0.62 - 0.32 * i), 0.2, 0.44)
+        bricks(dx, dy, r * 0.75, 0.5, h - 1.2, int(3 + h), r)
+
+    def wall(x0, x1, dy, h, th=0.7):
+        c, w = (x0 + x1) / 2, x1 - x0
+        px, py, pz = P(c, dy, h / 2 - 0.4)
+        box(px, py, pz, w * s, th * s, (h + 0.8) * s, st, 0.02, 0.05)
+        px, py, pz = P(c, dy + 0.06, h - 0.12)
+        box(px, py, pz, (w + 0.1) * s, (th + 0.1) * s, 0.14 * s, st2, 0.02, 0.025)
+        k = max(2, int(w / 0.52))
+        for i in range(k):
+            px, py, pz = P(x0 + (i + 0.5) * w / k, dy + th / 2 - 0.12, h + 0.15)
+            box(px, py, pz, 0.28 * s, 0.24 * s, 0.34 * s, st, 0.02, 0.03)
+        bricks(c, dy + th / 2, w / 2 - 0.2, 0.3, h - 0.4, int(w * 2.2))
+
+    # roccia sotto le mura
+    rk = mat("rock", "a08a78", noise=0.18, scale=0.9)
+    for dx, dy, r, q in ((-2.6, 0.2, 1.5, 0.55), (-0.9, 0.7, 1.5, 0.40), (1.3, 0.6, 1.6, 0.42), (3.0, 0.1, 1.5, 0.55)):
+        px, py, pz = P(dx, dy, -0.35)
+        ball(px, py, pz, r * s, rk, 0.05, (1, 0.8, q), 2)
+    # corpo alto, dietro
+    wall(-1.5, 1.6, -1.6, 4.6, 1.6)
+    px, py, pz = P(0.05, -1.6, 4.6)
+    o = mesh("tetto", [(-1.75, -0.95, 0), (1.75, -0.95, 0), (1.75, 0.95, 0), (-1.75, 0.95, 0), (-1.1, 0, 1.5), (1.1, 0, 1.5)],
+             [(0, 1, 5, 4), (2, 3, 4, 5), (0, 4, 3), (1, 2, 5)], rf)
+    o.location, o.scale = (px, py, pz + 0.25 * s), (s, s, s)
+    ink(o, 0.05)
+    for dx in (-0.8, 0.05, 0.9):
+        window(dx, -0.78, 3.65, 0.24, 0.5)
+    tower(0.75, -2.3, 0.72, 7.9, 2.5, 2)
+    tower(-1.75, -1.5, 0.55, 6.0, 2.0, 1)
+    tower(2.0, -1.1, 0.46, 5.2, 1.7, 1, False)
+    # cinta davanti
+    wall(-3.0, -0.8, 0.3, 2.3)
+    wall(0.8, 3.0, 0.3, 2.3)
+    tower(-3.1, 0.35, 0.68, 3.7, 1.9, 1)
+    tower(3.15, 0.35, 0.74, 4.3, 2.1, 1)
+    # portone
+    wall(-0.95, 0.95, 0.55, 3.0, 0.8)
+    px, py, pz = P(0, 0.96, 0.75)
+    box(px, py, pz, 1.24 * s, 0.12 * s, 1.5 * s, st2, 0.02, 0.03)
+    cyl(px, py, pz + 0.75 * s, 0.62 * s, 0.62 * s, 0.12 * s, st2, 0.03, 24, (math.pi / 2, 0, 0))
+    box(px, py + fr * 0.05 * s, pz, 0.94 * s, 0.12 * s, 1.5 * s, gate, 0.0, 0.0)
+    cyl(px, py + fr * 0.05 * s, pz + 0.75 * s, 0.47 * s, 0.47 * s, 0.12 * s, gate, 0.0, 24, (math.pi / 2, 0, 0))
+    for dx in (-0.24, 0, 0.24):
+        a, b_, c_ = P(dx, 1.08, 0.95)
+        box(a, b_, c_, 0.035 * s, 0.05 * s, 1.9 * s, dk, 0, 0)
+    a, b_, c_ = P(0, 1.02, 2.45)
+    box(a, b_, c_, 0.62 * s, 0.06 * s, 0.7 * s, flag, 0.0, 0.025)
+    ball(a, b_ + fr * 0.05 * s, c_, 0.16 * s, gold, 0.018, (1, 0.4, 1), 2)
+
+
+def ridge(d, base, amp, freq, seed, c1, c2, k, fields=0.0, half=70):
+    """collina lontana: striscia di terreno arrotondata, piu' azzurra con la distanza"""
+    r = np.random.default_rng(seed)
+    ph = r.uniform(0, 6.28, 4)
+    nx, nt = 240, 26
+    X, T = np.meshgrid(np.linspace(-half, half, nx), np.linspace(0, 1, nt))
+    top = base + amp * (0.6 * np.sin(X * freq + ph[0]) + 0.3 * np.sin(X * freq * 2.1 + ph[1]) + 0.12 * np.sin(X * freq * 5 + ph[2]))
+    Z = -6 + (top + 6) * np.sin(T * math.pi / 2)
+    Y = B * (d + (d * 0.28) * T)
+    v = np.column_stack([X.ravel(), np.broadcast_to(Y, X.shape).ravel(), Z.ravel()])
+    i = np.arange(nx * nt).reshape(nt, nx)
+    q = [i[:-1, :-1].ravel(), i[:-1, 1:].ravel(), i[1:, 1:].ravel(), i[1:, :-1].ravel()]
+    f = np.column_stack(q if B > 0 else q[::-1])
+    o = mesh("ridge", v, f.tolist(), vcol_mat("RIDGE%d" % d), True)
+    a, b = np.array(hz(c1, k)), np.array(hz(c2, k))
+    n = 0.5 + 0.3 * np.sin(X * 0.21 + T * 5 + ph[3]) + 0.2 * np.sin(X * 0.5 - T * 9)
+    c = a + (b - a) * np.clip(n, 0, 1)[..., None]
+    if fields:                            # campi coltivati a toppe con i solchi
+        cell = (np.floor((X + T * 14) / 7.5) * 7 + np.floor(T * 5 + X * 0.03) * 13).astype(int) % 5
+        for j, h in enumerate(("f0cf4e", "a8d04a", "d9a84a")):
+            m = (cell == j) & (T > 0.35)
+            fur = 0.92 + 0.1 * np.sign(np.sin((X * 0.8 + T * 30) * 2.2))
+            c[m] = (np.array(hz(h, k)) * fur[m][:, None]) * fields + c[m] * (1 - fields)
+    at = o.data.color_attributes.new("Col", "FLOAT_COLOR", "POINT")
+    at.data.foreach_set("color", np.column_stack([c.reshape(-1, 3), np.ones(nx * nt)]).ravel())
+
+    def surf(x, t):
+        tp = base + amp * (0.6 * math.sin(x * freq + ph[0]) + 0.3 * math.sin(x * freq * 2.1 + ph[1]) + 0.12 * math.sin(x * freq * 5 + ph[2]))
+        return B * (d + d * 0.28 * t), -6 + (tp + 6) * math.sin(t * math.pi / 2)
+    return surf
+
+
+def woods(surf, k, n, half, size, seed):
+    r = np.random.default_rng(seed)
+    ps = []
+    for h in ("4f9e34", "3a8a3c", "7ab53a") if not SUNSET else ("7f8f2e", "a8702a", "5f7f34"):
+        m = mat("w%s%d" % (h, int(k * 100)), hexof(hz(h, k)), noise=0.12, scale=1.2)
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=1, location=(0, 0, 0))
+        o = bpy.context.object
+        o.scale = (0.9, 0.9, 1.15)
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+        ps.append(bake(act(m, line=0.055, smooth=True)))
+        ps.append(bake((lambda q: (q.data.materials.append(m), ink(q, 0.055), q)[2])(cone_tree())))
+    c = r.uniform(-half, half, max(3, n // 9))      # i boschi crescono a gruppi
+    for i in range(n):
+        x = float(c[i % len(c)] + r.normal(0, half * 0.07))
+        t = float(r.uniform(0.45, 0.98))
+        y, z = surf(x, t)
+        s = size * r.uniform(0.7, 1.25)
+        put(ps[int(r.integers(0, len(ps)))], x, y, z + s * 0.7, s, r.uniform(0, 6))
+
+
+def cone_tree():
+    v, f, n = [], [], 9
+    for j, (r, h) in enumerate(((0.75, -0.7), (0.38, 0.35), (0.62, 0.3), (0.28, 1.15), (0.46, 1.1), (0.02, 2.1))):
+        for i in range(n):
+            a = 2 * math.pi * i / n
+            v.append((r * math.cos(a), r * math.sin(a), h))
+        if j:
+            f += [((j - 1) * n + i, (j - 1) * n + (i + 1) % n, j * n + (i + 1) % n, j * n + i) for i in range(n)]
+    return mesh("abete", v, f)
+
+
+def mountains(d, k, seed, scale, xs):
+    r = np.random.default_rng(seed)
+    a1, a2, sn = np.array(hz("4a5a9c", k)) * 0.72, np.array(hz("6070b4", k)) * 0.72, np.array(hz("ffffff", 0.25)) * 0.80
+    m = vcol_mat("MONT%d" % d)
+    for x, h, w in xs:
+        n, rings = 15, 9
+        v, c = [], []
+        for j in range(rings + 1):
+            t = j / rings
+            for i in range(n):
+                a = 2 * math.pi * i / n
+                rr = w * (1 - t) ** 0.85 * (1 + 0.22 * math.sin(i * 2.4 + x) * (1 - t)) * (1 + r.uniform(-0.09, 0.09)) + 0.05
+                zz = h * t * (1 + (r.uniform(-0.05, 0.05) if 0 < t < 1 else 0)) - 6
+                v.append((x + rr * math.cos(a), B * d + rr * 0.6 * math.sin(a), zz))
+                line = 0.74 + 0.07 * (1 if i % 2 else -1)
+                c.append(tuple(sn if t > line else (a1 if (i + j) % 3 else a2)) + (1,))
+        f = [(j * n + i, j * n + (i + 1) % n, (j + 1) * n + (i + 1) % n, (j + 1) * n + i) for j in range(rings) for i in range(n)]
+        o = mesh("monte", v, f, m)
+        at = o.data.color_attributes.new("Col", "FLOAT_COLOR", "POINT")
+        at.data.foreach_set("color", np.array(c).ravel())
+        ink(o, 0.16)
+
+
+def house(x, y, s, wallc, roofc, rz=0.0):
+    z = float(height(x, y))
+    w, rf_ = mat("hw" + wallc, wallc, noise=0.06), mat("hr" + roofc, roofc, noise=0.15, scale=2)
+    fr = -B
+    o = box(x, y, z + 0.6 * s, 1.7 * s, 1.3 * s, 1.4 * s, w, 0.02, 0.035)
+    q = mesh("tettoia", [(-1.05, -0.85, 0), (1.05, -0.85, 0), (1.05, 0.85, 0), (-1.05, 0.85, 0), (-1.0, 0, 0.95), (1.0, 0, 0.95)],
+             [(0, 1, 5, 4), (2, 3, 4, 5), (0, 4, 3), (1, 2, 5), (3, 2, 1, 0)], rf_)
+    q.location, q.scale = (x, y, z + 1.25 * s), (s, s, s)
+    ink(q, 0.035)
+    box(x + 0.55 * s, y, z + 2.1 * s, 0.24 * s, 0.24 * s, 0.7 * s, mat("cam", "b0705a"), 0.01, 0.025)
+    box(x - 0.35 * s, y + fr * 0.66 * s, z + 0.42 * s, 0.4 * s, 0.06 * s, 0.85 * s, mat("dh", "6b3f22"), 0, 0.02)
+    g = mat("wh", "ffd97a")
+    g.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = rgb("ffc14a")
+    g.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 1.5 if SUNSET else 0.1
+    box(x + 0.4 * s, y + fr * 0.66 * s, z + 0.7 * s, 0.4 * s, 0.06 * s, 0.4 * s, g, 0, 0.02)
+
+
+def windmill(x, y, s):
+    z, fr = float(height(x, y)), -B
+    lathe(x, y, z, [(0.95 * s, -0.3 * s), (0.8 * s, 0.8 * s), (0.58 * s, 3.0 * s)], mat("mw", "fbeedd", noise=0.06), 0.04)
+    lathe(x, y, z + 3.0 * s, [(0.75 * s, 0), (0.4 * s, 0.6 * s), (0.03, 0.95 * s)], mat("mr", "d8603a", noise=0.12), 0.04)
+    for i in range(4):
+        a = 0.45 + i * math.pi / 2
+        box(x + math.sin(a) * 1.05 * s, y + fr * 0.85 * s, z + 2.9 * s + math.cos(a) * 1.05 * s, 0.42 * s, 0.05 * s, 1.75 * s, mat("pala", "fff3d6"), 0, 0.03, (0, a, 0))
+    ball(x, y + fr * 0.85 * s, z + 2.9 * s, 0.15 * s, mat("dh", "6b3f22"), 0.02, sub=2)
+
+
+def hedges(rows, seed=5):
+    r = np.random.default_rng(seed)
+    m = mat("siepe", "6f8f2e" if SUNSET else "4a9a36", noise=0.18, scale=2)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=1, location=(0, 0, 0))
+    me = bake(act(m, line=0.05, smooth=True))
+    for x0, y0, x1, y1, n in rows:
+        for i in range(n):
+            t = i / max(1, n - 1)
+            x, y = x0 + (x1 - x0) * t + r.normal(0, 0.12), y0 + (y1 - y0) * t + r.normal(0, 0.12)
+            s = r.uniform(0.34, 0.56)
+            put(me, x, y, float(height(x, y)) + s * 0.45, s, r.uniform(0, 6))
+
+
+def birds(pts):
+    m = INK
+    for x, d, z, s in pts:
+        v = [(-1, 0, 0.35), (-0.45, 0, 0.42), (0, 0, 0), (0.45, 0, 0.42), (1, 0, 0.35), (0.42, 0, 0.24), (0, 0, -0.2), (-0.42, 0, 0.24)]
+        bm = mat("uccello", "2a2030")
+        o = mesh("uccello", v, [(0, 1, 7), (1, 2, 6, 7), (2, 3, 5, 6), (3, 4, 5)], bm)
+        o.location, o.scale = (x, B * d, z), (s, s, s)
+
+
+def faraway():
+    s1 = ridge(52, 9.0, 1.7, 0.13, 11, "6cb53a", "9ccc4a", 0.10, 0.85)
+    s2 = ridge(78, 15.5, 2.8, 0.085, 23, "4fa050", "86c060", 0.30, 0.55)
+    s3 = ridge(112, 24.0, 3.8, 0.06, 31, "4a9080", "70b0a0", 0.50, 0.0, 95)
+    woods(s1, 0.10, 70, 26, 1.05, 1)
+    woods(s2, 0.30, 90, 36, 1.35, 2)
+    woods(s3, 0.50, 70, 50, 1.7, 3)
+    mountains(175, 0.22, 4, 1, ((-46, 47, 30), (-17, 41, 26), (11, 50, 31), (39, 43, 28), (64, 48, 32)))
+    mountains(215, 0.45, 9, 1, ((-64, 60, 38), (-31, 63, 36), (27, 66, 38), (56, 58, 36)))
+
+
+def cloud(x, y, z, s):
+    x, y, z, s = x * 4.6, y * 4.6, (z - 2) * 4.6 + 2, s * 4.6
+    m = mat("cloud", "ffd9b8" if SUNSET else "ffffff")
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Emission Color"].default_value = rgb("ffb98a" if SUNSET else "dff1ff")
+    b.inputs["Emission Strength"].default_value = 0.45
+    for dx, dz, r in ((0, 0, 1.3), (-1.5, -0.25, 0.95), (1.55, -0.2, 1.0), (0.7, 0.55, 1.0), (-0.75, 0.4, 0.9)):
+        o = ball(x + dx * s, y, z + dz * s, r * s, m, 0.0, (1, 0.6, 0.72))
+        o.visible_shadow = False
+
+
+def text(body, x, y, z, size, h, rot, ext=0.012):
+    c = bpy.data.curves.new("txt", "FONT")
+    c.body, c.size, c.align_x, c.align_y, c.extrude, c.offset = body, size, "CENTER", "CENTER", ext, 0.008
+    for p in (r"C:\Windows\Fonts\comicbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"):
+        if os.path.exists(p):
+            c.font = bpy.data.fonts.load(p)
+            break
+    c.materials.append(mat("t" + h, h))
+    o = bpy.data.objects.new("txt", c)
+    o.location, o.rotation_euler = (x, y, z), rot
+    col.objects.link(o)
+
+
+def light(direction, energy, h, angle=2.5):
+    s = bpy.data.lights.new("sun", "SUN")
+    s.energy, s.color, s.angle = energy, rgb(h)[:3], math.radians(angle)
+    o = bpy.data.objects.new("sun", s)
+    o.rotation_euler = Vector(direction).to_track_quat("-Z", "Y").to_euler()
+    col.objects.link(o)
+
+
+def sky(bottom, mid, top, strength, amb):
+    w = bpy.data.worlds.new("w")
+    scene.world = w
+    w.use_nodes = True
+    nt = w.node_tree
+    nt.nodes.clear()
+    tc, sep, ramp = nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeSeparateXYZ"), nt.nodes.new("ShaderNodeValToRGB")
+    e = ramp.color_ramp.elements
+    e[0].position, e[0].color = 0.0, rgb(bottom)
+    e[1].position, e[1].color = 0.55, rgb(top)
+    n = e.new(0.2)
+    n.color = rgb(mid)
+    b1, b2 = nt.nodes.new("ShaderNodeBackground"), nt.nodes.new("ShaderNodeBackground")
+    b1.inputs[1].default_value = strength
+    b2.inputs[0].default_value, b2.inputs[1].default_value = rgb(amb[0]), amb[1]
+    lp, mix, out = nt.nodes.new("ShaderNodeLightPath"), nt.nodes.new("ShaderNodeMixShader"), nt.nodes.new("ShaderNodeOutputWorld")
+    L = nt.links.new
+    L(tc.outputs["Generated"], sep.inputs[0])
+    L(sep.outputs[2], ramp.inputs[0])
+    L(ramp.outputs[0], b1.inputs[0])
+    L(lp.outputs["Is Camera Ray"], mix.inputs[0])
+    L(b2.outputs[0], mix.inputs[1])
+    L(b1.outputs[0], mix.inputs[2])
+    L(mix.outputs[0], out.inputs[0])

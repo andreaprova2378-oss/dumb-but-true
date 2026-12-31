@@ -17,3 +17,5 @@ TEXT: HE NEVER SAID HE WAS COLD
 
 First picture = a door torn off, last picture = a door put back. The reason comes only at second 20.
 Close to: "Tend" (Animade, 2018, web only, not seen): a father pulls his house apart to feed a fire and forgets his daughter. Ours: the fire saves the son, and the ship becomes the house.
+
+31/12 DONE (silent, 49.4 s, painted look): `paper/videos/lastplank.js`, texts in lastplank.txt. Added while drawing: flashback of the father marking the boy's height (same camera as the plank scene and as the new mark in the end); the son finds the burnt end of the plank in the fire; the invisible door is drawn as a line of light.

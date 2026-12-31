@@ -1,4 +1,8 @@
 # PER LA PROSSIMA VOLTA: vedi lo stato in cima a CLAUDE.md (30/12 sera).
+## 31/12: `lastplank` (il guardiano del faro brucia la sua casa), MUTO, nel look dipinto: consegnato, aspetta il parere di Andrea. Mancano musica ed effetti.
+Set pronto in `paper/videos/lastplank.js`: faro con forno `oven()` e luce `lite()`, casa che si smonta asse per asse `house({ f r b l k })`, barca `ship()` il cui scafo fa da tetto, cielo dipinto curvo `far(k, yaw)`, `back()` = mani giuste quando la camera guarda da dietro. Non rifare: casa bruciata per la luce, nave come tetto.
+Metricool gratis pubblica solo 4 video YouTube al mese (errore del 30/12): i video YouTube si programmano da YouTube Studio nel suo Chrome (la pagina scarica l'mp4 da raw.githubusercontent.com). I 13 post YouTube su Metricool sono in bozza; quelli TikTok restano attivi. Date vere in `indice.py`.
+
 # PER LA PROSSIMA VOLTA (scritto il 30/12)
 Muti nuovi, storie nostre: `zebra`, `float`, `giant` (in tutto dodici film muti in attesa del parere di Andrea). Non rifare: asino zebra e nonne, casa sui barili, impronte del gigante.
 Fatti e programmati oggi `midnight`, `wolfsheep`, `clamp`: non rifare orologio fermato, pecora travestita, carro armato multato. Metricool e' pieno fino a fine gennaio e i crediti ElevenLabs (circa 490) non bastano per un'altra voce fino al 22/1: fino ad allora film muti su `scorta`, o la voce gratis se Andrea la sceglie (`miglioramento/22_voce_gratis.md`). I nove film muti del 29 e 30/12 aspettano ancora il parere di Andrea.

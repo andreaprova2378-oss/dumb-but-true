@@ -10,7 +10,7 @@ Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19
 - **Haze** (2,6M, 1M) e **Untold Capital** (1,8M): gesto stupido, rivale che ride, i fatti gli danno ragione. Untold lo ripete sempre: 1 video su 22 sopra il milione.
 - **SENZA VOCE, canali minuscoli:** Stick To It (8,5K iscritti) "The Box Only Opens From the Inside" 6,3M in 4 giorni; Emberstep (3,4K) "He Never Asked Who Kept the Lights On" 2,3M in 2 giorni; Stick your story (5,6K) 2,7M. Una metafora che si vede tutta dal fotogramma 0 (casa tagliata a meta', papa' che pedala in cantina per la luce), una riga di testo alla fine. Lotteria: Emberstep 4 su 16 sopra il milione, 9 sotto 31K. Prima prova nostra: `lastplank`.
 - **Monetizzazione:** support.google.com/youtube/answer/1311392: non guadagnano le storie con lo stesso schema e lo stesso finale, e il rischio e' per tutto il canale. Cambiare spesso finale, posto e forma.
-- AnimatedHistoryLore: tolto dalla lista (video che nega l'Olocausto).
+- AnimatedHistoryLore: tolto dalla lista (un titolo sembra negare l'Olocausto; video non guardato).
 
 ## 30/12 CANALI PICCOLI (browser; letti titoli, views, qualche descrizione; video NON guardati)
 - ESPLOSI: StickPeak @StickPeakAnimation (1,09K, 13 video) "10 Years. One Hammer." 1,6M in 5 giorni, vicini 2K-45K; Bob Clips @clipswithbob (656, 26 video) "Why He Drilled a Hole in a Cracked Bridge?!" 1,1M in 3 settimane, vicini 1,5K-30K; disk·exe @diskexe (265) "Why He Thanked the Man Who Cut His Rope" 121K; Larrly @LarrlyAnimation (460) "They Left Him in the Storm. Then They Needed His Light." 105K.

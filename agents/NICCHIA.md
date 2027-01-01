@@ -3,6 +3,10 @@ Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19
 
 **BIG list (rotazione, 2 al giorno):** @RicksClips3000 260K - @HazesClips 24,6K - @TheUntoldCapitalStory 2,9K - @AnimoAcid3D 1,8K - @zackdfilms 30M (3D, fatti strani) - curiousmotions 20K - Blipstory 11K - TheStoryBehind 0,9K
 
+# 1/1/2027 OUTLIER (browser; letti titoli e views, video NON guardati)
+- TheStoryBehind (2,1K iscritti): "This Man Paid $360,000 in Rent for an Empty Store He Never Opened" 843K, circa 27 volte i vicini (28K-80K). Haze's: "The Concrete Highway Its Builder Sawed Apart" 455K, circa 6 volte. StickPeak (1,27K): "Risero degli uomini di paglia" 148K, circa 5 volte. Rick: "L'effetto spuntone" 3M, "La piu' grande paura dell'imperatore" 21M.
+- SCHEMA, ancora lui: paga, rovina o regala qualcosa CONTRO il suo interesse. Le versioni ovvie vengono copiate in poche ore: serve un oggetto che nessun altro userebbe.
+
 # 31/12 OUTLIER 3 (visti in movimento nel Chrome di Andrea: li' i video partono)
 **Solo stickman, i 3D realistici non ci interessano (Andrea, 31/12).** Rick dal 25/12 alterna: 2 stickman (10,2M e 4,5M) e 5 in 3D realistico (18M, 3,7M, tre sotto 0,75M).
 - **Rick stickman:** "tu" + lavoro assurdo + regola che non puoi rompere, pericolo nella prima frase, il perche' solo nell'ultima. 56-63 s, un'inquadratura nuova ogni 2 s circa. "The Worst Job On The Highway", "Why These Men Can't Go Outside For a Month".

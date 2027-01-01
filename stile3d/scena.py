@@ -1,6 +1,6 @@
 """Builds the 3D world of ONE shot in Blender and writes it for motore.js (nothing is rendered here, no graphics card needed).
 python3 scena.py -- <film> <shot> <out folder>     (or: blender -b --factory-startup -P scena.py -- ...)
-SETS (S["set"]): day sunset village path back castle night. A new place = a new branch below, made with the functions of mondo.py."""
+SETS (S["set"]): day sunset village path back castle night camp. A new place = a new branch below, made with the functions of mondo.py."""
 import sys, os, json, importlib
 ARG = sys.argv[sys.argv.index("--") + 1:]
 FILM, SHOT, DIR = ARG[:3]
@@ -10,7 +10,7 @@ import recita as acting
 importlib.import_module(FILM)
 S = acting.SH[SHOT]
 SET = S["set"]
-SCN = {"day": 1, "sunset": 1, "village": 1, "path": 2, "back": 3, "castle": 4, "night": 4}[SET]
+SCN = {"day": 1, "sunset": 1, "village": 1, "path": 2, "back": 3, "castle": 4, "night": 4, "camp": 4}[SET]
 
 # the functions of mondo.py, with the colours of this set
 src = open(os.path.join(HERE_, "mondo.py"), encoding="utf-8").read()
@@ -21,6 +21,11 @@ src = src.replace("SUNSET = SC == 3", "SUNSET = %r" % (SET in ("back", "sunset",
 if SET == "night":
     for p, q in (("5fa52c", "a9bde6"), ("8cc83e", "dde8fb"), ("d9954f", "7f95c8"), ("6cb53a", "b4c4e8"), ("9ccc4a", "dbe5f9"), ("4fa050", "93a6d6"), ("86c060", "b4c3e8"), ("4a9080", "7082ba"), ("70b0a0", "8c9dce"),
                  ("f0cf4e", "c8d5f2"), ("a8d04a", "b7c6ea"), ("d9a84a", "d3def6"), ("7f8f2e", "6f86b8"), ("a8702a", "8fa4d0"), ("5f7f34", "5c74a8"), ("f0a070", "36508f"), ("6f8f2e", "b4c6ea"), ("ffd9b8", "6f82bc"), ("ffb98a", "4a5f9c")):
+        src = src.replace(p, q)
+SNOWY = SET == "camp"                       # snow by day: white ground, straw poking out instead of grass
+if SNOWY:
+    for p, q in (("5fa52c", "a9c2e4"), ("8cc83e", "dce8f8"), ("d9954f", "b9c6da"), ("6db52f", "c9a860"), ("8fd043", "dcc078"), ("b4dc4a", "e9d596"), ("4f9a2a", "a8873f"), ("6cb53a", "dfeaf8"), ("9ccc4a", "f6faff"), ("4fa050", "b9d0ea"), ("86c060", "dbe8f7"), ("4a9080", "8fb0d8"),
+                 ("70b0a0", "b3cbe8"), ("f0cf4e", "ffffff"), ("a8d04a", "e3edf9"), ("d9a84a", "d3e0f2"), ("4a9a36", "eef5ff"), ("7ab53a", "dfeaf6"), ("3a8a3c", "3f7f6a"), ('("4f9e34", ', '("2f6f5c", ')):
         src = src.replace(p, q)
 exec(compile(src, "mondo.py", "exec"))
 
@@ -33,6 +38,15 @@ if SET in ("castle", "night"):
     def path_x(y):
         return 0.0 * np.asarray(y, float)
 
+if SNOWY:
+    def height(x, y):                     # a hilltop, a small valley, the village on the hill in front
+        x, y = np.asarray(x, float), np.asarray(y, float)
+        return -3.2 * ss(y, 3.2, 12) + 7.4 * ss(y, 13, 24) + 0.9 * ss(np.abs(x), 4, 16) * (1 - ss(y, 2, 9)) + 0.06 * np.sin(x * 1.3) * np.sin(y * 1.1) + 0.02 * np.sin(x * 4.1 + y * 2.7)
+
+    def path_x(y):
+        return 0.6 * np.sin(np.asarray(y, float) * 0.3)
+
+SHADE = "16204a" if NIGHT else "3a2030" if SUNSET else "4a6aa8" if SNOWY else "1f3a28"
 BACK = SET == "back"
 SUN = Vector((-0.62, -0.7, -0.55) if BACK else (0.62, 0.7, -0.62) if SUNSET else (0.6, 0.7, -0.95))
 SX, SY = SUN.x / -SUN.z, SUN.y / -SUN.z
@@ -70,7 +84,7 @@ def shade_mat(name, a, img=False):
     nt = m.node_tree
     nt.nodes.clear()
     em, tr, mx, out = (nt.nodes.new("ShaderNode" + k) for k in ("Emission", "BsdfTransparent", "MixShader", "OutputMaterial"))
-    em.inputs[0].default_value = rgb("16204a" if NIGHT else "3a2030" if SUNSET else "1f3a28")
+    em.inputs[0].default_value = rgb(SHADE)
     mx.inputs[0].default_value = a
     nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(em.outputs[0], mx.inputs[2]); nt.links.new(mx.outputs[0], out.inputs[0])
     tx = None
@@ -90,7 +104,7 @@ STAT, _ = shade_mat("OMBRA", 0.42)
 def drape(v):
     """appoggia i vertici (x, y) al terreno"""
     v = np.asarray(v, float)
-    return np.column_stack([v[:, 0], v[:, 1], height(v[:, 0], v[:, 1]) + 0.035 + (0 if NIGHT else 0.13) * ss(np.abs(v[:, 0] - path_x(v[:, 1])), 0.8, 1.1)])
+    return np.column_stack([v[:, 0], v[:, 1], height(v[:, 0], v[:, 1]) + 0.035 + (0 if NIGHT or SNOWY else 0.13) * ss(np.abs(v[:, 0] - path_x(v[:, 1])), 0.8, 1.1)])
 
 
 def quad_shadow(x0, x1, z0, z1, y=0.0, nx=6, nz=8, name="om"):
@@ -162,6 +176,42 @@ elif SET == "back":
     birds(((3, 60, 25, 0.9), (6, 62, 28, 0.7), (0, 64, 29, 0.8)))
     trees(((7.2, -13, 1.3, "8a9a2e"), (-7.4, -15, 1.4, "7a8a2a"), (-10, -23, 1.6, "a07a2a")))
     cloud(-6, -52, 17, 1.9), cloud(6, -55, 23, 1.9)
+elif SET == "camp":
+    for h in ((-0.55, 24.5, 1.75) + W[2], (-5.2, 29, 1.5) + W[0], (4.0, 29, 1.5) + W[1], (-2.9, 34, 1.5) + W[1], (2.2, 35, 1.5) + W[0], (7.4, 33, 1.5) + W[2], (-8.0, 34, 1.5) + W[2]):
+        snowhouse(*h)
+        blob(h[0] + 0.5 * h[2] * SX, h[1] + 0.5 * h[2] * SY, 1.3 * h[2], 1.0 * h[2])
+    windmill(-6.0, 41, 1.5)
+    hx, hy, hs, wl = -0.55, 24.5, 1.75, mat("lana0", "ff4a8d")      # grandma's house: the chimney wears a scarf
+    hz_ = float(height(hx, hy))
+    box(hx + 0.55 * hs, hy, hz_ + 2.30 * hs, 0.46 * hs, 0.46 * hs, 0.24 * hs, wl, 0.05, 0.035)
+    box(hx + 0.66 * hs, hy - 0.72 * hs, hz_ + 2.04 * hs, 0.17 * hs, 0.08 * hs, 0.50 * hs, wl, 0.03, 0.03)
+    for x, y, q in ((-4.4, 6.5, 1.2), (-6.2, 9, 1.5), (5.2, 8, 1.4), (7.5, 11, 1.6), (-8, 15, 1.7), (-5, 20, 1.5), (5.5, 21, 1.6), (9, 26, 1.8), (-10, 28, 1.9), (-3.3, 21, 1.1), (1.9, 20.5, 1.0), (11, 17, 1.8)):
+        pine(x, y, q)
+        blob(x + SX * q, y + SY * q, 1.3 * q, 1.0 * q)
+    for x, y, q, a in ((2.9, 3.6, 1.0, 0.1), (4.6, 1.6, 1.15, 0.3), (-5.4, 3.4, 1.05, -0.25), (-5.6, -0.4, 1.1, -0.4)):
+        tent(x, y, q, a)
+        blob(x + 0.8 * SX, y + 0.8 * SY, 1.5 * q, 1.2 * q)
+    cloud(-5, 48, 15, 1.7), cloud(6.5, 52, 21, 2.1), cloud(-7, 55, 27, 1.8)
+    birds(((2.5, 60, 26, 0.9), (5.5, 62, 24, 0.7)))
+    rk, sn, r6 = mat("sasso", "8f98ac", noise=0.16), mat("neve", "f4f9ff"), np.random.default_rng(6)
+    for _ in range(46):                   # stones and snow heaps near the camera
+        x, y, q = r6.uniform(-4.5, 4.5), r6.uniform(-3.5, 6), r6.uniform(0.06, 0.20)
+        if abs(x) < 1.7 and -2.2 < y < 1.6:
+            continue
+        z = float(height(x, y))
+        ball(x, y, z + q * 0.2, q, rk, 0.016, (1.2, 1, 0.7), 2)
+        ball(x - 0.02, y, z + q * 0.62, q * 0.86, sn, 0.012, (1.2, 1, 0.45), 2)
+    if S.get("cannon"):
+        MUZ = cannon(*S["cannon"], hat=S.get("hat", True))
+        cx_, cy_ = S["cannon"][:2]
+        blob(cx_ + 0.8 * SX, cy_ + 0.8 * SY, 1.25, 1.7)
+        balls(*S.get("balls", (2.1, 1.0)))
+    if S.get("yarn"):                     # the ball of wool and its thread to the needles
+        yx, yy, yr = S["yarn"]
+        yarn(yx, yy, float(height(yx, yy)) + yr * 0.9, yr)
+        blob(yx + yr * SX, yy + yr * SY, yr * 1.2, yr)
+        for a, b, d in S.get("threads", ()):
+            tube(sag(a, b, d), 0.016, mat("lana0", "ff4a8d"), 0.012, 6)
 else:
     K = 1.7
     castle(0, 16, K)
@@ -204,8 +254,8 @@ for k in ([] if NIGHT else S["cam"]):                        # erba e fiori dava
     if all(math.hypot(k[1][0] - p[0], k[1][1] - p[1]) > 1.4 for p in seen):
         seen.append(k[1])
 for p in seen:
-    grass(Vector(p), int(56000 / (1 + 0.45 * len(seen))))
-    flowers(Vector(p), int(130 / len(seen)))
+    grass(Vector(p), int((2600 if SNOWY else 56000) / (1 + 0.45 * len(seen))))
+    SNOWY or flowers(Vector(p), int(130 / len(seen)))
 
 # ------------------------------------------------------------------ porta con cardine
 SNOW = []
@@ -218,11 +268,11 @@ def glow(name, h, e):
     return m
 
 
-if NIGHT:
+if NIGHT or SNOWY:
     r5 = np.random.default_rng(8)
-    ball(-46, 260, 118, 13, glow("luna", "fff3c8", 1.0), 0, sub=4)
+    NIGHT and ball(-46, 260, 118, 13, glow("luna", "fff3c8", 1.0), 0, sub=4)
     st = glow("stella", "ffffff", 1.0)
-    for _ in range(80):
+    for _ in range(80 * NIGHT):
         ball(r5.uniform(-130, 130), 300, r5.uniform(70, 220), r5.uniform(0.35, 0.9), st, 0, sub=1)
     for k in range(2):                    # neve che cade in ciclo
         v, fc = [], []
@@ -476,6 +526,6 @@ amb = max((n for n in wn if n.type == "BACKGROUND"), key=lambda n: not n.inputs[
 sun = next(o for o in scene.objects if o.type == "LIGHT")
 sd = sun.matrix_world.to_3x3() @ Vector((0, 0, 1))
 json.dump(dict(shot=SHOT, n=S["n"], parts=OUTP, poses=POSES, frames=FRAMES, shv=dump(np.concatenate(SHV)) if SHV else 0, nx=NX, nz=NZ, flip=BACK, sky=sky_, amb=[amb.inputs[1].default_value * c for c in amb.inputs[0].default_value[:3]],
-               sun=[sun.data.energy * c / math.pi for c in sun.data.color], dir=list(sd), shc=list(rgb("16204a" if NIGHT else "3a2030" if SUNSET else "1f3a28")[:3]), cap=acting.groups(S), flash=bool(S.get("flash"))), open(os.path.join(DIR, SHOT + ".json"), "w"))
+               sun=[sun.data.energy * c / math.pi for c in sun.data.color], dir=list(sd), shc=list(rgb(SHADE)[:3]), cap=acting.groups(S), flash=bool(S.get("flash"))), open(os.path.join(DIR, SHOT + ".json"), "w"))
 BIN.close()
 print("WORLD", SHOT, S["n"], "frames", sum(p["n"] for p in OUTP) // 3, "triangles", AT >> 20, "MB", len(POSES), "poses", flush=True)

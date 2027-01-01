@@ -31,7 +31,7 @@ python3 film.py door mondi 01a && python3 film.py door fermi 01a:0      # prova:
 I file stanno in `/tmp/stile3d/<nome>/` (`w` mondi, `out` fotogrammi). Variabili: `OPERAI=2` lavori insieme, `NITIDO=1` nitidezza (1.25 è più fine e più lento), `LAVORO=cartella`.
 Dopo una correzione cancellare i vecchi `out/<inquadratura>_*.jpg`, altrimenti "film" li considera già fatti.
 
-**Tempi misurati il 31/12 sul PC di Andrea** limitato a 2 processori e senza scheda grafica: circa 2,3 s a fotogramma su due inquadrature intere (66 fotogrammi in 151 s), quindi circa 55 minuti per 1414 fotogrammi. I mondi: circa 15 s l'uno. Con i mondi, poco più di un'ora in tutto. **Mai provata l'unione finale con ffmpeg** (sul PC non c'è): controllare che l'mp4 si apra e duri giusto. **Nel cloud non è ancora stato provato:** al primo uso scrivere qui i tempi veri e cosa è servito cambiare.
+**Tempi misurati il 31/12 sul PC di Andrea** limitato a 2 processori e senza scheda grafica: circa 2,3 s a fotogramma su due inquadrature intere (66 fotogrammi in 151 s), quindi circa 55 minuti per 1414 fotogrammi. I mondi: circa 15 s l'uno. Con i mondi, poco più di un'ora in tutto. **Mai provata l'unione finale con ffmpeg** (sul PC non c'è): controllare che l'mp4 si apra e duri giusto. **Nel cloud funziona (1/1/2027):** mondo 7-16 s, fermo 1-2 s, disegno uguale al riferimento. Serve solo il carattere delle scritte: `cd paper && npm install`.
 
 **Con la voce:** dopo l'ok di Andrea si generano voce e tempi come sempre, si adattano i fotogrammi di ogni `shot` alle parole, si ridisegna e si unisce l'audio: `ffmpeg -i <nome>.mp4 -i mix.wav -c:v copy -c:a aac -shortest finale.mp4`.
 
@@ -80,12 +80,15 @@ Un omino con grandezza .37 è alto circa 2,3 m: faccia a z 1,9, piedi a terra. R
 | `back` | il prato visto dall'altra parte, al tramonto |
 | `castle` | davanti al portone |
 | `night` | castello di notte, neve che cade, luna, stelle |
+| `camp` | neve di giorno: accampamento in cima, valle, villaggio sulla collina di fronte. Extra di `shot`: `cannon=(x, y, giro, alzo)`, `hat=False`, `yarn=(x, y, raggio)`, `threads=[(da, a, pancia)]` |
 
 **Un film nuovo vuole almeno 2 luoghi nuovi**, altrimenti i video sembrano tutti uguali. Un luogo nuovo = un nome in più in `SCN` e un ramo in più nella parte "luci e fondale" di `scena.py`.
 
 ## 6. I modelli (`mondo.py`)
 Pronti: `castle(x, y, s)`, `house(x, y, s, muro, tetto)`, `windmill`, `tree(x, y, s, colore)`, `hedges`, `birds`, `cloud`, `ground`, `grass`, `flowers`, `faraway()` (tre file di colline coi campi, boschi, due file di montagne), `text` per i cartelli.
 La porta con cardini, il lucchetto, la catena e i pani sono in `scena.py`: copiarli per l'oggetto protagonista nuovo.
+
+Neve e lana (`knit`): `cannon`, `knitted(profilo)` maglia con i punti veri, `yarn` gomitolo, `tube` + `sag` filo, `pine`, `tent`, `snowhouse`, `balls`, `wheel`. Omini: `soldier` (guardia verde), `kn=(x, y, a)` ferri in mano, `bd=` vestito, `sh=` colore dello scialle.
 
 **Mattoni per costruirne altri:** `box(x, y, z, larghezza, profondità, altezza, materiale, smusso, contorno, rotazione)`, `cyl`, `ball` (anche schiacciata con `sq`), `lathe` (oggetti torniti: torri, vasi, bottiglie), `mesh` (forma libera), `ink(oggetto, spessore)`, `mat(nome, colore, noise=.12, wood=True)`.
 

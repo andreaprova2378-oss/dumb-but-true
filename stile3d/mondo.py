@@ -585,3 +585,177 @@ def sky(bottom, mid, top, strength, amb):
     L(b2.outputs[0], mix.inputs[1])
     L(b1.outputs[0], mix.inputs[2])
     L(mix.outputs[0], out.inputs[0])
+
+
+# ---------- neve, accampamento, lana (film knit)
+def tube(pts, r, m, line=0.0, n=8):
+    """a soft pipe through the points: thread, rope, hose"""
+    P = [Vector(p) for p in pts]
+    v = []
+    for i, p in enumerate(P):
+        d = (P[min(i + 1, len(P) - 1)] - P[max(i - 1, 0)]).normalized()
+        a = d.cross(Vector((0, 0, 1)) if abs(d.z) < 0.95 else Vector((1, 0, 0))).normalized()
+        b = d.cross(a)
+        v += [p + r * (math.cos(q) * a + math.sin(q) * b) for q in np.linspace(0, 2 * math.pi, n, False)]
+    f = [(i * n + j, i * n + (j + 1) % n, (i + 1) * n + (j + 1) % n, (i + 1) * n + j) for i in range(len(P) - 1) for j in range(n)]
+    o = mesh("tubo", v, f, m, True)
+    return ink(o, line) if line else o
+
+
+def sag(a, b, drop, n=24):
+    """points of a hanging thread from a to b"""
+    return [tuple(Vector(a).lerp(Vector(b), t) - Vector((0, 0, drop * 4 * t * (1 - t)))) for t in np.linspace(0, 1, n)]
+
+
+def knitted(prof, h="ff4a8d", cols=26, row=0.085, line=0.05):
+    """real stitches (V shapes) on a turned shape: prof = [(radius, height), ...] along z. Returns [stitches, outline]"""
+    R, H = np.array(prof, float).T
+    L = np.concatenate([[0], np.cumsum(np.hypot(np.diff(R), np.diff(H)))])
+    nu, nv = cols * 10, int(L[-1] / row * 9)
+    U, T = np.meshgrid(np.arange(nu) / nu * cols, np.linspace(0, L[-1], nv))
+    r, z = np.interp(T, L, R), np.interp(T, L, H)
+    s = np.abs(U % 1 - 0.5)
+    q = (s - 0.25) / 0.25
+    b = (0.5 + 0.5 * np.cos(2 * np.pi * (T / row + s * 1.5))) ** 0.7 * np.sqrt(np.clip(1 - q * q, 0, 1))
+    a = U / cols * 2 * np.pi
+    rr = r + 0.032 * b * np.clip(r / 0.2, 0.2, 1)
+    v = np.column_stack([(rr * np.cos(a)).ravel(), (rr * np.sin(a)).ravel(), z.ravel()])
+    i = np.arange(nu * nv).reshape(nv, nu)
+    j = np.roll(i, -1, 1)
+    o = mesh("maglia", v, np.column_stack([i[:-1].ravel(), j[:-1].ravel(), j[1:].ravel(), i[1:].ravel()]).tolist(), vcol_mat("MAGLIA" + h), True)
+    c = np.array(rgb(h)[:3]) * (0.50 + 0.62 * b.ravel())[:, None]
+    o.data.color_attributes.new("Col", "FLOAT_COLOR", "POINT").data.foreach_set("color", np.column_stack([np.minimum(c, 1), np.ones(len(c))]).ravel())
+    return [o, lathe(0, 0, 0, [(max(0.01, x * 0.97), y) for x, y in prof], mat("lana" + h, h), line)]
+
+
+def yarn(x, y, z, r, h="ff4a8d"):
+    """ball of wool"""
+    m, r7 = mat("lana" + h, h), np.random.default_rng(3)
+    ball(x, y, z, r, m, 0.035)
+    for k in range(26):
+        n = Vector(r7.normal(0, 1, 3)).normalized()
+        a = n.orthogonal().normalized(); b = n.cross(a)
+        o = r7.uniform(-0.35, 0.35) * r
+        R = math.sqrt(r * r - o * o) + 0.006
+        tube([Vector((x, y, z)) + n * o + R * (math.cos(t) * a + math.sin(t) * b) for t in np.linspace(0, 2 * math.pi, 40)], r * 0.075, mat("lana%d" % (k % 3), ("ff4a8d", "ff6ba3", "e83a7c")[k % 3]), 0.0, 6)
+
+
+def group(objs, loc, rot=(0, 0, 0)):
+    """moves and turns together the objects built around the origin"""
+    e = bpy.data.objects.new("gruppo", None)
+    col.objects.link(e)
+    e.location, e.rotation_euler = loc, rot
+    for o in objs:
+        if o.parent is None:
+            o.parent = e
+    return e
+
+
+def made(fn):
+    """runs fn and returns the objects it created"""
+    a = set(scene.objects)
+    fn()
+    return list(set(scene.objects) - a)
+
+
+def cannon(x, y, yaw=0.0, up=6.0, hat=True, L=2.7):
+    """big iron cannon on two wheels; it shoots towards +y turned by yaw (degrees). Returns the world point of the muzzle"""
+    z = float(height(x, y))
+    iron, band, wood, wd2 = mat("ferro", "4d5470", 0.5, 0.14, 2), mat("gold", "ffd24a", 0.3), mat("affusto", "9a5a2e", noise=0.24, wood=True), mat("affusto2", "7a4526", noise=0.26, wood=True)
+    zb, tilt = 1.34, math.radians(-90 + up)
+
+    def barrel():
+        P = [(0.03, -0.42), (0.13, -0.40), (0.16, -0.30), (0.10, -0.20), (0.12, -0.14), (0.36, -0.06), (0.47, 0.0), (0.47, 0.16), (0.43, 0.20), (0.42, 0.85), (0.38, 0.95), (0.33, L - 0.35), (0.33, L - 0.22), (0.42, L - 0.05), (0.42, L), (0.27, L), (0.25, L - 0.4)]
+        lathe(0, 0, 0, P, iron, 0.035, 36)
+        for r, h, w in ((0.49, 0.05, 0.10), (0.455, 0.55, 0.07), (0.415, 0.93, 0.08), (0.37, 1.6, 0.06)):
+            lathe(0, 0, h, [(r - 0.05, 0), (r, 0.0), (r, w), (r - 0.05, w)], band, 0.016, 36)
+        if hat:
+            cap(L)
+
+    def cap(L):
+        knitted([(0.43, L - 0.52), (0.50, L - 0.50), (0.52, L - 0.42), (0.52, L - 0.30), (0.49, L - 0.26)], cols=22, row=0.12)       # risvolto
+        for o in knitted([(0.47, L - 0.28), (0.51, L - 0.1), (0.52, L + 0.12), (0.47, L + 0.36), (0.36, L + 0.58), (0.20, L + 0.74), (0.02, L + 0.80)]):
+            for v in o.data.vertices:     # the tip stands up, so the pompom shows over the barrel
+                v.co.y -= 0.62 * max(0, v.co.z - L) ** 1.5
+            o.data.update()
+        r8, pk = np.random.default_rng(2), [mat("lana%d" % k, h) for k, h in enumerate(("ff4a8d", "ff6ba3", "e83a7c"))]
+        c = Vector((0, -0.62, L + 0.74))
+        ball(*c, 0.25, pk[2], 0.07)
+        for _ in range(150):
+            d = Vector(r8.normal(0, 1, 3)).normalized()
+            ball(*(c + d * 0.235), 0.062, pk[int(r8.integers(0, 3))], 0, sub=1)
+
+    def truck():
+        for sx in (-1, 1):
+            w = made(lambda: wheel(0.74, wood, band))
+            group(w, (sx * 0.66, 0.95, 0.74 - zb), (0, math.pi / 2, 0))
+            box(sx * 0.50, 0.55, -0.16, 0.12, 2.0, 0.42, wood, 0.03, 0.028, (math.radians(-7), 0, 0))
+        cyl(0, 0.95, 0.74 - zb, 0.07, 0.07, 1.5, iron, 0.02, 12, (0, math.pi / 2, 0))
+        box(0, -0.55, -0.50, 0.92, 0.22, 0.24, wd2, 0.03, 0.028)
+        box(0, -1.05, -0.86, 0.34, 1.5, 0.22, wd2, 0.03, 0.028, (math.radians(24), 0, 0))
+
+    objs = made(lambda: group(made(barrel), (0, 0, 0), (tilt, 0, 0))) + made(truck)
+    group(objs, (x, y, z + zb), (0, 0, math.radians(yaw)))
+    bpy.context.view_layer.update()
+    q, e = math.radians(yaw), math.radians(up)
+    return Vector((x - math.sin(q) * math.cos(e) * L, y + math.cos(q) * math.cos(e) * L, z + zb + math.sin(e) * L))
+
+
+def wheel(r, wood, hub, n=10):
+    lathe(0, 0, 0, [(r, -0.07), (r, 0.07), (r - 0.13, 0.07), (r - 0.13, -0.07), (r, -0.07)], wood, 0.028, 32)
+    lathe(0, 0, 0, [(r + 0.02, -0.05), (r + 0.02, 0.05)], mat("ferro", "4d5470"), 0.0, 32)
+    for i in range(n):
+        a = 2 * math.pi * i / n
+        box(math.cos(a) * r * 0.5, math.sin(a) * r * 0.5, 0, r * 0.85, 0.075, 0.08, wood, 0.015, 0.02, (0, 0, a))
+    cyl(0, 0, 0, 0.15, 0.15, 0.26, hub, 0.022, 18)
+
+
+def pine(x, y, s=1.0, h="2f7a5a"):
+    """fir tree loaded with snow"""
+    z, m, sn = float(height(x, y)), mat("pino" + h, h, noise=0.16, scale=2), mat("neve", "f4f9ff")
+    cyl(x, y, z + 0.3 * s, 0.17 * s, 0.13 * s, 0.9 * s, mat("trunk", "7a4526", noise=0.25, wood=True), 0.03)
+    for r, h0, k in ((1.15, 0.55, 1.35), (0.90, 1.35, 1.2), (0.62, 2.1, 1.15)):
+        lathe(x, y, z + h0 * s, [(0.02, 0.12 * s), (r * 0.9 * s, -0.06 * s), (r * s, 0.0), (r * 0.52 * s, k * 0.5 * s), (0.02, k * s)], m, 0.04, 18)
+        lathe(x, y, z + (h0 + 0.05) * s, [(r * 0.80 * s, k * 0.16 * s), (r * 0.56 * s, k * 0.5 * s), (0.02, (k + 0.03) * s)], sn, 0.018, 18)
+
+
+def tent(x, y, s=1.0, rz=0.0, h="e9dcc0", h2="5f7a4a"):
+    """round army tent, striped, with snow on the top; the opening looks towards -y"""
+    z, n = float(height(x, y)), 16
+
+    def go():
+        for k in range(n):
+            a, b = 2 * math.pi * k / n, 2 * math.pi * (k + 1) / n
+            if k in (11, 12):
+                continue
+            v = [(r * math.cos(q), r * math.sin(q), t) for r, t in ((1.25, -0.1), (1.12, 1.15), (0.02, 2.5)) for q in (a, b)]
+            ink(mesh("telo", v, [(0, 1, 3, 2), (2, 3, 5, 4)], mat("tela" + (h2 if k % 2 else h), h2 if k % 2 else h, noise=0.07)), 0.03)
+        lathe(0, 0, 0, [(0.95, -0.1), (0.9, 1.1), (0.02, 2.2)], mat("buio", "2a2a3c"), 0, 16)
+        lathe(0, 0, 1.17, [(1.22, -0.10), (1.24, 0.0), (1.10, 0.06)], mat("tela" + h2, h2), 0.022, 16)
+        lathe(0, 0, 1.55, [(0.80, 0.06), (0.70, 0.16), (0.02, 1.02)], mat("neve", "f4f9ff"), 0.02, 16)
+        cyl(0, 0, 2.85, 0.03, 0.03, 0.8, mat("gate", "7a4526"), 0.015, 8)
+        ink(mesh("pen", [(0, 0, 3.25), (0.75, 0, 3.05), (0, 0, 2.85)], [(0, 1, 2)], mat("drappo", "e8b53a")), 0.025)
+    group(made(go), (x, y, z), (0, 0, rz))
+    for o in scene.objects:
+        if o.parent and o.parent.name.startswith("gruppo") and tuple(o.parent.scale) == (1, 1, 1) and o.parent.location.x == x and o.parent.location.y == y:
+            o.parent.scale = (s, s, s)
+            break
+
+
+def snowhouse(x, y, s, wallc, roofc):
+    house(x, y, s, wallc, roofc)
+    q = mesh("neve_tetto", [(-1.0, -0.72, 0.22), (1.0, -0.72, 0.22), (1.0, 0.72, 0.22), (-1.0, 0.72, 0.22), (-0.98, 0, 1.08), (0.98, 0, 1.08)], [(0, 1, 5, 4), (2, 3, 4, 5), (0, 4, 3), (1, 2, 5)], mat("neve", "f4f9ff"))
+    q.location, q.scale = (x, y, float(height(x, y)) + 1.25 * s), (s, s, s)
+    ink(q, 0.03)
+    for i in range(4):                    # fumo
+        ball(x + (0.55 + 0.12 * i) * s, y, float(height(x, y)) + (2.65 + 0.42 * i) * s, (0.16 + 0.07 * i) * s, mat("fumo", "eef4fb"), 0.02, sub=2)
+
+
+def balls(x, y, r=0.2):
+    """pile of cannonballs"""
+    z, m = float(height(x, y)), mat("ferro", "4d5470", 0.5, 0.14, 2)
+    for j, q in enumerate((3, 2, 1)):
+        for a in range(q):
+            for b in range(q):
+                ball(x + (a - (q - 1) / 2) * 2 * r, y + (b - (q - 1) / 2) * 2 * r, z + r + j * r * 1.45, r, m, 0.022)
+    ball(x, y, z + r * 4.55, r * 0.62, mat("neve", "f4f9ff"), 0.014, (1.1, 1.1, 0.5), 2)

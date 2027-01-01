@@ -214,3 +214,6 @@ Copie: nessuna trovata, ma le ricerche sono state deboli (risultati poco pertine
 FATTE il 29/12: `nine` (il 6 che diventa 9), `glue` (la 2 qui sopra, con finale nuovo: il re voleva licenziarsi), `test20` (esame di guida coi rapinatori). `moustache` BRUCIATA: 3 copie vicine in pochi giorni.
 
 BRUCIATE (copie contate il 30/12): contrabbandiere di asini (9), la luna rastrellata (13), pagare l'odore del pane (15).
+
+BRUCIATE il 1/1/2027 (copie contate su Shorts): tesoro o moneta sepolta perche' il paese ari il campo (5+ in due settimane, una da 170K in un giorno); entrare in prigione ogni notte (12+ in dieci giorni). Scartata da noi: casa con l'ancora che diventa barca (stessa battuta di `float`).
+IN LAVORAZIONE 1/1/2027: `knit`, la nonna che fa il cappello al cannone (`knit/SCRIPT.md`).

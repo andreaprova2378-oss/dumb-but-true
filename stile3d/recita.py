@@ -97,8 +97,8 @@ def swing(f, speed=.62, s=1):
     return lambda side: (side * .68, 1.25, side * (1.0 + .1 * a * s), 1.95, side * .85 + a * s, 2.6)
 
 
-def A(u, pos, sp, R=150, flip=None, vis=None, shadow=True, sq=None):
-    return dict(u=u, pos=pos, spec=sp, R=max(55, int(R * .65)), big=R >= 130, flip=flip or (lambda f: False), vis=vis or (lambda f: True), shadow=shadow, sq=sq)
+def A(u, pos, sp, R=150, flip=None, vis=None, shadow=True, sq=None, rot=None):      # rot: f -> degrees, turns the figure around its feet (falling)
+    return dict(rot=rot, u=u, pos=pos, spec=sp, R=max(55, int(R * .65)), big=R >= 130, flip=flip or (lambda f: False), vis=vis or (lambda f: True), shadow=shadow, sq=sq)
 
 
 VF = [("dot", "flat", "smile"), ("side", "up", "o"), ("smirk", "flat", "flat"), ("happy", "up", "smile"), ("wide", "up", "o"), ("side", "flat", "flat")]
@@ -185,6 +185,8 @@ def fname(R, s):
 def groups(S):
     """captions of a shot in groups of 1-2 words: [first frame, end frame, text]"""
     rows, cap = [], S.get("cap", [])
+    if S.get("cap1"):                     # already one or two words each, with their real times
+        return [[f, cap[i + 1][0] if i + 1 < len(cap) else S["n"], t.lower()] for i, (f, t) in enumerate(cap)]
     for i, (f, txt) in enumerate(cap):
         end = cap[i + 1][0] if i + 1 < len(cap) else S["n"]
         w, g = txt.lower().split(), []

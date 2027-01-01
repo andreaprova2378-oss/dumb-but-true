@@ -484,6 +484,15 @@ def house(x, y, s, wallc, roofc, rz=0.0):
     g.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = rgb("ffc14a")
     g.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 1.5 if SUNSET else 0.1
     box(x + 0.4 * s, y + fr * 0.66 * s, z + 0.7 * s, 0.4 * s, 0.06 * s, 0.4 * s, g, 0, 0.02)
+    dw, tr = mat("dh", "6b3f22"), mat("telaio", "fff6e2")       # window frame, shutters, door frame, knob, step
+    for dx, dz, a, b in ((0, 0, 0.035, 0.4), (0, 0, 0.4, 0.035), (0, -0.215, 0.5, 0.05), (0, 0.215, 0.46, 0.04)):
+        box(x + (0.4 + dx) * s, y + fr * 0.70 * s, z + (0.7 + dz) * s, a * s, 0.04 * s, b * s, tr, 0, 0.012)
+    for dx in (-0.30, 0.30):
+        box(x + (0.4 + dx) * s, y + fr * 0.68 * s, z + 0.7 * s, 0.15 * s, 0.04 * s, 0.44 * s, rf_, 0.01, 0.016)
+    for dx, dz, a, b in ((-0.225, 0.43, 0.05, 0.9), (0.225, 0.43, 0.05, 0.9), (0, 0.875, 0.5, 0.06)):
+        box(x + (dx - 0.35) * s, y + fr * 0.68 * s, z + dz * s, a * s, 0.06 * s, b * s, tr, 0, 0.014)
+    ball(x - 0.22 * s, y + fr * 0.71 * s, z + 0.42 * s, 0.03 * s, mat("gold", "ffd24a", 0.3), 0.008, sub=2)
+    box(x - 0.35 * s, y + fr * 0.80 * s, z + 0.03 * s, 0.56 * s, 0.26 * s, 0.1 * s, mat("step", "b9a99a", noise=0.12), 0.01, 0.02)
 
 
 def windmill(x, y, s):
@@ -640,11 +649,11 @@ def yarn(x, y, z, r, h="ff4a8d"):
         tube([Vector((x, y, z)) + n * o + R * (math.cos(t) * a + math.sin(t) * b) for t in np.linspace(0, 2 * math.pi, 40)], r * 0.075, mat("lana%d" % (k % 3), ("ff4a8d", "ff6ba3", "e83a7c")[k % 3]), 0.0, 6)
 
 
-def group(objs, loc, rot=(0, 0, 0)):
+def group(objs, loc, rot=(0, 0, 0), s=1.0):
     """moves and turns together the objects built around the origin"""
     e = bpy.data.objects.new("gruppo", None)
     col.objects.link(e)
-    e.location, e.rotation_euler = loc, rot
+    e.location, e.rotation_euler, e.scale = loc, rot, (s, s, s)
     for o in objs:
         if o.parent is None:
             o.parent = e
@@ -658,8 +667,23 @@ def made(fn):
     return list(set(scene.objects) - a)
 
 
-def cannon(x, y, yaw=0.0, up=6.0, hat=True, L=2.7):
-    """big iron cannon on two wheels; it shoots towards +y turned by yaw (degrees). Returns the world point of the muzzle"""
+def hat(L=0.0):
+    """the woollen hat of the cannon, around the muzzle (the barrel runs along z, the muzzle is at z = L)"""
+    knitted([(0.43, L - 0.52), (0.50, L - 0.50), (0.52, L - 0.42), (0.52, L - 0.30), (0.49, L - 0.26)], cols=22, row=0.12)       # risvolto
+    for o in knitted([(0.47, L - 0.28), (0.51, L - 0.1), (0.52, L + 0.12), (0.47, L + 0.36), (0.36, L + 0.58), (0.20, L + 0.74), (0.02, L + 0.80)]):
+        for v in o.data.vertices:         # the tip stands up, so the pompom shows over the barrel
+            v.co.y -= 0.62 * max(0, v.co.z - L) ** 1.5
+        o.data.update()
+    r8, pk = np.random.default_rng(2), [mat("lana%d" % k, h) for k, h in enumerate(("ff4a8d", "ff6ba3", "e83a7c"))]
+    c = Vector((0, -0.62, L + 0.74))
+    ball(*c, 0.25, pk[2], 0.07)
+    for _ in range(150):
+        d = Vector(r8.normal(0, 1, 3)).normalized()
+        ball(*(c + d * 0.235), 0.062, pk[int(r8.integers(0, 3))], 0, sub=1)
+
+
+def cannon(x, y, yaw=0.0, up=6.0, capped=True, L=2.7, s=1.0):
+    """big iron cannon on two wheels; it shoots towards +y turned by yaw (degrees)"""
     z = float(height(x, y))
     iron, band, wood, wd2 = mat("ferro", "4d5470", 0.5, 0.14, 2), mat("gold", "ffd24a", 0.3), mat("affusto", "9a5a2e", noise=0.24, wood=True), mat("affusto2", "7a4526", noise=0.26, wood=True)
     zb, tilt = 1.34, math.radians(-90 + up)
@@ -669,36 +693,169 @@ def cannon(x, y, yaw=0.0, up=6.0, hat=True, L=2.7):
         lathe(0, 0, 0, P, iron, 0.035, 36)
         for r, h, w in ((0.49, 0.05, 0.10), (0.455, 0.55, 0.07), (0.415, 0.93, 0.08), (0.37, 1.6, 0.06)):
             lathe(0, 0, h, [(r - 0.05, 0), (r, 0.0), (r, w), (r - 0.05, w)], band, 0.016, 36)
-        if hat:
-            cap(L)
-
-    def cap(L):
-        knitted([(0.43, L - 0.52), (0.50, L - 0.50), (0.52, L - 0.42), (0.52, L - 0.30), (0.49, L - 0.26)], cols=22, row=0.12)       # risvolto
-        for o in knitted([(0.47, L - 0.28), (0.51, L - 0.1), (0.52, L + 0.12), (0.47, L + 0.36), (0.36, L + 0.58), (0.20, L + 0.74), (0.02, L + 0.80)]):
-            for v in o.data.vertices:     # the tip stands up, so the pompom shows over the barrel
-                v.co.y -= 0.62 * max(0, v.co.z - L) ** 1.5
-            o.data.update()
-        r8, pk = np.random.default_rng(2), [mat("lana%d" % k, h) for k, h in enumerate(("ff4a8d", "ff6ba3", "e83a7c"))]
-        c = Vector((0, -0.62, L + 0.74))
-        ball(*c, 0.25, pk[2], 0.07)
-        for _ in range(150):
-            d = Vector(r8.normal(0, 1, 3)).normalized()
-            ball(*(c + d * 0.235), 0.062, pk[int(r8.integers(0, 3))], 0, sub=1)
+        tube([(0, -0.44, 0.10), (0, -0.56, 0.08), (0.03, -0.66, 0.0), (0.02, -0.72, -0.10)], 0.022, mat("miccia", "e9dcc0"), 0.014, 6)      # miccia
+        if capped:
+            hat(L)
 
     def truck():
         for sx in (-1, 1):
-            w = made(lambda: wheel(0.74, wood, band))
-            group(w, (sx * 0.66, 0.95, 0.74 - zb), (0, math.pi / 2, 0))
+            group(made(lambda: wheel(0.74, wood, band)), (sx * 0.66, 0.95, 0.74 - zb), (0, math.pi / 2, 0))
             box(sx * 0.50, 0.55, -0.16, 0.12, 2.0, 0.42, wood, 0.03, 0.028, (math.radians(-7), 0, 0))
         cyl(0, 0.95, 0.74 - zb, 0.07, 0.07, 1.5, iron, 0.02, 12, (0, math.pi / 2, 0))
         box(0, -0.55, -0.50, 0.92, 0.22, 0.24, wd2, 0.03, 0.028)
         box(0, -1.05, -0.86, 0.34, 1.5, 0.22, wd2, 0.03, 0.028, (math.radians(24), 0, 0))
 
-    objs = made(lambda: group(made(barrel), (0, 0, 0), (tilt, 0, 0))) + made(truck)
-    group(objs, (x, y, z + zb), (0, 0, math.radians(yaw)))
-    bpy.context.view_layer.update()
-    q, e = math.radians(yaw), math.radians(up)
-    return Vector((x - math.sin(q) * math.cos(e) * L, y + math.cos(q) * math.cos(e) * L, z + zb + math.sin(e) * L))
+    group(made(lambda: group(made(barrel), (0, 0, 0), (tilt, 0, 0))) + made(truck), (x, y, z + zb * s), (0, 0, math.radians(yaw)), s)
+
+
+def cutcannon(x, y, z, s=1.5, L=2.7):
+    """the cannon cut in two, pointing to the left (-x), open towards the camera: the wool packed inside, the ball behind it"""
+    iron, face, band = mat("ferro", "4d5470", 0.5, 0.14, 2), mat("taglio_ferro", "aab4cc", noise=0.06), mat("gold", "ffd24a", 0.3)
+
+    def go():
+        P = [(0.03, -0.42), (0.13, -0.40), (0.16, -0.30), (0.10, -0.20), (0.12, -0.14), (0.36, -0.06), (0.47, 0.0), (0.47, 0.16), (0.43, 0.20), (0.42, 0.85), (0.38, 0.95), (0.33, L - 0.35), (0.33, L - 0.22), (0.42, L - 0.05), (0.42, L)]
+        n = 20
+        an = np.linspace(-math.pi / 2, math.pi / 2, n)
+        for prof, m in ((P, iron), ([(0.01, 0.25), (0.26, 0.25), (0.26, L)], mat("anima", "39405a"))):
+            v = [(r * math.cos(a), r * math.sin(a), h) for r, h in prof for a in an]
+            f = [(k * n + i, k * n + i + 1, (k + 1) * n + i + 1, (k + 1) * n + i) for k in range(len(prof) - 1) for i in range(n - 1)]
+            o = mesh("mezzo", v, f, m, False)
+            if m is iron:
+                ink(o, 0.04)
+        for q in (-1, 1):                 # the two cut faces
+            o = [(0, q * r, h) for r, h in P]
+            b = [(0, q * 0.26 if h > 0.25 else 0, max(h, -0.42)) for r, h in P]
+            k = len(P)
+            m = mesh("faccia", o + b + [(0, 0, 0.25), (0, q * 0.26, 0.25)], [(i, i + 1, k + i + 1, k + i) for i in range(k - 1) if (P[i][1] > 0.25) == (P[i + 1][1] > 0.25)], face)
+            mesh("faccia2", [(0, 0, 0.2), (0, q * 0.43, 0.2), (0, q * 0.42, 0.85), (0, q * 0.26, 0.85), (0, q * 0.26, 0.25), (0, 0, 0.25)], [(0, 1, 2, 3, 4, 5)], face)
+            tube(o, 0.016, INK, 0, 6)
+        for r, h, w in ((0.49, 0.05, 0.10), (0.455, 0.55, 0.07), (0.415, 0.93, 0.08), (0.37, 1.6, 0.06)):
+            v = [(rr * math.cos(a), rr * math.sin(a), hh) for rr, hh in ((r - 0.05, h), (r, h), (r, h + w), (r - 0.05, h + w)) for a in an]
+            ink(mesh("fascia", v, [(k * n + i, k * n + i + 1, (k + 1) * n + i + 1, (k + 1) * n + i) for k in range(3) for i in range(n - 1)], band), 0.016)
+        ball(-0.02, 0, 0.50, 0.235, mat("palla", "23273a", 0.4, 0.1), 0.02)
+        t = np.linspace(0, 1, 620)        # the scarf folded in zigzag
+        knitrope([(-0.06 + 0.02 * math.sin(k * 60), 0.155 * math.sin(k * math.pi * 31), 0.82 + 1.95 * k) for k in t], 0.064, cols=7, row=0.05)
+    group(made(lambda: group(made(go), (0, 0, 0), (math.radians(-90), 0, 0))), (x, y, z), (0, 0, math.radians(90)), s)
+
+
+def knitrope(pts, r, cols=8, row=0.06, h="ff4a8d", line=0.02):
+    """a thick knitted cord along a path, with its stitches"""
+    P = np.array(pts, float)
+    D = np.gradient(P, axis=0); D /= np.linalg.norm(D, axis=1)[:, None]
+    A = np.cross(D, (1.0, 0.0, 0.0)); A /= np.linalg.norm(A, axis=1)[:, None]
+    B_ = np.cross(D, A)
+    T = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))])[:, None]
+    nu = cols * 6
+    U = (np.arange(nu) / nu * cols)[None]
+    s = np.abs(U % 1 - 0.5); q = (s - 0.25) / 0.25
+    b = (0.5 + 0.5 * np.cos(2 * np.pi * (T / row + s * 1.5))) ** 0.7 * np.sqrt(np.clip(1 - q * q, 0, 1))
+    a = U / cols * 2 * np.pi
+    rr = (r + 0.014 * b)[..., None]
+    v = P[:, None] + rr * (np.cos(a)[..., None] * A[:, None] + np.sin(a)[..., None] * B_[:, None])
+    i = np.arange(len(P) * nu).reshape(len(P), nu); j = np.roll(i, -1, 1)
+    o = mesh("corda", v.reshape(-1, 3), np.column_stack([i[:-1].ravel(), j[:-1].ravel(), j[1:].ravel(), i[1:].ravel()]).tolist(), vcol_mat("CORDA"), True)
+    c = np.array(rgb(h)[:3]) * (0.50 + 0.62 * b.ravel())[:, None]
+    o.data.color_attributes.new("Col", "FLOAT_COLOR", "POINT").data.foreach_set("color", np.column_stack([np.minimum(c, 1), np.ones(len(c))]).ravel())
+    return tube(pts[::2], r * 0.98, mat("lana" + h, h), line, 8)
+
+
+def armyball(r=1.5):
+    """the whole army in one ball of wool: helmets, legs with pink socks, hands"""
+    yarn(0, 0, 0, r)
+    r7, st, pl, bk, pk = np.random.default_rng(12), mat("elmo", "c3d0da", 0.4), mat("piuma", "e8b53a"), mat("nero", "1b1622"), mat("lana1", "ff6ba3")
+    for k in range(34):                   # thick threads on top
+        n = Vector(r7.normal(0, 1, 3)).normalized(); a = n.orthogonal().normalized(); b = n.cross(a); o = r7.uniform(-0.5, 0.5) * r; R = math.sqrt(r * r - o * o) + 0.02
+        tube([n * o + R * (math.cos(t) * a + math.sin(t) * b) for t in np.linspace(0, 2 * math.pi, 44)], 0.055, mat("lana%d" % (k % 3), ("ff4a8d", "ff6ba3", "e83a7c")[k % 3]), 0.0 if k % 3 else 0.012, 6)
+    for k in range(18):
+        y = 1 - 2 * (k + 0.5) / 18; w = math.sqrt(1 - y * y); q = k * 2.39996
+        d = Vector((w * math.cos(q), y, w * math.sin(q)))
+        rot = d.to_track_quat("Z", "Y").to_euler()
+
+        def helm():
+            lathe(0, 0, 0, [(0.30, -0.10), (0.31, 0.06), (0.24, 0.24), (0.10, 0.33), (0.01, 0.35)], st, 0.03, 18)
+            box(0, 0.05, 0.42, 0.07, 0.34, 0.22, pl, 0.03, 0.028)
+
+        def leg():
+            tube([(0, 0, -0.1), (0.03, 0, 0.35), (0, 0, 0.55)], 0.05, bk, 0, 8)
+            tube([(0.02, 0, 0.28), (0, 0, 0.62)], 0.085, pk, 0.022, 10)
+            ball(0.09, 0, 0.66, 0.11, bk, 0, (1.6, 0.9, 0.7), 2)
+
+        def hand():
+            tube([(0, 0, -0.1), (0.1, 0, 0.25), (0, 0, 0.5)], 0.045, bk, 0, 8)
+            ball(0, 0, 0.53, 0.085, bk, 0, sub=2)
+        group(made((helm, leg, hand, leg)[k % 4]), d * r, rot)
+
+
+def puff(r=0.16):
+    """small cloud of smoke"""
+    m = mat("sbuffo", "ffffff")
+    for x, y, z, q in ((0, 0, 0, 1), (0.9, 0, -0.2, 0.7), (-0.9, 0.1, -0.15, 0.75), (0.2, 0, 0.7, 0.7)):
+        ball(x * r, y * r, z * r, q * r, m, 0.03, sub=2)
+
+
+def flame(s=1.0):
+    """fire of a camp, three cones one in the other"""
+    for k, (r, h, c) in enumerate(((0.36, 1.05, "ff8a1f"), (0.24, 0.72, "ffd83a"), (0.12, 0.42, "fff6c8"))):
+        m = mat("fuoco%d" % k, c)
+        m.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = rgb(c)
+        m.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 1.0
+        lathe(0, -0.19 * k * s, 0, [(0.02, 0), (r * s, 0.10 * s), (r * 0.92 * s, 0.28 * h * s), (r * 0.45 * s, 0.66 * h * s), (0.01, h * s)], m, 0.03 if k == 0 else 0, 14)
+
+
+def fire(x, y):
+    z, w = float(height(x, y)), mat("affusto2", "7a4526", noise=0.26, wood=True)
+    for i in range(5):
+        a = i * 1.26
+        cyl(x + 0.2 * math.cos(a), y + 0.2 * math.sin(a), z + 0.12, 0.07, 0.07, 0.8, w, 0.022, 10, (math.pi / 2 - 0.35, 0, a + math.pi / 2))
+    for i in range(9):
+        a = i * 0.698
+        ball(x + 0.55 * math.cos(a), y + 0.55 * math.sin(a), z + 0.05, 0.13, mat("sasso", "8f98ac", noise=0.16), 0.02, (1.2, 1, 0.7), 2)
+
+
+def signpost(x, y, lines, rz=0.0, w=0.95, size=0.19):
+    """wooden sign on a post; rz in degrees turns it towards the camera"""
+    z, a, k = float(height(x, y)), math.radians(rz), len(lines)
+    h = size * 1.28 * k + 0.14
+    box(x - 0.06 * math.sin(a), y + 0.06 * math.cos(a), z + 0.68, 0.11, 0.09, 1.56, mat("affusto2", "7a4526", noise=0.26, wood=True), 0.02, 0.025, (0, 0, a))
+    box(x, y, z + 1.38, w, 0.07, h, mat("sign", "fbe6b8", 0.8, 0.08, 1.5, True), 0.03, 0.026, (0, 0, a))
+    for i, t in enumerate(lines):
+        text(t, x + 0.045 * math.sin(a), y - 0.045 * math.cos(a), z + 1.38 + ((k - 1) / 2 - i) * size * 1.25, size, "2a1a20" if i else "b3201c", (math.pi / 2, 0, a))
+
+
+def thread(a, b, d=0.1, r=0.03, h="ff4a8d"):
+    tube(sag(a, b, d), r, mat("filo" + h, h), 0.012, 6)
+
+
+def chunk(r=0.2):
+    box(0, 0, 0, r * 1.5, r, r, mat("blocco", "dfeaf8", noise=0.05), 0.04, 0.022)
+
+
+def crate(x, y, w=0.9, d=0.6, h=0.5):
+    z, m, m2 = float(height(x, y)), mat("affusto", "9a5a2e", noise=0.24, wood=True), mat("affusto2", "7a4526", noise=0.26, wood=True)
+    box(x, y, z + h / 2, w, d, h, m, 0.02, 0.028)
+    for q in (0.09, h - 0.09):
+        box(x, y, z + q, w + 0.05, d + 0.05, 0.10, m2, 0.015, 0.022)
+
+
+def snowwall(y, hx, hz_, r, w=7, h=3.0):
+    """wall of snow blocks with a round hole shot through it; r=-1 = whole wall"""
+    m, k, rr = mat("blocco", "dfeaf8", noise=0.05), mat("bruciato", "4a4a5c", noise=0.2), np.random.default_rng(5)
+    for j in range(int(h / 0.42)):
+        for i in range(int(w / 0.78) + 2):
+            x, z = -w / 2 + (i + 0.5 * (j % 2)) * 0.78, 0.2 + j * 0.42
+            d = math.hypot(x - hx, (z - hz_) * 1.0)
+            if d < r:
+                continue
+            box(x, y + rr.uniform(-0.03, 0.03), z + float(height(x, y)), 0.75, 0.5, 0.39, k if d < r + 0.30 else m, 0.05, 0.024)
+
+
+def bird(x, y, z, s=1.0, h="4f8fe0"):
+    m = mat("uccellino", h)
+    ball(x, y, z, 0.13 * s, m, 0.02, (1.15, 1, 1), 2)
+    ball(x - 0.09 * s, y - 0.02, z + 0.12 * s, 0.09 * s, m, 0.018, sub=2)
+    cyl(x - 0.20 * s, y - 0.02, z + 0.11 * s, 0.03 * s, 0.003, 0.09 * s, mat("gold", "ffd24a", 0.3), 0.01, 8, (0, -math.pi / 2, 0))
+    ball(x - 0.12 * s, y - 0.10 * s, z + 0.15 * s, 0.018 * s, mat("nero", "1b1622"), 0, sub=1)
+    box(x + 0.18 * s, y, z + 0.03, 0.16 * s, 0.06 * s, 0.03 * s, m, 0.01, 0.014, (0, 0.4, 0))
 
 
 def wheel(r, wood, hub, n=10):
@@ -735,11 +892,7 @@ def tent(x, y, s=1.0, rz=0.0, h="e9dcc0", h2="5f7a4a"):
         lathe(0, 0, 1.55, [(0.80, 0.06), (0.70, 0.16), (0.02, 1.02)], mat("neve", "f4f9ff"), 0.02, 16)
         cyl(0, 0, 2.85, 0.03, 0.03, 0.8, mat("gate", "7a4526"), 0.015, 8)
         ink(mesh("pen", [(0, 0, 3.25), (0.75, 0, 3.05), (0, 0, 2.85)], [(0, 1, 2)], mat("drappo", "e8b53a")), 0.025)
-    group(made(go), (x, y, z), (0, 0, rz))
-    for o in scene.objects:
-        if o.parent and o.parent.name.startswith("gruppo") and tuple(o.parent.scale) == (1, 1, 1) and o.parent.location.x == x and o.parent.location.y == y:
-            o.parent.scale = (s, s, s)
-            break
+    group(made(go), (x, y, z), (0, 0, rz), s)
 
 
 def snowhouse(x, y, s, wallc, roofc):

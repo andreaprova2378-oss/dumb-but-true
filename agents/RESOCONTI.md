@@ -246,3 +246,10 @@ Andrea: dubbi sulle braccia e gambe nuove, migliorare modelli e oggetti, studiar
 RICERCATORE, HOOK MASTER, CRITICO, PUBBLICO, CACCIATORE non lanciati (tempo): bug cercati con `film.mjs bugs` e i fogli, da chi ha fatto i film.
 **Per la prossima volta:** (1) chiedere ad Andrea quali braccia e gambe tenere; (2) voti di critico e pubblico su questi dieci prima di pagare una voce; (3) contare le copie su Shorts, sui cinque vicini a Rick soprattutto; (4) nuvolette sempre entro 0,3 m dal punto guardato; (5) suoni e musica da fare.
 Misure dei dodici (30/12, 21:00), vita: border 4,1, statue 2,7, echo 1,8, pyramid 1,6, goldfish 1,4, nightlight 1,1 (le altre non misurate). **Punto debole: movimento.** Con la foto dipinta dietro, lo sfondo e' fermo: aggiungere nuvole, uccelli, fumo, bandiere, erba al vento e un'azione grande del corpo in ogni inquadratura. Rendering: 13-18 minuti a film con gli altri lavori insieme. Attenzione: un'altra chat lavora sugli stessi rami, prima di ogni push `git fetch` e ripartire da li'.
+
+## 1/1/2027: knit (muto, stile door, primo film fatto nel cloud)
+- RICERCA (browser integrato): due storie scartate perche' gia' copiate 5 e 12 volte in pochi giorni; la terza, con un oggetto che nessuno usa, aveva zero copie. Contare le copie PRIMA di disegnare ha salvato il film.
+- HOOK MASTER: veto (minaccia poco visibile, frase di 16 parole), poi 10/12 con torcia, targa GRANDMA e stacco a 1,25 s.
+- REVISORE unico (sonnet) sulle bozze: 12 difetti, 10 veri e corretti prima del rendering. Sui fogli piccoli vede contatti che a grandezza piena non ci sono: prima di correggere guardare il fermo grande.
+- Misure: vita 8,0; scatti 53 al minuto ma `door` ne ha 63: in questo stile le pose cambiano ogni 2 fotogrammi, quindi gli scatti non si confrontano coi film vecchi.
+- **Per la prossima volta:** (1) il blocco senza protagonista (04, 4,7 s) e' dove il revisore passerebbe oltre: tenere la protagonista in vista in ogni scena; (2) meno primi piani uguali prima del colpo di scena (11a-c); (3) voce e suoni da fare dopo il parere di Andrea, con 30 fotogrammi di silenzio dopo "pff".

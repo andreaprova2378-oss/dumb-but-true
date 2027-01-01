@@ -31,7 +31,7 @@ python3 film.py door mondi 01a && python3 film.py door fermi 01a:0      # prova:
 I file stanno in `/tmp/stile3d/<nome>/` (`w` mondi, `out` fotogrammi). Variabili: `OPERAI=2` lavori insieme, `NITIDO=1` nitidezza (1.25 è più fine e più lento), `LAVORO=cartella`.
 Dopo una correzione cancellare i vecchi `out/<inquadratura>_*.jpg`, altrimenti "film" li considera già fatti.
 
-**Tempi misurati il 31/12 sul PC di Andrea** limitato a 2 processori e senza scheda grafica: circa 2,3 s a fotogramma su due inquadrature intere (66 fotogrammi in 151 s), quindi circa 55 minuti per 1414 fotogrammi. I mondi: circa 15 s l'uno. Con i mondi, poco più di un'ora in tutto. **Mai provata l'unione finale con ffmpeg** (sul PC non c'è): controllare che l'mp4 si apra e duri giusto. **Nel cloud funziona (1/1/2027):** mondo 7-16 s, fermo 1-2 s, disegno uguale al riferimento. Serve solo il carattere delle scritte: `cd paper && npm install`.
+**Tempi misurati il 31/12 sul PC di Andrea** limitato a 2 processori e senza scheda grafica: circa 2,3 s a fotogramma su due inquadrature intere (66 fotogrammi in 151 s), quindi circa 55 minuti per 1414 fotogrammi. I mondi: circa 15 s l'uno. Con i mondi, poco più di un'ora in tutto. **Mai provata l'unione finale con ffmpeg** (sul PC non c'è): controllare che l'mp4 si apra e duri giusto. **Nel cloud funziona (1/1/2027):** mondo 7-16 s, fermo 1-2 s, film intero di 1367 fotogrammi in 8 minuti, unione con ffmpeg riuscita, disegno uguale al riferimento. Serve solo il carattere delle scritte: `cd paper && npm install`.
 
 **Con la voce:** dopo l'ok di Andrea si generano voce e tempi come sempre, si adattano i fotogrammi di ogni `shot` alle parole, si ridisegna e si unisce l'audio: `ffmpeg -i <nome>.mp4 -i mix.wav -c:v copy -c:a aac -shortest finale.mp4`.
 
@@ -80,15 +80,20 @@ Un omino con grandezza .37 è alto circa 2,3 m: faccia a z 1,9, piedi a terra. R
 | `back` | il prato visto dall'altra parte, al tramonto |
 | `castle` | davanti al portone |
 | `night` | castello di notte, neve che cade, luna, stelle |
-| `camp` | neve di giorno: accampamento in cima, valle, villaggio sulla collina di fronte. Extra di `shot`: `cannon=(x, y, giro, alzo)`, `hat=False`, `yarn=(x, y, raggio)`, `threads=[(da, a, pancia)]` |
+| `camp` `campnight` `campdawn` `spring` | la stessa cima con giorno di neve, notte, alba, primavera: accampamento, valle, villaggio sulla collina di fronte. Extra di `shot`: `town=False` senza villaggio, `tents=((x, y, misura, giro), ...)`, `fire=(x, y)` falò, `free=` metri senza sassi attorno al centro, `props=[("nome", argomenti...)]` qualsiasi modello di `mondo.py`, `cannon=(x, y, giro, alzo)`, `hat=False`, `yarn=(x, y, raggio)`, `threads=[(da, a, pancia)]` |
 
 **Un film nuovo vuole almeno 2 luoghi nuovi**, altrimenti i video sembrano tutti uguali. Un luogo nuovo = un nome in più in `SCN` e un ramo in più nella parte "luci e fondale" di `scena.py`.
+
+| `snowtown` `snowdawn` | la via del villaggio nella neve, giorno o alba; in fondo la collina col nemico (`enemy=False` lo toglie) |
+
+**Oggetti che si muovono:** `mv={"nome": ("funzione di mondo.py", (argomenti), lambda f: None oppure (posto, giro, grandezza))}`. `None` = non si vede. Così il cappello si gonfia, la palla rotola, il muro si rompe (`08`, `13`, `14b`, `04b` di `knit.py`).
+**Cadere:** `rot=lambda f: gradi` nell'attore, gira attorno ai piedi. Chi cade a destra va messo più lontano di chi sta a destra, altrimenti si vedono solo gambe.
 
 ## 6. I modelli (`mondo.py`)
 Pronti: `castle(x, y, s)`, `house(x, y, s, muro, tetto)`, `windmill`, `tree(x, y, s, colore)`, `hedges`, `birds`, `cloud`, `ground`, `grass`, `flowers`, `faraway()` (tre file di colline coi campi, boschi, due file di montagne), `text` per i cartelli.
 La porta con cardini, il lucchetto, la catena e i pani sono in `scena.py`: copiarli per l'oggetto protagonista nuovo.
 
-Neve e lana (`knit`): `cannon`, `knitted(profilo)` maglia con i punti veri, `yarn` gomitolo, `tube` + `sag` filo, `pine`, `tent`, `snowhouse`, `balls`, `wheel`. Omini: `soldier` (guardia verde), `kn=(x, y, a)` ferri in mano, `bd=` vestito, `sh=` colore dello scialle.
+Neve e lana (`knit`): `cannon`, `knitted(profilo)` maglia con i punti veri, `yarn` gomitolo, `tube` + `sag` filo, `pine`, `tent`, `snowhouse`, `balls`, `wheel`. Muro di neve `snowwall`, cartello `signpost`, cannone aperto `cutcannon`, corda a maglia `knitrope`, palla dell'esercito `armyball`, `flame`, `puff`, `crate`, `bird`. Omini: `general`, `soldier` (guardia verde; `wl="hsk"` cappello, maglione, calzini di lana, `c` sciarpa; `ns="1"` senza lancia), `sd=(x, y, gradi)` spada, `to=(x, y, a)` torcia, `kn=(x, y, a)` ferri in mano, `bd=` vestito, `sh=` colore dello scialle.
 
 **Mattoni per costruirne altri:** `box(x, y, z, larghezza, profondità, altezza, materiale, smusso, contorno, rotazione)`, `cyl`, `ball` (anche schiacciata con `sq`), `lathe` (oggetti torniti: torri, vasi, bottiglie), `mesh` (forma libera), `ink(oggetto, spessore)`, `mat(nome, colore, noise=.12, wood=True)`.
 
@@ -132,6 +137,14 @@ Niente ombre vere sugli oggetti: solo la macchia morbida a terra, che segue la f
 Nel `door` disegnato da Blender un fotogramma (`05e`, il 32) ha mezza figura nera: con questo motore non succede, ma i fotogrammi si guardano tutti.
 
 **Difetti rimasti in `door`, da non copiare:** in `11a` e `11c` l'inquadratura è vuota mentre la nonna è dentro; in `12` i pani stanno sospesi sopra le mani.
+
+**Trappole trovate con `knit`:**
+- L'inclinazione della camera gira gli omini attorno ai piedi: 10 gradi spostano la faccia di 37 cm. Nei primi piani massimo 4, e si ricontrolla il quadro.
+- La scritta sta al 70%: la cosa da guardare (calzini, mani, filo) va sopra, quindi la camera guarda più in basso di lei.
+- Tenda raggio 1,25 x misura: chi sta davanti deve stare più avanti di così, altrimenti il telo gli taglia la faccia.
+- Chi non tiene la lancia in mano non deve averla (`sold` lo fa da solo).
+- Un generale di spalle sembra senza faccia: meglio partire dalle mani e salire fino al viso (`15b`).
+- I tempi vengono da `knit/voice/words.json`: con la voce vera si rifà solo quel file e le inquadrature si spostano da sole. `PAUSE` = silenzi da tagliare anche nella voce.
 
 ## 10. Prossimi passi, uno per film
 Luoghi e oggetti nuovi; corpi più diversi fra loro; camminata migliore; oggetti toccati con le mani; inquadrature un po' più lunghe con la camera che viaggia, come fa Rick.

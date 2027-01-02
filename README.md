@@ -54,7 +54,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 13/1 ore 16:30 | [He Steals One Step of the Country Next Door Every Night 🚧 (voice: elevenlabs.io)](#border) |
 | PROGRAMMATO 14/1 ore 16:30 | [She Thinks This Yeti Is Her Nephew Kevin 🧣 (voice: elevenlabs.io)](#yeti) |
 | PROGRAMMATO 15/1 ore 16:30 | [This Knight Kills The Same Dragon Every Sunday 🐉 (voice: elevenlabs.io)](#dragon) |
-| BOZZA in Studio, da programmare il 16/1 ore 16:30 | [Why He Hid 30 Barrels Under His House 🏠 (voice: elevenlabs.io)](#float) |
+| PROGRAMMATO 16/1 ore 16:30 | [Why He Hid 30 Barrels Under His House 🏠 (voice: elevenlabs.io)](#float) |
 | NON USCITO il 30/12 (limite Metricool), da ricaricare | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
 | BOZZA su Metricool, da programmare | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
 | BOZZA su Metricool, da programmare | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
@@ -1562,7 +1562,7 @@ Same knight. Same dragon. Every Sunday. 🐉 (voice: elevenlabs.io)
 
 <a name="float"></a>
 
-## BOZZA in Studio, da programmare il 16/1 ore 16:30
+## PROGRAMMATO 16/1 ore 16:30
 ### Why He Hid 30 Barrels Under His House 🏠 (voice: elevenlabs.io)
 
 <img src="img/float.jpg" width="180">

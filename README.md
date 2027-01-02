@@ -36,16 +36,25 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 30/12 ore 15:30 | [Congress Almost Filled America With Hippos 🦛🥓](#hippo) |
 | 30/12 ore 17:30 | [1 Skinny Guy vs the 40 Strongest Men in Town](#rope) |
 | PROGRAMMATO 30/12 ore 19:30 | [This King Tricked Everyone Into Stealing Potatoes 🥔👑](#potato) |
-| PROGRAMMATO 31/12 ore 19:30 | [He Turned Room 6 Into Room 9](#nine) |
-| PROGRAMMATO 1/1 ore 01:30 | [He Won't Let It Be Midnight 🕛🎆](#midnight) |
-| PROGRAMMATO 1/1 ore 16:30 | [Why This King Poured Glue On His Own Throne](#glue) |
-| PROGRAMMATO 2/1 | [Nobody Stops a Man With a Ladder](#ladder) |
+| USCITO 31/12 | [He Turned Room 6 Into Room 9](#nine) |
+| USCITO 1/1 | [He Won't Let It Be Midnight 🕛🎆](#midnight) |
+| USCITO 1/1 | [Why This King Poured Glue On His Own Throne](#glue) |
+| USCITO 2/1 | [Nobody Stops a Man With a Ladder](#ladder) |
 | PROGRAMMATO 2/1 ore 16:30 | [He Plugged His Own Boat With Candy](#plug) |
 | PROGRAMMATO 3/1 | [He's Sawing the Only Bridge Into His Village](#sawbridge) |
 | PROGRAMMATO 5/1 ore 16:30 | [He Took His Driving Test With Two Bank Robbers](#test20) |
 | PROGRAMMATO 6/1 ore 16:30 | [He Turned His Smallest Sheep Into a Wolf 🐺🐑](#wolfsheep) |
 | PROGRAMMATO 7/1 ore 16:30 | [She Gave a Tank a Parking Ticket 🅿️](#clamp) |
-| PRONTO con voce, da programmare | [Why This Grandma Knitted a Hat for a Cannon 🧶 (voice: elevenlabs.io)](#knit) |
+| PROGRAMMATO 4/1 ore 16:30 | [Why This Grandma Knitted a Hat for a Cannon 🧶 (voice: elevenlabs.io)](#knit) |
+| PROGRAMMATO 8/1 ore 16:30 | [He Charged People to Walk Through a Door to Nowhere 🚪 (voice: elevenlabs.io)](#door) |
+| PROGRAMMATO 9/1 ore 16:30 | [He Painted a Tunnel to Stop the Gold Train 🚂 (voice: elevenlabs.io)](#tunnel) |
+| PROGRAMMATO 10/1 ore 16:30 | [He Ran Over Her Snowman Every Day. So She Moved It ⛄ (voice: elevenlabs.io)](#snowcar) |
+| PROGRAMMATO 11/1 ore 16:30 | [Why He Painted His Donkey Like a Zebra 🦓 (voice: elevenlabs.io)](#zebra) |
+| PROGRAMMATO 12/1 ore 16:30 | [The Police Are Eating Lunch Under the Thief 🗿 (voice: elevenlabs.io)](#statue) |
+| PROGRAMMATO 13/1 ore 16:30 | [He Steals One Step of the Country Next Door Every Night 🚧 (voice: elevenlabs.io)](#border) |
+| PROGRAMMATO 14/1 ore 16:30 | [She Thinks This Yeti Is Her Nephew Kevin 🧣 (voice: elevenlabs.io)](#yeti) |
+| PROGRAMMATO 15/1 ore 16:30 | [This Knight Kills The Same Dragon Every Sunday 🐉 (voice: elevenlabs.io)](#dragon) |
+| BOZZA in Studio, da programmare il 16/1 ore 16:30 | [Why He Hid 30 Barrels Under His House 🏠 (voice: elevenlabs.io)](#float) |
 | NON USCITO il 30/12 (limite Metricool), da ricaricare | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
 | BOZZA su Metricool, da programmare | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
 | BOZZA su Metricool, da programmare | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
@@ -941,7 +950,7 @@ frederick the great, potato king, potatoes, reverse psychology, legend, funny hi
 
 <a name="nine"></a>
 
-## PROGRAMMATO 31/12 ore 19:30
+## USCITO 31/12
 ### He Turned Room 6 Into Room 9
 
 <img src="img/nine.jpg" width="180">
@@ -975,7 +984,7 @@ One nail. One number. Worst night of their lives. 🛎️
 
 <a name="midnight"></a>
 
-## PROGRAMMATO 1/1 ore 01:30
+## USCITO 1/1
 ### He Won't Let It Be Midnight 🕛🎆
 
 <img src="img/midnight.jpg" width="180">
@@ -1009,7 +1018,7 @@ TIKTOK (caption + 5 hashtags)
 
 <a name="glue"></a>
 
-## PROGRAMMATO 1/1 ore 16:30
+## USCITO 1/1
 ### Why This King Poured Glue On His Own Throne
 
 <img src="img/glue.jpg" width="180">
@@ -1043,7 +1052,7 @@ He glued his own throne. Then he unlocked the front door. 👑
 
 <a name="ladder"></a>
 
-## PROGRAMMATO 2/1
+## USCITO 2/1
 ### Nobody Stops a Man With a Ladder
 
 <img src="img/ladder.jpg" width="180">
@@ -1247,7 +1256,7 @@ Never park here. Not even in a tank. 🅿️
 
 <a name="knit"></a>
 
-## PRONTO con voce, da programmare
+## PROGRAMMATO 4/1 ore 16:30
 ### Why This Grandma Knitted a Hat for a Cannon 🧶 (voice: elevenlabs.io)
 
 <img src="img/knit.jpg" width="180">
@@ -1275,6 +1284,312 @@ Be honest: would you take the free socks? 🧦
 TIKTOK (caption + 5 hashtags)
 They aimed a cannon at her house. She knitted it a hat. 🧶 (voice: elevenlabs.io)
 #grandma #knitting #animation #storytime #plottwist
+```
+
+---
+
+<a name="door"></a>
+
+## PROGRAMMATO 8/1 ore 16:30
+### He Charged People to Walk Through a Door to Nowhere 🚪 (voice: elevenlabs.io)
+
+<img src="img/door.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-08-door.mp4)**
+
+Titolo
+```
+He Charged People to Walk Through a Door to Nowhere 🚪 (voice: elevenlabs.io)
+```
+Descrizione
+```
+One gold coin to walk through a door in the middle of an empty field. You can just walk around it. So why is the king in line? 👑
+This story is made up. Please do not sell doors in a field.
+Would you have paid? 👇
+#shorts #animation #storytime
+```
+Tag
+```
+door to nowhere, fomo, psychology, clever trick, king, funny animation, animated story, plot twist, cartoon story, medieval, grandma, dumb but true
+
+FIRST COMMENT (pin it)
+Be honest: would you walk around it? 🚪
+
+TIKTOK (caption + 5 hashtags)
+You can walk around this door. Even the king didn't. 🚪 (voice: elevenlabs.io)
+#psychology #animation #storytime #plottwist #medieval
+```
+
+---
+
+<a name="tunnel"></a>
+
+## PROGRAMMATO 9/1 ore 16:30
+### He Painted a Tunnel to Stop the Gold Train 🚂 (voice: elevenlabs.io)
+
+<img src="img/tunnel.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-09-tunnel.mp4)**
+
+Titolo
+```
+He Painted a Tunnel to Stop the Gold Train 🚂 (voice: elevenlabs.io)
+```
+Descrizione
+```
+The train stops one inch from the wall, everybody laughs, and nobody looks at the last wagon.
+An original cartoon story about misdirection.
+
+#shorts #animation #story
+```
+Tag
+```
+psychology,misdirection,train,gold,heist,painter,wild west,jail,escape,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Did you look at the last wagon?
+
+TIKTOK
+They laughed so hard they forgot the gold. (voice: elevenlabs.io)
+#misdirection #heist #storytime #animation #plottwist
+```
+
+---
+
+<a name="snowcar"></a>
+
+## PROGRAMMATO 10/1 ore 16:30
+### He Ran Over Her Snowman Every Day. So She Moved It ⛄ (voice: elevenlabs.io)
+
+<img src="img/snowcar.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-10-snowcar.mp4)**
+
+Titolo
+```
+He Ran Over Her Snowman Every Day. So She Moved It ⛄ (voice: elevenlabs.io)
+```
+Descrizione
+```
+Every morning he drives over an old lady's snowman. On purpose. So one night she builds the biggest one of her life... somewhere else. 🚗
+This story is made up. Please check the road, not only the snowman.
+When did you get it? 👇
+#shorts #animation #revenge
+```
+Tag
+```
+snowman, revenge story, old lady, rich man, frozen lake, clever trick, funny animation, animated story, plot twist, cartoon story, winter, dumb but true
+
+FIRST COMMENT (pin it)
+He checked the snowman. He never checked the road. ⛄
+
+TIKTOK (caption + 5 hashtags)
+He checked the snowman. Not the road. ⛄🚗 (voice: elevenlabs.io)
+#revenge #animation #storytime #plottwist #snowman
+```
+
+---
+
+<a name="zebra"></a>
+
+## PROGRAMMATO 11/1 ore 16:30
+### Why He Painted His Donkey Like a Zebra 🦓 (voice: elevenlabs.io)
+
+<img src="img/zebra.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-11-zebra.mp4)**
+
+Titolo
+```
+Why He Painted His Donkey Like a Zebra 🦓 (voice: elevenlabs.io)
+```
+Descrizione
+```
+The king's bridge has one rule: every donkey pays a gold coin. So one man bought a bucket of black paint.
+An original cartoon story: zebras, tigers, very big chickens, and forty grandmas with very long ears.
+
+#shorts #animation #story
+```
+Tag
+```
+donkey,zebra,king,loophole,tax,funny story,animated story,storytime,cartoon,trickster,animals,dumb but true
+
+FIRST COMMENT
+What would you dress your donkey as?
+
+TIKTOK
+The guard checked the book. Nothing about zebras. (voice: elevenlabs.io)
+#donkey #zebra #storytime #animation #loophole
+```
+
+---
+
+<a name="statue"></a>
+
+## PROGRAMMATO 12/1 ore 16:30
+### The Police Are Eating Lunch Under the Thief 🗿 (voice: elevenlabs.io)
+
+<img src="img/statue.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-12-statue.mp4)**
+
+Titolo
+```
+The Police Are Eating Lunch Under the Thief 🗿 (voice: elevenlabs.io)
+```
+Descrizione
+```
+He had ten seconds to hide, so he became a statue. Then people started to like him.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+thief,statue,police,heist,museum,crown,hiding,necklace,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+How long could you stay still?
+
+TIKTOK
+He has to sneeze since Tuesday. (voice: elevenlabs.io)
+#heist #statue #thief #storytime #animation
+```
+
+---
+
+<a name="border"></a>
+
+## PROGRAMMATO 13/1 ore 16:30
+### He Steals One Step of the Country Next Door Every Night 🚧 (voice: elevenlabs.io)
+
+<img src="img/border.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-13-border.mp4)**
+
+Titolo
+```
+He Steals One Step of the Country Next Door Every Night 🚧 (voice: elevenlabs.io)
+```
+Descrizione
+```
+The guard counts one hundred steps every morning. It is always one hundred. That is the trick.
+An original cartoon story about shifting baselines.
+
+#shorts #animation #story
+```
+Tag
+```
+psychology,shifting baselines,border,farmer,king,palace,clever plan,trick,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+At what night would you have noticed?
+
+TIKTOK
+Every night he moves the border one step. Nobody notices. (voice: elevenlabs.io)
+#psychology #storytime #animation #plottwist #funnystory
+```
+
+---
+
+<a name="yeti"></a>
+
+## PROGRAMMATO 14/1 ore 16:30
+### She Thinks This Yeti Is Her Nephew Kevin 🧣 (voice: elevenlabs.io)
+
+<img src="img/yeti.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-14-yeti.mp4)**
+
+Titolo
+```
+She Thinks This Yeti Is Her Nephew Kevin 🧣 (voice: elevenlabs.io)
+```
+Descrizione
+```
+He came to eat her. She gave him soup, a haircut and a sweater. Then the real Kevin knocks.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+yeti,grandma,nephew,kevin,soup,sweater,monster,wholesome,plot twist,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Who is the real Kevin for you?
+
+TIKTOK
+She lost her glasses in October. (voice: elevenlabs.io)
+#yeti #grandma #wholesome #storytime #animation
+```
+
+---
+
+<a name="dragon"></a>
+
+## PROGRAMMATO 15/1 ore 16:30
+### This Knight Kills The Same Dragon Every Sunday 🐉 (voice: elevenlabs.io)
+
+<img src="img/dragon.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-15-dragon.mp4)**
+
+Titolo
+```
+This Knight Kills The Same Dragon Every Sunday 🐉 (voice: elevenlabs.io)
+```
+Descrizione
+```
+Every Sunday, at three o'clock, he kills a dragon. It's always the same dragon. And then the king wants the head. 👑
+This story is made up. No dragon was hurt. He got 50%.
+Who was the smartest one here? 👇
+#shorts #animation #dragon
+```
+Tag
+```
+dragon, knight, king, medieval story, scam, clever trick, funny animation, animated story, plot twist, cartoon story, mustache, dumb but true
+
+FIRST COMMENT (pin it)
+Who deserves the bigger cut: the knight or the dragon? 🐉
+
+TIKTOK (caption + 5 hashtags)
+Same knight. Same dragon. Every Sunday. 🐉 (voice: elevenlabs.io)
+#dragon #animation #storytime #plottwist #medieval
+```
+
+---
+
+<a name="float"></a>
+
+## BOZZA in Studio, da programmare il 16/1 ore 16:30
+### Why He Hid 30 Barrels Under His House 🏠 (voice: elevenlabs.io)
+
+<img src="img/float.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-16-float.mp4)**
+
+Titolo
+```
+Why He Hid 30 Barrels Under His House 🏠 (voice: elevenlabs.io)
+```
+Descrizione
+```
+On Sunday, the bank is coming to take his house. He has one week, a hammer, and a lot of barrels.
+An original cartoon story.
+
+#shorts #animation #story
+```
+Tag
+```
+house,bank,barrels,floating house,river,loophole,revenge,funny story,animated story,storytime,cartoon,dumb but true
+
+FIRST COMMENT
+Is it a house or a boat? Be the judge.
+
+TIKTOK
+The paper says house. This is a boat. (voice: elevenlabs.io)
+#house #bank #storytime #animation #revenge
 ```
 
 ---

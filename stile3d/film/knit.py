@@ -3,7 +3,7 @@ import json, os
 from recita import *
 
 # ---------------- times: word times in frames; PAUSE = silence added after a sentence (to cut into the voice too)
-PAUSE = {19: 30}
+PAUSE = {}   # the 1.25 s of silence after "pff" is now cut into voice.wav and words.json
 WORDS, SENT = [], [[]]
 for w in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "knit", "voice", "words.json"))):
     i = len(SENT) - 1
@@ -125,7 +125,7 @@ S("03c", at(6), "campnight", [(0, (-1.9, -3.4, 1.1), (-.9, .2, 1.45), 34, -4), (
   + [sold(i + 3, (-3.3 + .95 * i, 3.1 + .5 * (i % 2)), wl="hsk", R=80, ra="spear") for i in range(8)],
   fire=(.25, .85), mv=NFL, yarn=(-1.75, -1.35, .29), threads=LINK + [((-1.72, -1.35, .55), (-1.22, -.80, 1.15), .12)], tents=((-2.4, 5.2, 1.2, 0), (2.7, 5.0, 1.2, 0), (-4.9, 3.2, 1.2, -.2), (4.9, 2.6, 1.2, .2)), free=4.5)
 S("03d", at(7), "campnight", [(0, (2.6, -6.4, 3.3), (.35, 1.0, 1.9), 32, -3), (-1, (2.55, -4.9, 2.0), (1.35, -1.2, 1.75), 34, 3)],
-  [sold(1, (1.98, -1.85, 0), wl="hsk", ey=[(0, "smirk"), (18, "blink"), (22, "sideL")], br="flat", mo=[(0, "o"), (16, "flat")], la="hip", ra="torch2", to=torch2, flip=lambda f: True, R=240)],
+  [sold(1, (1.98, -1.85, 0), wl="hsk", ey=[(0, "smirk"), (9, "blink"), (12, "sideL")], br="flat", mo=[(0, "o"), (8, "flat")], la="hip", ra="torch2", to=torch2, flip=lambda f: True, R=240)],
   cannon=CAN)
 
 # ================ 4. THE VILLAGE
@@ -165,7 +165,7 @@ S("05e", at(15), "campnight", [(0, (-.5, -4.3, 1.55), (0, 0, 1.95), 38, -5), (24
 # ================ 6. SUNRISE
 GS = dict(scarf=True)
 S("07a", at(17), "campdawn", [(0, (-.9, -7.4, .55), (-.1, 0, 2.3), 32, -5), (-1, (-.55, -6.9, .6), (-.48, 0, 2.35), 32, 1)],
-  [gen((-.95, -2.9), [(0, "squint"), (24, "wide")], la="hip", ra=[(0, "down"), (18, "sword")], sd=lambda f: (1.35, -.05, 8 + 4 * sin(f * .3)) if f >= 24 else None, sq=sq(18), R=300, **GS),
+  [gen((-.95, -2.9), [(0, "squint"), (36, "wide")], la="hip", ra=[(0, "down"), (30, "sword")], sd=lambda f: (1.35, -.05, 8 + 4 * sin(f * .3)) if f >= 36 else None, sq=sq(30), R=300, **GS),
    sold(1, (2.0, -1.85, 0), wl="hsk", ey="wide", mo="e", ra="torch", to=torch, flip=lambda f: True, R=200)], cannon=CAN)
 S("07b", at(18), "campdawn", [(0, (-.85, -6.1, 1.5), (-.95, -2.9, 2.2), 38, 3), (-1, (-.95, -5.7, 1.5), (-1.0, -2.9, 2.2), 38, 4)],
   [gen((-.95, -2.9), "huge", "angry", "scream", la="up", ra="sword", sd=lambda f: (1.35, -.05, 14), R=340, **GS)], cannon=CAN, flash=True, shake=(0, 12, .04))
@@ -196,10 +196,11 @@ S("08b", at(19) + PF + 20, "campdawn", [(0, (-.55, -6.3, 1.75), (-.95, -2.9, 2.1
 S("09a", at(20), "campdawn", [(0, (-.1, -4.5, 1.9), (-.45, .2, 1.75), 36, 3), (-1, (-.65, -3.5, 2.0), (-.72, .0, 1.84), 36, -2)],
   [gran((-.88, -.62, 0), [(0, "down"), (14, "smirk"), (34, "blink"), (38, "smirk")], [(0, "up"), (14, "cocky")], [(0, "smile"), (14, "smirk")], la="hip", ra=[(0, "belly"), (10, "pat")], tw="0.2", sq=sq(14), R=340)], cannon=CAN)
 S("09b", at(21), "campdawn", [(0, (-2.2, -4.9, 2.1), (-2.2, 0, 1.75), 36, -2), (12, (-1.7, -4.9, 2.1), (-1.6, 0, 1.75), 36, 0), (-1, (1.2, -4.3, 2.1), (1.35, 0, 1.98), 36, 2)],
-  [sold(1, (1.75, 1.2, 1.05), wl="hsk", ey=[(0, "down"), (40, "huge")], mo=[(0, "flat"), (40, "o")], ra="torch", to=torch, la="cheek", R=200, sq=sq(40))], props=[("cutcannon", 2.0, 0, 1.72, 1.55)], mv={"hat": ("hat", (0.0,), lambda f: ((2.0 - 2.7 * 1.55, 0, 1.72), (math.radians(-90), 0, math.radians(90)), 1.55))}, town=False, tents=((-2.6, 5.5, 1.2, 0), (1.0, 5.2, 1.3, 0), (4.4, 5.0, 1.2, 0)), free=4.5)
+  [sold(1, (1.75, 1.2, 1.05), wl="hsk", ey=[(0, "down"), (30, "huge")], mo=[(0, "flat"), (30, "o")], ra="torch", to=torch, la="cheek", R=200, sq=sq(30))], props=[("cutcannon", 2.0, 0, 1.72, 1.55)], mv={"hat": ("hat", (0.0,), lambda f: ((2.0 - 2.7 * 1.55, 0, 1.72), (math.radians(-90), 0, math.radians(90)), 1.55))}, town=False, tents=((-2.6, 5.5, 1.2, 0), (1.0, 5.2, 1.3, 0), (4.4, 5.0, 1.2, 0)), free=4.5)
+CH = at(23) - at(22)                   # "Charge!"
 STEAM = lambda f: "%.2f" % ((int(f) // 2 * 2 * .05) % 1)
-S("10a", at(22), "campdawn", [(0, (-.1, -4.4, 1.35), (.05, 0, 2.1), 38, -3), (12, (-.1, -4.2, 1.35), (.05, 0, 2.12), 38, -3), (-1, (.2, -3.9, 1.5), (.12, 0, 2.12), 38, 2)],
-  [gen((0, 0), "huge", "angry", [(0, "grit"), (11, "scream")], la=[(0, "hip"), (11, "up")], ra=[(0, "hip"), (11, "swpoint")], sd=lambda f: (2.2, .85, 72) if f >= 14 else None, sk="f4775c", st=STEAM, head=lambda f: (.05 * sin(f * 1.9), 0, 3 * sin(f * 1.3)), sq=sq(11), R=300, **GS)] + [sold(i, (-1.35 + 3.9 * i, 1.6), wl="hsk", ey="wide", mo="e", R=150) for i in range(2)],
+S("10a", at(22), "campdawn", [(0, (-.1, -4.4, 1.35), (.05, 0, 2.1), 38, -3), (CH, (-.1, -4.2, 1.35), (.05, 0, 2.12), 38, -3), (-1, (.2, -3.9, 1.5), (.12, 0, 2.12), 38, 2)],
+  [gen((0, 0), "huge", "angry", [(0, "grit"), (CH, "scream")], la=[(0, "hip"), (CH, "up")], ra=[(0, "hip"), (CH, "swpoint")], sd=lambda f: (2.2, .85, 72) if f >= CH + 3 else None, sk="f4775c", st=STEAM, head=lambda f: (.05 * sin(f * 1.9), 0, 3 * sin(f * 1.3)), sq=sq(CH), R=300, **GS)] + [sold(i, (-1.35 + 3.9 * i, 1.6), wl="hsk", ey="wide", mo="e", R=150) for i in range(2)],
   town=False, tents=((-2.6, 4.4, 1.2, 0), (2.8, 4.2, 1.2, 0)))
 ARMY = [(x * .92 + .3 * (r % 2) - .15, r * 1.05 + .06 * x) for r in range(4) for x in range(-3, 4)]
 ROPES = [((x0, y0 - .06, .62), (x1, y1 - .06, .62), .22, .02) for (x0, y0), (x1, y1) in zip(ARMY, ARMY[1:]) if x1 > x0]
@@ -280,14 +281,14 @@ hill = lambda y: 7.0 * max(0, min(1, (y - 16) / 13)) ** 2 * (3 - 2 * max(0, min(
 
 
 def down(f):
-    y = lin(f, [(0, (23.0,)), (34, (3.1,)), (44, (1.7,))])[0]
-    return (.1, y, hill(y) + 1.5 + .25 * abs(sin(f * .33)) * (f < 34)), ((23 - y) / 1.5, 0, 0), 1.05
+    y = lin(f, [(0, (23.0,)), (42, (3.1,)), (54, (1.7,))])[0]
+    return (.1, y, hill(y) + 1.5 + .25 * abs(sin(f * .33)) * (f < 42)), ((23 - y) / 1.5, 0, 0), 1.05
 
 
-S("14b", at(29) + 32, "snowdawn", [(0, (-.5, -5.6, .9), (.1, 10, 3.2), 32, 4), (30, (-.2, -5.2, .9), (.1, 3, 2.1), 32, 0), (-1, (0, -5.0, 1.1), (.1, 2, 2.0), 32, -3)],
-  [A(.36, lambda f, s=s, j=j: (s * track(f, [(10 + 3 * j, (.7,)), (20 + 3 * j, (1.75 + .5 * j,))])[0], 1.0 + 1.6 * j, .35 * sin(pi * max(0, min(1, (f - 10 - 3 * j) / 10)))), lambda f, i=i: spec(f, i, ("v0", "v4", "v3", "v5")[i], [(0, "wide"), (26, "happy")], "up", [(0, "scream"), (26, "laugh")], [(0, "up")], [(0, "up")], bk="1" if f < 6 else None, blink=False), 180) for i, (s, j) in enumerate(((-1, 0), (1, 0), (-1, 1), (1, 1)))]
-  + [A(.41, lambda f: (.1, down(f)[0][1] + .25, down(f)[0][2] + .25), lambda f: spec(f, 3, "general", "huge", "up", [(0, "scream"), (36, "flat")], [(0, "up")], [(0, "up")], head=(0, 0, 10 * sin(f * .6) if f < 36 else 0), blink=False), 240)],
-  mv={"bl": ("armyball", (1.5,), down)}, shake=(18, 38, .05))
+S("14b", at(29) + 36, "snowdawn", [(0, (-.5, -5.6, .9), (.1, 10, 3.2), 32, 4), (38, (-.2, -5.2, .9), (.1, 3, 2.1), 32, 0), (-1, (0, -5.0, 1.1), (.1, 2, 2.0), 32, -3)],
+  [A(.36, lambda f, s=s, j=j: (s * track(f, [(16 + 3 * j, (.7,)), (26 + 3 * j, (1.75 + .5 * j,))])[0], 1.0 + 1.6 * j, .35 * sin(pi * max(0, min(1, (f - 16 - 3 * j) / 10)))), lambda f, i=i: spec(f, i, ("v0", "v4", "v3", "v5")[i], [(0, "wide"), (33, "happy")], "up", [(0, "scream"), (33, "laugh")], [(0, "up")], [(0, "up")], bk="1" if f < 6 else None, blink=False), 180) for i, (s, j) in enumerate(((-1, 0), (1, 0), (-1, 1), (1, 1)))]
+  + [A(.41, lambda f: (.1, down(f)[0][1] + .25, down(f)[0][2] + .25), lambda f: spec(f, 3, "general", "huge", "up", [(0, "scream"), (45, "flat")], [(0, "up")], [(0, "up")], head=(0, 0, 10 * sin(f * .6) if f < 45 else 0), blink=False), 240)],
+  mv={"bl": ("armyball", (1.5,), down)}, shake=(24, 46, .05))
 
 # ================ 10. SPRING
 SPR = dict(cannon=CAN, yarn=(-.98, -1.15, .29), props=[("bird", MUZ[0] - .18, MUZ[1] + .74, MUZ[2] + 1.0, 1.5)], tents=())

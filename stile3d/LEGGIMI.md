@@ -145,6 +145,7 @@ Nel `door` disegnato da Blender un fotogramma (`05e`, il 32) ha mezza figura ner
 - Chi non tiene la lancia in mano non deve averla (`sold` lo fa da solo).
 - Un generale di spalle sembra senza faccia: meglio partire dalle mani e salire fino al viso (`15b`).
 - I tempi vengono da `knit/voice/words.json`: con la voce vera si rifà solo quel file e le inquadrature si spostano da sole. `PAUSE` = silenzi da tagliare anche nella voce.
+- Voce vera (2/1): le durate cambiano fino a 20 fotogrammi. I gesti scritti a fotogramma fisso restano indietro: legarli alla parola (`CH = at(23) - at(22)`), poi `mondi` da capo, perché le pose stanno dentro i mondi.
 
 ## 10. Prossimi passi, uno per film
 Luoghi e oggetti nuovi; corpi più diversi fra loro; camminata migliore; oggetti toccati con le mani; inquadrature un po' più lunghe con la camera che viaggia, come fa Rick.

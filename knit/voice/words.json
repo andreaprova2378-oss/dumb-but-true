@@ -1,1 +1,902 @@
-[{"word": "This", "start": 0.02, "end": 0.202}, {"word": "grandma", "start": 0.222, "end": 0.582}, {"word": "is", "start": 0.602, "end": 0.773}, {"word": "knitting", "start": 0.793, "end": 1.158}, {"word": "a", "start": 1.178, "end": 1.343}, {"word": "hat", "start": 1.363, "end": 1.54}, {"word": "for", "start": 1.56, "end": 1.737}, {"word": "the", "start": 1.757, "end": 1.934}, {"word": "cannon", "start": 1.954, "end": 2.307}, {"word": "aimed", "start": 2.327, "end": 2.675}, {"word": "at", "start": 2.695, "end": 2.866}, {"word": "her", "start": 2.886, "end": 3.063}, {"word": "house.", "start": 3.083, "end": 3.277}, {"word": "It", "start": 3.577, "end": 3.748}, {"word": "fires", "start": 3.768, "end": 4.116}, {"word": "at", "start": 4.136, "end": 4.307}, {"word": "sunrise.", "start": 4.327, "end": 4.692}, {"word": "The", "start": 4.992, "end": 5.169}, {"word": "soldiers", "start": 5.189, "end": 5.554}, {"word": "think", "start": 5.574, "end": 5.762}, {"word": "she's", "start": 5.782, "end": 5.97}, {"word": "adorable.", "start": 5.99, "end": 6.52}, {"word": "But", "start": 6.82, "end": 6.997}, {"word": "it's", "start": 7.017, "end": 7.199}, {"word": "freezing,", "start": 7.219, "end": 7.59}, {"word": "and", "start": 7.73, "end": 7.907}, {"word": "one", "start": 7.927, "end": 8.103}, {"word": "of", "start": 8.123, "end": 8.295}, {"word": "them", "start": 8.315, "end": 8.497}, {"word": "whispers:", "start": 8.517, "end": 8.887}, {"word": "do", "start": 9.187, "end": 9.359}, {"word": "you", "start": 9.379, "end": 9.555}, {"word": "do", "start": 9.575, "end": 9.747}, {"word": "socks?", "start": 9.767, "end": 9.96}, {"word": "She", "start": 10.26, "end": 10.437}, {"word": "does", "start": 10.457, "end": 10.639}, {"word": "socks.", "start": 10.659, "end": 10.853}, {"word": "She", "start": 11.153, "end": 11.33}, {"word": "does", "start": 11.35, "end": 11.532}, {"word": "sweaters.", "start": 11.552, "end": 11.923}, {"word": "By", "start": 12.223, "end": 12.394}, {"word": "midnight,", "start": 12.414, "end": 12.784}, {"word": "the", "start": 12.924, "end": 13.101}, {"word": "army", "start": 13.121, "end": 13.464}, {"word": "wears", "start": 13.484, "end": 13.672}, {"word": "pink.", "start": 13.692, "end": 13.88}, {"word": "The", "start": 14.18, "end": 14.356}, {"word": "cannon's", "start": 14.376, "end": 14.741}, {"word": "still", "start": 14.761, "end": 14.949}, {"word": "loaded.", "start": 14.969, "end": 15.328}, {"word": "The", "start": 15.628, "end": 15.805}, {"word": "village", "start": 15.825, "end": 16.184}, {"word": "tried", "start": 16.204, "end": 16.392}, {"word": "begging.", "start": 16.412, "end": 16.777}, {"word": "They", "start": 17.077, "end": 17.26}, {"word": "tried", "start": 17.28, "end": 17.468}, {"word": "a", "start": 17.488, "end": 17.653}, {"word": "wall.", "start": 17.673, "end": 17.861}, {"word": "And", "start": 18.161, "end": 18.338}, {"word": "now", "start": 18.358, "end": 18.535}, {"word": "she's", "start": 18.555, "end": 18.743}, {"word": "keeping", "start": 18.763, "end": 19.122}, {"word": "the", "start": 19.142, "end": 19.319}, {"word": "enemy", "start": 19.339, "end": 19.847}, {"word": "warm!", "start": 19.867, "end": 20.055}, {"word": "Then", "start": 20.355, "end": 20.537}, {"word": "the", "start": 20.557, "end": 20.734}, {"word": "general", "start": 20.754, "end": 21.273}, {"word": "storms", "start": 21.293, "end": 21.487}, {"word": "in.", "start": 21.507, "end": 21.684}, {"word": "Who", "start": 21.984, "end": 22.161}, {"word": "is", "start": 22.181, "end": 22.352}, {"word": "this", "start": 22.372, "end": 22.554}, {"word": "woman?", "start": 22.574, "end": 22.928}, {"word": "She", "start": 23.228, "end": 23.405}, {"word": "looks", "start": 23.425, "end": 23.613}, {"word": "at", "start": 23.633, "end": 23.804}, {"word": "him.", "start": 23.824, "end": 24.006}, {"word": "She", "start": 24.306, "end": 24.483}, {"word": "measures", "start": 24.503, "end": 25.028}, {"word": "his", "start": 25.048, "end": 25.225}, {"word": "neck.", "start": 25.245, "end": 25.433}, {"word": "He", "start": 25.733, "end": 25.904}, {"word": "gets", "start": 25.924, "end": 26.106}, {"word": "a", "start": 26.126, "end": 26.292}, {"word": "scarf.", "start": 26.312, "end": 26.505}, {"word": "With", "start": 26.805, "end": 26.988}, {"word": "tassels.", "start": 27.008, "end": 27.373}, {"word": "At", "start": 27.673, "end": 27.844}, {"word": "sunrise,", "start": 27.864, "end": 28.229}, {"word": "he", "start": 28.369, "end": 28.54}, {"word": "raises", "start": 28.56, "end": 28.913}, {"word": "his", "start": 28.933, "end": 29.11}, {"word": "sword.", "start": 29.13, "end": 29.324}, {"word": "Fire!", "start": 29.624, "end": 29.812}, {"word": "And", "start": 30.112, "end": 30.289}, {"word": "the", "start": 30.309, "end": 30.485}, {"word": "cannon", "start": 30.505, "end": 30.859}, {"word": "goes,", "start": 30.879, "end": 31.067}, {"word": "pff.", "start": 31.207, "end": 31.389}, {"word": "You", "start": 31.689, "end": 31.866}, {"word": "see,", "start": 31.886, "end": 32.069}, {"word": "that", "start": 32.209, "end": 32.391}, {"word": "was", "start": 32.411, "end": 32.588}, {"word": "never", "start": 32.608, "end": 32.956}, {"word": "just", "start": 32.976, "end": 33.158}, {"word": "a", "start": 33.178, "end": 33.344}, {"word": "hat.", "start": 33.364, "end": 33.546}, {"word": "The", "start": 33.846, "end": 34.023}, {"word": "other", "start": 34.043, "end": 34.391}, {"word": "thirty", "start": 34.411, "end": 34.765}, {"word": "feet", "start": 34.785, "end": 34.967}, {"word": "went", "start": 34.987, "end": 35.17}, {"word": "down", "start": 35.19, "end": 35.372}, {"word": "the", "start": 35.392, "end": 35.569}, {"word": "barrel.", "start": 35.589, "end": 35.948}, {"word": "Fine.", "start": 36.248, "end": 36.436}, {"word": "Charge!", "start": 36.736, "end": 36.935}, {"word": "Forty", "start": 37.235, "end": 37.583}, {"word": "men", "start": 37.603, "end": 37.78}, {"word": "take", "start": 37.8, "end": 37.982}, {"word": "one", "start": 38.002, "end": 38.179}, {"word": "step.", "start": 38.199, "end": 38.387}, {"word": "And", "start": 38.687, "end": 38.864}, {"word": "forty", "start": 38.884, "end": 39.232}, {"word": "men", "start": 39.252, "end": 39.429}, {"word": "fall", "start": 39.449, "end": 39.631}, {"word": "over.", "start": 39.651, "end": 39.999}, {"word": "Because", "start": 40.299, "end": 40.658}, {"word": "the", "start": 40.678, "end": 40.855}, {"word": "socks,", "start": 40.875, "end": 41.069}, {"word": "the", "start": 41.209, "end": 41.386}, {"word": "sweaters,", "start": 41.406, "end": 41.776}, {"word": "the", "start": 41.916, "end": 42.093}, {"word": "scarf,", "start": 42.113, "end": 42.307}, {"word": "it's", "start": 42.447, "end": 42.629}, {"word": "all", "start": 42.649, "end": 42.826}, {"word": "one", "start": 42.846, "end": 43.023}, {"word": "single", "start": 43.043, "end": 43.236}, {"word": "thread.", "start": 43.256, "end": 43.455}, {"word": "And", "start": 43.755, "end": 43.932}, {"word": "she", "start": 43.952, "end": 44.129}, {"word": "never", "start": 44.149, "end": 44.497}, {"word": "cut", "start": 44.517, "end": 44.694}, {"word": "it.", "start": 44.714, "end": 44.891}, {"word": "She", "start": 45.191, "end": 45.367}, {"word": "picks", "start": 45.387, "end": 45.575}, {"word": "up", "start": 45.595, "end": 45.767}, {"word": "her", "start": 45.787, "end": 45.963}, {"word": "end,", "start": 45.983, "end": 46.166}, {"word": "and", "start": 46.306, "end": 46.483}, {"word": "she", "start": 46.503, "end": 46.679}, {"word": "pulls.", "start": 46.699, "end": 46.893}, {"word": "The", "start": 47.193, "end": 47.37}, {"word": "whole", "start": 47.39, "end": 47.578}, {"word": "army", "start": 47.598, "end": 47.94}, {"word": "rolls", "start": 47.96, "end": 48.148}, {"word": "down", "start": 48.168, "end": 48.351}, {"word": "the", "start": 48.371, "end": 48.547}, {"word": "hill,", "start": 48.567, "end": 48.755}, {"word": "in", "start": 48.895, "end": 49.067}, {"word": "one", "start": 49.087, "end": 49.263}, {"word": "big", "start": 49.283, "end": 49.46}, {"word": "pink", "start": 49.48, "end": 49.663}, {"word": "ball.", "start": 49.683, "end": 49.871}, {"word": "By", "start": 50.171, "end": 50.342}, {"word": "spring,", "start": 50.362, "end": 50.561}, {"word": "the", "start": 50.701, "end": 50.878}, {"word": "cannon", "start": 50.898, "end": 51.252}, {"word": "still", "start": 51.272, "end": 51.46}, {"word": "has", "start": 51.48, "end": 51.656}, {"word": "its", "start": 51.676, "end": 51.853}, {"word": "hat.", "start": 51.873, "end": 52.056}, {"word": "And", "start": 52.356, "end": 52.532}, {"word": "the", "start": 52.552, "end": 52.729}, {"word": "general?", "start": 52.749, "end": 53.274}, {"word": "He", "start": 53.574, "end": 53.745}, {"word": "does", "start": 53.765, "end": 53.948}, {"word": "socks", "start": 53.968, "end": 54.156}, {"word": "now.", "start": 54.176, "end": 54.358}]
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.14
+ },
+ {
+  "word": "grandma",
+  "start": 0.16,
+  "end": 0.66
+ },
+ {
+  "word": "is",
+  "start": 0.68,
+  "end": 0.82
+ },
+ {
+  "word": "knitting",
+  "start": 0.84,
+  "end": 1.14
+ },
+ {
+  "word": "a",
+  "start": 1.16,
+  "end": 1.26
+ },
+ {
+  "word": "hat",
+  "start": 1.28,
+  "end": 1.5
+ },
+ {
+  "word": "for",
+  "start": 1.52,
+  "end": 1.586
+ },
+ {
+  "word": "the",
+  "start": 1.64,
+  "end": 1.834
+ },
+ {
+  "word": "cannon",
+  "start": 1.92,
+  "end": 2.14
+ },
+ {
+  "word": "aimed",
+  "start": 2.16,
+  "end": 2.42
+ },
+ {
+  "word": "at",
+  "start": 2.44,
+  "end": 2.54
+ },
+ {
+  "word": "her",
+  "start": 2.56,
+  "end": 2.74
+ },
+ {
+  "word": "house.",
+  "start": 2.76,
+  "end": 3.083
+ },
+ {
+  "word": "It",
+  "start": 3.29,
+  "end": 3.34
+ },
+ {
+  "word": "fires",
+  "start": 3.32,
+  "end": 3.7
+ },
+ {
+  "word": "at",
+  "start": 3.72,
+  "end": 3.86
+ },
+ {
+  "word": "sunrise.",
+  "start": 3.88,
+  "end": 4.482
+ },
+ {
+  "word": "The",
+  "start": 4.68,
+  "end": 4.73
+ },
+ {
+  "word": "soldiers",
+  "start": 4.68,
+  "end": 5.1
+ },
+ {
+  "word": "think",
+  "start": 5.12,
+  "end": 5.26
+ },
+ {
+  "word": "she's",
+  "start": 5.28,
+  "end": 5.5
+ },
+ {
+  "word": "adorable.",
+  "start": 5.52,
+  "end": 6.031
+ },
+ {
+  "word": "But",
+  "start": 6.129,
+  "end": 6.329
+ },
+ {
+  "word": "it's",
+  "start": 6.409,
+  "end": 6.712
+ },
+ {
+  "word": "freezing,",
+  "start": 6.909,
+  "end": 7.292
+ },
+ {
+  "word": "and",
+  "start": 7.329,
+  "end": 7.509
+ },
+ {
+  "word": "one",
+  "start": 7.529,
+  "end": 7.709
+ },
+ {
+  "word": "of",
+  "start": 7.729,
+  "end": 7.789
+ },
+ {
+  "word": "them",
+  "start": 7.809,
+  "end": 7.989
+ },
+ {
+  "word": "whispers:",
+  "start": 8.009,
+  "end": 8.464
+ },
+ {
+  "word": "do",
+  "start": 8.529,
+  "end": 8.669
+ },
+ {
+  "word": "you",
+  "start": 8.689,
+  "end": 8.829
+ },
+ {
+  "word": "do",
+  "start": 8.849,
+  "end": 9.069
+ },
+ {
+  "word": "socks?",
+  "start": 9.089,
+  "end": 9.551
+ },
+ {
+  "word": "She",
+  "start": 9.789,
+  "end": 9.839
+ },
+ {
+  "word": "does",
+  "start": 9.809,
+  "end": 10.069
+ },
+ {
+  "word": "socks.",
+  "start": 10.089,
+  "end": 10.537
+ },
+ {
+  "word": "She",
+  "start": 10.609,
+  "end": 10.749
+ },
+ {
+  "word": "does",
+  "start": 10.769,
+  "end": 10.989
+ },
+ {
+  "word": "sweaters.",
+  "start": 11.009,
+  "end": 11.504
+ },
+ {
+  "word": "By",
+  "start": 11.709,
+  "end": 11.789
+ },
+ {
+  "word": "midnight,",
+  "start": 11.809,
+  "end": 12.298
+ },
+ {
+  "word": "the",
+  "start": 12.509,
+  "end": 12.559
+ },
+ {
+  "word": "army",
+  "start": 12.529,
+  "end": 12.909
+ },
+ {
+  "word": "wears",
+  "start": 12.929,
+  "end": 13.246
+ },
+ {
+  "word": "pink.",
+  "start": 13.359,
+  "end": 13.485
+ },
+ {
+  "word": "The",
+  "start": 13.789,
+  "end": 13.839
+ },
+ {
+  "word": "cannon's",
+  "start": 13.836,
+  "end": 14.189
+ },
+ {
+  "word": "still",
+  "start": 14.209,
+  "end": 14.509
+ },
+ {
+  "word": "loaded.",
+  "start": 14.529,
+  "end": 14.784
+ },
+ {
+  "word": "The",
+  "start": 14.804,
+  "end": 15.004
+ },
+ {
+  "word": "village",
+  "start": 15.084,
+  "end": 15.424
+ },
+ {
+  "word": "tried",
+  "start": 15.444,
+  "end": 15.744
+ },
+ {
+  "word": "begging.",
+  "start": 15.764,
+  "end": 16.121
+ },
+ {
+  "word": "They",
+  "start": 16.244,
+  "end": 16.384
+ },
+ {
+  "word": "tried",
+  "start": 16.404,
+  "end": 16.664
+ },
+ {
+  "word": "a",
+  "start": 16.684,
+  "end": 16.784
+ },
+ {
+  "word": "wall.",
+  "start": 16.804,
+  "end": 17.135
+ },
+ {
+  "word": "And",
+  "start": 17.364,
+  "end": 17.424
+ },
+ {
+  "word": "now",
+  "start": 17.444,
+  "end": 17.704
+ },
+ {
+  "word": "she's",
+  "start": 17.724,
+  "end": 18.024
+ },
+ {
+  "word": "keeping",
+  "start": 18.044,
+  "end": 18.304
+ },
+ {
+  "word": "the",
+  "start": 18.324,
+  "end": 18.464
+ },
+ {
+  "word": "enemy",
+  "start": 18.484,
+  "end": 18.904
+ },
+ {
+  "word": "warm!",
+  "start": 18.924,
+  "end": 19.236
+ },
+ {
+  "word": "Then",
+  "start": 19.514,
+  "end": 19.584
+ },
+ {
+  "word": "the",
+  "start": 19.604,
+  "end": 19.824
+ },
+ {
+  "word": "general",
+  "start": 19.844,
+  "end": 20.304
+ },
+ {
+  "word": "storms",
+  "start": 20.324,
+  "end": 20.704
+ },
+ {
+  "word": "in.",
+  "start": 20.724,
+  "end": 20.816
+ },
+ {
+  "word": "Who",
+  "start": 21.084,
+  "end": 21.224
+ },
+ {
+  "word": "is",
+  "start": 21.244,
+  "end": 21.464
+ },
+ {
+  "word": "this",
+  "start": 21.484,
+  "end": 21.704
+ },
+ {
+  "word": "woman?",
+  "start": 21.724,
+  "end": 22.053
+ },
+ {
+  "word": "She",
+  "start": 22.264,
+  "end": 22.314
+ },
+ {
+  "word": "looks",
+  "start": 22.324,
+  "end": 22.584
+ },
+ {
+  "word": "at",
+  "start": 22.604,
+  "end": 22.744
+ },
+ {
+  "word": "him.",
+  "start": 22.764,
+  "end": 22.836
+ },
+ {
+  "word": "She",
+  "start": 23.134,
+  "end": 23.184
+ },
+ {
+  "word": "measures",
+  "start": 23.164,
+  "end": 23.624
+ },
+ {
+  "word": "his",
+  "start": 23.644,
+  "end": 23.784
+ },
+ {
+  "word": "neck.",
+  "start": 23.804,
+  "end": 23.977
+ },
+ {
+  "word": "He",
+  "start": 24.274,
+  "end": 24.324
+ },
+ {
+  "word": "gets",
+  "start": 24.284,
+  "end": 24.504
+ },
+ {
+  "word": "a",
+  "start": 24.524,
+  "end": 24.624
+ },
+ {
+  "word": "scarf.",
+  "start": 24.644,
+  "end": 24.906
+ },
+ {
+  "word": "With",
+  "start": 25.255,
+  "end": 25.324
+ },
+ {
+  "word": "tassels.",
+  "start": 25.345,
+  "end": 25.977
+ },
+ {
+  "word": "At",
+  "start": 26.215,
+  "end": 26.265
+ },
+ {
+  "word": "sunrise,",
+  "start": 26.265,
+  "end": 26.989
+ },
+ {
+  "word": "he",
+  "start": 27.195,
+  "end": 27.245
+ },
+ {
+  "word": "raises",
+  "start": 27.265,
+  "end": 27.725
+ },
+ {
+  "word": "his",
+  "start": 27.745,
+  "end": 27.965
+ },
+ {
+  "word": "sword.",
+  "start": 27.985,
+  "end": 28.228
+ },
+ {
+  "word": "Fire!",
+  "start": 28.515,
+  "end": 28.948
+ },
+ {
+  "word": "And",
+  "start": 28.985,
+  "end": 29.165
+ },
+ {
+  "word": "the",
+  "start": 29.185,
+  "end": 29.325
+ },
+ {
+  "word": "cannon",
+  "start": 29.345,
+  "end": 29.805
+ },
+ {
+  "word": "goes,",
+  "start": 29.825,
+  "end": 30.242
+ },
+ {
+  "word": "pff.",
+  "start": 30.52,
+  "end": 30.8
+ },
+ {
+  "word": "You",
+  "start": 32.185,
+  "end": 32.235
+ },
+ {
+  "word": "see,",
+  "start": 32.195,
+  "end": 32.638
+ },
+ {
+  "word": "that",
+  "start": 32.845,
+  "end": 32.895
+ },
+ {
+  "word": "was",
+  "start": 32.875,
+  "end": 33.095
+ },
+ {
+  "word": "never",
+  "start": 33.115,
+  "end": 33.415
+ },
+ {
+  "word": "just",
+  "start": 33.435,
+  "end": 33.655
+ },
+ {
+  "word": "a",
+  "start": 33.675,
+  "end": 33.775
+ },
+ {
+  "word": "hat.",
+  "start": 33.795,
+  "end": 34.05
+ },
+ {
+  "word": "The",
+  "start": 34.255,
+  "end": 34.305
+ },
+ {
+  "word": "other",
+  "start": 34.275,
+  "end": 34.495
+ },
+ {
+  "word": "thirty",
+  "start": 34.515,
+  "end": 34.815
+ },
+ {
+  "word": "feet",
+  "start": 34.835,
+  "end": 35.055
+ },
+ {
+  "word": "went",
+  "start": 35.075,
+  "end": 35.215
+ },
+ {
+  "word": "down",
+  "start": 35.235,
+  "end": 35.415
+ },
+ {
+  "word": "the",
+  "start": 35.435,
+  "end": 35.535
+ },
+ {
+  "word": "barrel.",
+  "start": 35.555,
+  "end": 35.871
+ },
+ {
+  "word": "Fine.",
+  "start": 36.185,
+  "end": 36.48
+ },
+ {
+  "word": "Charge!",
+  "start": 36.704,
+  "end": 37.195
+ },
+ {
+  "word": "Forty",
+  "start": 37.634,
+  "end": 37.834
+ },
+ {
+  "word": "men",
+  "start": 37.854,
+  "end": 38.114
+ },
+ {
+  "word": "take",
+  "start": 38.134,
+  "end": 38.394
+ },
+ {
+  "word": "one",
+  "start": 38.414,
+  "end": 38.714
+ },
+ {
+  "word": "step.",
+  "start": 38.734,
+  "end": 38.995
+ },
+ {
+  "word": "And",
+  "start": 39.344,
+  "end": 39.394
+ },
+ {
+  "word": "forty",
+  "start": 39.374,
+  "end": 39.754
+ },
+ {
+  "word": "men",
+  "start": 39.774,
+  "end": 39.954
+ },
+ {
+  "word": "fall",
+  "start": 39.974,
+  "end": 40.274
+ },
+ {
+  "word": "over.",
+  "start": 40.294,
+  "end": 40.442
+ },
+ {
+  "word": "Because",
+  "start": 40.734,
+  "end": 40.914
+ },
+ {
+  "word": "the",
+  "start": 40.934,
+  "end": 41.114
+ },
+ {
+  "word": "socks,",
+  "start": 41.134,
+  "end": 41.634
+ },
+ {
+  "word": "the",
+  "start": 41.654,
+  "end": 41.704
+ },
+ {
+  "word": "sweaters,",
+  "start": 41.814,
+  "end": 42.394
+ },
+ {
+  "word": "the",
+  "start": 42.414,
+  "end": 42.594
+ },
+ {
+  "word": "scarf,",
+  "start": 42.614,
+  "end": 43.004
+ },
+ {
+  "word": "it's",
+  "start": 43.256,
+  "end": 43.395
+ },
+ {
+  "word": "all",
+  "start": 43.416,
+  "end": 43.715
+ },
+ {
+  "word": "one",
+  "start": 43.736,
+  "end": 43.955
+ },
+ {
+  "word": "single",
+  "start": 43.976,
+  "end": 44.396
+ },
+ {
+  "word": "thread.",
+  "start": 44.416,
+  "end": 44.72
+ },
+ {
+  "word": "And",
+  "start": 44.926,
+  "end": 44.976
+ },
+ {
+  "word": "she",
+  "start": 44.936,
+  "end": 45.156
+ },
+ {
+  "word": "never",
+  "start": 45.176,
+  "end": 45.436
+ },
+ {
+  "word": "cut",
+  "start": 45.456,
+  "end": 45.715
+ },
+ {
+  "word": "it.",
+  "start": 45.736,
+  "end": 45.786
+ },
+ {
+  "word": "She",
+  "start": 46.066,
+  "end": 46.116
+ },
+ {
+  "word": "picks",
+  "start": 46.136,
+  "end": 46.436
+ },
+ {
+  "word": "up",
+  "start": 46.456,
+  "end": 46.595
+ },
+ {
+  "word": "her",
+  "start": 46.616,
+  "end": 46.795
+ },
+ {
+  "word": "end,",
+  "start": 46.816,
+  "end": 47.099
+ },
+ {
+  "word": "and",
+  "start": 47.276,
+  "end": 47.326
+ },
+ {
+  "word": "she",
+  "start": 47.296,
+  "end": 47.515
+ },
+ {
+  "word": "pulls.",
+  "start": 47.536,
+  "end": 48.048
+ },
+ {
+  "word": "The",
+  "start": 48.299,
+  "end": 48.379
+ },
+ {
+  "word": "whole",
+  "start": 48.399,
+  "end": 48.779
+ },
+ {
+  "word": "army",
+  "start": 48.799,
+  "end": 49.259
+ },
+ {
+  "word": "rolls",
+  "start": 49.279,
+  "end": 49.659
+ },
+ {
+  "word": "down",
+  "start": 49.679,
+  "end": 49.859
+ },
+ {
+  "word": "the",
+  "start": 49.879,
+  "end": 49.979
+ },
+ {
+  "word": "hill,",
+  "start": 49.999,
+  "end": 50.235
+ },
+ {
+  "word": "in",
+  "start": 50.499,
+  "end": 50.579
+ },
+ {
+  "word": "one",
+  "start": 50.599,
+  "end": 50.939
+ },
+ {
+  "word": "big",
+  "start": 50.959,
+  "end": 51.34
+ },
+ {
+  "word": "pink",
+  "start": 51.419,
+  "end": 51.619
+ },
+ {
+  "word": "ball.",
+  "start": 51.639,
+  "end": 51.925
+ },
+ {
+  "word": "By",
+  "start": 52.159,
+  "end": 52.299
+ },
+ {
+  "word": "spring,",
+  "start": 52.319,
+  "end": 52.795
+ },
+ {
+  "word": "the",
+  "start": 52.989,
+  "end": 53.039
+ },
+ {
+  "word": "cannon",
+  "start": 52.999,
+  "end": 53.379
+ },
+ {
+  "word": "still",
+  "start": 53.399,
+  "end": 53.619
+ },
+ {
+  "word": "has",
+  "start": 53.639,
+  "end": 53.819
+ },
+ {
+  "word": "its",
+  "start": 53.839,
+  "end": 54.059
+ },
+ {
+  "word": "hat.",
+  "start": 54.079,
+  "end": 54.251
+ },
+ {
+  "word": "And",
+  "start": 54.319,
+  "end": 54.419
+ },
+ {
+  "word": "the",
+  "start": 54.439,
+  "end": 54.579
+ },
+ {
+  "word": "general?",
+  "start": 54.599,
+  "end": 55.079
+ },
+ {
+  "word": "He",
+  "start": 55.259,
+  "end": 55.309
+ },
+ {
+  "word": "does",
+  "start": 55.279,
+  "end": 55.499
+ },
+ {
+  "word": "socks",
+  "start": 55.519,
+  "end": 55.939
+ },
+ {
+  "word": "now.",
+  "start": 55.959,
+  "end": 56.009
+ }
+]

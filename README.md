@@ -45,6 +45,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | PROGRAMMATO 5/1 ore 16:30 | [He Took His Driving Test With Two Bank Robbers](#test20) |
 | PROGRAMMATO 6/1 ore 16:30 | [He Turned His Smallest Sheep Into a Wolf 🐺🐑](#wolfsheep) |
 | PROGRAMMATO 7/1 ore 16:30 | [She Gave a Tank a Parking Ticket 🅿️](#clamp) |
+| PRONTO con voce, da programmare | [Why This Grandma Knitted a Hat for a Cannon 🧶 (voice: elevenlabs.io)](#knit) |
 | NON USCITO il 30/12 (limite Metricool), da ricaricare | [This Whole City Couldn't Stop Dancing 💃😭](#dance) |
 | BOZZA su Metricool, da programmare | [This Newspaper Found Bat People on the Moon 🦇🌙](#moon) |
 | BOZZA su Metricool, da programmare | [He Declared Himself Emperor of America. They Let Him. 👑🇺🇸](#norton) |
@@ -1240,6 +1241,40 @@ Eating a ticket: $100. Losing your army: priceless 🎟️ Did she go too far? �
 TIKTOK (caption + 5 hashtags)
 Never park here. Not even in a tank. 🅿️
 #parking #funny #animation #storytime #plottwist
+```
+
+---
+
+<a name="knit"></a>
+
+## PRONTO con voce, da programmare
+### Why This Grandma Knitted a Hat for a Cannon 🧶 (voice: elevenlabs.io)
+
+<img src="img/knit.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/scorta/2027-01-01-knit.mp4)**
+
+Titolo
+```
+Why This Grandma Knitted a Hat for a Cannon 🧶 (voice: elevenlabs.io)
+```
+Descrizione
+```
+There's a cannon aimed at her house. It fires at sunrise. So she knits it a hat. 💣
+This story is made up. Please do not knit anything for a loaded cannon.
+When did you get what she was doing? 👇
+#shorts #animation #storytime
+```
+Tag
+```
+grandma, knitting, cannon, clever trick, funny animation, animated story, plot twist, cartoon story, medieval, army, general, wool, one single thread, dumb but true
+
+FIRST COMMENT (pin it)
+Be honest: would you take the free socks? 🧦
+
+TIKTOK (caption + 5 hashtags)
+They aimed a cannon at her house. She knitted it a hat. 🧶 (voice: elevenlabs.io)
+#grandma #knitting #animation #storytime #plottwist
 ```
 
 ---

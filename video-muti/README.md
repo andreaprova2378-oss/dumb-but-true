@@ -4,7 +4,6 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 
 | Quando | Video |
 |---|---|
-| MUTO, aspetta il parere di Andrea | [Why This Grandma Knitted a Hat for a Cannon 🧶](#knit) |
 | MUTO, aspetta la voce | [He Steals One Step of the Country Next Door Every Night](#border) |
 | MUTO, aspetta la voce | [Everybody Pays This Gate In The Middle Of Nowhere 🐪](#toll) |
 | MUTO, aspetta la voce | [They Parked a Flying Village Above the King](#skytown) |
@@ -56,40 +55,6 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Hid the Top of His Skyscraper Inside It](#spire) |
 | MUTO, aspetta la voce | [The Floor That Was Built to Scream](#squeakfloor) |
 | MUTO, aspetta la voce | [Why This Grandma Poured Oil Into a Storm](#stormoil) |
-
----
-
-<a name="knit"></a>
-
-## MUTO, aspetta il parere di Andrea
-### Why This Grandma Knitted a Hat for a Cannon 🧶
-
-<img src="../img/knit.jpg" width="180">
-
-**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2027-01-01-knit.mp4)**
-
-Titolo
-```
-Why This Grandma Knitted a Hat for a Cannon 🧶
-```
-Descrizione
-```
-There's a cannon aimed at her house. It fires at sunrise. So she knits it a hat. 💣
-This story is made up. Please do not knit anything for a loaded cannon.
-When did you get what she was doing? 👇
-#shorts #animation #storytime
-```
-Tag
-```
-grandma, knitting, cannon, clever trick, funny animation, animated story, plot twist, cartoon story, medieval, army, general, wool, one single thread, dumb but true
-
-FIRST COMMENT (pin it)
-Be honest: would you take the free socks? 🧦
-
-TIKTOK (caption + 5 hashtags)
-They aimed a cannon at her house. She knitted it a hat. 🧶
-#grandma #knitting #animation #storytime #plottwist
-```
 
 ---
 

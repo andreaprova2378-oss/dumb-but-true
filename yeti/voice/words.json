@@ -1,1 +1,792 @@
-[{"word": "This", "start": 0.02, "end": 0.202}, {"word": "old", "start": 0.222, "end": 0.399}, {"word": "lady's", "start": 0.419, "end": 0.773}, {"word": "nephew", "start": 0.793, "end": 1.146}, {"word": "came", "start": 1.166, "end": 1.349}, {"word": "to", "start": 1.369, "end": 1.54}, {"word": "visit.", "start": 1.56, "end": 1.914}, {"word": "That", "start": 2.214, "end": 2.396}, {"word": "is", "start": 2.416, "end": 2.587}, {"word": "not", "start": 2.607, "end": 2.784}, {"word": "her", "start": 2.804, "end": 2.981}, {"word": "nephew.", "start": 3.001, "end": 3.36}, {"word": "He's", "start": 3.66, "end": 3.842}, {"word": "nine", "start": 3.862, "end": 4.045}, {"word": "feet", "start": 4.065, "end": 4.247}, {"word": "tall.", "start": 4.267, "end": 4.455}, {"word": "He's", "start": 4.755, "end": 4.938}, {"word": "covered", "start": 4.958, "end": 5.477}, {"word": "in", "start": 5.497, "end": 5.668}, {"word": "fur.", "start": 5.688, "end": 5.871}, {"word": "And", "start": 6.171, "end": 6.347}, {"word": "she", "start": 6.367, "end": 6.544}, {"word": "lost", "start": 6.564, "end": 6.747}, {"word": "her", "start": 6.767, "end": 6.943}, {"word": "glasses", "start": 6.963, "end": 7.323}, {"word": "in", "start": 7.343, "end": 7.514}, {"word": "October.", "start": 7.534, "end": 8.059}, {"word": "You", "start": 8.359, "end": 8.535}, {"word": "got", "start": 8.555, "end": 8.732}, {"word": "so", "start": 8.752, "end": 8.923}, {"word": "big,", "start": 8.943, "end": 9.126}, {"word": "she", "start": 9.266, "end": 9.443}, {"word": "says.", "start": 9.463, "end": 9.651}, {"word": "Sit", "start": 9.951, "end": 10.127}, {"word": "down,", "start": 10.147, "end": 10.335}, {"word": "eat", "start": 10.475, "end": 10.652}, {"word": "something.", "start": 10.672, "end": 11.208}, {"word": "The", "start": 11.508, "end": 11.685}, {"word": "yeti", "start": 11.705, "end": 12.047}, {"word": "came", "start": 12.067, "end": 12.25}, {"word": "to", "start": 12.27, "end": 12.441}, {"word": "eat", "start": 12.461, "end": 12.638}, {"word": "her.", "start": 12.658, "end": 12.84}, {"word": "He", "start": 13.14, "end": 13.311}, {"word": "looks", "start": 13.331, "end": 13.52}, {"word": "at", "start": 13.54, "end": 13.711}, {"word": "the", "start": 13.731, "end": 13.908}, {"word": "soup.", "start": 13.928, "end": 14.116}, {"word": "He", "start": 14.416, "end": 14.587}, {"word": "sits", "start": 14.607, "end": 14.789}, {"word": "down.", "start": 14.809, "end": 14.997}, {"word": "She", "start": 15.297, "end": 15.474}, {"word": "cuts", "start": 15.494, "end": 15.676}, {"word": "his", "start": 15.696, "end": 15.873}, {"word": "hair.", "start": 15.893, "end": 16.081}, {"word": "She", "start": 16.381, "end": 16.558}, {"word": "knits", "start": 16.578, "end": 16.766}, {"word": "him", "start": 16.786, "end": 16.963}, {"word": "a", "start": 16.983, "end": 17.148}, {"word": "sweater.", "start": 17.168, "end": 17.533}, {"word": "It", "start": 17.833, "end": 18.004}, {"word": "takes", "start": 18.024, "end": 18.372}, {"word": "eleven", "start": 18.392, "end": 18.906}, {"word": "sheep.", "start": 18.926, "end": 19.12}, {"word": "And", "start": 19.42, "end": 19.596}, {"word": "he", "start": 19.616, "end": 19.788}, {"word": "washes", "start": 19.808, "end": 20.161}, {"word": "the", "start": 20.181, "end": 20.358}, {"word": "dishes.", "start": 20.378, "end": 20.737}, {"word": "Then", "start": 21.037, "end": 21.22}, {"word": "the", "start": 21.24, "end": 21.416}, {"word": "hunters", "start": 21.436, "end": 21.796}, {"word": "knock.", "start": 21.816, "end": 22.009}, {"word": "We're", "start": 22.309, "end": 22.497}, {"word": "looking", "start": 22.517, "end": 22.877}, {"word": "for", "start": 22.897, "end": 23.073}, {"word": "a", "start": 23.093, "end": 23.259}, {"word": "monster.", "start": 23.279, "end": 23.644}, {"word": "Huge,", "start": 23.944, "end": 24.132}, {"word": "white,", "start": 24.272, "end": 24.465}, {"word": "very", "start": 24.605, "end": 24.948}, {"word": "ugly.", "start": 24.968, "end": 25.316}, {"word": "She", "start": 25.616, "end": 25.793}, {"word": "looks", "start": 25.813, "end": 26.001}, {"word": "at", "start": 26.021, "end": 26.192}, {"word": "her", "start": 26.212, "end": 26.389}, {"word": "nephew.", "start": 26.409, "end": 26.768}, {"word": "He", "start": 27.068, "end": 27.239}, {"word": "looks", "start": 27.259, "end": 27.447}, {"word": "at", "start": 27.467, "end": 27.638}, {"word": "his", "start": 27.658, "end": 27.835}, {"word": "soup.", "start": 27.855, "end": 28.043}, {"word": "No,", "start": 28.343, "end": 28.52}, {"word": "she", "start": 28.66, "end": 28.837}, {"word": "says.", "start": 28.857, "end": 29.045}, {"word": "Here", "start": 29.345, "end": 29.527}, {"word": "it's", "start": 29.547, "end": 29.729}, {"word": "only", "start": 29.749, "end": 30.092}, {"word": "me", "start": 30.112, "end": 30.283}, {"word": "and", "start": 30.303, "end": 30.48}, {"word": "Kevin.", "start": 30.5, "end": 30.853}, {"word": "But", "start": 31.153, "end": 31.33}, {"word": "on", "start": 31.35, "end": 31.521}, {"word": "Sunday,", "start": 31.541, "end": 31.901}, {"word": "somebody", "start": 32.041, "end": 32.726}, {"word": "else", "start": 32.746, "end": 32.928}, {"word": "knocks.", "start": 32.948, "end": 33.147}, {"word": "A", "start": 33.447, "end": 33.613}, {"word": "little", "start": 33.633, "end": 33.826}, {"word": "man,", "start": 33.846, "end": 34.029}, {"word": "with", "start": 34.169, "end": 34.351}, {"word": "flowers.", "start": 34.371, "end": 34.736}, {"word": "Hello", "start": 35.036, "end": 35.384}, {"word": "auntie,", "start": 35.404, "end": 35.763}, {"word": "it's", "start": 35.903, "end": 36.086}, {"word": "me!", "start": 36.106, "end": 36.282}, {"word": "Kevin!", "start": 36.582, "end": 36.936}, {"word": "Silence.", "start": 37.236, "end": 37.601}, {"word": "The", "start": 37.901, "end": 38.078}, {"word": "yeti", "start": 38.098, "end": 38.44}, {"word": "puts", "start": 38.46, "end": 38.642}, {"word": "down", "start": 38.662, "end": 38.845}, {"word": "the", "start": 38.865, "end": 39.042}, {"word": "spoon.", "start": 39.062, "end": 39.255}, {"word": "The", "start": 39.555, "end": 39.732}, {"word": "old", "start": 39.752, "end": 39.929}, {"word": "lady", "start": 39.949, "end": 40.291}, {"word": "looks", "start": 40.311, "end": 40.499}, {"word": "at", "start": 40.519, "end": 40.69}, {"word": "one.", "start": 40.71, "end": 40.893}, {"word": "She", "start": 41.193, "end": 41.37}, {"word": "looks", "start": 41.39, "end": 41.578}, {"word": "at", "start": 41.598, "end": 41.769}, {"word": "the", "start": 41.789, "end": 41.966}, {"word": "other.", "start": 41.986, "end": 42.339}, {"word": "She", "start": 42.639, "end": 42.816}, {"word": "reaches", "start": 42.836, "end": 43.195}, {"word": "into", "start": 43.215, "end": 43.558}, {"word": "her", "start": 43.578, "end": 43.755}, {"word": "pocket,", "start": 43.775, "end": 44.134}, {"word": "takes", "start": 44.274, "end": 44.622}, {"word": "out", "start": 44.642, "end": 44.819}, {"word": "her", "start": 44.839, "end": 45.015}, {"word": "glasses,", "start": 45.035, "end": 45.4}, {"word": "and", "start": 45.54, "end": 45.717}, {"word": "puts", "start": 45.737, "end": 45.919}, {"word": "them", "start": 45.939, "end": 46.122}, {"word": "on.", "start": 46.142, "end": 46.319}, {"word": "Then", "start": 46.619, "end": 46.801}, {"word": "she", "start": 46.821, "end": 46.998}, {"word": "says", "start": 47.018, "end": 47.2}, {"word": "to", "start": 47.22, "end": 47.391}, {"word": "the", "start": 47.411, "end": 47.588}, {"word": "little", "start": 47.608, "end": 47.802}, {"word": "man.", "start": 47.822, "end": 48.004}, {"word": "Sorry.", "start": 48.304, "end": 48.658}, {"word": "Wrong", "start": 48.958, "end": 49.146}, {"word": "house.", "start": 49.166, "end": 49.359}]
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.07
+ },
+ {
+  "word": "old",
+  "start": 0.08,
+  "end": 0.3
+ },
+ {
+  "word": "lady's",
+  "start": 0.32,
+  "end": 0.7
+ },
+ {
+  "word": "nephew",
+  "start": 0.72,
+  "end": 1.06
+ },
+ {
+  "word": "came",
+  "start": 1.08,
+  "end": 1.22
+ },
+ {
+  "word": "to",
+  "start": 1.24,
+  "end": 1.38
+ },
+ {
+  "word": "visit.",
+  "start": 1.4,
+  "end": 1.686
+ },
+ {
+  "word": "That",
+  "start": 1.91,
+  "end": 2.1
+ },
+ {
+  "word": "is",
+  "start": 2.12,
+  "end": 2.34
+ },
+ {
+  "word": "not",
+  "start": 2.36,
+  "end": 2.62
+ },
+ {
+  "word": "her",
+  "start": 2.64,
+  "end": 2.82
+ },
+ {
+  "word": "nephew.",
+  "start": 2.84,
+  "end": 3.212
+ },
+ {
+  "word": "He's",
+  "start": 3.5,
+  "end": 3.66
+ },
+ {
+  "word": "nine",
+  "start": 3.68,
+  "end": 4.02
+ },
+ {
+  "word": "feet",
+  "start": 4.04,
+  "end": 4.3
+ },
+ {
+  "word": "tall.",
+  "start": 4.32,
+  "end": 4.618
+ },
+ {
+  "word": "He's",
+  "start": 4.82,
+  "end": 4.94
+ },
+ {
+  "word": "covered",
+  "start": 4.96,
+  "end": 5.34
+ },
+ {
+  "word": "in",
+  "start": 5.36,
+  "end": 5.54
+ },
+ {
+  "word": "fur.",
+  "start": 5.56,
+  "end": 5.782
+ },
+ {
+  "word": "And",
+  "start": 5.84,
+  "end": 6.02
+ },
+ {
+  "word": "she",
+  "start": 6.04,
+  "end": 6.18
+ },
+ {
+  "word": "lost",
+  "start": 6.2,
+  "end": 6.46
+ },
+ {
+  "word": "her",
+  "start": 6.48,
+  "end": 6.62
+ },
+ {
+  "word": "glasses",
+  "start": 6.64,
+  "end": 6.98
+ },
+ {
+  "word": "in",
+  "start": 7.0,
+  "end": 7.1
+ },
+ {
+  "word": "October.",
+  "start": 7.12,
+  "end": 7.624
+ },
+ {
+  "word": "You",
+  "start": 7.866,
+  "end": 7.916
+ },
+ {
+  "word": "got",
+  "start": 7.896,
+  "end": 8.196
+ },
+ {
+  "word": "so",
+  "start": 8.216,
+  "end": 8.516
+ },
+ {
+  "word": "big,",
+  "start": 8.536,
+  "end": 8.956
+ },
+ {
+  "word": "she",
+  "start": 8.976,
+  "end": 9.196
+ },
+ {
+  "word": "says.",
+  "start": 9.216,
+  "end": 9.596
+ },
+ {
+  "word": "Sit",
+  "start": 9.796,
+  "end": 9.956
+ },
+ {
+  "word": "down,",
+  "start": 9.976,
+  "end": 10.341
+ },
+ {
+  "word": "eat",
+  "start": 10.536,
+  "end": 10.676
+ },
+ {
+  "word": "something.",
+  "start": 10.696,
+  "end": 11.053
+ },
+ {
+  "word": "The",
+  "start": 11.276,
+  "end": 11.407
+ },
+ {
+  "word": "yeti",
+  "start": 11.427,
+  "end": 11.756
+ },
+ {
+  "word": "came",
+  "start": 11.776,
+  "end": 11.956
+ },
+ {
+  "word": "to",
+  "start": 11.976,
+  "end": 12.116
+ },
+ {
+  "word": "eat",
+  "start": 12.136,
+  "end": 12.356
+ },
+ {
+  "word": "her.",
+  "start": 12.376,
+  "end": 12.497
+ },
+ {
+  "word": "He",
+  "start": 12.536,
+  "end": 12.676
+ },
+ {
+  "word": "looks",
+  "start": 12.696,
+  "end": 12.956
+ },
+ {
+  "word": "at",
+  "start": 12.976,
+  "end": 13.036
+ },
+ {
+  "word": "the",
+  "start": 13.056,
+  "end": 13.156
+ },
+ {
+  "word": "soup.",
+  "start": 13.176,
+  "end": 13.434
+ },
+ {
+  "word": "He",
+  "start": 13.576,
+  "end": 13.716
+ },
+ {
+  "word": "sits",
+  "start": 13.736,
+  "end": 14.076
+ },
+ {
+  "word": "down.",
+  "start": 14.096,
+  "end": 14.332
+ },
+ {
+  "word": "She",
+  "start": 14.576,
+  "end": 14.626
+ },
+ {
+  "word": "cuts",
+  "start": 14.616,
+  "end": 14.916
+ },
+ {
+  "word": "his",
+  "start": 14.936,
+  "end": 15.116
+ },
+ {
+  "word": "hair.",
+  "start": 15.136,
+  "end": 15.357
+ },
+ {
+  "word": "She",
+  "start": 15.616,
+  "end": 15.666
+ },
+ {
+  "word": "knits",
+  "start": 15.656,
+  "end": 15.956
+ },
+ {
+  "word": "him",
+  "start": 15.976,
+  "end": 16.076
+ },
+ {
+  "word": "a",
+  "start": 16.096,
+  "end": 16.196
+ },
+ {
+  "word": "sweater.",
+  "start": 16.216,
+  "end": 16.577
+ },
+ {
+  "word": "It",
+  "start": 16.876,
+  "end": 16.926
+ },
+ {
+  "word": "takes",
+  "start": 16.896,
+  "end": 17.236
+ },
+ {
+  "word": "eleven",
+  "start": 17.256,
+  "end": 17.796
+ },
+ {
+  "word": "sheep.",
+  "start": 17.816,
+  "end": 18.059
+ },
+ {
+  "word": "And",
+  "start": 18.131,
+  "end": 18.331
+ },
+ {
+  "word": "he",
+  "start": 18.401,
+  "end": 18.551
+ },
+ {
+  "word": "washes",
+  "start": 18.571,
+  "end": 18.991
+ },
+ {
+  "word": "the",
+  "start": 19.011,
+  "end": 19.151
+ },
+ {
+  "word": "dishes.",
+  "start": 19.171,
+  "end": 19.588
+ },
+ {
+  "word": "Then",
+  "start": 19.811,
+  "end": 19.911
+ },
+ {
+  "word": "the",
+  "start": 19.931,
+  "end": 20.14
+ },
+ {
+  "word": "hunters",
+  "start": 20.16,
+  "end": 20.551
+ },
+ {
+  "word": "knock.",
+  "start": 20.571,
+  "end": 20.787
+ },
+ {
+  "word": "We're",
+  "start": 21.081,
+  "end": 21.131
+ },
+ {
+  "word": "looking",
+  "start": 21.131,
+  "end": 21.391
+ },
+ {
+  "word": "for",
+  "start": 21.411,
+  "end": 21.551
+ },
+ {
+  "word": "a",
+  "start": 21.571,
+  "end": 21.671
+ },
+ {
+  "word": "monster.",
+  "start": 21.691,
+  "end": 22.18
+ },
+ {
+  "word": "Huge,",
+  "start": 22.461,
+  "end": 22.969
+ },
+ {
+  "word": "white,",
+  "start": 23.051,
+  "end": 23.4
+ },
+ {
+  "word": "very",
+  "start": 23.611,
+  "end": 23.991
+ },
+ {
+  "word": "ugly.",
+  "start": 24.011,
+  "end": 24.384
+ },
+ {
+  "word": "She",
+  "start": 24.651,
+  "end": 24.701
+ },
+ {
+  "word": "looks",
+  "start": 24.691,
+  "end": 24.871
+ },
+ {
+  "word": "at",
+  "start": 24.891,
+  "end": 25.031
+ },
+ {
+  "word": "her",
+  "start": 25.051,
+  "end": 25.151
+ },
+ {
+  "word": "nephew.",
+  "start": 25.171,
+  "end": 25.521
+ },
+ {
+  "word": "He",
+  "start": 25.611,
+  "end": 25.751
+ },
+ {
+  "word": "looks",
+  "start": 25.771,
+  "end": 25.991
+ },
+ {
+  "word": "at",
+  "start": 26.011,
+  "end": 26.151
+ },
+ {
+  "word": "his",
+  "start": 26.171,
+  "end": 26.311
+ },
+ {
+  "word": "soup.",
+  "start": 26.331,
+  "end": 26.535
+ },
+ {
+  "word": "No,",
+  "start": 26.796,
+  "end": 27.146
+ },
+ {
+  "word": "she",
+  "start": 27.166,
+  "end": 27.426
+ },
+ {
+  "word": "says.",
+  "start": 27.446,
+  "end": 27.898
+ },
+ {
+  "word": "Here",
+  "start": 28.066,
+  "end": 28.116
+ },
+ {
+  "word": "it's",
+  "start": 28.126,
+  "end": 28.346
+ },
+ {
+  "word": "only",
+  "start": 28.366,
+  "end": 28.586
+ },
+ {
+  "word": "me",
+  "start": 28.606,
+  "end": 28.754
+ },
+ {
+  "word": "and",
+  "start": 28.774,
+  "end": 28.966
+ },
+ {
+  "word": "Kevin.",
+  "start": 28.986,
+  "end": 29.229
+ },
+ {
+  "word": "But",
+  "start": 29.496,
+  "end": 29.546
+ },
+ {
+  "word": "on",
+  "start": 29.526,
+  "end": 29.706
+ },
+ {
+  "word": "Sunday,",
+  "start": 29.726,
+  "end": 30.265
+ },
+ {
+  "word": "somebody",
+  "start": 30.436,
+  "end": 30.706
+ },
+ {
+  "word": "else",
+  "start": 30.726,
+  "end": 30.986
+ },
+ {
+  "word": "knocks.",
+  "start": 31.006,
+  "end": 31.401
+ },
+ {
+  "word": "A",
+  "start": 31.606,
+  "end": 31.666
+ },
+ {
+  "word": "little",
+  "start": 31.686,
+  "end": 31.986
+ },
+ {
+  "word": "man,",
+  "start": 32.006,
+  "end": 32.256
+ },
+ {
+  "word": "with",
+  "start": 32.486,
+  "end": 32.546
+ },
+ {
+  "word": "flowers.",
+  "start": 32.566,
+  "end": 33.169
+ },
+ {
+  "word": "Hello",
+  "start": 33.366,
+  "end": 33.546
+ },
+ {
+  "word": "auntie,",
+  "start": 33.566,
+  "end": 34.126
+ },
+ {
+  "word": "it's",
+  "start": 34.206,
+  "end": 34.426
+ },
+ {
+  "word": "me!",
+  "start": 34.446,
+  "end": 34.729
+ },
+ {
+  "word": "Kevin!",
+  "start": 34.954,
+  "end": 35.302
+ },
+ {
+  "word": "Silence.",
+  "start": 35.535,
+  "end": 36.154
+ },
+ {
+  "word": "The",
+  "start": 36.345,
+  "end": 36.395
+ },
+ {
+  "word": "yeti",
+  "start": 36.411,
+  "end": 36.675
+ },
+ {
+  "word": "puts",
+  "start": 36.695,
+  "end": 36.955
+ },
+ {
+  "word": "down",
+  "start": 36.975,
+  "end": 37.155
+ },
+ {
+  "word": "the",
+  "start": 37.175,
+  "end": 37.235
+ },
+ {
+  "word": "spoon.",
+  "start": 37.255,
+  "end": 37.546
+ },
+ {
+  "word": "The",
+  "start": 37.845,
+  "end": 37.895
+ },
+ {
+  "word": "old",
+  "start": 37.855,
+  "end": 38.075
+ },
+ {
+  "word": "lady",
+  "start": 38.095,
+  "end": 38.355
+ },
+ {
+  "word": "looks",
+  "start": 38.375,
+  "end": 38.595
+ },
+ {
+  "word": "at",
+  "start": 38.615,
+  "end": 38.755
+ },
+ {
+  "word": "one.",
+  "start": 38.775,
+  "end": 38.984
+ },
+ {
+  "word": "She",
+  "start": 39.055,
+  "end": 39.235
+ },
+ {
+  "word": "looks",
+  "start": 39.255,
+  "end": 39.475
+ },
+ {
+  "word": "at",
+  "start": 39.495,
+  "end": 39.635
+ },
+ {
+  "word": "the",
+  "start": 39.655,
+  "end": 39.755
+ },
+ {
+  "word": "other.",
+  "start": 39.775,
+  "end": 39.989
+ },
+ {
+  "word": "She",
+  "start": 40.205,
+  "end": 40.275
+ },
+ {
+  "word": "reaches",
+  "start": 40.295,
+  "end": 40.715
+ },
+ {
+  "word": "into",
+  "start": 40.735,
+  "end": 40.915
+ },
+ {
+  "word": "her",
+  "start": 40.935,
+  "end": 41.075
+ },
+ {
+  "word": "pocket,",
+  "start": 41.095,
+  "end": 41.442
+ },
+ {
+  "word": "takes",
+  "start": 41.685,
+  "end": 41.795
+ },
+ {
+  "word": "out",
+  "start": 41.815,
+  "end": 41.955
+ },
+ {
+  "word": "her",
+  "start": 41.975,
+  "end": 42.075
+ },
+ {
+  "word": "glasses,",
+  "start": 42.095,
+  "end": 42.555
+ },
+ {
+  "word": "and",
+  "start": 42.575,
+  "end": 42.625
+ },
+ {
+  "word": "puts",
+  "start": 42.775,
+  "end": 43.075
+ },
+ {
+  "word": "them",
+  "start": 43.095,
+  "end": 43.235
+ },
+ {
+  "word": "on.",
+  "start": 43.255,
+  "end": 43.398
+ },
+ {
+  "word": "Then",
+  "start": 43.675,
+  "end": 43.725
+ },
+ {
+  "word": "she",
+  "start": 43.695,
+  "end": 43.915
+ },
+ {
+  "word": "says",
+  "start": 43.935,
+  "end": 44.155
+ },
+ {
+  "word": "to",
+  "start": 44.175,
+  "end": 44.275
+ },
+ {
+  "word": "the",
+  "start": 44.295,
+  "end": 44.475
+ },
+ {
+  "word": "little",
+  "start": 44.495,
+  "end": 44.715
+ },
+ {
+  "word": "man.",
+  "start": 44.735,
+  "end": 44.971
+ },
+ {
+  "word": "Sorry.",
+  "start": 45.188,
+  "end": 45.737
+ },
+ {
+  "word": "Wrong",
+  "start": 45.948,
+  "end": 46.198
+ },
+ {
+  "word": "house.",
+  "start": 46.218,
+  "end": 46.615
+ }
+]

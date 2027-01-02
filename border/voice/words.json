@@ -1,1 +1,852 @@
-[{"word": "Every", "start": 0.02, "end": 0.528}, {"word": "night,", "start": 0.548, "end": 0.742}, {"word": "this", "start": 0.882, "end": 1.064}, {"word": "farmer", "start": 1.084, "end": 1.438}, {"word": "steals", "start": 1.458, "end": 1.651}, {"word": "one", "start": 1.671, "end": 1.848}, {"word": "step", "start": 1.868, "end": 2.05}, {"word": "of", "start": 2.07, "end": 2.242}, {"word": "the", "start": 2.262, "end": 2.438}, {"word": "country", "start": 2.458, "end": 2.818}, {"word": "next", "start": 2.838, "end": 3.02}, {"word": "door.", "start": 3.04, "end": 3.228}, {"word": "He", "start": 3.528, "end": 3.699}, {"word": "pulls", "start": 3.719, "end": 3.907}, {"word": "out", "start": 3.927, "end": 4.104}, {"word": "the", "start": 4.124, "end": 4.301}, {"word": "border", "start": 4.321, "end": 4.675}, {"word": "post,", "start": 4.695, "end": 4.883}, {"word": "takes", "start": 5.023, "end": 5.371}, {"word": "one", "start": 5.391, "end": 5.567}, {"word": "step,", "start": 5.587, "end": 5.775}, {"word": "and", "start": 5.915, "end": 6.092}, {"word": "plants", "start": 6.112, "end": 6.306}, {"word": "it", "start": 6.326, "end": 6.497}, {"word": "again.", "start": 6.517, "end": 6.871}, {"word": "If", "start": 7.171, "end": 7.342}, {"word": "the", "start": 7.362, "end": 7.539}, {"word": "guard", "start": 7.559, "end": 7.747}, {"word": "wakes", "start": 7.767, "end": 8.115}, {"word": "up,", "start": 8.135, "end": 8.311}, {"word": "it's", "start": 8.451, "end": 8.634}, {"word": "war.", "start": 8.654, "end": 8.836}, {"word": "Week", "start": 9.136, "end": 9.319}, {"word": "one,", "start": 9.339, "end": 9.521}, {"word": "he", "start": 9.661, "end": 9.832}, {"word": "gets", "start": 9.852, "end": 10.035}, {"word": "an", "start": 10.055, "end": 10.226}, {"word": "apple", "start": 10.246, "end": 10.434}, {"word": "tree.", "start": 10.454, "end": 10.642}, {"word": "Week", "start": 10.942, "end": 11.124}, {"word": "two,", "start": 11.144, "end": 11.327}, {"word": "he", "start": 11.467, "end": 11.638}, {"word": "gets", "start": 11.658, "end": 11.84}, {"word": "somebody's", "start": 11.86, "end": 12.556}, {"word": "cow.", "start": 12.576, "end": 12.759}, {"word": "The", "start": 13.059, "end": 13.236}, {"word": "cow", "start": 13.256, "end": 13.432}, {"word": "doesn't", "start": 13.452, "end": 13.652}, {"word": "even", "start": 13.672, "end": 14.014}, {"word": "move.", "start": 14.034, "end": 14.222}, {"word": "But", "start": 14.522, "end": 14.699}, {"word": "the", "start": 14.719, "end": 14.896}, {"word": "guard", "start": 14.916, "end": 15.104}, {"word": "counts", "start": 15.124, "end": 15.317}, {"word": "his", "start": 15.337, "end": 15.514}, {"word": "steps.", "start": 15.534, "end": 15.728}, {"word": "Every", "start": 16.028, "end": 16.536}, {"word": "morning,", "start": 16.556, "end": 16.92}, {"word": "one", "start": 17.06, "end": 17.237}, {"word": "hundred", "start": 17.257, "end": 17.616}, {"word": "steps,", "start": 17.636, "end": 17.83}, {"word": "from", "start": 17.97, "end": 18.152}, {"word": "his", "start": 18.172, "end": 18.349}, {"word": "hut", "start": 18.369, "end": 18.546}, {"word": "to", "start": 18.566, "end": 18.737}, {"word": "the", "start": 18.757, "end": 18.934}, {"word": "border.", "start": 18.954, "end": 19.313}, {"word": "So", "start": 19.613, "end": 19.784}, {"word": "the", "start": 19.804, "end": 19.981}, {"word": "farmer", "start": 20.001, "end": 20.355}, {"word": "moves", "start": 20.375, "end": 20.723}, {"word": "the", "start": 20.743, "end": 20.92}, {"word": "hut,", "start": 20.94, "end": 21.122}, {"word": "too.", "start": 21.262, "end": 21.444}, {"word": "One", "start": 21.744, "end": 21.921}, {"word": "hundred", "start": 21.941, "end": 22.301}, {"word": "steps.", "start": 22.321, "end": 22.514}, {"word": "Same", "start": 22.814, "end": 22.997}, {"word": "as", "start": 23.017, "end": 23.188}, {"word": "yesterday.", "start": 23.208, "end": 23.744}, {"word": "It's", "start": 24.044, "end": 24.226}, {"word": "called", "start": 24.246, "end": 24.6}, {"word": "shifting", "start": 24.62, "end": 24.985}, {"word": "baselines.", "start": 25.005, "end": 25.701}, {"word": "Nobody", "start": 26.001, "end": 26.514}, {"word": "measures", "start": 26.534, "end": 27.059}, {"word": "from", "start": 27.079, "end": 27.261}, {"word": "the", "start": 27.281, "end": 27.458}, {"word": "beginning.", "start": 27.478, "end": 28.014}, {"word": "They", "start": 28.314, "end": 28.497}, {"word": "measure", "start": 28.517, "end": 28.876}, {"word": "from", "start": 28.896, "end": 29.078}, {"word": "yesterday.", "start": 29.098, "end": 29.634}, {"word": "Night", "start": 29.934, "end": 30.122}, {"word": "ninety.", "start": 30.142, "end": 30.662}, {"word": "The", "start": 30.962, "end": 31.138}, {"word": "farmer", "start": 31.158, "end": 31.512}, {"word": "reaches", "start": 31.532, "end": 31.891}, {"word": "the", "start": 31.911, "end": 32.088}, {"word": "palace.", "start": 32.108, "end": 32.467}, {"word": "He", "start": 32.767, "end": 32.938}, {"word": "tiptoes", "start": 32.958, "end": 33.318}, {"word": "past", "start": 33.338, "end": 33.52}, {"word": "the", "start": 33.54, "end": 33.717}, {"word": "king's", "start": 33.737, "end": 33.93}, {"word": "bed,", "start": 33.95, "end": 34.133}, {"word": "and", "start": 34.273, "end": 34.45}, {"word": "plants", "start": 34.47, "end": 34.663}, {"word": "the", "start": 34.683, "end": 34.86}, {"word": "post", "start": 34.88, "end": 35.062}, {"word": "on", "start": 35.082, "end": 35.254}, {"word": "the", "start": 35.274, "end": 35.45}, {"word": "other", "start": 35.47, "end": 35.818}, {"word": "side.", "start": 35.838, "end": 36.026}, {"word": "In", "start": 36.326, "end": 36.498}, {"word": "the", "start": 36.518, "end": 36.694}, {"word": "morning,", "start": 36.714, "end": 37.079}, {"word": "the", "start": 37.219, "end": 37.396}, {"word": "king", "start": 37.416, "end": 37.598}, {"word": "opens", "start": 37.618, "end": 37.966}, {"word": "his", "start": 37.986, "end": 38.163}, {"word": "eyes.", "start": 38.183, "end": 38.371}, {"word": "And", "start": 38.671, "end": 38.848}, {"word": "a", "start": 38.868, "end": 39.034}, {"word": "man", "start": 39.054, "end": 39.231}, {"word": "in", "start": 39.251, "end": 39.422}, {"word": "a", "start": 39.442, "end": 39.607}, {"word": "straw", "start": 39.627, "end": 39.815}, {"word": "hat", "start": 39.835, "end": 40.012}, {"word": "is", "start": 40.032, "end": 40.203}, {"word": "asking", "start": 40.223, "end": 40.577}, {"word": "for", "start": 40.597, "end": 40.774}, {"word": "his", "start": 40.794, "end": 40.971}, {"word": "passport.", "start": 40.991, "end": 41.361}, {"word": "The", "start": 41.661, "end": 41.838}, {"word": "king", "start": 41.858, "end": 42.04}, {"word": "has", "start": 42.06, "end": 42.237}, {"word": "no", "start": 42.257, "end": 42.428}, {"word": "passport.", "start": 42.448, "end": 42.819}, {"word": "So", "start": 43.119, "end": 43.29}, {"word": "they", "start": 43.31, "end": 43.492}, {"word": "throw", "start": 43.512, "end": 43.7}, {"word": "him", "start": 43.72, "end": 43.897}, {"word": "out", "start": 43.917, "end": 44.094}, {"word": "of", "start": 44.114, "end": 44.285}, {"word": "his", "start": 44.305, "end": 44.482}, {"word": "own", "start": 44.502, "end": 44.679}, {"word": "bedroom.", "start": 44.699, "end": 45.063}, {"word": "Now", "start": 45.363, "end": 45.54}, {"word": "the", "start": 45.56, "end": 45.737}, {"word": "farmer", "start": 45.757, "end": 46.111}, {"word": "has", "start": 46.131, "end": 46.307}, {"word": "a", "start": 46.327, "end": 46.493}, {"word": "palace.", "start": 46.513, "end": 46.872}, {"word": "And", "start": 47.172, "end": 47.349}, {"word": "a", "start": 47.369, "end": 47.535}, {"word": "crown.", "start": 47.555, "end": 47.748}, {"word": "And", "start": 48.048, "end": 48.225}, {"word": "a", "start": 48.245, "end": 48.411}, {"word": "guard.", "start": 48.431, "end": 48.624}, {"word": "And", "start": 48.924, "end": 49.101}, {"word": "every", "start": 49.121, "end": 49.629}, {"word": "night,", "start": 49.649, "end": 49.843}, {"word": "somebody", "start": 49.983, "end": 50.668}, {"word": "moves", "start": 50.688, "end": 51.036}, {"word": "the", "start": 51.056, "end": 51.232}, {"word": "post.", "start": 51.252, "end": 51.44}, {"word": "One", "start": 51.74, "end": 51.917}, {"word": "step", "start": 51.937, "end": 52.12}, {"word": "closer.", "start": 52.14, "end": 52.499}]
+[
+ {
+  "word": "Every",
+  "start": 0.02,
+  "end": 0.22
+ },
+ {
+  "word": "night,",
+  "start": 0.24,
+  "end": 0.557
+ },
+ {
+  "word": "this",
+  "start": 0.73,
+  "end": 0.82
+ },
+ {
+  "word": "farmer",
+  "start": 0.84,
+  "end": 1.18
+ },
+ {
+  "word": "steals",
+  "start": 1.2,
+  "end": 1.62
+ },
+ {
+  "word": "one",
+  "start": 1.64,
+  "end": 1.9
+ },
+ {
+  "word": "step",
+  "start": 1.92,
+  "end": 2.18
+ },
+ {
+  "word": "of",
+  "start": 2.2,
+  "end": 2.26
+ },
+ {
+  "word": "the",
+  "start": 2.28,
+  "end": 2.38
+ },
+ {
+  "word": "country",
+  "start": 2.4,
+  "end": 2.7
+ },
+ {
+  "word": "next",
+  "start": 2.72,
+  "end": 2.98
+ },
+ {
+  "word": "door.",
+  "start": 3.0,
+  "end": 3.165
+ },
+ {
+  "word": "He",
+  "start": 3.28,
+  "end": 3.42
+ },
+ {
+  "word": "pulls",
+  "start": 3.44,
+  "end": 3.7
+ },
+ {
+  "word": "out",
+  "start": 3.72,
+  "end": 3.82
+ },
+ {
+  "word": "the",
+  "start": 3.84,
+  "end": 3.94
+ },
+ {
+  "word": "border",
+  "start": 3.96,
+  "end": 4.297
+ },
+ {
+  "word": "post,",
+  "start": 4.32,
+  "end": 4.569
+ },
+ {
+  "word": "takes",
+  "start": 4.86,
+  "end": 5.06
+ },
+ {
+  "word": "one",
+  "start": 5.08,
+  "end": 5.3
+ },
+ {
+  "word": "step,",
+  "start": 5.32,
+  "end": 5.64
+ },
+ {
+  "word": "and",
+  "start": 5.82,
+  "end": 5.87
+ },
+ {
+  "word": "plants",
+  "start": 5.84,
+  "end": 6.18
+ },
+ {
+  "word": "it",
+  "start": 6.2,
+  "end": 6.34
+ },
+ {
+  "word": "again.",
+  "start": 6.36,
+  "end": 6.518
+ },
+ {
+  "word": "If",
+  "start": 6.75,
+  "end": 6.8
+ },
+ {
+  "word": "the",
+  "start": 6.76,
+  "end": 6.86
+ },
+ {
+  "word": "guard",
+  "start": 6.88,
+  "end": 7.18
+ },
+ {
+  "word": "wakes",
+  "start": 7.2,
+  "end": 7.5
+ },
+ {
+  "word": "up,",
+  "start": 7.52,
+  "end": 7.639
+ },
+ {
+  "word": "it's",
+  "start": 7.93,
+  "end": 8.18
+ },
+ {
+  "word": "war.",
+  "start": 8.2,
+  "end": 8.501
+ },
+ {
+  "word": "Week",
+  "start": 8.72,
+  "end": 8.9
+ },
+ {
+  "word": "one,",
+  "start": 8.92,
+  "end": 9.22
+ },
+ {
+  "word": "he",
+  "start": 9.24,
+  "end": 9.29
+ },
+ {
+  "word": "gets",
+  "start": 9.4,
+  "end": 9.62
+ },
+ {
+  "word": "an",
+  "start": 9.64,
+  "end": 9.78
+ },
+ {
+  "word": "apple",
+  "start": 9.8,
+  "end": 10.1
+ },
+ {
+  "word": "tree.",
+  "start": 10.12,
+  "end": 10.278
+ },
+ {
+  "word": "Week",
+  "start": 10.562,
+  "end": 10.692
+ },
+ {
+  "word": "two,",
+  "start": 10.712,
+  "end": 11.132
+ },
+ {
+  "word": "he",
+  "start": 11.152,
+  "end": 11.202
+ },
+ {
+  "word": "gets",
+  "start": 11.312,
+  "end": 11.572
+ },
+ {
+  "word": "somebody's",
+  "start": 11.592,
+  "end": 12.092
+ },
+ {
+  "word": "cow.",
+  "start": 12.112,
+  "end": 12.375
+ },
+ {
+  "word": "The",
+  "start": 12.652,
+  "end": 12.702
+ },
+ {
+  "word": "cow",
+  "start": 12.672,
+  "end": 12.972
+ },
+ {
+  "word": "doesn't",
+  "start": 12.992,
+  "end": 13.292
+ },
+ {
+  "word": "even",
+  "start": 13.312,
+  "end": 13.612
+ },
+ {
+  "word": "move.",
+  "start": 13.632,
+  "end": 13.922
+ },
+ {
+  "word": "But",
+  "start": 14.032,
+  "end": 14.172
+ },
+ {
+  "word": "the",
+  "start": 14.192,
+  "end": 14.332
+ },
+ {
+  "word": "guard",
+  "start": 14.352,
+  "end": 14.692
+ },
+ {
+  "word": "counts",
+  "start": 14.712,
+  "end": 15.012
+ },
+ {
+  "word": "his",
+  "start": 15.032,
+  "end": 15.172
+ },
+ {
+  "word": "steps.",
+  "start": 15.192,
+  "end": 15.602
+ },
+ {
+  "word": "Every",
+  "start": 15.812,
+  "end": 16.052
+ },
+ {
+  "word": "morning,",
+  "start": 16.072,
+  "end": 16.497
+ },
+ {
+  "word": "one",
+  "start": 16.602,
+  "end": 16.732
+ },
+ {
+  "word": "hundred",
+  "start": 16.752,
+  "end": 17.132
+ },
+ {
+  "word": "steps,",
+  "start": 17.152,
+  "end": 17.348
+ },
+ {
+  "word": "from",
+  "start": 17.408,
+  "end": 17.498
+ },
+ {
+  "word": "his",
+  "start": 17.728,
+  "end": 17.908
+ },
+ {
+  "word": "hut",
+  "start": 17.928,
+  "end": 18.173
+ },
+ {
+  "word": "to",
+  "start": 18.408,
+  "end": 18.458
+ },
+ {
+  "word": "the",
+  "start": 18.408,
+  "end": 18.508
+ },
+ {
+  "word": "border.",
+  "start": 18.528,
+  "end": 18.828
+ },
+ {
+  "word": "So",
+  "start": 19.148,
+  "end": 19.198
+ },
+ {
+  "word": "the",
+  "start": 19.168,
+  "end": 19.268
+ },
+ {
+  "word": "farmer",
+  "start": 19.288,
+  "end": 19.668
+ },
+ {
+  "word": "moves",
+  "start": 19.688,
+  "end": 19.948
+ },
+ {
+  "word": "the",
+  "start": 19.968,
+  "end": 20.108
+ },
+ {
+  "word": "hut,",
+  "start": 20.128,
+  "end": 20.352
+ },
+ {
+  "word": "too.",
+  "start": 20.432,
+  "end": 20.662
+ },
+ {
+  "word": "One",
+  "start": 20.948,
+  "end": 21.068
+ },
+ {
+  "word": "hundred",
+  "start": 21.088,
+  "end": 21.388
+ },
+ {
+  "word": "steps.",
+  "start": 21.408,
+  "end": 21.838
+ },
+ {
+  "word": "Same",
+  "start": 22.118,
+  "end": 22.188
+ },
+ {
+  "word": "as",
+  "start": 22.208,
+  "end": 22.388
+ },
+ {
+  "word": "yesterday.",
+  "start": 22.408,
+  "end": 22.848
+ },
+ {
+  "word": "It's",
+  "start": 23.108,
+  "end": 23.188
+ },
+ {
+  "word": "called",
+  "start": 23.208,
+  "end": 23.468
+ },
+ {
+  "word": "shifting",
+  "start": 23.488,
+  "end": 24.068
+ },
+ {
+  "word": "baselines.",
+  "start": 24.088,
+  "end": 24.748
+ },
+ {
+  "word": "Nobody",
+  "start": 24.938,
+  "end": 25.268
+ },
+ {
+  "word": "measures",
+  "start": 25.288,
+  "end": 25.708
+ },
+ {
+  "word": "from",
+  "start": 25.728,
+  "end": 25.828
+ },
+ {
+  "word": "the",
+  "start": 25.848,
+  "end": 25.948
+ },
+ {
+  "word": "beginning.",
+  "start": 25.968,
+  "end": 26.344
+ },
+ {
+  "word": "They",
+  "start": 26.658,
+  "end": 26.708
+ },
+ {
+  "word": "measure",
+  "start": 26.688,
+  "end": 27.148
+ },
+ {
+  "word": "from",
+  "start": 27.168,
+  "end": 27.348
+ },
+ {
+  "word": "yesterday.",
+  "start": 27.368,
+  "end": 27.665
+ },
+ {
+  "word": "Night",
+  "start": 27.685,
+  "end": 27.852
+ },
+ {
+  "word": "ninety.",
+  "start": 28.14,
+  "end": 28.791
+ },
+ {
+  "word": "The",
+  "start": 29.11,
+  "end": 29.16
+ },
+ {
+  "word": "farmer",
+  "start": 29.15,
+  "end": 29.57
+ },
+ {
+  "word": "reaches",
+  "start": 29.59,
+  "end": 30.01
+ },
+ {
+  "word": "the",
+  "start": 30.03,
+  "end": 30.17
+ },
+ {
+  "word": "palace.",
+  "start": 30.19,
+  "end": 30.65
+ },
+ {
+  "word": "He",
+  "start": 30.67,
+  "end": 30.72
+ },
+ {
+  "word": "tiptoes",
+  "start": 30.87,
+  "end": 31.53
+ },
+ {
+  "word": "past",
+  "start": 31.55,
+  "end": 31.77
+ },
+ {
+  "word": "the",
+  "start": 31.79,
+  "end": 31.93
+ },
+ {
+  "word": "king's",
+  "start": 31.95,
+  "end": 32.21
+ },
+ {
+  "word": "bed,",
+  "start": 32.23,
+  "end": 32.499
+ },
+ {
+  "word": "and",
+  "start": 32.71,
+  "end": 32.76
+ },
+ {
+  "word": "plants",
+  "start": 32.75,
+  "end": 33.09
+ },
+ {
+  "word": "the",
+  "start": 33.11,
+  "end": 33.21
+ },
+ {
+  "word": "post",
+  "start": 33.23,
+  "end": 33.53
+ },
+ {
+  "word": "on",
+  "start": 33.55,
+  "end": 33.65
+ },
+ {
+  "word": "the",
+  "start": 33.67,
+  "end": 33.77
+ },
+ {
+  "word": "other",
+  "start": 33.79,
+  "end": 34.05
+ },
+ {
+  "word": "side.",
+  "start": 34.07,
+  "end": 34.352
+ },
+ {
+  "word": "In",
+  "start": 34.61,
+  "end": 34.66
+ },
+ {
+  "word": "the",
+  "start": 34.63,
+  "end": 34.77
+ },
+ {
+  "word": "morning,",
+  "start": 34.79,
+  "end": 35.237
+ },
+ {
+  "word": "the",
+  "start": 35.43,
+  "end": 35.48
+ },
+ {
+  "word": "king",
+  "start": 35.47,
+  "end": 35.73
+ },
+ {
+  "word": "opens",
+  "start": 35.75,
+  "end": 36.09
+ },
+ {
+  "word": "his",
+  "start": 36.11,
+  "end": 36.37
+ },
+ {
+  "word": "eyes.",
+  "start": 36.39,
+  "end": 36.528
+ },
+ {
+  "word": "And",
+  "start": 36.548,
+  "end": 36.63
+ },
+ {
+  "word": "a",
+  "start": 36.788,
+  "end": 36.928
+ },
+ {
+  "word": "man",
+  "start": 36.948,
+  "end": 37.208
+ },
+ {
+  "word": "in",
+  "start": 37.228,
+  "end": 37.368
+ },
+ {
+  "word": "a",
+  "start": 37.388,
+  "end": 37.613
+ },
+ {
+  "word": "straw",
+  "start": 37.688,
+  "end": 37.848
+ },
+ {
+  "word": "hat",
+  "start": 37.868,
+  "end": 38.128
+ },
+ {
+  "word": "is",
+  "start": 38.148,
+  "end": 38.328
+ },
+ {
+  "word": "asking",
+  "start": 38.348,
+  "end": 38.688
+ },
+ {
+  "word": "for",
+  "start": 38.708,
+  "end": 38.848
+ },
+ {
+  "word": "his",
+  "start": 38.868,
+  "end": 39.045
+ },
+ {
+  "word": "passport.",
+  "start": 39.068,
+  "end": 39.491
+ },
+ {
+  "word": "The",
+  "start": 39.778,
+  "end": 39.828
+ },
+ {
+  "word": "king",
+  "start": 39.828,
+  "end": 40.128
+ },
+ {
+  "word": "has",
+  "start": 40.148,
+  "end": 40.368
+ },
+ {
+  "word": "no",
+  "start": 40.388,
+  "end": 40.643
+ },
+ {
+  "word": "passport.",
+  "start": 40.668,
+  "end": 41.114
+ },
+ {
+  "word": "So",
+  "start": 41.388,
+  "end": 41.438
+ },
+ {
+  "word": "they",
+  "start": 41.428,
+  "end": 41.608
+ },
+ {
+  "word": "throw",
+  "start": 41.628,
+  "end": 41.888
+ },
+ {
+  "word": "him",
+  "start": 41.908,
+  "end": 42.008
+ },
+ {
+  "word": "out",
+  "start": 42.028,
+  "end": 42.128
+ },
+ {
+  "word": "of",
+  "start": 42.148,
+  "end": 42.248
+ },
+ {
+  "word": "his",
+  "start": 42.268,
+  "end": 42.368
+ },
+ {
+  "word": "own",
+  "start": 42.388,
+  "end": 42.528
+ },
+ {
+  "word": "bedroom.",
+  "start": 42.548,
+  "end": 42.924
+ },
+ {
+  "word": "Now",
+  "start": 43.158,
+  "end": 43.248
+ },
+ {
+  "word": "the",
+  "start": 43.268,
+  "end": 43.408
+ },
+ {
+  "word": "farmer",
+  "start": 43.428,
+  "end": 43.808
+ },
+ {
+  "word": "has",
+  "start": 43.828,
+  "end": 44.008
+ },
+ {
+  "word": "a",
+  "start": 44.028,
+  "end": 44.132
+ },
+ {
+  "word": "palace.",
+  "start": 44.188,
+  "end": 44.644
+ },
+ {
+  "word": "And",
+  "start": 44.872,
+  "end": 44.922
+ },
+ {
+  "word": "a",
+  "start": 44.942,
+  "end": 45.082
+ },
+ {
+  "word": "crown.",
+  "start": 45.102,
+  "end": 45.59
+ },
+ {
+  "word": "And",
+  "start": 45.782,
+  "end": 45.842
+ },
+ {
+  "word": "a",
+  "start": 45.862,
+  "end": 46.002
+ },
+ {
+  "word": "guard.",
+  "start": 46.022,
+  "end": 46.3
+ },
+ {
+  "word": "And",
+  "start": 46.552,
+  "end": 46.642
+ },
+ {
+  "word": "every",
+  "start": 46.662,
+  "end": 47.002
+ },
+ {
+  "word": "night,",
+  "start": 47.022,
+  "end": 47.298
+ },
+ {
+  "word": "somebody",
+  "start": 47.512,
+  "end": 47.882
+ },
+ {
+  "word": "moves",
+  "start": 47.902,
+  "end": 48.162
+ },
+ {
+  "word": "the",
+  "start": 48.182,
+  "end": 48.318
+ },
+ {
+  "word": "post.",
+  "start": 48.342,
+  "end": 48.472
+ },
+ {
+  "word": "One",
+  "start": 48.922,
+  "end": 49.042
+ },
+ {
+  "word": "step",
+  "start": 49.062,
+  "end": 49.402
+ },
+ {
+  "word": "closer.",
+  "start": 49.462,
+  "end": 49.798
+ }
+]

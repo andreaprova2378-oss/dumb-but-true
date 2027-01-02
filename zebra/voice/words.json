@@ -1,1 +1,842 @@
-[{"word": "This", "start": 0.02, "end": 0.202}, {"word": "man", "start": 0.222, "end": 0.399}, {"word": "is", "start": 0.419, "end": 0.59}, {"word": "painting", "start": 0.61, "end": 0.975}, {"word": "stripes", "start": 0.995, "end": 1.354}, {"word": "on", "start": 1.374, "end": 1.546}, {"word": "his", "start": 1.566, "end": 1.742}, {"word": "donkey.", "start": 1.762, "end": 2.122}, {"word": "Because", "start": 2.422, "end": 2.781}, {"word": "tomorrow,", "start": 2.801, "end": 3.331}, {"word": "he", "start": 3.471, "end": 3.642}, {"word": "has", "start": 3.662, "end": 3.839}, {"word": "to", "start": 3.859, "end": 4.031}, {"word": "cross", "start": 4.051, "end": 4.239}, {"word": "the", "start": 4.259, "end": 4.435}, {"word": "king's", "start": 4.455, "end": 4.649}, {"word": "bridge.", "start": 4.669, "end": 4.868}, {"word": "And", "start": 5.168, "end": 5.345}, {"word": "at", "start": 5.365, "end": 5.536}, {"word": "the", "start": 5.556, "end": 5.733}, {"word": "king's", "start": 5.753, "end": 5.947}, {"word": "bridge,", "start": 5.967, "end": 6.166}, {"word": "every", "start": 6.306, "end": 6.814}, {"word": "donkey", "start": 6.834, "end": 7.187}, {"word": "pays", "start": 7.207, "end": 7.39}, {"word": "one", "start": 7.41, "end": 7.587}, {"word": "gold", "start": 7.607, "end": 7.789}, {"word": "coin.", "start": 7.809, "end": 7.997}, {"word": "The", "start": 8.297, "end": 8.474}, {"word": "guard", "start": 8.494, "end": 8.682}, {"word": "looks", "start": 8.702, "end": 8.89}, {"word": "at", "start": 8.91, "end": 9.081}, {"word": "it.", "start": 9.101, "end": 9.278}, {"word": "That's", "start": 9.578, "end": 9.771}, {"word": "a", "start": 9.791, "end": 9.957}, {"word": "donkey.", "start": 9.977, "end": 10.336}, {"word": "No,", "start": 10.636, "end": 10.813}, {"word": "says", "start": 10.953, "end": 11.135}, {"word": "the", "start": 11.155, "end": 11.332}, {"word": "man.", "start": 11.352, "end": 11.535}, {"word": "That's", "start": 11.835, "end": 12.028}, {"word": "a", "start": 12.048, "end": 12.214}, {"word": "zebra.", "start": 12.234, "end": 12.587}, {"word": "The", "start": 12.887, "end": 13.064}, {"word": "guard", "start": 13.084, "end": 13.272}, {"word": "opens", "start": 13.292, "end": 13.64}, {"word": "the", "start": 13.66, "end": 13.837}, {"word": "big", "start": 13.857, "end": 14.034}, {"word": "book.", "start": 14.054, "end": 14.242}, {"word": "Donkeys,", "start": 14.542, "end": 14.907}, {"word": "pay.", "start": 15.047, "end": 15.229}, {"word": "Horses,", "start": 15.529, "end": 15.888}, {"word": "pay.", "start": 16.028, "end": 16.211}, {"word": "Cows,", "start": 16.511, "end": 16.699}, {"word": "pay.", "start": 16.839, "end": 17.021}, {"word": "Zebras?", "start": 17.321, "end": 17.68}, {"word": "Nothing", "start": 17.98, "end": 18.34}, {"word": "about", "start": 18.36, "end": 18.708}, {"word": "zebras.", "start": 18.728, "end": 19.087}, {"word": "So", "start": 19.387, "end": 19.558}, {"word": "the", "start": 19.578, "end": 19.755}, {"word": "zebra", "start": 19.775, "end": 20.123}, {"word": "walks", "start": 20.143, "end": 20.331}, {"word": "across,", "start": 20.351, "end": 20.71}, {"word": "for", "start": 20.85, "end": 21.027}, {"word": "free.", "start": 21.047, "end": 21.235}, {"word": "The", "start": 21.535, "end": 21.712}, {"word": "next", "start": 21.732, "end": 21.914}, {"word": "morning,", "start": 21.934, "end": 22.299}, {"word": "there", "start": 22.439, "end": 22.627}, {"word": "are", "start": 22.647, "end": 22.824}, {"word": "forty", "start": 22.844, "end": 23.192}, {"word": "zebras.", "start": 23.212, "end": 23.571}, {"word": "The", "start": 23.871, "end": 24.048}, {"word": "king", "start": 24.068, "end": 24.25}, {"word": "is", "start": 24.27, "end": 24.441}, {"word": "furious.", "start": 24.461, "end": 24.826}, {"word": "He", "start": 25.126, "end": 25.297}, {"word": "grabs", "start": 25.317, "end": 25.505}, {"word": "his", "start": 25.525, "end": 25.702}, {"word": "pen.", "start": 25.722, "end": 25.905}, {"word": "Now", "start": 26.205, "end": 26.381}, {"word": "zebras", "start": 26.401, "end": 26.755}, {"word": "pay", "start": 26.775, "end": 26.952}, {"word": "too.", "start": 26.972, "end": 27.154}, {"word": "The", "start": 27.454, "end": 27.631}, {"word": "next", "start": 27.651, "end": 27.833}, {"word": "morning,", "start": 27.853, "end": 28.218}, {"word": "forty", "start": 28.358, "end": 28.706}, {"word": "tigers.", "start": 28.726, "end": 29.085}, {"word": "Fine!", "start": 29.385, "end": 29.573}, {"word": "Tigers", "start": 29.873, "end": 30.227}, {"word": "pay!", "start": 30.247, "end": 30.429}, {"word": "The", "start": 30.729, "end": 30.906}, {"word": "next", "start": 30.926, "end": 31.109}, {"word": "morning,", "start": 31.129, "end": 31.493}, {"word": "forty", "start": 31.633, "end": 31.981}, {"word": "very", "start": 32.001, "end": 32.344}, {"word": "big", "start": 32.364, "end": 32.541}, {"word": "chickens.", "start": 32.561, "end": 32.931}, {"word": "So", "start": 33.231, "end": 33.402}, {"word": "the", "start": 33.422, "end": 33.599}, {"word": "king", "start": 33.619, "end": 33.802}, {"word": "writes", "start": 33.822, "end": 34.175}, {"word": "one", "start": 34.195, "end": 34.372}, {"word": "last", "start": 34.392, "end": 34.574}, {"word": "rule.", "start": 34.594, "end": 34.782}, {"word": "Every", "start": 35.082, "end": 35.59}, {"word": "animal", "start": 35.61, "end": 36.124}, {"word": "pays.", "start": 36.144, "end": 36.332}, {"word": "Ha!", "start": 36.632, "end": 36.809}, {"word": "No", "start": 37.109, "end": 37.28}, {"word": "more", "start": 37.3, "end": 37.482}, {"word": "tricks.", "start": 37.502, "end": 37.702}, {"word": "The", "start": 38.002, "end": 38.178}, {"word": "next", "start": 38.198, "end": 38.381}, {"word": "morning,", "start": 38.401, "end": 38.766}, {"word": "no", "start": 38.906, "end": 39.077}, {"word": "animals", "start": 39.097, "end": 39.616}, {"word": "at", "start": 39.636, "end": 39.807}, {"word": "all.", "start": 39.827, "end": 40.01}, {"word": "Just", "start": 40.31, "end": 40.492}, {"word": "forty", "start": 40.512, "end": 40.86}, {"word": "grandmas.", "start": 40.88, "end": 41.25}, {"word": "With", "start": 41.55, "end": 41.733}, {"word": "very", "start": 41.753, "end": 42.095}, {"word": "long", "start": 42.115, "end": 42.298}, {"word": "ears.", "start": 42.318, "end": 42.506}, {"word": "The", "start": 42.806, "end": 42.983}, {"word": "guard", "start": 43.003, "end": 43.191}, {"word": "looks", "start": 43.211, "end": 43.399}, {"word": "at", "start": 43.419, "end": 43.59}, {"word": "the", "start": 43.61, "end": 43.787}, {"word": "grandmas.", "start": 43.807, "end": 44.177}, {"word": "And", "start": 44.477, "end": 44.654}, {"word": "then,", "start": 44.674, "end": 44.862}, {"word": "it", "start": 45.002, "end": 45.173}, {"word": "starts", "start": 45.193, "end": 45.387}, {"word": "to", "start": 45.407, "end": 45.578}, {"word": "rain.", "start": 45.598, "end": 45.786}, {"word": "The", "start": 46.086, "end": 46.263}, {"word": "makeup", "start": 46.283, "end": 46.636}, {"word": "runs.", "start": 46.656, "end": 46.844}, {"word": "The", "start": 47.144, "end": 47.321}, {"word": "wigs", "start": 47.341, "end": 47.523}, {"word": "fall.", "start": 47.543, "end": 47.731}, {"word": "And", "start": 48.031, "end": 48.208}, {"word": "there", "start": 48.228, "end": 48.416}, {"word": "they", "start": 48.436, "end": 48.619}, {"word": "are.", "start": 48.639, "end": 48.821}, {"word": "Forty", "start": 49.121, "end": 49.469}, {"word": "donkeys.", "start": 49.489, "end": 49.854}, {"word": "The", "start": 50.154, "end": 50.331}, {"word": "guard", "start": 50.351, "end": 50.539}, {"word": "closes", "start": 50.559, "end": 50.912}, {"word": "the", "start": 50.932, "end": 51.109}, {"word": "book.", "start": 51.129, "end": 51.317}, {"word": "Good", "start": 51.617, "end": 51.8}, {"word": "morning,", "start": 51.82, "end": 52.184}, {"word": "ladies,", "start": 52.324, "end": 52.684}, {"word": "he", "start": 52.824, "end": 52.995}, {"word": "says.", "start": 53.015, "end": 53.203}, {"word": "Because", "start": 53.503, "end": 53.862}, {"word": "the", "start": 53.882, "end": 54.059}, {"word": "last", "start": 54.079, "end": 54.261}, {"word": "grandma", "start": 54.281, "end": 54.64}, {"word": "is", "start": 54.66, "end": 54.832}, {"word": "his.", "start": 54.852, "end": 55.034}]
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.14
+ },
+ {
+  "word": "man",
+  "start": 0.16,
+  "end": 0.38
+ },
+ {
+  "word": "is",
+  "start": 0.4,
+  "end": 0.54
+ },
+ {
+  "word": "painting",
+  "start": 0.56,
+  "end": 0.94
+ },
+ {
+  "word": "stripes",
+  "start": 0.96,
+  "end": 1.34
+ },
+ {
+  "word": "on",
+  "start": 1.36,
+  "end": 1.46
+ },
+ {
+  "word": "his",
+  "start": 1.48,
+  "end": 1.62
+ },
+ {
+  "word": "donkey.",
+  "start": 1.64,
+  "end": 1.949
+ },
+ {
+  "word": "Because",
+  "start": 2.19,
+  "end": 2.456
+ },
+ {
+  "word": "tomorrow,",
+  "start": 2.476,
+  "end": 2.94
+ },
+ {
+  "word": "he",
+  "start": 2.96,
+  "end": 3.01
+ },
+ {
+  "word": "has",
+  "start": 3.12,
+  "end": 3.3
+ },
+ {
+  "word": "to",
+  "start": 3.32,
+  "end": 3.42
+ },
+ {
+  "word": "cross",
+  "start": 3.44,
+  "end": 3.74
+ },
+ {
+  "word": "the",
+  "start": 3.76,
+  "end": 3.9
+ },
+ {
+  "word": "king's",
+  "start": 3.92,
+  "end": 4.22
+ },
+ {
+  "word": "bridge.",
+  "start": 4.24,
+  "end": 4.58
+ },
+ {
+  "word": "And",
+  "start": 4.6,
+  "end": 4.65
+ },
+ {
+  "word": "at",
+  "start": 4.8,
+  "end": 4.9
+ },
+ {
+  "word": "the",
+  "start": 4.92,
+  "end": 5.06
+ },
+ {
+  "word": "king's",
+  "start": 5.08,
+  "end": 5.38
+ },
+ {
+  "word": "bridge,",
+  "start": 5.4,
+  "end": 5.803
+ },
+ {
+  "word": "every",
+  "start": 5.98,
+  "end": 6.18
+ },
+ {
+  "word": "donkey",
+  "start": 6.2,
+  "end": 6.62
+ },
+ {
+  "word": "pays",
+  "start": 6.64,
+  "end": 6.98
+ },
+ {
+  "word": "one",
+  "start": 7.0,
+  "end": 7.22
+ },
+ {
+  "word": "gold",
+  "start": 7.24,
+  "end": 7.54
+ },
+ {
+  "word": "coin.",
+  "start": 7.56,
+  "end": 7.818
+ },
+ {
+  "word": "The",
+  "start": 7.92,
+  "end": 8.02
+ },
+ {
+  "word": "guard",
+  "start": 8.04,
+  "end": 8.34
+ },
+ {
+  "word": "looks",
+  "start": 8.36,
+  "end": 8.58
+ },
+ {
+  "word": "at",
+  "start": 8.6,
+  "end": 8.74
+ },
+ {
+  "word": "it.",
+  "start": 8.76,
+  "end": 8.818
+ },
+ {
+  "word": "That's",
+  "start": 9.03,
+  "end": 9.14
+ },
+ {
+  "word": "a",
+  "start": 9.16,
+  "end": 9.3
+ },
+ {
+  "word": "donkey.",
+  "start": 9.32,
+  "end": 9.694
+ },
+ {
+  "word": "No,",
+  "start": 9.892,
+  "end": 10.242
+ },
+ {
+  "word": "says",
+  "start": 10.262,
+  "end": 10.562
+ },
+ {
+  "word": "the",
+  "start": 10.582,
+  "end": 10.722
+ },
+ {
+  "word": "man.",
+  "start": 10.742,
+  "end": 11.02
+ },
+ {
+  "word": "That's",
+  "start": 11.252,
+  "end": 11.362
+ },
+ {
+  "word": "a",
+  "start": 11.382,
+  "end": 11.482
+ },
+ {
+  "word": "zebra.",
+  "start": 11.502,
+  "end": 12.002
+ },
+ {
+  "word": "The",
+  "start": 12.022,
+  "end": 12.072
+ },
+ {
+  "word": "guard",
+  "start": 12.222,
+  "end": 12.562
+ },
+ {
+  "word": "opens",
+  "start": 12.582,
+  "end": 12.882
+ },
+ {
+  "word": "the",
+  "start": 12.902,
+  "end": 13.042
+ },
+ {
+  "word": "big",
+  "start": 13.062,
+  "end": 13.282
+ },
+ {
+  "word": "book.",
+  "start": 13.302,
+  "end": 13.512
+ },
+ {
+  "word": "Donkeys,",
+  "start": 13.852,
+  "end": 14.364
+ },
+ {
+  "word": "pay.",
+  "start": 14.562,
+  "end": 14.824
+ },
+ {
+  "word": "Horses,",
+  "start": 15.052,
+  "end": 15.533
+ },
+ {
+  "word": "pay.",
+  "start": 15.757,
+  "end": 16.046
+ },
+ {
+  "word": "Cows,",
+  "start": 16.297,
+  "end": 16.76
+ },
+ {
+  "word": "pay.",
+  "start": 16.987,
+  "end": 17.292
+ },
+ {
+  "word": "Zebras?",
+  "start": 17.537,
+  "end": 18.122
+ },
+ {
+  "word": "Nothing",
+  "start": 18.357,
+  "end": 18.647
+ },
+ {
+  "word": "about",
+  "start": 18.667,
+  "end": 18.887
+ },
+ {
+  "word": "zebras.",
+  "start": 18.907,
+  "end": 19.423
+ },
+ {
+  "word": "So",
+  "start": 19.467,
+  "end": 19.607
+ },
+ {
+  "word": "the",
+  "start": 19.627,
+  "end": 19.767
+ },
+ {
+  "word": "zebra",
+  "start": 19.787,
+  "end": 20.167
+ },
+ {
+  "word": "walks",
+  "start": 20.187,
+  "end": 20.447
+ },
+ {
+  "word": "across,",
+  "start": 20.467,
+  "end": 20.892
+ },
+ {
+  "word": "for",
+  "start": 21.037,
+  "end": 21.087
+ },
+ {
+  "word": "free.",
+  "start": 21.107,
+  "end": 21.402
+ },
+ {
+  "word": "The",
+  "start": 21.577,
+  "end": 21.627
+ },
+ {
+  "word": "next",
+  "start": 21.587,
+  "end": 21.887
+ },
+ {
+  "word": "morning,",
+  "start": 21.907,
+  "end": 22.288
+ },
+ {
+  "word": "there",
+  "start": 22.427,
+  "end": 22.487
+ },
+ {
+  "word": "are",
+  "start": 22.507,
+  "end": 22.769
+ },
+ {
+  "word": "forty",
+  "start": 22.927,
+  "end": 23.207
+ },
+ {
+  "word": "zebras.",
+  "start": 23.227,
+  "end": 23.757
+ },
+ {
+  "word": "The",
+  "start": 23.967,
+  "end": 24.047
+ },
+ {
+  "word": "king",
+  "start": 24.067,
+  "end": 24.287
+ },
+ {
+  "word": "is",
+  "start": 24.307,
+  "end": 24.59
+ },
+ {
+  "word": "furious.",
+  "start": 24.727,
+  "end": 25.278
+ },
+ {
+  "word": "He",
+  "start": 25.469,
+  "end": 25.519
+ },
+ {
+  "word": "grabs",
+  "start": 25.509,
+  "end": 25.889
+ },
+ {
+  "word": "his",
+  "start": 25.909,
+  "end": 26.049
+ },
+ {
+  "word": "pen.",
+  "start": 26.069,
+  "end": 26.3
+ },
+ {
+  "word": "Now",
+  "start": 26.579,
+  "end": 26.849
+ },
+ {
+  "word": "zebras",
+  "start": 26.869,
+  "end": 27.409
+ },
+ {
+  "word": "pay",
+  "start": 27.429,
+  "end": 27.689
+ },
+ {
+  "word": "too.",
+  "start": 27.709,
+  "end": 27.961
+ },
+ {
+  "word": "The",
+  "start": 28.149,
+  "end": 28.199
+ },
+ {
+  "word": "next",
+  "start": 28.149,
+  "end": 28.449
+ },
+ {
+  "word": "morning,",
+  "start": 28.469,
+  "end": 28.848
+ },
+ {
+  "word": "forty",
+  "start": 29.049,
+  "end": 29.289
+ },
+ {
+  "word": "tigers.",
+  "start": 29.309,
+  "end": 29.791
+ },
+ {
+  "word": "Fine!",
+  "start": 30.089,
+  "end": 30.47
+ },
+ {
+  "word": "Tigers",
+  "start": 30.659,
+  "end": 31.089
+ },
+ {
+  "word": "pay!",
+  "start": 31.109,
+  "end": 31.409
+ },
+ {
+  "word": "The",
+  "start": 31.429,
+  "end": 31.569
+ },
+ {
+  "word": "next",
+  "start": 31.589,
+  "end": 31.929
+ },
+ {
+  "word": "morning,",
+  "start": 31.949,
+  "end": 32.348
+ },
+ {
+  "word": "forty",
+  "start": 32.529,
+  "end": 32.849
+ },
+ {
+  "word": "very",
+  "start": 32.869,
+  "end": 33.249
+ },
+ {
+  "word": "big",
+  "start": 33.269,
+  "end": 33.529
+ },
+ {
+  "word": "chickens.",
+  "start": 33.549,
+  "end": 34.03
+ },
+ {
+  "word": "So",
+  "start": 34.069,
+  "end": 34.209
+ },
+ {
+  "word": "the",
+  "start": 34.229,
+  "end": 34.409
+ },
+ {
+  "word": "king",
+  "start": 34.429,
+  "end": 34.609
+ },
+ {
+  "word": "writes",
+  "start": 34.629,
+  "end": 35.009
+ },
+ {
+  "word": "one",
+  "start": 35.029,
+  "end": 35.249
+ },
+ {
+  "word": "last",
+  "start": 35.269,
+  "end": 35.605
+ },
+ {
+  "word": "rule.",
+  "start": 35.629,
+  "end": 35.842
+ },
+ {
+  "word": "Every",
+  "start": 36.081,
+  "end": 36.441
+ },
+ {
+  "word": "animal",
+  "start": 36.461,
+  "end": 36.921
+ },
+ {
+  "word": "pays.",
+  "start": 36.941,
+  "end": 37.35
+ },
+ {
+  "word": "Ha!",
+  "start": 37.571,
+  "end": 37.794
+ },
+ {
+  "word": "No",
+  "start": 37.981,
+  "end": 38.161
+ },
+ {
+  "word": "more",
+  "start": 38.181,
+  "end": 38.361
+ },
+ {
+  "word": "tricks.",
+  "start": 38.381,
+  "end": 38.869
+ },
+ {
+  "word": "The",
+  "start": 38.901,
+  "end": 39.041
+ },
+ {
+  "word": "next",
+  "start": 39.061,
+  "end": 39.401
+ },
+ {
+  "word": "morning,",
+  "start": 39.421,
+  "end": 39.816
+ },
+ {
+  "word": "no",
+  "start": 40.011,
+  "end": 40.241
+ },
+ {
+  "word": "animals",
+  "start": 40.261,
+  "end": 40.681
+ },
+ {
+  "word": "at",
+  "start": 40.701,
+  "end": 40.881
+ },
+ {
+  "word": "all.",
+  "start": 40.901,
+  "end": 41.038
+ },
+ {
+  "word": "Just",
+  "start": 41.251,
+  "end": 41.459
+ },
+ {
+  "word": "forty",
+  "start": 41.611,
+  "end": 41.881
+ },
+ {
+  "word": "grandmas.",
+  "start": 41.901,
+  "end": 42.444
+ },
+ {
+  "word": "With",
+  "start": 42.651,
+  "end": 42.841
+ },
+ {
+  "word": "very",
+  "start": 42.861,
+  "end": 43.241
+ },
+ {
+  "word": "long",
+  "start": 43.261,
+  "end": 43.521
+ },
+ {
+  "word": "ears.",
+  "start": 43.541,
+  "end": 43.936
+ },
+ {
+  "word": "The",
+  "start": 44.131,
+  "end": 44.181
+ },
+ {
+  "word": "guard",
+  "start": 44.141,
+  "end": 44.441
+ },
+ {
+  "word": "looks",
+  "start": 44.461,
+  "end": 44.641
+ },
+ {
+  "word": "at",
+  "start": 44.661,
+  "end": 44.761
+ },
+ {
+  "word": "the",
+  "start": 44.781,
+  "end": 44.939
+ },
+ {
+  "word": "grandmas.",
+  "start": 44.959,
+  "end": 45.432
+ },
+ {
+  "word": "And",
+  "start": 45.629,
+  "end": 45.679
+ },
+ {
+  "word": "then,",
+  "start": 45.669,
+  "end": 46.009
+ },
+ {
+  "word": "it",
+  "start": 46.029,
+  "end": 46.122
+ },
+ {
+  "word": "starts",
+  "start": 46.269,
+  "end": 46.649
+ },
+ {
+  "word": "to",
+  "start": 46.669,
+  "end": 46.809
+ },
+ {
+  "word": "rain.",
+  "start": 46.829,
+  "end": 47.052
+ },
+ {
+  "word": "The",
+  "start": 47.339,
+  "end": 47.415
+ },
+ {
+  "word": "makeup",
+  "start": 47.435,
+  "end": 47.809
+ },
+ {
+  "word": "runs.",
+  "start": 47.829,
+  "end": 48.195
+ },
+ {
+  "word": "The",
+  "start": 48.369,
+  "end": 48.419
+ },
+ {
+  "word": "wigs",
+  "start": 48.429,
+  "end": 48.849
+ },
+ {
+  "word": "fall.",
+  "start": 48.869,
+  "end": 49.221
+ },
+ {
+  "word": "And",
+  "start": 49.449,
+  "end": 49.499
+ },
+ {
+  "word": "there",
+  "start": 49.509,
+  "end": 49.769
+ },
+ {
+  "word": "they",
+  "start": 49.789,
+  "end": 50.009
+ },
+ {
+  "word": "are.",
+  "start": 50.029,
+  "end": 50.242
+ },
+ {
+  "word": "Forty",
+  "start": 50.439,
+  "end": 50.729
+ },
+ {
+  "word": "donkeys.",
+  "start": 50.749,
+  "end": 51.307
+ },
+ {
+  "word": "The",
+  "start": 51.489,
+  "end": 51.539
+ },
+ {
+  "word": "guard",
+  "start": 51.509,
+  "end": 51.809
+ },
+ {
+  "word": "closes",
+  "start": 51.829,
+  "end": 52.209
+ },
+ {
+  "word": "the",
+  "start": 52.229,
+  "end": 52.369
+ },
+ {
+  "word": "book.",
+  "start": 52.389,
+  "end": 52.577
+ },
+ {
+  "word": "Good",
+  "start": 52.839,
+  "end": 52.889
+ },
+ {
+  "word": "morning,",
+  "start": 52.869,
+  "end": 53.209
+ },
+ {
+  "word": "ladies,",
+  "start": 53.229,
+  "end": 53.703
+ },
+ {
+  "word": "he",
+  "start": 53.899,
+  "end": 53.949
+ },
+ {
+  "word": "says.",
+  "start": 53.949,
+  "end": 54.342
+ },
+ {
+  "word": "Because",
+  "start": 54.529,
+  "end": 54.649
+ },
+ {
+  "word": "the",
+  "start": 54.669,
+  "end": 54.849
+ },
+ {
+  "word": "last",
+  "start": 54.869,
+  "end": 55.169
+ },
+ {
+  "word": "grandma",
+  "start": 55.189,
+  "end": 55.708
+ },
+ {
+  "word": "is",
+  "start": 55.829,
+  "end": 56.049
+ },
+ {
+  "word": "his.",
+  "start": 56.069,
+  "end": 56.406
+ }
+]

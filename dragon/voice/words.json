@@ -1,1 +1,822 @@
-[{"word": "Every", "start": 0.02, "end": 0.528}, {"word": "Sunday,", "start": 0.548, "end": 0.907}, {"word": "at", "start": 1.047, "end": 1.218}, {"word": "three", "start": 1.238, "end": 1.426}, {"word": "o'clock,", "start": 1.446, "end": 1.811}, {"word": "this", "start": 1.951, "end": 2.134}, {"word": "knight", "start": 2.154, "end": 2.347}, {"word": "kills", "start": 2.367, "end": 2.555}, {"word": "a", "start": 2.575, "end": 2.741}, {"word": "dragon.", "start": 2.761, "end": 3.12}, {"word": "It's", "start": 3.42, "end": 3.602}, {"word": "always", "start": 3.622, "end": 3.976}, {"word": "the", "start": 3.996, "end": 4.173}, {"word": "same", "start": 4.193, "end": 4.375}, {"word": "dragon.", "start": 4.395, "end": 4.755}, {"word": "One", "start": 5.055, "end": 5.231}, {"word": "little", "start": 5.251, "end": 5.445}, {"word": "poke.", "start": 5.465, "end": 5.653}, {"word": "It", "start": 5.953, "end": 6.124}, {"word": "screams.", "start": 6.144, "end": 6.349}, {"word": "It", "start": 6.649, "end": 6.82}, {"word": "spins.", "start": 6.84, "end": 7.034}, {"word": "It", "start": 7.334, "end": 7.505}, {"word": "dies.", "start": 7.525, "end": 7.713}, {"word": "The", "start": 8.013, "end": 8.19}, {"word": "king", "start": 8.21, "end": 8.392}, {"word": "pays", "start": 8.412, "end": 8.595}, {"word": "a", "start": 8.615, "end": 8.78}, {"word": "hundred", "start": 8.8, "end": 9.159}, {"word": "gold", "start": 9.179, "end": 9.362}, {"word": "coins.", "start": 9.382, "end": 9.575}, {"word": "And", "start": 9.875, "end": 10.052}, {"word": "behind", "start": 10.072, "end": 10.426}, {"word": "the", "start": 10.446, "end": 10.623}, {"word": "hill,", "start": 10.643, "end": 10.831}, {"word": "they", "start": 10.971, "end": 11.153}, {"word": "split", "start": 11.173, "end": 11.361}, {"word": "it.", "start": 11.381, "end": 11.558}, {"word": "Best", "start": 11.858, "end": 12.04}, {"word": "job", "start": 12.06, "end": 12.237}, {"word": "in", "start": 12.257, "end": 12.428}, {"word": "the", "start": 12.448, "end": 12.625}, {"word": "kingdom.", "start": 12.645, "end": 13.01}, {"word": "But", "start": 13.31, "end": 13.487}, {"word": "one", "start": 13.507, "end": 13.683}, {"word": "Sunday,", "start": 13.703, "end": 14.063}, {"word": "the", "start": 14.203, "end": 14.38}, {"word": "king", "start": 14.4, "end": 14.582}, {"word": "wants", "start": 14.602, "end": 14.79}, {"word": "the", "start": 14.81, "end": 14.987}, {"word": "head.", "start": 15.007, "end": 15.195}, {"word": "On", "start": 15.495, "end": 15.666}, {"word": "his", "start": 15.686, "end": 15.863}, {"word": "wall.", "start": 15.883, "end": 16.071}, {"word": "The", "start": 16.371, "end": 16.548}, {"word": "knight", "start": 16.568, "end": 16.761}, {"word": "looks", "start": 16.781, "end": 16.969}, {"word": "at", "start": 16.989, "end": 17.16}, {"word": "the", "start": 17.18, "end": 17.357}, {"word": "dragon.", "start": 17.377, "end": 17.736}, {"word": "The", "start": 18.036, "end": 18.213}, {"word": "dragon", "start": 18.233, "end": 18.587}, {"word": "looks", "start": 18.607, "end": 18.795}, {"word": "at", "start": 18.815, "end": 18.986}, {"word": "the", "start": 19.006, "end": 19.183}, {"word": "knight.", "start": 19.203, "end": 19.402}, {"word": "So", "start": 19.702, "end": 19.873}, {"word": "they", "start": 19.893, "end": 20.076}, {"word": "work", "start": 20.096, "end": 20.278}, {"word": "all", "start": 20.298, "end": 20.475}, {"word": "night,", "start": 20.495, "end": 20.688}, {"word": "with", "start": 20.828, "end": 21.011}, {"word": "paper,", "start": 21.031, "end": 21.384}, {"word": "glue,", "start": 21.524, "end": 21.712}, {"word": "and", "start": 21.852, "end": 22.029}, {"word": "a", "start": 22.049, "end": 22.215}, {"word": "lot", "start": 22.235, "end": 22.412}, {"word": "of", "start": 22.432, "end": 22.603}, {"word": "green", "start": 22.623, "end": 22.811}, {"word": "paint.", "start": 22.831, "end": 23.025}, {"word": "The", "start": 23.325, "end": 23.501}, {"word": "king", "start": 23.521, "end": 23.704}, {"word": "loves", "start": 23.724, "end": 24.072}, {"word": "it!", "start": 24.092, "end": 24.269}, {"word": "But", "start": 24.569, "end": 24.745}, {"word": "next", "start": 24.765, "end": 24.948}, {"word": "Sunday,", "start": 24.968, "end": 25.327}, {"word": "he", "start": 25.467, "end": 25.638}, {"word": "needs", "start": 25.658, "end": 25.846}, {"word": "a", "start": 25.866, "end": 26.032}, {"word": "new", "start": 26.052, "end": 26.229}, {"word": "dragon.", "start": 26.249, "end": 26.608}, {"word": "And", "start": 26.908, "end": 27.085}, {"word": "here", "start": 27.105, "end": 27.287}, {"word": "it", "start": 27.307, "end": 27.478}, {"word": "comes.", "start": 27.498, "end": 27.852}, {"word": "With", "start": 28.152, "end": 28.334}, {"word": "a", "start": 28.354, "end": 28.52}, {"word": "mustache.", "start": 28.54, "end": 28.91}, {"word": "The", "start": 29.21, "end": 29.387}, {"word": "king", "start": 29.407, "end": 29.589}, {"word": "leans", "start": 29.609, "end": 29.797}, {"word": "in.", "start": 29.817, "end": 29.994}, {"word": "He", "start": 30.294, "end": 30.465}, {"word": "looks", "start": 30.485, "end": 30.673}, {"word": "at", "start": 30.693, "end": 30.865}, {"word": "the", "start": 30.885, "end": 31.061}, {"word": "head.", "start": 31.081, "end": 31.269}, {"word": "He", "start": 31.569, "end": 31.741}, {"word": "looks", "start": 31.761, "end": 31.949}, {"word": "at", "start": 31.969, "end": 32.14}, {"word": "the", "start": 32.16, "end": 32.337}, {"word": "dragon.", "start": 32.357, "end": 32.716}, {"word": "The", "start": 33.016, "end": 33.193}, {"word": "mustache", "start": 33.213, "end": 33.578}, {"word": "falls", "start": 33.598, "end": 33.786}, {"word": "off.", "start": 33.806, "end": 33.988}, {"word": "Nobody", "start": 34.288, "end": 34.802}, {"word": "breathes.", "start": 34.822, "end": 35.192}, {"word": "Then", "start": 35.492, "end": 35.674}, {"word": "the", "start": 35.694, "end": 35.871}, {"word": "king", "start": 35.891, "end": 36.074}, {"word": "picks", "start": 36.094, "end": 36.282}, {"word": "it", "start": 36.302, "end": 36.473}, {"word": "up,", "start": 36.493, "end": 36.67}, {"word": "and", "start": 36.81, "end": 36.986}, {"word": "sticks", "start": 37.006, "end": 37.2}, {"word": "it", "start": 37.22, "end": 37.391}, {"word": "back", "start": 37.411, "end": 37.594}, {"word": "on.", "start": 37.614, "end": 37.79}, {"word": "Keep", "start": 38.09, "end": 38.273}, {"word": "going,", "start": 38.293, "end": 38.486}, {"word": "he", "start": 38.626, "end": 38.798}, {"word": "whispers.", "start": 38.818, "end": 39.188}, {"word": "Because", "start": 39.488, "end": 39.847}, {"word": "right", "start": 39.867, "end": 40.055}, {"word": "behind", "start": 40.075, "end": 40.429}, {"word": "him,", "start": 40.449, "end": 40.631}, {"word": "there", "start": 40.771, "end": 40.959}, {"word": "are", "start": 40.979, "end": 41.156}, {"word": "ten", "start": 41.176, "end": 41.353}, {"word": "thousand", "start": 41.373, "end": 41.738}, {"word": "people.", "start": 41.758, "end": 41.957}, {"word": "And", "start": 42.257, "end": 42.434}, {"word": "he's", "start": 42.454, "end": 42.636}, {"word": "been", "start": 42.656, "end": 42.839}, {"word": "selling", "start": 42.859, "end": 43.218}, {"word": "tickets", "start": 43.238, "end": 43.597}, {"word": "for", "start": 43.617, "end": 43.794}, {"word": "years.", "start": 43.814, "end": 44.007}, {"word": "The", "start": 44.307, "end": 44.484}, {"word": "dragon", "start": 44.504, "end": 44.858}, {"word": "does", "start": 44.878, "end": 45.06}, {"word": "the", "start": 45.08, "end": 45.257}, {"word": "math.", "start": 45.277, "end": 45.465}, {"word": "So", "start": 45.765, "end": 45.936}, {"word": "this", "start": 45.956, "end": 46.139}, {"word": "Sunday,", "start": 46.159, "end": 46.518}, {"word": "at", "start": 46.658, "end": 46.829}, {"word": "three", "start": 46.849, "end": 47.037}, {"word": "o'clock,", "start": 47.057, "end": 47.422}, {"word": "the", "start": 47.562, "end": 47.739}, {"word": "knight", "start": 47.759, "end": 47.952}, {"word": "dies.", "start": 47.972, "end": 48.16}]
+[
+ {
+  "word": "Every",
+  "start": 0.02,
+  "end": 0.18
+ },
+ {
+  "word": "Sunday,",
+  "start": 0.2,
+  "end": 0.74
+ },
+ {
+  "word": "at",
+  "start": 0.76,
+  "end": 0.94
+ },
+ {
+  "word": "three",
+  "start": 0.96,
+  "end": 1.14
+ },
+ {
+  "word": "o'clock,",
+  "start": 1.16,
+  "end": 1.631
+ },
+ {
+  "word": "this",
+  "start": 1.83,
+  "end": 1.961
+ },
+ {
+  "word": "knight",
+  "start": 1.981,
+  "end": 2.26
+ },
+ {
+  "word": "kills",
+  "start": 2.28,
+  "end": 2.62
+ },
+ {
+  "word": "a",
+  "start": 2.64,
+  "end": 2.74
+ },
+ {
+  "word": "dragon.",
+  "start": 2.76,
+  "end": 3.091
+ },
+ {
+  "word": "It's",
+  "start": 3.42,
+  "end": 3.5
+ },
+ {
+  "word": "always",
+  "start": 3.52,
+  "end": 3.78
+ },
+ {
+  "word": "the",
+  "start": 3.8,
+  "end": 3.94
+ },
+ {
+  "word": "same",
+  "start": 3.96,
+  "end": 4.22
+ },
+ {
+  "word": "dragon.",
+  "start": 4.24,
+  "end": 4.534
+ },
+ {
+  "word": "One",
+  "start": 4.92,
+  "end": 5.06
+ },
+ {
+  "word": "little",
+  "start": 5.08,
+  "end": 5.3
+ },
+ {
+  "word": "poke.",
+  "start": 5.32,
+  "end": 5.526
+ },
+ {
+  "word": "It",
+  "start": 5.82,
+  "end": 5.9
+ },
+ {
+  "word": "screams.",
+  "start": 5.92,
+  "end": 6.566
+ },
+ {
+  "word": "It",
+  "start": 6.69,
+  "end": 6.78
+ },
+ {
+  "word": "spins.",
+  "start": 6.8,
+  "end": 7.384
+ },
+ {
+  "word": "It",
+  "start": 7.615,
+  "end": 7.674
+ },
+ {
+  "word": "dies.",
+  "start": 7.695,
+  "end": 8.194
+ },
+ {
+  "word": "The",
+  "start": 8.215,
+  "end": 8.265
+ },
+ {
+  "word": "king",
+  "start": 8.455,
+  "end": 8.675
+ },
+ {
+  "word": "pays",
+  "start": 8.695,
+  "end": 8.994
+ },
+ {
+  "word": "a",
+  "start": 9.015,
+  "end": 9.154
+ },
+ {
+  "word": "hundred",
+  "start": 9.175,
+  "end": 9.474
+ },
+ {
+  "word": "gold",
+  "start": 9.495,
+  "end": 9.755
+ },
+ {
+  "word": "coins.",
+  "start": 9.775,
+  "end": 10.204
+ },
+ {
+  "word": "And",
+  "start": 10.425,
+  "end": 10.475
+ },
+ {
+  "word": "behind",
+  "start": 10.455,
+  "end": 10.754
+ },
+ {
+  "word": "the",
+  "start": 10.775,
+  "end": 10.874
+ },
+ {
+  "word": "hill,",
+  "start": 10.895,
+  "end": 11.229
+ },
+ {
+  "word": "they",
+  "start": 11.255,
+  "end": 11.395
+ },
+ {
+  "word": "split",
+  "start": 11.415,
+  "end": 11.795
+ },
+ {
+  "word": "it.",
+  "start": 11.815,
+  "end": 11.894
+ },
+ {
+  "word": "Best",
+  "start": 12.125,
+  "end": 12.315
+ },
+ {
+  "word": "job",
+  "start": 12.335,
+  "end": 12.554
+ },
+ {
+  "word": "in",
+  "start": 12.575,
+  "end": 12.674
+ },
+ {
+  "word": "the",
+  "start": 12.695,
+  "end": 12.834
+ },
+ {
+  "word": "kingdom.",
+  "start": 12.855,
+  "end": 13.137
+ },
+ {
+  "word": "But",
+  "start": 13.364,
+  "end": 13.414
+ },
+ {
+  "word": "one",
+  "start": 13.424,
+  "end": 13.724
+ },
+ {
+  "word": "Sunday,",
+  "start": 13.744,
+  "end": 14.284
+ },
+ {
+  "word": "the",
+  "start": 14.304,
+  "end": 14.524
+ },
+ {
+  "word": "king",
+  "start": 14.544,
+  "end": 14.804
+ },
+ {
+  "word": "wants",
+  "start": 14.824,
+  "end": 15.084
+ },
+ {
+  "word": "the",
+  "start": 15.104,
+  "end": 15.284
+ },
+ {
+  "word": "head.",
+  "start": 15.304,
+  "end": 15.554
+ },
+ {
+  "word": "On",
+  "start": 15.754,
+  "end": 15.844
+ },
+ {
+  "word": "his",
+  "start": 15.864,
+  "end": 16.124
+ },
+ {
+  "word": "wall.",
+  "start": 16.144,
+  "end": 16.448
+ },
+ {
+  "word": "The",
+  "start": 16.544,
+  "end": 16.678
+ },
+ {
+  "word": "knight",
+  "start": 16.698,
+  "end": 16.924
+ },
+ {
+  "word": "looks",
+  "start": 16.944,
+  "end": 17.204
+ },
+ {
+  "word": "at",
+  "start": 17.224,
+  "end": 17.324
+ },
+ {
+  "word": "the",
+  "start": 17.344,
+  "end": 17.444
+ },
+ {
+  "word": "dragon.",
+  "start": 17.464,
+  "end": 17.763
+ },
+ {
+  "word": "The",
+  "start": 18.084,
+  "end": 18.134
+ },
+ {
+  "word": "dragon",
+  "start": 18.104,
+  "end": 18.524
+ },
+ {
+  "word": "looks",
+  "start": 18.544,
+  "end": 18.724
+ },
+ {
+  "word": "at",
+  "start": 18.744,
+  "end": 18.884
+ },
+ {
+  "word": "the",
+  "start": 18.904,
+  "end": 18.984
+ },
+ {
+  "word": "knight.",
+  "start": 19.004,
+  "end": 19.163
+ },
+ {
+  "word": "So",
+  "start": 19.183,
+  "end": 19.383
+ },
+ {
+  "word": "they",
+  "start": 19.423,
+  "end": 19.643
+ },
+ {
+  "word": "work",
+  "start": 19.663,
+  "end": 19.946
+ },
+ {
+  "word": "all",
+  "start": 20.023,
+  "end": 20.283
+ },
+ {
+  "word": "night,",
+  "start": 20.303,
+  "end": 20.49
+ },
+ {
+  "word": "with",
+  "start": 20.773,
+  "end": 20.882
+ },
+ {
+  "word": "paper,",
+  "start": 20.973,
+  "end": 21.363
+ },
+ {
+  "word": "glue,",
+  "start": 21.383,
+  "end": 21.843
+ },
+ {
+  "word": "and",
+  "start": 21.863,
+  "end": 22.043
+ },
+ {
+  "word": "a",
+  "start": 22.063,
+  "end": 22.203
+ },
+ {
+  "word": "lot",
+  "start": 22.223,
+  "end": 22.443
+ },
+ {
+  "word": "of",
+  "start": 22.463,
+  "end": 22.603
+ },
+ {
+  "word": "green",
+  "start": 22.623,
+  "end": 22.843
+ },
+ {
+  "word": "paint.",
+  "start": 22.863,
+  "end": 23.089
+ },
+ {
+  "word": "The",
+  "start": 23.403,
+  "end": 23.453
+ },
+ {
+  "word": "king",
+  "start": 23.463,
+  "end": 23.803
+ },
+ {
+  "word": "loves",
+  "start": 23.823,
+  "end": 24.203
+ },
+ {
+  "word": "it!",
+  "start": 24.223,
+  "end": 24.386
+ },
+ {
+  "word": "But",
+  "start": 24.593,
+  "end": 24.643
+ },
+ {
+  "word": "next",
+  "start": 24.623,
+  "end": 24.963
+ },
+ {
+  "word": "Sunday,",
+  "start": 24.983,
+  "end": 25.443
+ },
+ {
+  "word": "he",
+  "start": 25.463,
+  "end": 25.515
+ },
+ {
+  "word": "needs",
+  "start": 25.663,
+  "end": 25.883
+ },
+ {
+  "word": "a",
+  "start": 25.903,
+  "end": 26.003
+ },
+ {
+  "word": "new",
+  "start": 26.023,
+  "end": 26.203
+ },
+ {
+  "word": "dragon.",
+  "start": 26.223,
+  "end": 26.534
+ },
+ {
+  "word": "And",
+  "start": 26.843,
+  "end": 26.893
+ },
+ {
+  "word": "here",
+  "start": 26.903,
+  "end": 27.083
+ },
+ {
+  "word": "it",
+  "start": 27.103,
+  "end": 27.323
+ },
+ {
+  "word": "comes.",
+  "start": 27.343,
+  "end": 27.712
+ },
+ {
+  "word": "With",
+  "start": 27.963,
+  "end": 28.013
+ },
+ {
+  "word": "a",
+  "start": 28.023,
+  "end": 28.203
+ },
+ {
+  "word": "mustache.",
+  "start": 28.223,
+  "end": 28.819
+ },
+ {
+  "word": "The",
+  "start": 28.839,
+  "end": 28.889
+ },
+ {
+  "word": "king",
+  "start": 29.119,
+  "end": 29.379
+ },
+ {
+  "word": "leans",
+  "start": 29.399,
+  "end": 29.778
+ },
+ {
+  "word": "in.",
+  "start": 29.799,
+  "end": 29.916
+ },
+ {
+  "word": "He",
+  "start": 29.999,
+  "end": 30.139
+ },
+ {
+  "word": "looks",
+  "start": 30.159,
+  "end": 30.418
+ },
+ {
+  "word": "at",
+  "start": 30.439,
+  "end": 30.538
+ },
+ {
+  "word": "the",
+  "start": 30.559,
+  "end": 30.658
+ },
+ {
+  "word": "head.",
+  "start": 30.679,
+  "end": 30.897
+ },
+ {
+  "word": "He",
+  "start": 30.919,
+  "end": 31.019
+ },
+ {
+  "word": "looks",
+  "start": 31.039,
+  "end": 31.259
+ },
+ {
+  "word": "at",
+  "start": 31.279,
+  "end": 31.378
+ },
+ {
+  "word": "the",
+  "start": 31.399,
+  "end": 31.498
+ },
+ {
+  "word": "dragon.",
+  "start": 31.519,
+  "end": 31.848
+ },
+ {
+  "word": "The",
+  "start": 32.129,
+  "end": 32.179
+ },
+ {
+  "word": "mustache",
+  "start": 32.159,
+  "end": 32.658
+ },
+ {
+  "word": "falls",
+  "start": 32.679,
+  "end": 32.978
+ },
+ {
+  "word": "off.",
+  "start": 32.999,
+  "end": 33.162
+ },
+ {
+  "word": "Nobody",
+  "start": 33.479,
+  "end": 33.898
+ },
+ {
+  "word": "breathes.",
+  "start": 33.919,
+  "end": 34.479
+ },
+ {
+  "word": "Then",
+  "start": 34.689,
+  "end": 34.739
+ },
+ {
+  "word": "the",
+  "start": 34.759,
+  "end": 34.898
+ },
+ {
+  "word": "king",
+  "start": 34.919,
+  "end": 35.138
+ },
+ {
+  "word": "picks",
+  "start": 35.159,
+  "end": 35.418
+ },
+ {
+  "word": "it",
+  "start": 35.439,
+  "end": 35.578
+ },
+ {
+  "word": "up,",
+  "start": 35.599,
+  "end": 35.739
+ },
+ {
+  "word": "and",
+  "start": 35.759,
+  "end": 35.899
+ },
+ {
+  "word": "sticks",
+  "start": 35.919,
+  "end": 36.218
+ },
+ {
+  "word": "it",
+  "start": 36.239,
+  "end": 36.378
+ },
+ {
+  "word": "back",
+  "start": 36.399,
+  "end": 36.658
+ },
+ {
+  "word": "on.",
+  "start": 36.679,
+  "end": 36.729
+ },
+ {
+  "word": "Keep",
+  "start": 36.748,
+  "end": 37.208
+ },
+ {
+  "word": "going,",
+  "start": 37.228,
+  "end": 37.578
+ },
+ {
+  "word": "he",
+  "start": 37.788,
+  "end": 37.838
+ },
+ {
+  "word": "whispers.",
+  "start": 37.828,
+  "end": 38.397
+ },
+ {
+  "word": "Because",
+  "start": 38.588,
+  "end": 38.808
+ },
+ {
+  "word": "right",
+  "start": 38.828,
+  "end": 39.088
+ },
+ {
+  "word": "behind",
+  "start": 39.108,
+  "end": 39.528
+ },
+ {
+  "word": "him,",
+  "start": 39.548,
+  "end": 39.763
+ },
+ {
+  "word": "there",
+  "start": 39.968,
+  "end": 40.018
+ },
+ {
+  "word": "are",
+  "start": 40.028,
+  "end": 40.29
+ },
+ {
+  "word": "ten",
+  "start": 40.448,
+  "end": 40.608
+ },
+ {
+  "word": "thousand",
+  "start": 40.628,
+  "end": 41.208
+ },
+ {
+  "word": "people.",
+  "start": 41.228,
+  "end": 41.528
+ },
+ {
+  "word": "And",
+  "start": 41.548,
+  "end": 41.728
+ },
+ {
+  "word": "he's",
+  "start": 41.748,
+  "end": 41.968
+ },
+ {
+  "word": "been",
+  "start": 41.988,
+  "end": 42.128
+ },
+ {
+  "word": "selling",
+  "start": 42.148,
+  "end": 42.408
+ },
+ {
+  "word": "tickets",
+  "start": 42.428,
+  "end": 42.848
+ },
+ {
+  "word": "for",
+  "start": 42.868,
+  "end": 43.008
+ },
+ {
+  "word": "years.",
+  "start": 43.028,
+  "end": 43.351
+ },
+ {
+  "word": "The",
+  "start": 43.416,
+  "end": 43.52
+ },
+ {
+  "word": "dragon",
+  "start": 43.696,
+  "end": 44.156
+ },
+ {
+  "word": "does",
+  "start": 44.176,
+  "end": 44.396
+ },
+ {
+  "word": "the",
+  "start": 44.416,
+  "end": 44.562
+ },
+ {
+  "word": "math.",
+  "start": 44.582,
+  "end": 44.702
+ },
+ {
+  "word": "So",
+  "start": 45.066,
+  "end": 45.156
+ },
+ {
+  "word": "this",
+  "start": 45.176,
+  "end": 45.436
+ },
+ {
+  "word": "Sunday,",
+  "start": 45.456,
+  "end": 45.97
+ },
+ {
+  "word": "at",
+  "start": 46.086,
+  "end": 46.136
+ },
+ {
+  "word": "three",
+  "start": 46.136,
+  "end": 46.316
+ },
+ {
+  "word": "o'clock,",
+  "start": 46.336,
+  "end": 46.808
+ },
+ {
+  "word": "the",
+  "start": 47.056,
+  "end": 47.106
+ },
+ {
+  "word": "knight",
+  "start": 47.112,
+  "end": 47.41
+ },
+ {
+  "word": "dies.",
+  "start": 47.456,
+  "end": 47.897
+ }
+]

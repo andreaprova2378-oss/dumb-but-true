@@ -2,25 +2,13 @@
 python3 knit/audio/mix.py <frames at 24 fps>"""
 import os, sys, numpy as np
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."); sys.path.insert(0, os.path.join(ROOT, "..", "paper"))
-from sound3 import *
+from sound4 import *
 F = Mix(ROOT, int(sys.argv[1]) * 30 / 24, 33); A, P, M, W = F.A, F.P, F.M, F.W; DUR = F.DUR
 T = lambda i, f: A(i) + .06 + f / 24                                  # f = frames of the film after sentence i starts
 CH = ((41, (57, 60, 65)), (41, (57, 60, 65)), (36, (58, 60, 64)), (41, (57, 60, 65)), (34, (58, 62, 65)), (41, (57, 60, 65)), (36, (58, 60, 64)), (41, (57, 60, 65)))
 TU = ((0, 77, 2), (2, 81, 1), (3, 77, 1), (4, 84, 2), (6, 81, 2), (8, 79, 1), (9, 81, 1), (10, 79, 2), (12, 77, 4), (16, 76, 2), (18, 79, 1), (19, 76, 1), (20, 82, 2), (22, 79, 2), (24, 81, 2), (26, 79, 1), (27, 81, 1), (28, 77, 4),
       (32, 82, 2), (34, 81, 1), (35, 82, 1), (36, 86, 2), (38, 82, 2), (40, 84, 2), (42, 81, 2), (44, 77, 2), (46, 81, 2), (48, 79, 1), (49, 81, 1), (50, 82, 1), (51, 79, 1), (52, 76, 2), (54, 72, 2), (56, 77, 3), (59, 72, 1), (60, 77, 3))
 E = .165; tuba = lambda m: lp(brass(m, .2), 900)
-
-
-def shing(): n = int(.7 * SR); t = tt(n); return (sum(np.sin(2 * np.pi * f * t) for f in (3100, 4170, 5230)) * .2 + hp(R.standard_normal(n), 5000) * .25 * np.exp(-t * 18)) * np.exp(-t * 6) * env(n, .03, .1)
-def needles(): n = int(.05 * SR); t = tt(n); return (np.sin(2 * np.pi * 2350 * t) + .6 * np.sin(2 * np.pi * 3730 * t)) * np.exp(-t * 95) * .5
-def crackle(d): n = int(d * SR); x = np.zeros(n); [place(x, tick() * R.uniform(.2, .8), R.uniform(0, max(.01, d - .1))) for _ in range(int(d * 16))]; return x + lp(R.standard_normal(n), 500) * .10
-def chirp(f=3200, k=3): x = np.zeros(int((k * .11 + .1) * SR)); [place(x, (lambda n: np.sin(2 * np.pi * np.cumsum(np.linspace(f * 1.25, f * .9, n)) / SR) * env(n, .008, .03) * .25)(int(.07 * SR)), .11 * i) for i in range(k)]; return x
-def zip_(d=.45): n = int(d * SR); t = tt(n); return bp(R.standard_normal(n), 1500, 6500) * (np.sin(2 * np.pi * (38 + 50 * t / d) * t) > 0) * env(n, .02, .06) * .5
-def twang(f=150): n = int(.7 * SR); t = tt(n); return np.sin(2 * np.pi * np.cumsum(f + 260 * np.exp(-t * 9)) / SR + 2.5 * np.sin(2 * np.pi * 24 * t)) * np.exp(-t * 6) * .8
-def stretch(d): n = int(d * SR); f = np.linspace(150, 520, n); return bp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * (R.random(n) > .45), 500, 2600) * np.linspace(.25, 1, n) * env(n, .05, .02) * .5
-def pfff(d=.75): n = int(d * SR); t = tt(n); return bp(R.standard_normal(n), 700, 3600) * np.exp(-t * 4.5) * (.7 + .3 * np.sin(2 * np.pi * (34 - 22 * t / d) * t)) * env(n, .01, .2) * .8
-
-
 beat = [("b", lambda b, e: [(tuba(CH[b][0] + (12 if CH[b][0] < 36 else 0) - (0 if e == 0 else 5)), .85)] if e in (0, 4) else []), ("p", lambda b, e: [(pizz(m, .16), .30) for m in CH[b][1]] if e in (2, 6) else []),
         ("d", lambda b, e: [(kick(), .5)] if e in (0, 4) else [(snare(), .28)] if e in (2, 6) else [(snare(), .12)]), ("h", lambda b, e: [(brush(), .4)] if e in (2, 6) else []),
         ("n", lambda b, e: [(needles(), .55 if e % 4 == 0 else .34)] if e in (0, 1, 4, 5) else [])]

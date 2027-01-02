@@ -1,1 +1,872 @@
-[{"word": "This", "start": 0.02, "end": 0.202}, {"word": "man", "start": 0.222, "end": 0.399}, {"word": "hides", "start": 0.419, "end": 0.767}, {"word": "barrels", "start": 0.787, "end": 1.146}, {"word": "under", "start": 1.166, "end": 1.514}, {"word": "his", "start": 1.534, "end": 1.711}, {"word": "own", "start": 1.731, "end": 1.908}, {"word": "house.", "start": 1.928, "end": 2.122}, {"word": "One", "start": 2.422, "end": 2.598}, {"word": "barrel,", "start": 2.618, "end": 2.978}, {"word": "every", "start": 3.118, "end": 3.626}, {"word": "night.", "start": 3.646, "end": 3.839}, {"word": "Because", "start": 4.139, "end": 4.499}, {"word": "on", "start": 4.519, "end": 4.69}, {"word": "Sunday,", "start": 4.71, "end": 5.069}, {"word": "the", "start": 5.209, "end": 5.386}, {"word": "bank", "start": 5.406, "end": 5.588}, {"word": "is", "start": 5.608, "end": 5.779}, {"word": "coming", "start": 5.799, "end": 6.153}, {"word": "to", "start": 6.173, "end": 6.344}, {"word": "take", "start": 6.364, "end": 6.547}, {"word": "it.", "start": 6.567, "end": 6.743}, {"word": "He", "start": 7.043, "end": 7.215}, {"word": "missed", "start": 7.235, "end": 7.588}, {"word": "one", "start": 7.608, "end": 7.785}, {"word": "payment.", "start": 7.805, "end": 8.17}, {"word": "One.", "start": 8.47, "end": 8.652}, {"word": "And", "start": 8.952, "end": 9.129}, {"word": "the", "start": 9.149, "end": 9.326}, {"word": "banker", "start": 9.346, "end": 9.699}, {"word": "already", "start": 9.719, "end": 10.239}, {"word": "measures", "start": 10.259, "end": 10.783}, {"word": "the", "start": 10.803, "end": 10.98}, {"word": "windows", "start": 11.0, "end": 11.359}, {"word": "for", "start": 11.379, "end": 11.556}, {"word": "new", "start": 11.576, "end": 11.753}, {"word": "curtains.", "start": 11.773, "end": 12.143}, {"word": "Twelve", "start": 12.443, "end": 12.637}, {"word": "barrels.", "start": 12.657, "end": 13.022}, {"word": "Thirty", "start": 13.322, "end": 13.676}, {"word": "barrels.", "start": 13.696, "end": 14.06}, {"word": "The", "start": 14.36, "end": 14.537}, {"word": "neighbors", "start": 14.557, "end": 14.928}, {"word": "hear", "start": 14.948, "end": 15.13}, {"word": "him", "start": 15.15, "end": 15.327}, {"word": "hammering.", "start": 15.347, "end": 15.883}, {"word": "Are", "start": 16.183, "end": 16.36}, {"word": "you", "start": 16.38, "end": 16.556}, {"word": "fixing", "start": 16.576, "end": 16.93}, {"word": "it,", "start": 16.95, "end": 17.127}, {"word": "they", "start": 17.267, "end": 17.449}, {"word": "ask?", "start": 17.469, "end": 17.652}, {"word": "Sort", "start": 17.952, "end": 18.134}, {"word": "of,", "start": 18.154, "end": 18.331}, {"word": "he", "start": 18.471, "end": 18.642}, {"word": "says.", "start": 18.662, "end": 18.85}, {"word": "On", "start": 19.15, "end": 19.321}, {"word": "Friday,", "start": 19.341, "end": 19.7}, {"word": "the", "start": 19.84, "end": 20.017}, {"word": "banker", "start": 20.037, "end": 20.391}, {"word": "finds", "start": 20.411, "end": 20.599}, {"word": "a", "start": 20.619, "end": 20.784}, {"word": "barrel.", "start": 20.804, "end": 21.164}, {"word": "What's", "start": 21.464, "end": 21.657}, {"word": "this?", "start": 21.677, "end": 21.865}, {"word": "Pickles,", "start": 22.165, "end": 22.53}, {"word": "says", "start": 22.67, "end": 22.853}, {"word": "the", "start": 22.873, "end": 23.049}, {"word": "man.", "start": 23.069, "end": 23.252}, {"word": "The", "start": 23.552, "end": 23.729}, {"word": "banker", "start": 23.749, "end": 24.102}, {"word": "hates", "start": 24.122, "end": 24.47}, {"word": "pickles.", "start": 24.49, "end": 24.855}, {"word": "On", "start": 25.155, "end": 25.326}, {"word": "Saturday,", "start": 25.346, "end": 25.877}, {"word": "it", "start": 26.017, "end": 26.188}, {"word": "rains", "start": 26.208, "end": 26.396}, {"word": "all", "start": 26.416, "end": 26.593}, {"word": "night.", "start": 26.613, "end": 26.806}, {"word": "And", "start": 27.106, "end": 27.283}, {"word": "the", "start": 27.303, "end": 27.48}, {"word": "river", "start": 27.5, "end": 27.848}, {"word": "comes", "start": 27.868, "end": 28.216}, {"word": "up.", "start": 28.236, "end": 28.413}, {"word": "Over", "start": 28.713, "end": 29.055}, {"word": "the", "start": 29.075, "end": 29.252}, {"word": "grass.", "start": 29.272, "end": 29.465}, {"word": "Over", "start": 29.765, "end": 30.108}, {"word": "the", "start": 30.128, "end": 30.305}, {"word": "steps.", "start": 30.325, "end": 30.518}, {"word": "On", "start": 30.818, "end": 30.989}, {"word": "Sunday,", "start": 31.009, "end": 31.369}, {"word": "the", "start": 31.509, "end": 31.686}, {"word": "banker", "start": 31.706, "end": 32.059}, {"word": "arrives,", "start": 32.079, "end": 32.604}, {"word": "with", "start": 32.744, "end": 32.926}, {"word": "the", "start": 32.946, "end": 33.123}, {"word": "police,", "start": 33.143, "end": 33.502}, {"word": "and", "start": 33.642, "end": 33.819}, {"word": "a", "start": 33.839, "end": 34.005}, {"word": "big", "start": 34.025, "end": 34.202}, {"word": "red", "start": 34.222, "end": 34.398}, {"word": "sign.", "start": 34.418, "end": 34.606}, {"word": "This", "start": 34.906, "end": 35.089}, {"word": "house", "start": 35.109, "end": 35.297}, {"word": "is", "start": 35.317, "end": 35.488}, {"word": "mine", "start": 35.508, "end": 35.69}, {"word": "now!", "start": 35.71, "end": 35.893}, {"word": "He", "start": 36.193, "end": 36.364}, {"word": "reaches", "start": 36.384, "end": 36.743}, {"word": "for", "start": 36.763, "end": 36.94}, {"word": "the", "start": 36.96, "end": 37.137}, {"word": "door.", "start": 37.157, "end": 37.345}, {"word": "And", "start": 37.645, "end": 37.822}, {"word": "the", "start": 37.842, "end": 38.018}, {"word": "door", "start": 38.038, "end": 38.221}, {"word": "moves.", "start": 38.241, "end": 38.594}, {"word": "The", "start": 38.894, "end": 39.071}, {"word": "whole", "start": 39.091, "end": 39.279}, {"word": "house", "start": 39.299, "end": 39.487}, {"word": "moves.", "start": 39.507, "end": 39.861}, {"word": "It", "start": 40.161, "end": 40.332}, {"word": "turns", "start": 40.352, "end": 40.54}, {"word": "around,", "start": 40.56, "end": 40.919}, {"word": "slowly.", "start": 41.059, "end": 41.419}, {"word": "And", "start": 41.719, "end": 41.895}, {"word": "it", "start": 41.915, "end": 42.087}, {"word": "sails", "start": 42.107, "end": 42.295}, {"word": "away.", "start": 42.315, "end": 42.663}, {"word": "Stop", "start": 42.963, "end": 43.145}, {"word": "that", "start": 43.165, "end": 43.347}, {"word": "house!", "start": 43.367, "end": 43.561}, {"word": "What", "start": 43.861, "end": 44.043}, {"word": "house,", "start": 44.063, "end": 44.257}, {"word": "says", "start": 44.397, "end": 44.579}, {"word": "the", "start": 44.599, "end": 44.776}, {"word": "man.", "start": 44.796, "end": 44.979}, {"word": "The", "start": 45.279, "end": 45.455}, {"word": "paper", "start": 45.475, "end": 45.823}, {"word": "says", "start": 45.843, "end": 46.026}, {"word": "house.", "start": 46.046, "end": 46.239}, {"word": "This", "start": 46.539, "end": 46.722}, {"word": "is", "start": 46.742, "end": 46.913}, {"word": "a", "start": 46.933, "end": 47.099}, {"word": "boat.", "start": 47.119, "end": 47.307}, {"word": "The", "start": 47.607, "end": 47.783}, {"word": "banker", "start": 47.803, "end": 48.157}, {"word": "runs", "start": 48.177, "end": 48.359}, {"word": "along", "start": 48.379, "end": 48.727}, {"word": "the", "start": 48.747, "end": 48.924}, {"word": "river,", "start": 48.944, "end": 49.298}, {"word": "until", "start": 49.438, "end": 49.786}, {"word": "there", "start": 49.806, "end": 49.994}, {"word": "is", "start": 50.014, "end": 50.185}, {"word": "no", "start": 50.205, "end": 50.376}, {"word": "more", "start": 50.396, "end": 50.579}, {"word": "river.", "start": 50.599, "end": 50.952}, {"word": "Only", "start": 51.252, "end": 51.595}, {"word": "the", "start": 51.615, "end": 51.792}, {"word": "sea.", "start": 51.812, "end": 51.994}, {"word": "And", "start": 52.294, "end": 52.471}, {"word": "the", "start": 52.491, "end": 52.668}, {"word": "bank?", "start": 52.688, "end": 52.876}, {"word": "It's", "start": 53.176, "end": 53.358}, {"word": "right", "start": 53.378, "end": 53.566}, {"word": "next", "start": 53.586, "end": 53.768}, {"word": "to", "start": 53.788, "end": 53.96}, {"word": "the", "start": 53.98, "end": 54.156}, {"word": "water.", "start": 54.176, "end": 54.53}, {"word": "That", "start": 54.83, "end": 55.012}, {"word": "night,", "start": 55.032, "end": 55.226}, {"word": "somebody", "start": 55.366, "end": 56.051}, {"word": "hears", "start": 56.071, "end": 56.259}, {"word": "hammering.", "start": 56.279, "end": 56.815}]
+[
+ {
+  "word": "This",
+  "start": 0.02,
+  "end": 0.14
+ },
+ {
+  "word": "man",
+  "start": 0.16,
+  "end": 0.42
+ },
+ {
+  "word": "hides",
+  "start": 0.44,
+  "end": 0.86
+ },
+ {
+  "word": "barrels",
+  "start": 0.88,
+  "end": 1.34
+ },
+ {
+  "word": "under",
+  "start": 1.36,
+  "end": 1.54
+ },
+ {
+  "word": "his",
+  "start": 1.56,
+  "end": 1.758
+ },
+ {
+  "word": "own",
+  "start": 1.8,
+  "end": 2.06
+ },
+ {
+  "word": "house.",
+  "start": 2.08,
+  "end": 2.448
+ },
+ {
+  "word": "One",
+  "start": 2.68,
+  "end": 2.86
+ },
+ {
+  "word": "barrel,",
+  "start": 2.88,
+  "end": 3.37
+ },
+ {
+  "word": "every",
+  "start": 3.56,
+  "end": 3.78
+ },
+ {
+  "word": "night.",
+  "start": 3.8,
+  "end": 4.004
+ },
+ {
+  "word": "Because",
+  "start": 4.31,
+  "end": 4.46
+ },
+ {
+  "word": "on",
+  "start": 4.48,
+  "end": 4.66
+ },
+ {
+  "word": "Sunday,",
+  "start": 4.68,
+  "end": 5.195
+ },
+ {
+  "word": "the",
+  "start": 5.38,
+  "end": 5.43
+ },
+ {
+  "word": "bank",
+  "start": 5.4,
+  "end": 5.66
+ },
+ {
+  "word": "is",
+  "start": 5.68,
+  "end": 5.86
+ },
+ {
+  "word": "coming",
+  "start": 5.88,
+  "end": 6.1
+ },
+ {
+  "word": "to",
+  "start": 6.12,
+  "end": 6.22
+ },
+ {
+  "word": "take",
+  "start": 6.24,
+  "end": 6.42
+ },
+ {
+  "word": "it.",
+  "start": 6.44,
+  "end": 6.527
+ },
+ {
+  "word": "He",
+  "start": 6.75,
+  "end": 6.8
+ },
+ {
+  "word": "missed",
+  "start": 6.8,
+  "end": 7.14
+ },
+ {
+  "word": "one",
+  "start": 7.16,
+  "end": 7.46
+ },
+ {
+  "word": "payment.",
+  "start": 7.48,
+  "end": 7.8
+ },
+ {
+  "word": "One.",
+  "start": 8.162,
+  "end": 8.532
+ },
+ {
+  "word": "And",
+  "start": 8.552,
+  "end": 8.602
+ },
+ {
+  "word": "the",
+  "start": 8.842,
+  "end": 8.932
+ },
+ {
+  "word": "banker",
+  "start": 8.952,
+  "end": 9.292
+ },
+ {
+  "word": "already",
+  "start": 9.312,
+  "end": 9.732
+ },
+ {
+  "word": "measures",
+  "start": 9.752,
+  "end": 10.052
+ },
+ {
+  "word": "the",
+  "start": 10.072,
+  "end": 10.172
+ },
+ {
+  "word": "windows",
+  "start": 10.192,
+  "end": 10.572
+ },
+ {
+  "word": "for",
+  "start": 10.592,
+  "end": 10.692
+ },
+ {
+  "word": "new",
+  "start": 10.712,
+  "end": 10.892
+ },
+ {
+  "word": "curtains.",
+  "start": 10.912,
+  "end": 11.388
+ },
+ {
+  "word": "Twelve",
+  "start": 11.602,
+  "end": 11.892
+ },
+ {
+  "word": "barrels.",
+  "start": 11.912,
+  "end": 12.29
+ },
+ {
+  "word": "Thirty",
+  "start": 12.542,
+  "end": 12.812
+ },
+ {
+  "word": "barrels.",
+  "start": 12.832,
+  "end": 13.241
+ },
+ {
+  "word": "The",
+  "start": 13.312,
+  "end": 13.412
+ },
+ {
+  "word": "neighbors",
+  "start": 13.432,
+  "end": 13.892
+ },
+ {
+  "word": "hear",
+  "start": 13.912,
+  "end": 14.092
+ },
+ {
+  "word": "him",
+  "start": 14.112,
+  "end": 14.292
+ },
+ {
+  "word": "hammering.",
+  "start": 14.312,
+  "end": 14.634
+ },
+ {
+  "word": "Are",
+  "start": 14.654,
+  "end": 14.704
+ },
+ {
+  "word": "you",
+  "start": 14.854,
+  "end": 15.034
+ },
+ {
+  "word": "fixing",
+  "start": 15.054,
+  "end": 15.514
+ },
+ {
+  "word": "it,",
+  "start": 15.534,
+  "end": 15.677
+ },
+ {
+  "word": "they",
+  "start": 15.804,
+  "end": 15.914
+ },
+ {
+  "word": "ask?",
+  "start": 15.934,
+  "end": 16.208
+ },
+ {
+  "word": "Sort",
+  "start": 16.464,
+  "end": 16.714
+ },
+ {
+  "word": "of,",
+  "start": 16.734,
+  "end": 16.943
+ },
+ {
+  "word": "he",
+  "start": 17.144,
+  "end": 17.194
+ },
+ {
+  "word": "says.",
+  "start": 17.214,
+  "end": 17.576
+ },
+ {
+  "word": "On",
+  "start": 17.844,
+  "end": 17.894
+ },
+ {
+  "word": "Friday,",
+  "start": 17.894,
+  "end": 18.434
+ },
+ {
+  "word": "the",
+  "start": 18.454,
+  "end": 18.504
+ },
+ {
+  "word": "banker",
+  "start": 18.654,
+  "end": 19.034
+ },
+ {
+  "word": "finds",
+  "start": 19.054,
+  "end": 19.314
+ },
+ {
+  "word": "a",
+  "start": 19.334,
+  "end": 19.434
+ },
+ {
+  "word": "barrel.",
+  "start": 19.454,
+  "end": 19.749
+ },
+ {
+  "word": "What's",
+  "start": 20.004,
+  "end": 20.184
+ },
+ {
+  "word": "this?",
+  "start": 20.204,
+  "end": 20.588
+ },
+ {
+  "word": "Pickles,",
+  "start": 20.814,
+  "end": 21.24
+ },
+ {
+  "word": "says",
+  "start": 21.414,
+  "end": 21.544
+ },
+ {
+  "word": "the",
+  "start": 21.564,
+  "end": 21.664
+ },
+ {
+  "word": "man.",
+  "start": 21.684,
+  "end": 21.981
+ },
+ {
+  "word": "The",
+  "start": 22.194,
+  "end": 22.244
+ },
+ {
+  "word": "banker",
+  "start": 22.204,
+  "end": 22.748
+ },
+ {
+  "word": "hates",
+  "start": 22.834,
+  "end": 23.064
+ },
+ {
+  "word": "pickles.",
+  "start": 23.084,
+  "end": 23.546
+ },
+ {
+  "word": "On",
+  "start": 23.804,
+  "end": 23.854
+ },
+ {
+  "word": "Saturday,",
+  "start": 23.844,
+  "end": 24.526
+ },
+ {
+  "word": "it",
+  "start": 24.674,
+  "end": 24.724
+ },
+ {
+  "word": "rains",
+  "start": 24.724,
+  "end": 25.196
+ },
+ {
+  "word": "all",
+  "start": 25.284,
+  "end": 25.464
+ },
+ {
+  "word": "night.",
+  "start": 25.484,
+  "end": 25.722
+ },
+ {
+  "word": "And",
+  "start": 25.804,
+  "end": 25.944
+ },
+ {
+  "word": "the",
+  "start": 25.964,
+  "end": 26.104
+ },
+ {
+  "word": "river",
+  "start": 26.124,
+  "end": 26.424
+ },
+ {
+  "word": "comes",
+  "start": 26.444,
+  "end": 26.784
+ },
+ {
+  "word": "up.",
+  "start": 26.804,
+  "end": 26.854
+ },
+ {
+  "word": "Over",
+  "start": 27.196,
+  "end": 27.306
+ },
+ {
+  "word": "the",
+  "start": 27.326,
+  "end": 27.506
+ },
+ {
+  "word": "grass.",
+  "start": 27.526,
+  "end": 27.979
+ },
+ {
+  "word": "Over",
+  "start": 28.186,
+  "end": 28.306
+ },
+ {
+  "word": "the",
+  "start": 28.326,
+  "end": 28.506
+ },
+ {
+  "word": "steps.",
+  "start": 28.526,
+  "end": 28.961
+ },
+ {
+  "word": "On",
+  "start": 29.226,
+  "end": 29.306
+ },
+ {
+  "word": "Sunday,",
+  "start": 29.326,
+  "end": 29.826
+ },
+ {
+  "word": "the",
+  "start": 29.846,
+  "end": 30.066
+ },
+ {
+  "word": "banker",
+  "start": 30.086,
+  "end": 30.506
+ },
+ {
+  "word": "arrives,",
+  "start": 30.526,
+  "end": 30.971
+ },
+ {
+  "word": "with",
+  "start": 31.116,
+  "end": 31.166
+ },
+ {
+  "word": "the",
+  "start": 31.166,
+  "end": 31.306
+ },
+ {
+  "word": "police,",
+  "start": 31.326,
+  "end": 31.823
+ },
+ {
+  "word": "and",
+  "start": 32.006,
+  "end": 32.056
+ },
+ {
+  "word": "a",
+  "start": 32.046,
+  "end": 32.285
+ },
+ {
+  "word": "big",
+  "start": 32.356,
+  "end": 32.506
+ },
+ {
+  "word": "red",
+  "start": 32.526,
+  "end": 32.866
+ },
+ {
+  "word": "sign.",
+  "start": 32.886,
+  "end": 33.132
+ },
+ {
+  "word": "This",
+  "start": 33.396,
+  "end": 33.546
+ },
+ {
+  "word": "house",
+  "start": 33.566,
+  "end": 33.826
+ },
+ {
+  "word": "is",
+  "start": 33.846,
+  "end": 34.066
+ },
+ {
+  "word": "mine",
+  "start": 34.086,
+  "end": 34.466
+ },
+ {
+  "word": "now!",
+  "start": 34.486,
+  "end": 34.659
+ },
+ {
+  "word": "He",
+  "start": 34.679,
+  "end": 34.752
+ },
+ {
+  "word": "reaches",
+  "start": 34.919,
+  "end": 35.379
+ },
+ {
+  "word": "for",
+  "start": 35.399,
+  "end": 35.539
+ },
+ {
+  "word": "the",
+  "start": 35.559,
+  "end": 35.659
+ },
+ {
+  "word": "door.",
+  "start": 35.679,
+  "end": 35.922
+ },
+ {
+  "word": "And",
+  "start": 36.039,
+  "end": 36.139
+ },
+ {
+  "word": "the",
+  "start": 36.159,
+  "end": 36.299
+ },
+ {
+  "word": "door",
+  "start": 36.319,
+  "end": 36.659
+ },
+ {
+  "word": "moves.",
+  "start": 36.679,
+  "end": 37.187
+ },
+ {
+  "word": "The",
+  "start": 37.379,
+  "end": 37.499
+ },
+ {
+  "word": "whole",
+  "start": 37.519,
+  "end": 37.899
+ },
+ {
+  "word": "house",
+  "start": 37.919,
+  "end": 38.299
+ },
+ {
+  "word": "moves.",
+  "start": 38.319,
+  "end": 38.725
+ },
+ {
+  "word": "It",
+  "start": 38.989,
+  "end": 39.059
+ },
+ {
+  "word": "turns",
+  "start": 39.079,
+  "end": 39.459
+ },
+ {
+  "word": "around,",
+  "start": 39.479,
+  "end": 39.846
+ },
+ {
+  "word": "slowly.",
+  "start": 40.059,
+  "end": 40.594
+ },
+ {
+  "word": "And",
+  "start": 40.819,
+  "end": 40.869
+ },
+ {
+  "word": "it",
+  "start": 40.879,
+  "end": 41.059
+ },
+ {
+  "word": "sails",
+  "start": 41.079,
+  "end": 41.579
+ },
+ {
+  "word": "away.",
+  "start": 41.599,
+  "end": 41.895
+ },
+ {
+  "word": "Stop",
+  "start": 42.129,
+  "end": 42.499
+ },
+ {
+  "word": "that",
+  "start": 42.519,
+  "end": 42.819
+ },
+ {
+  "word": "house!",
+  "start": 42.839,
+  "end": 43.21
+ },
+ {
+  "word": "What",
+  "start": 43.513,
+  "end": 43.663
+ },
+ {
+  "word": "house,",
+  "start": 43.683,
+  "end": 44.104
+ },
+ {
+  "word": "says",
+  "start": 44.303,
+  "end": 44.383
+ },
+ {
+  "word": "the",
+  "start": 44.403,
+  "end": 44.503
+ },
+ {
+  "word": "man.",
+  "start": 44.523,
+  "end": 44.861
+ },
+ {
+  "word": "The",
+  "start": 45.053,
+  "end": 45.103
+ },
+ {
+  "word": "paper",
+  "start": 45.123,
+  "end": 45.543
+ },
+ {
+  "word": "says",
+  "start": 45.563,
+  "end": 45.903
+ },
+ {
+  "word": "house.",
+  "start": 45.923,
+  "end": 46.271
+ },
+ {
+  "word": "This",
+  "start": 46.553,
+  "end": 46.703
+ },
+ {
+  "word": "is",
+  "start": 46.723,
+  "end": 46.943
+ },
+ {
+  "word": "a",
+  "start": 46.963,
+  "end": 47.143
+ },
+ {
+  "word": "boat.",
+  "start": 47.163,
+  "end": 47.429
+ },
+ {
+  "word": "The",
+  "start": 47.523,
+  "end": 47.703
+ },
+ {
+  "word": "banker",
+  "start": 47.723,
+  "end": 48.143
+ },
+ {
+  "word": "runs",
+  "start": 48.163,
+  "end": 48.423
+ },
+ {
+  "word": "along",
+  "start": 48.443,
+  "end": 48.703
+ },
+ {
+  "word": "the",
+  "start": 48.723,
+  "end": 48.823
+ },
+ {
+  "word": "river,",
+  "start": 48.843,
+  "end": 49.162
+ },
+ {
+  "word": "until",
+  "start": 49.333,
+  "end": 49.463
+ },
+ {
+  "word": "there",
+  "start": 49.483,
+  "end": 49.663
+ },
+ {
+  "word": "is",
+  "start": 49.683,
+  "end": 49.863
+ },
+ {
+  "word": "no",
+  "start": 49.883,
+  "end": 50.103
+ },
+ {
+  "word": "more",
+  "start": 50.123,
+  "end": 50.343
+ },
+ {
+  "word": "river.",
+  "start": 50.363,
+  "end": 50.666
+ },
+ {
+  "word": "Only",
+  "start": 50.843,
+  "end": 51.103
+ },
+ {
+  "word": "the",
+  "start": 51.123,
+  "end": 51.303
+ },
+ {
+  "word": "sea.",
+  "start": 51.323,
+  "end": 51.472
+ },
+ {
+  "word": "And",
+  "start": 51.492,
+  "end": 51.547
+ },
+ {
+  "word": "the",
+  "start": 51.762,
+  "end": 51.872
+ },
+ {
+  "word": "bank?",
+  "start": 51.892,
+  "end": 52.275
+ },
+ {
+  "word": "It's",
+  "start": 52.493,
+  "end": 52.672
+ },
+ {
+  "word": "right",
+  "start": 52.692,
+  "end": 52.912
+ },
+ {
+  "word": "next",
+  "start": 52.932,
+  "end": 53.191
+ },
+ {
+  "word": "to",
+  "start": 53.212,
+  "end": 53.272
+ },
+ {
+  "word": "the",
+  "start": 53.292,
+  "end": 53.392
+ },
+ {
+  "word": "water.",
+  "start": 53.412,
+  "end": 53.682
+ },
+ {
+  "word": "That",
+  "start": 53.962,
+  "end": 54.112
+ },
+ {
+  "word": "night,",
+  "start": 54.132,
+  "end": 54.483
+ },
+ {
+  "word": "somebody",
+  "start": 54.702,
+  "end": 54.992
+ },
+ {
+  "word": "hears",
+  "start": 55.012,
+  "end": 55.352
+ },
+ {
+  "word": "hammering.",
+  "start": 55.372,
+  "end": 55.717
+ }
+]

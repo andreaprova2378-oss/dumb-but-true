@@ -1,0 +1,16 @@
+"""Sound of `dragon`: a cheap pageant fanfare in C that starts again every Sunday (brass, tabor), lute for the two friends behind the hill; nobody breathes when the mustache falls."""
+import os, sys, numpy as np
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."); sys.path.insert(0, os.path.join(ROOT, "..", "paper"))
+from sound4 import *
+F = Mix(ROOT, float(sys.argv[1]) * 30, 29); A, P, M, W = F.A, F.P, F.M, F.W; DUR = F.DUR   # argument = seconds of the film
+CH = ((36, (60, 64, 67)), (41, (60, 65, 69)), (43, (59, 62, 67)), (36, (60, 64, 67)), (45, (57, 60, 64)), (41, (60, 65, 69)), (43, (59, 62, 65)), (36, (60, 64, 67)))
+TU = ((0, 72, 1), (1, 72, 1), (2, 76, 2), (4, 79, 3), (7, 76, 1), (8, 81, 2), (10, 79, 1), (11, 77, 1), (12, 76, 2), (14, 77, 2), (16, 79, 1), (17, 79, 1), (18, 83, 2), (20, 86, 3), (23, 83, 1), (24, 84, 6), (32, 84, 2), (34, 83, 1), (35, 81, 1), (36, 76, 2), (38, 81, 2), (40, 81, 2), (42, 79, 1), (43, 77, 1), (44, 76, 2), (46, 77, 2), (48, 79, 1), (49, 77, 1), (50, 74, 2), (52, 77, 2), (54, 71, 2), (56, 72, 5))
+song(F, CH, TU, .165, [(0, A(1) - .05, "bpdM"), (A(1), A(3) - .05, "bpl"), (A(6), A(7) - .05, "bpdMg"), (A(7), A(9) - .05, "bplr"), (A(9), A(10) - .05, "bpdM"), (A(13), A(14) - .05, "bphlz"), (A(14), A(15) - .05, "bpdMg"), (A(15), A(16) - .05, "bpl"), (A(18), A(21) - .05, "xz"), (A(25), A(27) - .05, "bpdMgr"), (A(27), A(28) - .05, "xl"), (A(28), A(28, 7) - .05, "bpdM")], low="tuba", mid="lute", drum="tabor")
+[M(taiko(1.0, 52), t, 1.0) for t in np.arange(A(16), A(17) - .1, .4)]; M(strn((55, 60, 64), A(13) - A(11)), A(11), .25); M(strn((54, 60, 63), .9), A(10), .5)
+P(roar(.9), .1, .6); P(cheer(1.4, 5), .6, .2); P(bell(523, .9), A(0, 2), .3); W(A(2, 1), .35); P(clank(1700), A(2, 2), .6); P(roar(.7), A(3) + .1, .9); W(A(4, 1), .8, .6); W(A(4, 1) + .35, .6, .5); P(boom(.9), A(5) + .35, .9); P(ya(.6, 120, 70), A(5) + .05, .4)
+P(coins(), A(6, 4), .9); P(cheer(1.0, 7), A(6) + .2, .25); P(coins(), A(7, 4), .7); P(laugh(.7, 2), A(7, 5) + .1, .3); P(thump(), A(9, 2), .7); P(stamp(), A(10, 2), .9); P(squeak() * .3, A(11) + .5, .3); P(boing(), A(12) + .6, .3); P(gag_snd(.3), A(12) + .9, .35)
+[P(paper_rip(.12), A(13, 5) + .22 * k, .5) for k in range(3)]; P(squelch(.4), A(13, 7), .5); P(squelch(.4), A(13, 12), .5); [P(snip(), A(13) + .3 + .25 * k, .5) for k in range(4)]; P(cheer(.9, 6), A(14) + .1, .3); P(chirp(), A(15) + .3, .25)
+[P(stamp(), t, .8) for t in np.arange(A(16), A(17) - .1, .4)]; P(boing(), A(17, 2), .45); P(creak(.4, 150), A(18) + .1, .4); P(growl(.35), A(20) + .2, .3); P(paper_rip(.1), A(21, 2), .5); W(A(21, 2) + .1, .3, .5, 1200, 300); P(flap(), A(21, 3), .5); P(gasp(.5), A(22) + .1, .5); P(crick(), F.end(22) - .05, .6)
+P(squelch(.25), A(23, 6), .6); P(boing(), A(23, 9), .35); P(murmur(1.2, .5), A(25) + .2, .5); P(cheer(1.5, 9), A(25, 5), .35); P(coins(), A(26, 3), .8); P(coins(), A(26, 5), .6); [P(tick(), A(27) + .18 * k, 1.3) for k in range(8)]; P(ding(), F.end(27) - .05, .7)
+P(bell(523, .9), A(28, 3), .35); P(clank(1700), A(28, 7), .6); P(ya(.7, 260, 130), A(28, 8), .4); P(thump(), A(28, 8) + .45, 1.1); P(cheer(1.2, 8), A(28, 8) + .3, .3); last(F, (36, 60, 64, 67))
+F.stop(A(21) - .02, A(24)); F.dip(A(0), F.end(0), .7, .5); F.dip(A(6), F.end(6), .8, .6); F.dip(A(25), F.end(26), .7, .55); F.dip(A(13), F.end(13), .9, .65); F.done()

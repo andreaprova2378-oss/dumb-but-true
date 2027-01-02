@@ -1,1 +1,787 @@
-[{"word": "Every", "start": 0.02, "end": 0.528}, {"word": "morning,", "start": 0.548, "end": 0.913}, {"word": "this", "start": 1.053, "end": 1.235}, {"word": "man", "start": 1.255, "end": 1.432}, {"word": "drives", "start": 1.452, "end": 1.806}, {"word": "over", "start": 1.826, "end": 2.168}, {"word": "an", "start": 2.188, "end": 2.359}, {"word": "old", "start": 2.379, "end": 2.556}, {"word": "lady's", "start": 2.576, "end": 2.93}, {"word": "snowman.", "start": 2.95, "end": 3.314}, {"word": "On", "start": 3.614, "end": 3.786}, {"word": "purpose.", "start": 3.806, "end": 4.171}, {"word": "He", "start": 4.471, "end": 4.642}, {"word": "even", "start": 4.662, "end": 5.004}, {"word": "honks.", "start": 5.024, "end": 5.218}, {"word": "She", "start": 5.518, "end": 5.695}, {"word": "builds", "start": 5.715, "end": 5.908}, {"word": "it", "start": 5.928, "end": 6.099}, {"word": "again.", "start": 6.119, "end": 6.473}, {"word": "He", "start": 6.773, "end": 6.944}, {"word": "flattens", "start": 6.964, "end": 7.329}, {"word": "it", "start": 7.349, "end": 7.52}, {"word": "again.", "start": 7.54, "end": 7.894}, {"word": "She", "start": 8.194, "end": 8.371}, {"word": "builds", "start": 8.391, "end": 8.584}, {"word": "a", "start": 8.604, "end": 8.77}, {"word": "fence.", "start": 8.79, "end": 8.983}, {"word": "He", "start": 9.283, "end": 9.455}, {"word": "takes", "start": 9.475, "end": 9.823}, {"word": "the", "start": 9.843, "end": 10.019}, {"word": "fence,", "start": 10.039, "end": 10.233}, {"word": "too.", "start": 10.373, "end": 10.555}, {"word": "So", "start": 10.855, "end": 11.027}, {"word": "one", "start": 11.047, "end": 11.223}, {"word": "night,", "start": 11.243, "end": 11.437}, {"word": "she", "start": 11.577, "end": 11.754}, {"word": "builds", "start": 11.774, "end": 11.967}, {"word": "the", "start": 11.987, "end": 12.164}, {"word": "biggest", "start": 12.184, "end": 12.543}, {"word": "snowman", "start": 12.563, "end": 12.923}, {"word": "of", "start": 12.943, "end": 13.114}, {"word": "her", "start": 13.134, "end": 13.311}, {"word": "life.", "start": 13.331, "end": 13.519}, {"word": "And", "start": 13.819, "end": 13.996}, {"word": "she", "start": 14.016, "end": 14.192}, {"word": "moves", "start": 14.212, "end": 14.56}, {"word": "the", "start": 14.58, "end": 14.757}, {"word": "little", "start": 14.777, "end": 14.971}, {"word": "fence,", "start": 14.991, "end": 15.184}, {"word": "the", "start": 15.324, "end": 15.501}, {"word": "lamp,", "start": 15.521, "end": 15.709}, {"word": "and", "start": 15.849, "end": 16.026}, {"word": "even", "start": 16.046, "end": 16.388}, {"word": "the", "start": 16.408, "end": 16.585}, {"word": "mailbox.", "start": 16.605, "end": 16.97}, {"word": "Dawn.", "start": 17.27, "end": 17.458}, {"word": "He", "start": 17.758, "end": 17.929}, {"word": "sees", "start": 17.949, "end": 18.132}, {"word": "it.", "start": 18.152, "end": 18.328}, {"word": "But", "start": 18.628, "end": 18.805}, {"word": "he's", "start": 18.825, "end": 19.008}, {"word": "not", "start": 19.028, "end": 19.204}, {"word": "stupid.", "start": 19.224, "end": 19.584}, {"word": "Somebody", "start": 19.884, "end": 20.568}, {"word": "could", "start": 20.588, "end": 20.776}, {"word": "hide", "start": 20.796, "end": 20.979}, {"word": "a", "start": 20.999, "end": 21.164}, {"word": "rock", "start": 21.184, "end": 21.367}, {"word": "in", "start": 21.387, "end": 21.558}, {"word": "there.", "start": 21.578, "end": 21.772}, {"word": "So", "start": 22.072, "end": 22.243}, {"word": "he", "start": 22.263, "end": 22.434}, {"word": "gets", "start": 22.454, "end": 22.637}, {"word": "out,", "start": 22.657, "end": 22.839}, {"word": "and", "start": 22.979, "end": 23.156}, {"word": "pokes", "start": 23.176, "end": 23.524}, {"word": "it", "start": 23.544, "end": 23.715}, {"word": "with", "start": 23.735, "end": 23.917}, {"word": "a", "start": 23.937, "end": 24.103}, {"word": "stick.", "start": 24.123, "end": 24.317}, {"word": "Just", "start": 24.617, "end": 24.799}, {"word": "snow.", "start": 24.819, "end": 25.007}, {"word": "He", "start": 25.307, "end": 25.478}, {"word": "laughs,", "start": 25.498, "end": 25.697}, {"word": "backs", "start": 25.837, "end": 26.025}, {"word": "up", "start": 26.045, "end": 26.217}, {"word": "a", "start": 26.237, "end": 26.402}, {"word": "hundred", "start": 26.422, "end": 26.781}, {"word": "yards,", "start": 26.801, "end": 26.995}, {"word": "and", "start": 27.135, "end": 27.312}, {"word": "floors", "start": 27.332, "end": 27.525}, {"word": "it.", "start": 27.545, "end": 27.722}, {"word": "Forty.", "start": 28.022, "end": 28.376}, {"word": "Sixty.", "start": 28.676, "end": 29.029}, {"word": "Eighty.", "start": 29.329, "end": 29.689}, {"word": "Boom!", "start": 29.989, "end": 30.177}, {"word": "Snow", "start": 30.477, "end": 30.659}, {"word": "everywhere.", "start": 30.679, "end": 31.381}, {"word": "He", "start": 31.681, "end": 31.852}, {"word": "wins", "start": 31.872, "end": 32.054}, {"word": "again.", "start": 32.074, "end": 32.428}, {"word": "Then", "start": 32.728, "end": 32.91}, {"word": "he", "start": 32.93, "end": 33.102}, {"word": "hears", "start": 33.122, "end": 33.31}, {"word": "a", "start": 33.33, "end": 33.495}, {"word": "tiny", "start": 33.515, "end": 33.858}, {"word": "little", "start": 33.878, "end": 34.071}, {"word": "crack.", "start": 34.091, "end": 34.285}, {"word": "You", "start": 34.585, "end": 34.762}, {"word": "see,", "start": 34.782, "end": 34.964}, {"word": "he", "start": 35.104, "end": 35.275}, {"word": "checked", "start": 35.295, "end": 35.654}, {"word": "the", "start": 35.674, "end": 35.851}, {"word": "snowman.", "start": 35.871, "end": 36.236}, {"word": "He", "start": 36.536, "end": 36.707}, {"word": "never", "start": 36.727, "end": 37.075}, {"word": "checked", "start": 37.095, "end": 37.454}, {"word": "the", "start": 37.474, "end": 37.651}, {"word": "road.", "start": 37.671, "end": 37.859}, {"word": "There", "start": 38.159, "end": 38.347}, {"word": "is", "start": 38.367, "end": 38.538}, {"word": "no", "start": 38.558, "end": 38.73}, {"word": "road.", "start": 38.75, "end": 38.938}, {"word": "It's", "start": 39.238, "end": 39.42}, {"word": "the", "start": 39.44, "end": 39.617}, {"word": "lake.", "start": 39.637, "end": 39.825}, {"word": "The", "start": 40.125, "end": 40.302}, {"word": "car", "start": 40.322, "end": 40.498}, {"word": "goes", "start": 40.518, "end": 40.701}, {"word": "down", "start": 40.721, "end": 40.903}, {"word": "very", "start": 40.923, "end": 41.266}, {"word": "slowly.", "start": 41.286, "end": 41.645}, {"word": "He", "start": 41.945, "end": 42.116}, {"word": "has", "start": 42.136, "end": 42.313}, {"word": "time", "start": 42.333, "end": 42.515}, {"word": "to", "start": 42.535, "end": 42.707}, {"word": "honk,", "start": 42.727, "end": 42.915}, {"word": "once.", "start": 43.055, "end": 43.243}, {"word": "She", "start": 43.543, "end": 43.719}, {"word": "even", "start": 43.739, "end": 44.082}, {"word": "brings", "start": 44.102, "end": 44.295}, {"word": "him", "start": 44.315, "end": 44.492}, {"word": "a", "start": 44.512, "end": 44.678}, {"word": "tea.", "start": 44.698, "end": 44.88}, {"word": "They'll", "start": 45.18, "end": 45.379}, {"word": "pull", "start": 45.399, "end": 45.582}, {"word": "the", "start": 45.602, "end": 45.779}, {"word": "car", "start": 45.799, "end": 45.975}, {"word": "out", "start": 45.995, "end": 46.172}, {"word": "in", "start": 46.192, "end": 46.363}, {"word": "spring.", "start": 46.383, "end": 46.583}, {"word": "Until", "start": 46.883, "end": 47.231}, {"word": "then,", "start": 47.251, "end": 47.439}, {"word": "somebody", "start": 47.579, "end": 48.263}, {"word": "else", "start": 48.283, "end": 48.466}, {"word": "is", "start": 48.486, "end": 48.657}, {"word": "driving.", "start": 48.677, "end": 49.042}]
+[
+ {
+  "word": "Every",
+  "start": 0.02,
+  "end": 0.22
+ },
+ {
+  "word": "morning,",
+  "start": 0.24,
+  "end": 0.698
+ },
+ {
+  "word": "this",
+  "start": 0.77,
+  "end": 0.9
+ },
+ {
+  "word": "man",
+  "start": 0.92,
+  "end": 1.14
+ },
+ {
+  "word": "drives",
+  "start": 1.16,
+  "end": 1.54
+ },
+ {
+  "word": "over",
+  "start": 1.56,
+  "end": 1.7
+ },
+ {
+  "word": "an",
+  "start": 1.72,
+  "end": 1.9
+ },
+ {
+  "word": "old",
+  "start": 1.92,
+  "end": 2.1
+ },
+ {
+  "word": "lady's",
+  "start": 2.12,
+  "end": 2.527
+ },
+ {
+  "word": "snowman.",
+  "start": 2.547,
+  "end": 2.849
+ },
+ {
+  "word": "On",
+  "start": 3.15,
+  "end": 3.26
+ },
+ {
+  "word": "purpose.",
+  "start": 3.28,
+  "end": 3.861
+ },
+ {
+  "word": "He",
+  "start": 4.05,
+  "end": 4.1
+ },
+ {
+  "word": "even",
+  "start": 4.08,
+  "end": 4.437
+ },
+ {
+  "word": "honks.",
+  "start": 4.457,
+  "end": 4.897
+ },
+ {
+  "word": "She",
+  "start": 5.12,
+  "end": 5.17
+ },
+ {
+  "word": "builds",
+  "start": 5.16,
+  "end": 5.5
+ },
+ {
+  "word": "it",
+  "start": 5.52,
+  "end": 5.66
+ },
+ {
+  "word": "again.",
+  "start": 5.68,
+  "end": 5.955
+ },
+ {
+  "word": "He",
+  "start": 6.16,
+  "end": 6.22
+ },
+ {
+  "word": "flattens",
+  "start": 6.24,
+  "end": 6.74
+ },
+ {
+  "word": "it",
+  "start": 6.76,
+  "end": 6.94
+ },
+ {
+  "word": "again.",
+  "start": 6.96,
+  "end": 7.1
+ },
+ {
+  "word": "She",
+  "start": 7.403,
+  "end": 7.453
+ },
+ {
+  "word": "builds",
+  "start": 7.423,
+  "end": 7.723
+ },
+ {
+  "word": "a",
+  "start": 7.743,
+  "end": 7.883
+ },
+ {
+  "word": "fence.",
+  "start": 7.903,
+  "end": 8.283
+ },
+ {
+  "word": "He",
+  "start": 8.303,
+  "end": 8.443
+ },
+ {
+  "word": "takes",
+  "start": 8.463,
+  "end": 8.723
+ },
+ {
+  "word": "the",
+  "start": 8.743,
+  "end": 8.883
+ },
+ {
+  "word": "fence,",
+  "start": 8.903,
+  "end": 9.283
+ },
+ {
+  "word": "too.",
+  "start": 9.303,
+  "end": 9.518
+ },
+ {
+  "word": "So",
+  "start": 9.753,
+  "end": 9.883
+ },
+ {
+  "word": "one",
+  "start": 9.903,
+  "end": 10.123
+ },
+ {
+  "word": "night,",
+  "start": 10.143,
+  "end": 10.419
+ },
+ {
+  "word": "she",
+  "start": 10.633,
+  "end": 10.683
+ },
+ {
+  "word": "builds",
+  "start": 10.663,
+  "end": 11.043
+ },
+ {
+  "word": "the",
+  "start": 11.063,
+  "end": 11.31
+ },
+ {
+  "word": "biggest",
+  "start": 11.403,
+  "end": 11.663
+ },
+ {
+  "word": "snowman",
+  "start": 11.683,
+  "end": 12.083
+ },
+ {
+  "word": "of",
+  "start": 12.103,
+  "end": 12.243
+ },
+ {
+  "word": "her",
+  "start": 12.263,
+  "end": 12.443
+ },
+ {
+  "word": "life.",
+  "start": 12.463,
+  "end": 12.636
+ },
+ {
+  "word": "And",
+  "start": 12.783,
+  "end": 12.923
+ },
+ {
+  "word": "she",
+  "start": 12.943,
+  "end": 13.123
+ },
+ {
+  "word": "moves",
+  "start": 13.143,
+  "end": 13.483
+ },
+ {
+  "word": "the",
+  "start": 13.503,
+  "end": 13.603
+ },
+ {
+  "word": "little",
+  "start": 13.623,
+  "end": 13.843
+ },
+ {
+  "word": "fence,",
+  "start": 13.863,
+  "end": 14.282
+ },
+ {
+  "word": "the",
+  "start": 14.433,
+  "end": 14.483
+ },
+ {
+  "word": "lamp,",
+  "start": 14.503,
+  "end": 14.864
+ },
+ {
+  "word": "and",
+  "start": 15.073,
+  "end": 15.123
+ },
+ {
+  "word": "even",
+  "start": 15.143,
+  "end": 15.403
+ },
+ {
+  "word": "the",
+  "start": 15.423,
+  "end": 15.645
+ },
+ {
+  "word": "mailbox.",
+  "start": 15.665,
+  "end": 16.232
+ },
+ {
+  "word": "Dawn.",
+  "start": 16.458,
+  "end": 16.818
+ },
+ {
+  "word": "He",
+  "start": 17.028,
+  "end": 17.078
+ },
+ {
+  "word": "sees",
+  "start": 17.068,
+  "end": 17.368
+ },
+ {
+  "word": "it.",
+  "start": 17.388,
+  "end": 17.528
+ },
+ {
+  "word": "But",
+  "start": 17.548,
+  "end": 17.688
+ },
+ {
+  "word": "he's",
+  "start": 17.708,
+  "end": 17.928
+ },
+ {
+  "word": "not",
+  "start": 17.948,
+  "end": 18.088
+ },
+ {
+  "word": "stupid.",
+  "start": 18.108,
+  "end": 18.583
+ },
+ {
+  "word": "Somebody",
+  "start": 18.848,
+  "end": 19.048
+ },
+ {
+  "word": "could",
+  "start": 19.068,
+  "end": 19.208
+ },
+ {
+  "word": "hide",
+  "start": 19.228,
+  "end": 19.368
+ },
+ {
+  "word": "a",
+  "start": 19.388,
+  "end": 19.528
+ },
+ {
+  "word": "rock",
+  "start": 19.548,
+  "end": 19.768
+ },
+ {
+  "word": "in",
+  "start": 19.788,
+  "end": 19.928
+ },
+ {
+  "word": "there.",
+  "start": 19.948,
+  "end": 20.082
+ },
+ {
+  "word": "So",
+  "start": 20.338,
+  "end": 20.388
+ },
+ {
+  "word": "he",
+  "start": 20.348,
+  "end": 20.488
+ },
+ {
+  "word": "gets",
+  "start": 20.508,
+  "end": 20.808
+ },
+ {
+  "word": "out,",
+  "start": 20.828,
+  "end": 21.069
+ },
+ {
+  "word": "and",
+  "start": 21.228,
+  "end": 21.278
+ },
+ {
+  "word": "pokes",
+  "start": 21.268,
+  "end": 21.568
+ },
+ {
+  "word": "it",
+  "start": 21.588,
+  "end": 21.688
+ },
+ {
+  "word": "with",
+  "start": 21.708,
+  "end": 21.808
+ },
+ {
+  "word": "a",
+  "start": 21.828,
+  "end": 21.888
+ },
+ {
+  "word": "stick.",
+  "start": 21.908,
+  "end": 22.137
+ },
+ {
+  "word": "Just",
+  "start": 22.447,
+  "end": 22.547
+ },
+ {
+  "word": "snow.",
+  "start": 22.567,
+  "end": 23.007
+ },
+ {
+  "word": "He",
+  "start": 23.207,
+  "end": 23.307
+ },
+ {
+  "word": "laughs,",
+  "start": 23.327,
+  "end": 23.852
+ },
+ {
+  "word": "backs",
+  "start": 24.107,
+  "end": 24.267
+ },
+ {
+  "word": "up",
+  "start": 24.287,
+  "end": 24.427
+ },
+ {
+  "word": "a",
+  "start": 24.447,
+  "end": 24.587
+ },
+ {
+  "word": "hundred",
+  "start": 24.607,
+  "end": 24.867
+ },
+ {
+  "word": "yards,",
+  "start": 24.887,
+  "end": 25.266
+ },
+ {
+  "word": "and",
+  "start": 25.287,
+  "end": 25.49
+ },
+ {
+  "word": "floors",
+  "start": 25.617,
+  "end": 25.907
+ },
+ {
+  "word": "it.",
+  "start": 25.927,
+  "end": 26.043
+ },
+ {
+  "word": "Forty.",
+  "start": 26.247,
+  "end": 26.536
+ },
+ {
+  "word": "Sixty.",
+  "start": 26.757,
+  "end": 27.257
+ },
+ {
+  "word": "Eighty.",
+  "start": 27.407,
+  "end": 28.107
+ },
+ {
+  "word": "Boom!",
+  "start": 28.127,
+  "end": 28.62
+ },
+ {
+  "word": "Snow",
+  "start": 28.877,
+  "end": 29.335
+ },
+ {
+  "word": "everywhere.",
+  "start": 29.457,
+  "end": 30.006
+ },
+ {
+  "word": "He",
+  "start": 30.227,
+  "end": 30.277
+ },
+ {
+  "word": "wins",
+  "start": 30.287,
+  "end": 30.667
+ },
+ {
+  "word": "again.",
+  "start": 30.687,
+  "end": 31.068
+ },
+ {
+  "word": "Then",
+  "start": 31.297,
+  "end": 31.347
+ },
+ {
+  "word": "he",
+  "start": 31.327,
+  "end": 31.467
+ },
+ {
+  "word": "hears",
+  "start": 31.487,
+  "end": 31.747
+ },
+ {
+  "word": "a",
+  "start": 31.767,
+  "end": 31.886
+ },
+ {
+  "word": "tiny",
+  "start": 32.007,
+  "end": 32.347
+ },
+ {
+  "word": "little",
+  "start": 32.367,
+  "end": 32.587
+ },
+ {
+  "word": "crack.",
+  "start": 32.607,
+  "end": 32.894
+ },
+ {
+  "word": "You",
+  "start": 33.185,
+  "end": 33.235
+ },
+ {
+  "word": "see,",
+  "start": 33.225,
+  "end": 33.485
+ },
+ {
+  "word": "he",
+  "start": 33.505,
+  "end": 33.576
+ },
+ {
+  "word": "checked",
+  "start": 33.745,
+  "end": 34.005
+ },
+ {
+  "word": "the",
+  "start": 34.025,
+  "end": 34.245
+ },
+ {
+  "word": "snowman.",
+  "start": 34.265,
+  "end": 34.604
+ },
+ {
+  "word": "He",
+  "start": 34.865,
+  "end": 34.965
+ },
+ {
+  "word": "never",
+  "start": 34.985,
+  "end": 35.285
+ },
+ {
+  "word": "checked",
+  "start": 35.305,
+  "end": 35.565
+ },
+ {
+  "word": "the",
+  "start": 35.585,
+  "end": 35.725
+ },
+ {
+  "word": "road.",
+  "start": 35.745,
+  "end": 35.961
+ },
+ {
+  "word": "There",
+  "start": 36.265,
+  "end": 36.325
+ },
+ {
+  "word": "is",
+  "start": 36.345,
+  "end": 36.485
+ },
+ {
+  "word": "no",
+  "start": 36.505,
+  "end": 36.725
+ },
+ {
+  "word": "road.",
+  "start": 36.745,
+  "end": 36.985
+ },
+ {
+  "word": "It's",
+  "start": 37.235,
+  "end": 37.325
+ },
+ {
+  "word": "the",
+  "start": 37.345,
+  "end": 37.485
+ },
+ {
+  "word": "lake.",
+  "start": 37.505,
+  "end": 37.751
+ },
+ {
+  "word": "The",
+  "start": 38.045,
+  "end": 38.095
+ },
+ {
+  "word": "car",
+  "start": 38.065,
+  "end": 38.285
+ },
+ {
+  "word": "goes",
+  "start": 38.305,
+  "end": 38.605
+ },
+ {
+  "word": "down",
+  "start": 38.625,
+  "end": 38.885
+ },
+ {
+  "word": "very",
+  "start": 38.905,
+  "end": 39.285
+ },
+ {
+  "word": "slowly.",
+  "start": 39.305,
+  "end": 39.747
+ },
+ {
+  "word": "He",
+  "start": 40.015,
+  "end": 40.065
+ },
+ {
+  "word": "has",
+  "start": 40.025,
+  "end": 40.205
+ },
+ {
+  "word": "time",
+  "start": 40.225,
+  "end": 40.405
+ },
+ {
+  "word": "to",
+  "start": 40.425,
+  "end": 40.552
+ },
+ {
+  "word": "honk,",
+  "start": 40.572,
+  "end": 40.821
+ },
+ {
+  "word": "once.",
+  "start": 41.119,
+  "end": 41.489
+ },
+ {
+  "word": "She",
+  "start": 41.509,
+  "end": 41.559
+ },
+ {
+  "word": "even",
+  "start": 41.749,
+  "end": 42.009
+ },
+ {
+  "word": "brings",
+  "start": 42.029,
+  "end": 42.289
+ },
+ {
+  "word": "him",
+  "start": 42.309,
+  "end": 42.449
+ },
+ {
+  "word": "a",
+  "start": 42.469,
+  "end": 42.569
+ },
+ {
+  "word": "tea.",
+  "start": 42.589,
+  "end": 42.783
+ },
+ {
+  "word": "They'll",
+  "start": 43.009,
+  "end": 43.059
+ },
+ {
+  "word": "pull",
+  "start": 43.069,
+  "end": 43.209
+ },
+ {
+  "word": "the",
+  "start": 43.229,
+  "end": 43.369
+ },
+ {
+  "word": "car",
+  "start": 43.389,
+  "end": 43.569
+ },
+ {
+  "word": "out",
+  "start": 43.589,
+  "end": 43.729
+ },
+ {
+  "word": "in",
+  "start": 43.749,
+  "end": 43.849
+ },
+ {
+  "word": "spring.",
+  "start": 43.869,
+  "end": 44.155
+ },
+ {
+  "word": "Until",
+  "start": 44.449,
+  "end": 44.689
+ },
+ {
+  "word": "then,",
+  "start": 44.709,
+  "end": 45.069
+ },
+ {
+  "word": "somebody",
+  "start": 45.289,
+  "end": 45.529
+ },
+ {
+  "word": "else",
+  "start": 45.549,
+  "end": 45.809
+ },
+ {
+  "word": "is",
+  "start": 45.829,
+  "end": 45.969
+ },
+ {
+  "word": "driving.",
+  "start": 45.989,
+  "end": 46.235
+ }
+]

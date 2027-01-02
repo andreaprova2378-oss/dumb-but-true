@@ -1,1 +1,772 @@
-[{"word": "The", "start": 0.02, "end": 0.197}, {"word": "whole", "start": 0.217, "end": 0.405}, {"word": "police", "start": 0.425, "end": 0.778}, {"word": "is", "start": 0.798, "end": 0.97}, {"word": "looking", "start": 0.99, "end": 1.349}, {"word": "for", "start": 1.369, "end": 1.546}, {"word": "this", "start": 1.566, "end": 1.748}, {"word": "thief.", "start": 1.768, "end": 1.962}, {"word": "He's", "start": 2.262, "end": 2.444}, {"word": "the", "start": 2.464, "end": 2.641}, {"word": "statue", "start": 2.661, "end": 3.014}, {"word": "behind", "start": 3.034, "end": 3.388}, {"word": "them.", "start": 3.408, "end": 3.596}, {"word": "He", "start": 3.896, "end": 4.067}, {"word": "stole", "start": 4.087, "end": 4.275}, {"word": "the", "start": 4.295, "end": 4.472}, {"word": "queen's", "start": 4.492, "end": 4.691}, {"word": "necklace,", "start": 4.711, "end": 5.082}, {"word": "and", "start": 5.222, "end": 5.399}, {"word": "he", "start": 5.419, "end": 5.59}, {"word": "had", "start": 5.61, "end": 5.787}, {"word": "ten", "start": 5.807, "end": 5.983}, {"word": "seconds.", "start": 6.003, "end": 6.368}, {"word": "So", "start": 6.668, "end": 6.839}, {"word": "he", "start": 6.859, "end": 7.031}, {"word": "jumped", "start": 7.051, "end": 7.404}, {"word": "on", "start": 7.424, "end": 7.595}, {"word": "an", "start": 7.615, "end": 7.787}, {"word": "empty", "start": 7.807, "end": 8.155}, {"word": "base,", "start": 8.175, "end": 8.363}, {"word": "covered", "start": 8.503, "end": 9.022}, {"word": "in", "start": 9.042, "end": 9.213}, {"word": "flour,", "start": 9.233, "end": 9.427}, {"word": "and", "start": 9.567, "end": 9.743}, {"word": "stopped", "start": 9.763, "end": 10.123}, {"word": "breathing.", "start": 10.143, "end": 10.519}, {"word": "That", "start": 10.819, "end": 11.001}, {"word": "was", "start": 11.021, "end": 11.198}, {"word": "Monday.", "start": 11.218, "end": 11.577}, {"word": "The", "start": 11.877, "end": 12.054}, {"word": "policemen", "start": 12.074, "end": 12.764}, {"word": "eat", "start": 12.784, "end": 12.961}, {"word": "lunch", "start": 12.981, "end": 13.169}, {"word": "right", "start": 13.189, "end": 13.377}, {"word": "under", "start": 13.397, "end": 13.745}, {"word": "him.", "start": 13.765, "end": 13.948}, {"word": "A", "start": 14.248, "end": 14.413}, {"word": "pigeon", "start": 14.433, "end": 14.787}, {"word": "moves", "start": 14.807, "end": 15.155}, {"word": "into", "start": 15.175, "end": 15.517}, {"word": "his", "start": 15.537, "end": 15.714}, {"word": "hat.", "start": 15.734, "end": 15.916}, {"word": "He", "start": 16.216, "end": 16.388}, {"word": "has", "start": 16.408, "end": 16.584}, {"word": "to", "start": 16.604, "end": 16.776}, {"word": "sneeze", "start": 16.796, "end": 16.989}, {"word": "since", "start": 17.009, "end": 17.197}, {"word": "Tuesday.", "start": 17.217, "end": 17.582}, {"word": "Then", "start": 17.882, "end": 18.064}, {"word": "it", "start": 18.084, "end": 18.256}, {"word": "gets", "start": 18.276, "end": 18.458}, {"word": "worse.", "start": 18.478, "end": 18.672}, {"word": "People", "start": 18.972, "end": 19.165}, {"word": "like", "start": 19.185, "end": 19.368}, {"word": "him.", "start": 19.388, "end": 19.57}, {"word": "Tourists", "start": 19.87, "end": 20.235}, {"word": "take", "start": 20.255, "end": 20.437}, {"word": "photos.", "start": 20.457, "end": 20.816}, {"word": "A", "start": 21.116, "end": 21.282}, {"word": "little", "start": 21.302, "end": 21.496}, {"word": "girl", "start": 21.516, "end": 21.698}, {"word": "brings", "start": 21.718, "end": 21.912}, {"word": "him", "start": 21.932, "end": 22.109}, {"word": "flowers.", "start": 22.129, "end": 22.493}, {"word": "On", "start": 22.793, "end": 22.965}, {"word": "Friday,", "start": 22.985, "end": 23.344}, {"word": "it", "start": 23.484, "end": 23.655}, {"word": "rains.", "start": 23.675, "end": 23.869}, {"word": "And", "start": 24.169, "end": 24.345}, {"word": "his", "start": 24.365, "end": 24.542}, {"word": "shoes", "start": 24.562, "end": 24.75}, {"word": "are", "start": 24.77, "end": 24.947}, {"word": "not", "start": 24.967, "end": 25.144}, {"word": "white", "start": 25.164, "end": 25.352}, {"word": "anymore.", "start": 25.372, "end": 25.897}, {"word": "One", "start": 26.197, "end": 26.373}, {"word": "policeman", "start": 26.393, "end": 27.084}, {"word": "looks", "start": 27.104, "end": 27.292}, {"word": "at", "start": 27.312, "end": 27.483}, {"word": "the", "start": 27.503, "end": 27.68}, {"word": "shoes.", "start": 27.7, "end": 27.893}, {"word": "He", "start": 28.193, "end": 28.365}, {"word": "looks", "start": 28.385, "end": 28.573}, {"word": "up.", "start": 28.593, "end": 28.769}, {"word": "The", "start": 29.069, "end": 29.246}, {"word": "thief", "start": 29.266, "end": 29.454}, {"word": "stops", "start": 29.474, "end": 29.662}, {"word": "breathing.", "start": 29.682, "end": 30.058}, {"word": "Somebody", "start": 30.358, "end": 31.043}, {"word": "should", "start": 31.063, "end": 31.257}, {"word": "clean", "start": 31.277, "end": 31.465}, {"word": "this", "start": 31.485, "end": 31.667}, {"word": "thing,", "start": 31.687, "end": 31.881}, {"word": "says", "start": 32.021, "end": 32.203}, {"word": "the", "start": 32.223, "end": 32.4}, {"word": "policeman.", "start": 32.42, "end": 33.116}, {"word": "So", "start": 33.416, "end": 33.587}, {"word": "they", "start": 33.607, "end": 33.79}, {"word": "move", "start": 33.81, "end": 33.992}, {"word": "him", "start": 34.012, "end": 34.189}, {"word": "to", "start": 34.209, "end": 34.38}, {"word": "a", "start": 34.4, "end": 34.566}, {"word": "safe", "start": 34.586, "end": 34.768}, {"word": "place.", "start": 34.788, "end": 34.982}, {"word": "The", "start": 35.282, "end": 35.458}, {"word": "museum.", "start": 35.478, "end": 35.838}, {"word": "At", "start": 36.138, "end": 36.309}, {"word": "night.", "start": 36.329, "end": 36.522}, {"word": "Alone.", "start": 36.822, "end": 37.176}, {"word": "Next", "start": 37.476, "end": 37.658}, {"word": "to", "start": 37.678, "end": 37.85}, {"word": "the", "start": 37.87, "end": 38.046}, {"word": "queen's", "start": 38.066, "end": 38.266}, {"word": "crown.", "start": 38.286, "end": 38.479}, {"word": "In", "start": 38.779, "end": 38.95}, {"word": "the", "start": 38.97, "end": 39.147}, {"word": "morning,", "start": 39.167, "end": 39.532}, {"word": "the", "start": 39.672, "end": 39.849}, {"word": "crown", "start": 39.869, "end": 40.057}, {"word": "is", "start": 40.077, "end": 40.248}, {"word": "gone.", "start": 40.268, "end": 40.456}, {"word": "The", "start": 40.756, "end": 40.933}, {"word": "police", "start": 40.953, "end": 41.307}, {"word": "check", "start": 41.327, "end": 41.515}, {"word": "every", "start": 41.535, "end": 42.043}, {"word": "train,", "start": 42.063, "end": 42.256}, {"word": "every", "start": 42.396, "end": 42.904}, {"word": "boat,", "start": 42.924, "end": 43.112}, {"word": "every", "start": 43.252, "end": 43.76}, {"word": "house.", "start": 43.78, "end": 43.974}, {"word": "Nobody", "start": 44.274, "end": 44.787}, {"word": "checks", "start": 44.807, "end": 45.001}, {"word": "the", "start": 45.021, "end": 45.198}, {"word": "main", "start": 45.218, "end": 45.4}, {"word": "square.", "start": 45.42, "end": 45.619}, {"word": "There's", "start": 45.919, "end": 46.119}, {"word": "a", "start": 46.139, "end": 46.304}, {"word": "new", "start": 46.324, "end": 46.501}, {"word": "statue.", "start": 46.521, "end": 46.88}, {"word": "This", "start": 47.18, "end": 47.363}, {"word": "one", "start": 47.383, "end": 47.559}, {"word": "wears", "start": 47.579, "end": 47.767}, {"word": "a", "start": 47.787, "end": 47.953}, {"word": "crown.", "start": 47.973, "end": 48.167}]
+[
+ {
+  "word": "The",
+  "start": 0.02,
+  "end": 0.07
+ },
+ {
+  "word": "whole",
+  "start": 0.08,
+  "end": 0.42
+ },
+ {
+  "word": "police",
+  "start": 0.44,
+  "end": 0.86
+ },
+ {
+  "word": "is",
+  "start": 0.88,
+  "end": 1.06
+ },
+ {
+  "word": "looking",
+  "start": 1.08,
+  "end": 1.34
+ },
+ {
+  "word": "for",
+  "start": 1.36,
+  "end": 1.5
+ },
+ {
+  "word": "this",
+  "start": 1.52,
+  "end": 1.66
+ },
+ {
+  "word": "thief.",
+  "start": 1.68,
+  "end": 1.946
+ },
+ {
+  "word": "He's",
+  "start": 2.28,
+  "end": 2.33
+ },
+ {
+  "word": "the",
+  "start": 2.32,
+  "end": 2.46
+ },
+ {
+  "word": "statue",
+  "start": 2.48,
+  "end": 2.9
+ },
+ {
+  "word": "behind",
+  "start": 2.92,
+  "end": 3.22
+ },
+ {
+  "word": "them.",
+  "start": 3.24,
+  "end": 3.369
+ },
+ {
+  "word": "He",
+  "start": 3.48,
+  "end": 3.62
+ },
+ {
+  "word": "stole",
+  "start": 3.64,
+  "end": 3.9
+ },
+ {
+  "word": "the",
+  "start": 3.92,
+  "end": 4.06
+ },
+ {
+  "word": "queen's",
+  "start": 4.08,
+  "end": 4.42
+ },
+ {
+  "word": "necklace,",
+  "start": 4.44,
+  "end": 4.9
+ },
+ {
+  "word": "and",
+  "start": 4.92,
+  "end": 5.02
+ },
+ {
+  "word": "he",
+  "start": 5.04,
+  "end": 5.18
+ },
+ {
+  "word": "had",
+  "start": 5.2,
+  "end": 5.433
+ },
+ {
+  "word": "ten",
+  "start": 5.56,
+  "end": 5.74
+ },
+ {
+  "word": "seconds.",
+  "start": 5.76,
+  "end": 6.118
+ },
+ {
+  "word": "So",
+  "start": 6.177,
+  "end": 6.27
+ },
+ {
+  "word": "he",
+  "start": 6.457,
+  "end": 6.637
+ },
+ {
+  "word": "jumped",
+  "start": 6.657,
+  "end": 6.997
+ },
+ {
+  "word": "on",
+  "start": 7.017,
+  "end": 7.077
+ },
+ {
+  "word": "an",
+  "start": 7.097,
+  "end": 7.197
+ },
+ {
+  "word": "empty",
+  "start": 7.217,
+  "end": 7.597
+ },
+ {
+  "word": "base,",
+  "start": 7.617,
+  "end": 7.964
+ },
+ {
+  "word": "covered",
+  "start": 8.057,
+  "end": 8.277
+ },
+ {
+  "word": "in",
+  "start": 8.297,
+  "end": 8.437
+ },
+ {
+  "word": "flour,",
+  "start": 8.457,
+  "end": 8.797
+ },
+ {
+  "word": "and",
+  "start": 8.817,
+  "end": 8.997
+ },
+ {
+  "word": "stopped",
+  "start": 9.017,
+  "end": 9.384
+ },
+ {
+  "word": "breathing.",
+  "start": 9.417,
+  "end": 9.793
+ },
+ {
+  "word": "That",
+  "start": 10.067,
+  "end": 10.117
+ },
+ {
+  "word": "was",
+  "start": 10.137,
+  "end": 10.317
+ },
+ {
+  "word": "Monday.",
+  "start": 10.337,
+  "end": 10.746
+ },
+ {
+  "word": "The",
+  "start": 10.817,
+  "end": 10.977
+ },
+ {
+  "word": "policemen",
+  "start": 10.997,
+  "end": 11.517
+ },
+ {
+  "word": "eat",
+  "start": 11.537,
+  "end": 11.757
+ },
+ {
+  "word": "lunch",
+  "start": 11.777,
+  "end": 12.077
+ },
+ {
+  "word": "right",
+  "start": 12.097,
+  "end": 12.357
+ },
+ {
+  "word": "under",
+  "start": 12.377,
+  "end": 12.677
+ },
+ {
+  "word": "him.",
+  "start": 12.697,
+  "end": 12.747
+ },
+ {
+  "word": "A",
+  "start": 12.745,
+  "end": 12.945
+ },
+ {
+  "word": "pigeon",
+  "start": 12.985,
+  "end": 13.445
+ },
+ {
+  "word": "moves",
+  "start": 13.465,
+  "end": 13.725
+ },
+ {
+  "word": "into",
+  "start": 13.745,
+  "end": 13.925
+ },
+ {
+  "word": "his",
+  "start": 13.945,
+  "end": 14.085
+ },
+ {
+  "word": "hat.",
+  "start": 14.105,
+  "end": 14.349
+ },
+ {
+  "word": "He",
+  "start": 14.525,
+  "end": 14.575
+ },
+ {
+  "word": "has",
+  "start": 14.585,
+  "end": 14.765
+ },
+ {
+  "word": "to",
+  "start": 14.785,
+  "end": 14.925
+ },
+ {
+  "word": "sneeze",
+  "start": 14.945,
+  "end": 15.405
+ },
+ {
+  "word": "since",
+  "start": 15.425,
+  "end": 15.645
+ },
+ {
+  "word": "Tuesday.",
+  "start": 15.665,
+  "end": 16.153
+ },
+ {
+  "word": "Then",
+  "start": 16.455,
+  "end": 16.525
+ },
+ {
+  "word": "it",
+  "start": 16.545,
+  "end": 16.645
+ },
+ {
+  "word": "gets",
+  "start": 16.665,
+  "end": 16.965
+ },
+ {
+  "word": "worse.",
+  "start": 16.985,
+  "end": 17.421
+ },
+ {
+  "word": "People",
+  "start": 17.625,
+  "end": 17.885
+ },
+ {
+  "word": "like",
+  "start": 17.905,
+  "end": 18.205
+ },
+ {
+  "word": "him.",
+  "start": 18.225,
+  "end": 18.358
+ },
+ {
+  "word": "Tourists",
+  "start": 18.645,
+  "end": 19.011
+ },
+ {
+  "word": "take",
+  "start": 19.175,
+  "end": 19.321
+ },
+ {
+  "word": "photos.",
+  "start": 19.415,
+  "end": 19.715
+ },
+ {
+  "word": "A",
+  "start": 19.768,
+  "end": 19.873
+ },
+ {
+  "word": "little",
+  "start": 20.048,
+  "end": 20.308
+ },
+ {
+  "word": "girl",
+  "start": 20.328,
+  "end": 20.588
+ },
+ {
+  "word": "brings",
+  "start": 20.608,
+  "end": 20.868
+ },
+ {
+  "word": "him",
+  "start": 20.888,
+  "end": 21.068
+ },
+ {
+  "word": "flowers.",
+  "start": 21.088,
+  "end": 21.618
+ },
+ {
+  "word": "On",
+  "start": 21.818,
+  "end": 21.868
+ },
+ {
+  "word": "Friday,",
+  "start": 21.888,
+  "end": 22.468
+ },
+ {
+  "word": "it",
+  "start": 22.488,
+  "end": 22.668
+ },
+ {
+  "word": "rains.",
+  "start": 22.688,
+  "end": 23.188
+ },
+ {
+  "word": "And",
+  "start": 23.208,
+  "end": 23.348
+ },
+ {
+  "word": "his",
+  "start": 23.368,
+  "end": 23.548
+ },
+ {
+  "word": "shoes",
+  "start": 23.568,
+  "end": 23.908
+ },
+ {
+  "word": "are",
+  "start": 23.928,
+  "end": 24.068
+ },
+ {
+  "word": "not",
+  "start": 24.088,
+  "end": 24.348
+ },
+ {
+  "word": "white",
+  "start": 24.368,
+  "end": 24.677
+ },
+ {
+  "word": "anymore.",
+  "start": 24.697,
+  "end": 24.762
+ },
+ {
+  "word": "One",
+  "start": 25.268,
+  "end": 25.388
+ },
+ {
+  "word": "policeman",
+  "start": 25.408,
+  "end": 25.948
+ },
+ {
+  "word": "looks",
+  "start": 25.968,
+  "end": 26.228
+ },
+ {
+  "word": "at",
+  "start": 26.248,
+  "end": 26.308
+ },
+ {
+  "word": "the",
+  "start": 26.328,
+  "end": 26.468
+ },
+ {
+  "word": "shoes.",
+  "start": 26.488,
+  "end": 26.866
+ },
+ {
+  "word": "He",
+  "start": 27.078,
+  "end": 27.128
+ },
+ {
+  "word": "looks",
+  "start": 27.088,
+  "end": 27.428
+ },
+ {
+  "word": "up.",
+  "start": 27.448,
+  "end": 27.554
+ },
+ {
+  "word": "The",
+  "start": 27.848,
+  "end": 27.898
+ },
+ {
+  "word": "thief",
+  "start": 27.888,
+  "end": 28.228
+ },
+ {
+  "word": "stops",
+  "start": 28.248,
+  "end": 28.628
+ },
+ {
+  "word": "breathing.",
+  "start": 28.648,
+  "end": 29.046
+ },
+ {
+  "word": "Somebody",
+  "start": 29.386,
+  "end": 29.726
+ },
+ {
+  "word": "should",
+  "start": 29.746,
+  "end": 29.926
+ },
+ {
+  "word": "clean",
+  "start": 29.946,
+  "end": 30.286
+ },
+ {
+  "word": "this",
+  "start": 30.306,
+  "end": 30.526
+ },
+ {
+  "word": "thing,",
+  "start": 30.546,
+  "end": 30.696
+ },
+ {
+  "word": "says",
+  "start": 31.016,
+  "end": 31.086
+ },
+ {
+  "word": "the",
+  "start": 31.106,
+  "end": 31.206
+ },
+ {
+  "word": "policeman.",
+  "start": 31.226,
+  "end": 31.806
+ },
+ {
+  "word": "So",
+  "start": 31.826,
+  "end": 31.876
+ },
+ {
+  "word": "they",
+  "start": 32.026,
+  "end": 32.206
+ },
+ {
+  "word": "move",
+  "start": 32.226,
+  "end": 32.446
+ },
+ {
+  "word": "him",
+  "start": 32.466,
+  "end": 32.566
+ },
+ {
+  "word": "to",
+  "start": 32.586,
+  "end": 32.726
+ },
+ {
+  "word": "a",
+  "start": 32.746,
+  "end": 32.846
+ },
+ {
+  "word": "safe",
+  "start": 32.866,
+  "end": 33.162
+ },
+ {
+  "word": "place.",
+  "start": 33.266,
+  "end": 33.566
+ },
+ {
+  "word": "The",
+  "start": 33.586,
+  "end": 33.636
+ },
+ {
+  "word": "museum.",
+  "start": 33.786,
+  "end": 34.316
+ },
+ {
+  "word": "At",
+  "start": 34.466,
+  "end": 34.686
+ },
+ {
+  "word": "night.",
+  "start": 34.706,
+  "end": 34.9
+ },
+ {
+  "word": "Alone.",
+  "start": 35.186,
+  "end": 35.586
+ },
+ {
+  "word": "Next",
+  "start": 35.896,
+  "end": 36.086
+ },
+ {
+  "word": "to",
+  "start": 36.106,
+  "end": 36.206
+ },
+ {
+  "word": "the",
+  "start": 36.226,
+  "end": 36.326
+ },
+ {
+  "word": "queen's",
+  "start": 36.346,
+  "end": 36.801
+ },
+ {
+  "word": "crown.",
+  "start": 36.826,
+  "end": 37.09
+ },
+ {
+  "word": "In",
+  "start": 37.125,
+  "end": 37.325
+ },
+ {
+  "word": "the",
+  "start": 37.365,
+  "end": 37.505
+ },
+ {
+  "word": "morning,",
+  "start": 37.525,
+  "end": 37.985
+ },
+ {
+  "word": "the",
+  "start": 38.005,
+  "end": 38.055
+ },
+ {
+  "word": "crown",
+  "start": 38.205,
+  "end": 38.545
+ },
+ {
+  "word": "is",
+  "start": 38.565,
+  "end": 38.785
+ },
+ {
+  "word": "gone.",
+  "start": 38.805,
+  "end": 39.087
+ },
+ {
+  "word": "The",
+  "start": 39.125,
+  "end": 39.305
+ },
+ {
+  "word": "police",
+  "start": 39.325,
+  "end": 39.665
+ },
+ {
+  "word": "check",
+  "start": 39.685,
+  "end": 39.989
+ },
+ {
+  "word": "every",
+  "start": 40.085,
+  "end": 40.385
+ },
+ {
+  "word": "train,",
+  "start": 40.405,
+  "end": 40.851
+ },
+ {
+  "word": "every",
+  "start": 40.975,
+  "end": 41.265
+ },
+ {
+  "word": "boat,",
+  "start": 41.285,
+  "end": 41.601
+ },
+ {
+  "word": "every",
+  "start": 41.765,
+  "end": 42.145
+ },
+ {
+  "word": "house.",
+  "start": 42.165,
+  "end": 42.581
+ },
+ {
+  "word": "Nobody",
+  "start": 42.865,
+  "end": 43.225
+ },
+ {
+  "word": "checks",
+  "start": 43.245,
+  "end": 43.505
+ },
+ {
+  "word": "the",
+  "start": 43.525,
+  "end": 43.625
+ },
+ {
+  "word": "main",
+  "start": 43.645,
+  "end": 43.905
+ },
+ {
+  "word": "square.",
+  "start": 43.925,
+  "end": 44.391
+ },
+ {
+  "word": "There's",
+  "start": 44.615,
+  "end": 44.665
+ },
+ {
+  "word": "a",
+  "start": 44.685,
+  "end": 44.785
+ },
+ {
+  "word": "new",
+  "start": 44.805,
+  "end": 44.985
+ },
+ {
+  "word": "statue.",
+  "start": 45.005,
+  "end": 45.45
+ },
+ {
+  "word": "This",
+  "start": 45.725,
+  "end": 45.825
+ },
+ {
+  "word": "one",
+  "start": 45.845,
+  "end": 46.065
+ },
+ {
+  "word": "wears",
+  "start": 46.085,
+  "end": 46.345
+ },
+ {
+  "word": "a",
+  "start": 46.365,
+  "end": 46.485
+ },
+ {
+  "word": "crown.",
+  "start": 46.525,
+  "end": 46.766
+ }
+]

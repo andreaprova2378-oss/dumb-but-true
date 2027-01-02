@@ -1025,7 +1025,7 @@ def room():
     (rw, by, rh), (d0, d1, dh) = ROOM, DOOR
     wl, wd, beam = mat("intonaco", "4fa9a6", noise=0.07, scale=2), mat("zoccolo", "2f7f86", 0.6, 0.12, 1.2, True), mat("trave", "7a4a2c", 0.7, 0.22, 1.2, True)
     planks(-rw - 0.2, rw + 0.2, -8, by + 0.2, -0.02, ("c98648", "b9763c", "d6975a"))
-    planks(-rw - 0.2, rw + 0.2, -8, by + 0.2, rh + 0.04, ("f0d6a4", "e6c68e", "f6e0b4"), 0.42, seed=5, own=0.75)
+    planks(-rw - 0.2, rw + 0.2, -8, by + 0.2, rh + 0.04, ("f0d6a4", "e6c68e", "f6e0b4"), 0.42, seed=5, own=0.10 if S["set"] == "roomdark" else 0.75)
     for y in (-3.0, 1.0):
         box(0, y, rh - 0.03, rw * 2, 0.16, 0.12, beam, 0.02, 0.016)
     for x0, x1, z0, z1 in ((-rw, d0, 0, rh), (d1, rw, 0, rh), (d0, d1, dh, rh)):
@@ -1045,8 +1045,23 @@ def room():
     for x in (d0, d1):
         box(x, by - 0.02, dh / 2, 0.13, 0.3, dh, fr, 0.025, 0.018)
     box((d0 + d1) / 2, by - 0.02, dh + 0.04, d1 - d0 + 0.2, 0.32, 0.15, fr, 0.025, 0.018)
-    lf = mat("anta", "3f7fc0", 0.5, 0.14, 1.2, True)           # the door, open outwards
-    box(d1 + 0.02, by + 0.72, dh / 2, 0.08, 1.1, dh - 0.08, lf, 0.02, 0.018)
+    if S.get("leaf") == "shut":
+        group(made(doorleaf), (d1 - 0.01, by + 0.04, 0))
+    if S.get("leaf", "open") == "open":
+        group(made(doorleaf), (d1 + 0.02, by + 0.16, 0), (0, 0, -math.pi / 2))
+
+
+def doorleaf():
+    """the blue door, hinge at the origin, closed it goes towards -x"""
+    w, h = DOOR[1] - DOOR[0], DOOR[2]
+    lf, lf2, g = mat("anta", "3f7fc0", 0.5, 0.14, 1.2, True), mat("anta2", "2f66a4", 0.5, 0.14, 1.2, True), mat("gold", "ffd24a", 0.3)
+    box(-w / 2, 0, h / 2, w - 0.06, 0.08, h - 0.08, lf, 0.02, 0.018)
+    for z, q in ((0.66, 0.9), (1.78, 1.05)):
+        for x in (-0.28, 0.28):
+            for s_ in (-1, 1):
+                box(-w / 2 + x, s_ * 0.045, z, 0.38, 0.04, q, lf2, 0.02, 0.012)
+    for s_ in (-1, 1):
+        ball(-w + 0.17, s_ * 0.11, 1.2, 0.065, g, 0.014)
 
 
 def upturned(fn, x, y, rz=0.0, *a):
@@ -1110,3 +1125,36 @@ def rug(w=1.9, d=1.3):
     box(0, 0, 0.02, w, d, 0.03, mat("tappeto", "7a4fb0", noise=0.1), 0.01, 0.012)
     box(0, 0, 0.035, w - 0.25, d - 0.25, 0.02, mat("tappeto2", "f2c65a", noise=0.1), 0.01, 0.006)
     box(0, 0, 0.045, w - 0.38, d - 0.38, 0.02, mat("tappeto", "7a4fb0", noise=0.1), 0.01, 0.006)
+
+
+def turned(fn, x, y, z, rz=0.0, *a):
+    """a model upside down with its base at height z (the chandelier that grows from the floor)"""
+    group(made(lambda: globals()[fn](*a)), (x, y, z), (math.pi, 0, rz))
+
+
+def flipwall(fn, x, z, *a):
+    """something on the back wall, head down, in the same place"""
+    group(made(lambda: globals()[fn](*a)), (2 * x, 0, 2 * z), (0, math.pi, 0))
+
+
+def cottage():
+    """his house from outside, door open"""
+    house(-1.6, 4.5, 2.6, "58b0ac", "d8503a")
+    x, y = -1.6 - 0.35 * 2.6, 4.5 - 0.70 * 2.6
+    box(x, y - 0.03, 1.14, 1.02, 0.06, 2.2, mat("buio", "3a2430", 1.0), 0, 0)
+    box(x, y - 0.05, 0.2, 1.0, 0.05, 0.3, mat("assedentro", "b9763c", wood=True), 0, 0)
+    group(made(doorleaf), (x + 0.56, y - 0.08, 0.05), (0, 0, math.radians(100)), 0.88)
+
+
+def tuft(x, y, s=1.0):
+    """big blades of grass to hold on to"""
+    m = [mat("filo%d" % k, h, noise=0.1) for k, h in enumerate(("6db52f", "8fd043", "4f9a2a"))]
+    z, r9 = float(height(x, y)), np.random.default_rng(int(abs(x * 97 + y * 31)))
+    for k in range(9):
+        a, q = r9.uniform(0, 6.28), r9.uniform(0.3, 0.52) * s
+        cyl(x + 0.07 * math.cos(a), y + 0.05 * math.sin(a), z + q / 2, 0.03 * s, 0.0, q, m[k % 3], 0.008, 5, (r9.uniform(-0.3, 0.3), r9.uniform(-0.35, 0.35), 0))
+
+
+def pillow():
+    box(0, 0, 0, 0.92, 0.26, 0.56, mat("piatto", "fffaf0", 0.35), 0.12, 0.022)
+    box(0, 0, 0, 0.95, 0.05, 0.59, mat("orlo", "ffd24a"), 0.02, 0.0)

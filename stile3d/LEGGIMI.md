@@ -84,6 +84,9 @@ Un omino con grandezza .37 è alto circa 2,3 m: faccia a z 1,9, piedi a terra. R
 
 | `room` | dentro una casetta: pareti, zoccolo, trave, porta aperta sul sentiero. `props=[...]` arreda: `("upturned", "table", x, y, giro)` inchioda al soffitto, `("floored", "bed", x, y, giro)` appoggia a terra. Pronti: `table chair bed rug stepladder nailbox chandelier shelf clock painting`. Camera y da -6,3 a -5,6, soffitto a 3,9: teste e martelli sotto 3,8 o il soffitto li taglia. Omino nuovo `banker` (cilindro), martello `hm=(x, y, gradi)` |
 
+| `roomeve` `roomdark` | la stessa stanza di sera e a candela spenta. `leaf="shut"` porta chiusa, `"mv"` porta che si muove (`doorleaf`) |
+| `yard` `yardset` | davanti alla casetta, giorno o tramonto: porta aperta a x -2,5, sentiero fino alla camera |
+
 **Un film nuovo vuole almeno 2 luoghi nuovi**, altrimenti i video sembrano tutti uguali. Un luogo nuovo = un nome in più in `SCN` e un ramo in più nella parte "luci e fondale" di `scena.py`.
 
 | `snowtown` `snowdawn` | la via del villaggio nella neve, giorno o alba; in fondo la collina col nemico (`enemy=False` lo toglie) |
@@ -148,6 +151,16 @@ Nel `door` disegnato da Blender un fotogramma (`05e`, il 32) ha mezza figura ner
 - Un generale di spalle sembra senza faccia: meglio partire dalle mani e salire fino al viso (`15b`).
 - I tempi vengono da `knit/voice/words.json`: con la voce vera si rifà solo quel file e le inquadrature si spostano da sole. `PAUSE` = silenzi da tagliare anche nella voce.
 - Voce vera (2/1): le durate cambiano fino a 20 fotogrammi. I gesti scritti a fotogramma fisso restano indietro: legarli alla parola (`CH = at(23) - at(22)`), poi `mondi` da capo, perché le pose stanno dentro i mondi.
+
+**Novita' e trappole di `ceiling` (2/1/2027):**
+- **Camera capovolta:** inclinazione 180 nella camera e `spin=True` nell'inquadratura: il mondo gira e le persone restano col mondo. Appeso al soffitto = `rot=lambda f: 180`, altezza 3,93, `shadow=False`. Capovolto, destra e sinistra si scambiano.
+- **Carponi** = `lg="k"` con `by=1.50` e braccia `grip` o `ground`: col corpo solo abbassato sembravano sepolti. Ciuffi d'erba da stringere: `("tuft", x, y, misura)`.
+- Omini nuovi: `banker`, `boss`, `cop`, `bguard`; `np=` giornale, `pp=` foglio OUT!, `hm=` martello; occhi `upw` guardano in su.
+- Camera dal basso: la testa dell'omino viene avanti anche di 60 cm. Cio' che gli cade in faccia (`pillow`) va a y -1,0, non a -0,3.
+- Un soffitto guarda in giu' e diventa grigio: dargli luce propria (`own=` in `planks`).
+- Chi minaccia deve ARRIVARE: nel primo fotogramma lontano sul sentiero, non gia' alla porta.
+- Due inquadrature di soli oggetti di fila annoiano: in una delle due ci vuole una faccia.
+- Revisore (sonnet) prima delle correzioni: gancio 7, chiarezza 6, immagini 7, finale 5. Da li' sono nati il cuscino in faccia, i piedi inquadrati, le gambe piegate. Non rivotato. Vita 5,15, 33 tagli.
 
 ## 10. Prossimi passi, uno per film
 Luoghi e oggetti nuovi; corpi più diversi fra loro; camminata migliore; oggetti toccati con le mani; inquadrature un po' più lunghe con la camera che viaggia, come fa Rick.

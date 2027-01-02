@@ -10,7 +10,8 @@ import recita as acting
 importlib.import_module(FILM)
 S = acting.SH[SHOT]
 DAWN = S["set"] in ("campdawn", "snowdawn")           # sunrise light on the snow
-SET = "snowtown" if S["set"] == "snowdawn" else S["set"]
+SET = {"snowdawn": "snowtown", "roomeve": "room", "roomdark": "room", "yardset": "yard"}.get(S["set"], S["set"])
+DARK = S["set"] == "roomdark"              # the candle is out: blue light
 SCN = {"day": 1, "sunset": 1, "village": 1, "path": 2, "back": 3, "castle": 4, "night": 4}.get(SET, 4)
 
 # the functions of mondo.py, with the colours of this set
@@ -18,7 +19,7 @@ src = open(os.path.join(HERE_, "mondo.py"), encoding="utf-8").read()
 NIGHT = SET in ("night", "campnight")
 sys.argv = ["x", "--", str(SCN), "100", "8", "x.png"]
 src = src.replace("cy = math.copysign(1, -cam.y)", "cy = B")
-src = src.replace("SUNSET = SC == 3", "SUNSET = %r" % (DAWN or SET in ("back", "sunset", "village", "night", "campnight")))
+src = src.replace("SUNSET = SC == 3", "SUNSET = %r" % (DAWN or S["set"] in ("yardset", "roomeve") or SET in ("back", "sunset", "village", "night", "campnight")))
 if NIGHT:
     for p, q in (("5fa52c", "a9bde6"), ("8cc83e", "dde8fb"), ("d9954f", "7f95c8"), ("6cb53a", "b4c4e8"), ("9ccc4a", "dbe5f9"), ("4fa050", "93a6d6"), ("86c060", "b4c3e8"), ("4a9080", "7082ba"), ("70b0a0", "8c9dce"),
                  ("f0cf4e", "c8d5f2"), ("a8d04a", "b7c6ea"), ("d9a84a", "d3def6"), ("7f8f2e", "6f86b8"), ("a8702a", "8fa4d0"), ("5f7f34", "5c74a8"), ("f0a070", "36508f"), ("6f8f2e", "b4c6ea"), ("ffd9b8", "6f82bc"), ("ffb98a", "4a5f9c")):
@@ -59,6 +60,10 @@ if SET == "room":                         # the cottage stands on flat ground, t
         y = np.asarray(y, float)
         return 1.1 + 0.16 * (y - 2.4) - 2.6 * ss(y, 9, 24)
 
+if SET == "yard":                         # in front of the cottage: the path goes from its door to the camera
+    def path_x(y):
+        return -2.5 + 2.7 * (1 - ss(np.asarray(y, float), -3.5, 2.6))
+
 SHADE = "16204a" if NIGHT else "3a2030" if SUNSET else "4a6aa8" if SNOWY else "1f3a28"
 BACK = SET == "back"
 SUN = Vector((-0.62, -0.7, -0.55) if BACK else (0.62, 0.7, -0.62) if SUNSET else (0.6, 0.7, -0.95))
@@ -85,6 +90,7 @@ def aim(f):
         cam.location.x += w * math.sin(f * 2.7); cam.location.z += w * math.sin(f * 3.9 + 1)
     if roll:
         cam.rotation_euler.rotate_axis("Z", math.radians(roll))
+    return roll
 
 
 aim(0)
@@ -133,7 +139,10 @@ def blob(x, y, rx, ry):
 
 
 # ------------------------------------------------------------------ luci e fondale
-if NIGHT:
+if DARK:
+    sky("4a68b4", "22397c", "0c1436", 1.0, ("7f98e0", 0.62))
+    light(SUN, 1.5, "a8c0ff")
+elif NIGHT:
     sky("4a68b4", "22397c", "0c1436", 1.0, ("7f98e0", 0.85))
     light(SUN, 2.6, "c4d6ff")
 elif DAWN:
@@ -224,6 +233,16 @@ elif SET == "snowtown":                    # the street of the village; on the h
         cannon(0.3, 29, 176, -6, True, 2.7, 2.0)
         for x, y, q in ((-4.6, 31, 2.0), (4.9, 31, 2.1), (-8.4, 33, 2.0), (8.6, 33, 2.0)):
             tent(x, y, q)
+elif SET == "yard":
+    cottage()
+    castle(6.2, 40, 0.85)
+    homes(((5.0, 20, 1.2) + W[0], (7.4, 24, 1.3) + W[1], (2.9, 25, 1.1) + W[2], (4.6, 29, 1.1) + W[0]))
+    hedges(((1.4, 9.5, 9, 10.5, 14),))
+    trees(((3.6, 6.5, 1.1, "4f9e34"), (-6.0, 7.5, 1.4, "3f8f3a"), (6.6, 11, 1.4, "6fb03a")) if not SUNSET else ((3.6, 6.5, 1.1, "8a9a2e"), (-6.0, 7.5, 1.4, "7a8a2a"), (6.6, 11, 1.4, "a07a2a")))
+    birds(((4.5, 60, 24, 0.9), (7, 62, 22, 0.7)))
+    cloud(-5, 48, 19, 1.7), cloud(6.5, 52, 21, 2.1), cloud(1, 55, 28, 1.8)
+    for m_ in S.get("props", ()):
+        globals()[m_[0]](*m_[1:])
 elif SET == "room":                        # inside a cottage (film "ceiling"): S["props"] = models of mondo.py, ("upturned", "table", x, y, turn) nails one to the ceiling
     room()
     castle(-1.8, 40, 0.8)
@@ -556,7 +575,7 @@ GU = np.array([(k / NX, j / NZ) for j in range(NZ + 1) for k in range(NX + 1)])
 POSES, FRAMES, SHV, NS = {}, [], [], 0
 mtx = lambda m: [round(m[r][c], 5) for c in range(4) for r in range(4)]
 for f in range(S["n"]):
-    aim(f)
+    roll_ = aim(f)
     if HINGE:
         ang = math.radians(S["door"](f))
         HINGE.rotation_euler = (0, 0, ang)
@@ -596,7 +615,7 @@ for f in range(S["n"]):
         px = (GU[:, 0] * 2 - 1) * w * fl * (-1 if BACK else 1)
         h = dn + GU[:, 1] * (up - dn)
         SHV.append(drape(np.column_stack([x + px + SX * (h + lift), y + SY * (h + lift)])).astype("<f4"))
-        row.append([n, round(x, 4), round(y, 4), round(z, 4), round(fl * sx, 4), round(sz, 4), u, 0.50 if a["big"] else 0.34, NS, round(math.radians(a["rot"](f)), 4) if a.get("rot") else 0])
+        row.append([n, round(x, 4), round(y, 4), round(z, 4), round(fl * sx, 4), round(sz, 4), u, 0 if not a["shadow"] else 0.50 if a["big"] else 0.34, NS, round(math.radians((a["rot"](f) if a.get("rot") else 0) - (roll_ if S.get("spin") else 0)), 4)])
         NS += 1
     FRAMES.append(dict(cam=mtx(cam.matrix_world), lens=round(cd.lens, 3), act=row, mv={k: None if k in MOVE and k in hid or k == "coin" and not cp else mtx(d.matrix_world) for k, d in DRV.items()}))
 wn = scene.world.node_tree.nodes

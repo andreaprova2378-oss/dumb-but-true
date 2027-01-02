@@ -77,3 +77,5 @@
 
 - 1/1/2027: `knit` — Why This Grandma Knitted a Hat for a Cannon (inventata), stile `door`: accampamento nella neve (giorno, notte, alba, primavera), villaggio. 57 s, 38 inquadrature. Voce, musica ed effetti il 2/1/2027, in `scorta/`, da programmare. Hook Master 10/12; revisore hook 7,5, storia 7, look 7, finale 6 (finale ritoccato dopo il voto). Vita 8,0 (`door` 8,8).
 - 2/1/2027: voce, musica ed effetti su nove film muti: `door tunnel snowcar zebra statue border yeti dragon float`, scelti guardandoli tutti e 51 (gancio visibile nel fotogramma 0, un oggetto solo, finale che gira). In `scorta/`, uno al giorno dall'8 al 16/1.
+
+- 2/1/2027 `ceiling` ("Why He Nailed His Dinner Table to the Ceiling"): film 1 di 5 della nicchia "piccolo furbo contro il potente", muto 52 s, stile door, 3 luoghi nuovi, camera capovolta. Aspetta Andrea, poi voce.

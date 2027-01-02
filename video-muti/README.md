@@ -4,6 +4,7 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 
 | Quando | Video |
 |---|---|
+| MUTO, proposto per il 17/1 ore 16:30, aspetta il parere di Andrea | [Why He Nailed His Dinner Table to the Ceiling 🔨](#ceiling) |
 | MUTO, aspetta la voce | [Everybody Pays This Gate In The Middle Of Nowhere 🐪](#toll) |
 | MUTO, aspetta la voce | [They Parked a Flying Village Above the King](#skytown) |
 | MUTO, aspetta la voce | [This Balloon Was Falling. Then I Saw His Left Hand 🎈](#balloon) |
@@ -46,6 +47,40 @@ Tocca **Scarica il video**; per titolo, descrizione e tag usa il tasto copia nel
 | MUTO, aspetta la voce | [He Hid the Top of His Skyscraper Inside It](#spire) |
 | MUTO, aspetta la voce | [The Floor That Was Built to Scream](#squeakfloor) |
 | MUTO, aspetta la voce | [Why This Grandma Poured Oil Into a Storm](#stormoil) |
+
+---
+
+<a name="ceiling"></a>
+
+## MUTO, proposto per il 17/1 ore 16:30, aspetta il parere di Andrea
+### Why He Nailed His Dinner Table to the Ceiling 🔨
+
+<img src="../img/ceiling.jpg" width="180">
+
+**[⬇️ Scarica il video](https://github.com/andreaprova2378-oss/dumb-but-true/raw/scorta/video-muti/2027-01-17-ceiling.mp4)**
+
+Titolo
+```
+Why He Nailed His Dinner Table to the Ceiling 🔨
+```
+Descrizione
+```
+At noon the bank takes his house. All he has left is a bucket of nails... and a very strange plan. 🙃
+This story is made up. Please do not nail your bed to the ceiling.
+Would you have crawled out too? 👇
+#shorts #animation #storytime
+```
+Tag
+```
+nailed furniture to the ceiling, upside down room, clever trick, man vs bank, banker, optical illusion, which way is up, funny animation, animated story, plot twist, cartoon story, dumb but true
+
+FIRST COMMENT (pin it)
+Turn your phone upside down at 0:20 and tell me who is on the ceiling 🙃
+
+TIKTOK (caption + 5 hashtags)
+The bank came for his house. He had one bucket of nails. 🔨
+#animation #storytime #plottwist #illusion #cartoon
+```
 
 ---
 

@@ -24,6 +24,7 @@ QUANDO = {  # name: (order, text)
  "lastplank": (59, "MUTO, aspetta il parere di Andrea"),
  "dragonjar": (60, "MUTO, aspetta la voce"),
  "knit": (28.1, "PROGRAMMATO 4/1 ore 16:30"),
+ "ceiling": (28.97, "MUTO, proposto per il 17/1 ore 16:30, aspetta il parere di Andrea"),
  "door": (28.2, "PROGRAMMATO 8/1 ore 16:30")}
 def parse(t):
     p = re.split(r"(?m)^(?:TITOLO|TITLE|DESCRIZIONE|DESCRIPTION|TAGS?)\s*:?[ \t]*\n?", t); assert len(p) == 4, t[:80]

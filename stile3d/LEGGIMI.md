@@ -82,6 +82,8 @@ Un omino con grandezza .37 è alto circa 2,3 m: faccia a z 1,9, piedi a terra. R
 | `night` | castello di notte, neve che cade, luna, stelle |
 | `camp` `campnight` `campdawn` `spring` | la stessa cima con giorno di neve, notte, alba, primavera: accampamento, valle, villaggio sulla collina di fronte. Extra di `shot`: `town=False` senza villaggio, `tents=((x, y, misura, giro), ...)`, `fire=(x, y)` falò, `free=` metri senza sassi attorno al centro, `props=[("nome", argomenti...)]` qualsiasi modello di `mondo.py`, `cannon=(x, y, giro, alzo)`, `hat=False`, `yarn=(x, y, raggio)`, `threads=[(da, a, pancia)]` |
 
+| `room` | dentro una casetta: pareti, zoccolo, trave, porta aperta sul sentiero. `props=[...]` arreda: `("upturned", "table", x, y, giro)` inchioda al soffitto, `("floored", "bed", x, y, giro)` appoggia a terra. Pronti: `table chair bed rug stepladder nailbox chandelier shelf clock painting`. Camera y da -6,3 a -5,6, soffitto a 3,9: teste e martelli sotto 3,8 o il soffitto li taglia. Omino nuovo `banker` (cilindro), martello `hm=(x, y, gradi)` |
+
 **Un film nuovo vuole almeno 2 luoghi nuovi**, altrimenti i video sembrano tutti uguali. Un luogo nuovo = un nome in più in `SCN` e un ramo in più nella parte "luci e fondale" di `scena.py`.
 
 | `snowtown` `snowdawn` | la via del villaggio nella neve, giorno o alba; in fondo la collina col nemico (`enemy=False` lo toglie) |

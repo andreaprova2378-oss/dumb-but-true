@@ -1,3 +1,11 @@
+# 2/1/2027 LA NICCHIA (proposta ad Andrea, ASPETTA IL SUO SI'): "il piccolo furbo contro il potente, con UN oggetto"
+Un omino qualunque fa una cosa assurda alla SUA roba (o a un oggetto solo); tutti ridono; era un piano contro banca, re, padrone, esercito. Titolo "Why He [verbo strano] His Own [oggetto]". Cambiano sempre: oggetto, posto, nemico, trucco, finale (regola YouTube sui contenuti ripetuti). Niente piu' aneddoti storici famosi.
+- **Noi (Studio, 2/1, 49 video; gruppi fatti a mano):** 13 storie inventate col furbo: restano 73,6% (mediana), 3.145 views, 7 sopra 3K. 36 fatti storici/curiosita': restano 58,8%, 1.256 views, 3 sopra 3K. I primi 7 video per "restano" sono TUTTI del primo gruppo: banca 87,9 - paracadute 84 - ultima auto 78,3 - camera 6/9 78,1 - finestra 75,8 - tiro alla fune 75,1 - colla sul trono 73,6. Falliti del gruppo: scala 50,8, Silbon 54,5, mezzanotte 57,4 (titolo che non mostra il gesto, mostri, data).
+- **Prova piu' forte, The Untold Capital:** 17 video a temi sparsi: mediana 5K, 0 sopra 100K. Da quando fa solo "Why He [rovina] His Own [arma]": 31 video, mediana 52K, 8 sopra 100K, due a 2,3M e 4M.
+- Altri (browser, pagina Shorts; video non guardati): Kaboomerang, solo fughe in auto: 43 video, mediana 38K, 8 sopra 100K. TheStoryBehind, chi frega il sistema coi soldi: 25, mediana 28K, 4 sopra 100K, 2,8M e 1M. Dex: 16, mediana 33K, tunnel che mangia i camion 5,5M, treno piegato 1,5M. Haze a temi sparsi: mediana 30K ma quasi tutto il resto 2-4K. Rick 38M massimo, ultimi 14 mediana 1,65M.
+- **Prove:** 5 video di fila cosi', poi confronto "restano" con 73,6. Primo: `ceiling`. Uno alla volta, Andrea guarda e dice la sua prima del prossimo.
+- Bruciate o affollate il 2/1: case smontate per le tasse, tetti tolti per le tasse, finestre murate. Mobili al soffitto: 1 video con altra trama (1,3K).
+
 # NICCHIA - rapporti dell'ANALISTA (il piu' nuovo in alto)
 Canali seguiti: Ricks Clips (249K) - curiousmotions UCexU7xcgugUfgjPDhMGuFiQ (19K, cibo) - Blipstory UCB4Ax6_lLQJyC5djKk-xNaA (11K, Roma antica) - AnimatedHistoryLore UCKCcSjZ6UA-bkonKyGiR6Bg (15,7K, media 415K a video) - whoopsworth UCoLUEWkmr3oPAQ6Xqz6qN2A (265) - Quiet Hero Films UCFyH_D5Gs1Gzg2BafuPB78Q (374) - Wait, That Happened? UCJv5fMpBm9RWxoVlPB3WUJg (195)
 

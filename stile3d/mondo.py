@@ -912,3 +912,201 @@ def balls(x, y, r=0.2):
             for b in range(q):
                 ball(x + (a - (q - 1) / 2) * 2 * r, y + (b - (q - 1) / 2) * 2 * r, z + r + j * r * 1.45, r, m, 0.022)
     ball(x, y, z + r * 4.55, r * 0.62, mat("neve", "f4f9ff"), 0.014, (1.1, 1.1, 0.5), 2)
+
+
+# ---------- inside a house (film "ceiling"): everything is built standing on z = 0 around the origin; flip it with group(made(...), (x, y, H), (pi, 0, rz))
+def planks(x0, x1, y0, y1, z, hues, w=0.34, t=0.06, seed=2, own=0.0):
+    """boards; own = light of their own (a ceiling looks down and would turn grey)"""
+    r, x, k = np.random.default_rng(seed), x0, 0
+    while x < x1:
+        h = hues[k % len(hues)]
+        m = mat("asse" + h, h, noise=0.16, wood=True)
+        if own:
+            b = m.node_tree.nodes["Principled BSDF"]
+            b.inputs["Emission Color"].default_value, b.inputs["Emission Strength"].default_value = rgb("c07a3a"), own
+        box(x + w / 2, (y0 + y1) / 2, z, w - 0.012, y1 - y0, t, m, 0.012, 0.008)
+        x += w; k += int(r.integers(1, 3))
+
+
+def nails(pts, z=0.0):
+    """big bent nails through the feet of the furniture"""
+    g = mat("chiodo", "9aa4b4", 0.35)
+    for x, y in pts:
+        cyl(x, y, z + 0.05, 0.022, 0.022, 0.13, g, 0.008, 8)
+        cyl(x, y, z + 0.12, 0.06, 0.06, 0.025, g, 0.01, 12)
+
+
+def table(sx=1.5, sy=0.85, h=0.95):
+    """the red dinner table, laid: cloth, plates, soup, bread, candle"""
+    r, wd = mat("tavolo", "e02f2a", 0.5, 0.12, 1.2, True), mat("gamba", "b3241f", 0.5, 0.14, 1.2, True)
+    box(0, 0, h - 0.05, sx, sy, 0.10, r, 0.03, 0.024)
+    box(0, 0, h - 0.16, sx - 0.2, sy - 0.2, 0.13, wd, 0.02, 0.016)
+    legs = [(a * (sx / 2 - 0.13), b * (sy / 2 - 0.13)) for a in (-1, 1) for b in (-1, 1)]
+    for x, y in legs:
+        box(x, y, (h - 0.1) / 2, 0.11, 0.11, h - 0.1, wd, 0.02, 0.018)
+        box(x, y, 0.03, 0.2, 0.2, 0.06, wd, 0.02, 0.014)
+    nails([(x * 1.0 + 0.12 * (1 if x > 0 else -1), y) for x, y in legs])
+    w, soup = mat("piatto", "fffaf0", 0.35), mat("zuppa", "f6a62c", 0.4)
+    for x in (-0.48, 0.48):
+        lathe(x, -0.12, h, [(0.01, 0.01), (0.13, 0.01), (0.22, 0.05), (0.215, 0.06), (0.13, 0.03), (0.01, 0.03)], w, 0.012)
+        cyl(x, -0.12, h + 0.04, 0.14, 0.14, 0.02, soup, 0, 20)
+        box(x + 0.29, -0.12, h + 0.015, 0.035, 0.26, 0.02, mat("posata", "c3ccd8", 0.3), 0.005, 0.008)
+    cyl(0, 0.1, h + 0.03, 0.12, 0.10, 0.05, mat("gold", "ffd24a", 0.3), 0.012)
+    cyl(0, 0.1, h + 0.19, 0.045, 0.045, 0.28, w, 0.012, 12)
+    lathe(0, -0.25, h, [(0.01, 0), (0.07, 0.0), (0.085, 0.16), (0.03, 0.26), (0.03, 0.36), (0.01, 0.36)], mat("bottiglia", "3f9a5a", 0.3), 0.012, 16)
+
+
+def chair(nailed=True, h="e8a33a"):
+    m = mat("sedia" + h, h, 0.5, 0.14, 1.2, True)
+    legs = [(a * 0.21, b * 0.21) for a in (-1, 1) for b in (-1, 1)]
+    for x, y in legs:
+        box(x, y, 0.27, 0.07, 0.07, 0.54, m, 0.012, 0.014)
+    box(0, 0, 0.57, 0.56, 0.56, 0.08, m, 0.03, 0.018)
+    for x in (-0.22, 0.22):
+        box(x, 0.24, 0.92, 0.07, 0.06, 0.68, m, 0.015, 0.014)
+    for z in (0.82, 1.02, 1.22):
+        box(0, 0.24, z, 0.42, 0.045, 0.11, m, 0.02, 0.014)
+    nailed and nails([(x + 0.09 * (1 if x > 0 else -1), y) for x, y in legs])
+
+
+def chandelier():
+    """hangs from z = 0 downwards: six arms with candles. Turned over, it grows from the floor"""
+    g, w, fl = mat("gold", "ffd24a", 0.3), mat("piatto", "fffaf0", 0.35), mat("fiammella", "ff9a2a", 0.5)
+    cyl(0, 0, -0.02, 0.17, 0.17, 0.05, g, 0.014)
+    tube([(0, 0, -0.02), (0, 0, -0.62)], 0.028, g, 0.012)
+    ball(0, 0, -0.68, 0.10, g, 0.014)
+    for k in range(6):
+        a = k * math.pi / 3 + 0.3
+        q = lambda r, z: (r * math.cos(a), r * math.sin(a), z)
+        tube([q(0.06, -0.68), q(0.2, -0.80), q(0.34, -0.80), q(0.42, -0.68)], 0.022, g, 0.010)
+        x, y, _ = q(0.42, 0)
+        cyl(x, y, -0.66, 0.06, 0.06, 0.02, g, 0.01, 12)
+        cyl(x, y, -0.57, 0.03, 0.03, 0.16, w, 0.01, 10)
+        ball(x, y, -0.45, 0.035, fl, 0.008, (1, 1, 1.7), 2)
+
+
+def stepladder(h=1.3, w=0.62):
+    """steps towards -y"""
+    m = mat("scala", "d9a05a", 0.6, 0.16, 1.2, True)
+    for x in (-w / 2, w / 2):
+        box(x, -0.2, h / 2, 0.07, 0.07, h * 1.03, m, 0.012, 0.016, (-0.28, 0, 0))
+        box(x, 0.24, h / 2, 0.06, 0.06, h * 1.03, m, 0.012, 0.014, (0.24, 0, 0))
+    for k in range(1, 5):
+        z = h * k / 4
+        box(0, -0.38 + 0.36 * k / 4, z - 0.02, w, 0.2 + 0.2 * (k == 4), 0.05, m, 0.012, 0.014)
+
+
+def clock(x, y, z, hh, mm, r=0.27):
+    """wall clock looking to -y"""
+    R = (math.pi / 2, 0, 0)
+    cyl(x, y, z, r, r, 0.08, mat("frame", "f0b23a", 0.6, 0.12, 1.2, True), 0.018, 32, R)
+    cyl(x, y - 0.045, z, r * 0.82, r * 0.82, 0.02, mat("piatto", "fffaf0", 0.35), 0.008, 32, R)
+    k = mat("lancetta", "2a1a20")
+    for i in range(12):
+        a = i * math.pi / 6
+        box(x + r * 0.68 * math.sin(a), y - 0.06, z + r * 0.68 * math.cos(a), 0.02, 0.01, 0.045, k, 0, 0, (0, a, 0))
+    for a, l, t in ((math.radians(hh * 30 + mm / 2), 0.42, 0.035), (math.radians(mm * 6), 0.62, 0.022)):
+        box(x + r * l / 2 * math.sin(a), y - 0.07, z + r * l / 2 * math.cos(a), t, 0.012, r * l, k, 0, 0, (0, a, 0))
+
+
+def painting(x, y, z, w=0.62, h=0.5):
+    """a mountain in a frame, looking to -y"""
+    box(x, y, z, w, 0.06, h, mat("frame", "f0b23a", 0.6, 0.12, 1.2, True), 0.02, 0.016)
+    box(x, y - 0.035, z, w - 0.14, 0.02, h - 0.14, mat("telac", "9adcf2"), 0, 0.006)
+    cyl(x, y - 0.05, z - 0.03, 0.17, 0.0, 0.26, mat("telam", "7a68b8"), 0.006, 3)
+
+
+ROOM = (2.15, 2.4, 3.9)                   # half width, back wall, ceiling
+DOOR = (0.52, 1.66, 2.55)                 # door hole: from x, to x, height
+
+
+def room():
+    """cottage room seen from the missing front wall; through the open door, the garden"""
+    (rw, by, rh), (d0, d1, dh) = ROOM, DOOR
+    wl, wd, beam = mat("intonaco", "4fa9a6", noise=0.07, scale=2), mat("zoccolo", "2f7f86", 0.6, 0.12, 1.2, True), mat("trave", "7a4a2c", 0.7, 0.22, 1.2, True)
+    planks(-rw - 0.2, rw + 0.2, -8, by + 0.2, -0.02, ("c98648", "b9763c", "d6975a"))
+    planks(-rw - 0.2, rw + 0.2, -8, by + 0.2, rh + 0.04, ("f0d6a4", "e6c68e", "f6e0b4"), 0.42, seed=5, own=0.75)
+    for y in (-3.0, 1.0):
+        box(0, y, rh - 0.03, rw * 2, 0.16, 0.12, beam, 0.02, 0.016)
+    for x0, x1, z0, z1 in ((-rw, d0, 0, rh), (d1, rw, 0, rh), (d0, d1, dh, rh)):
+        box((x0 + x1) / 2, by + 0.1, (z0 + z1) / 2, x1 - x0, 0.2, z1 - z0, wl, 0, 0)
+    for x0, x1 in ((-rw, d0), (d1, rw)):
+        n = max(1, round((x1 - x0) / 0.3)); q = (x1 - x0) / n
+        for i in range(n):
+            box(x0 + q * (i + 0.5), by - 0.02, 0.5, q - 0.015, 0.06, 1.0, wd, 0.012, 0.010)
+        box((x0 + x1) / 2, by - 0.05, 1.03, x1 - x0, 0.1, 0.07, beam, 0.015, 0.014)
+    for s in (-1, 1):
+        box(s * (rw + 0.1), -2.8, rh / 2, 0.2, 10.4, rh, wl, 0, 0)
+        box(s * (rw - 0.02), -2.8, 0.5, 0.06, 10.4, 1.0, wd, 0.01, 0.012)
+        box(s * (rw - 0.05), -2.8, 1.03, 0.1, 10.4, 0.07, beam, 0.015, 0.014)
+        box(s * (rw - 0.06), by - 0.08, rh / 2, 0.16, 0.16, rh, beam, 0.02, 0.018)
+    box(0, by - 0.06, rh - 0.10, rw * 2, 0.18, 0.2, beam, 0.02, 0.018)
+    fr = mat("frame", "f0b23a", 0.6, 0.12, 1.2, True)
+    for x in (d0, d1):
+        box(x, by - 0.02, dh / 2, 0.13, 0.3, dh, fr, 0.025, 0.018)
+    box((d0 + d1) / 2, by - 0.02, dh + 0.04, d1 - d0 + 0.2, 0.32, 0.15, fr, 0.025, 0.018)
+    lf = mat("anta", "3f7fc0", 0.5, 0.14, 1.2, True)           # the door, open outwards
+    box(d1 + 0.02, by + 0.72, dh / 2, 0.08, 1.1, dh - 0.08, lf, 0.02, 0.018)
+
+
+def upturned(fn, x, y, rz=0.0, *a):
+    """a model nailed to the ceiling"""
+    group(made(lambda: globals()[fn](*a)), (x, y, ROOM[2] + 0.01), (math.pi, 0, rz))
+
+
+def floored(fn, x, y, rz=0.0, *a):
+    """the same model standing on the floor"""
+    group(made(lambda: globals()[fn](*a)), (x, y, 0.01), (0, 0, rz))
+
+
+def bed(h="3f6fd0"):
+    """head towards +y, patchwork blanket"""
+    wd, w = mat("letto", "8a5230", 0.6, 0.2, 1.2, True), mat("piatto", "fffaf0", 0.35)
+    for y, z in ((1.0, 1.15), (-1.0, 0.75)):
+        box(0, y, z / 2, 1.16, 0.09, z, wd, 0.03, 0.02)
+        for x in (-0.58, 0.58):
+            cyl(x, y, z / 2 + 0.05, 0.06, 0.06, z + 0.1, wd, 0.016, 12)
+            ball(x, y, z + 0.14, 0.085, mat("gold", "ffd24a", 0.3), 0.014)
+    box(0, 0, 0.36, 1.06, 1.96, 0.16, wd, 0.02, 0.016)
+    box(0, 0, 0.53, 1.02, 1.90, 0.22, w, 0.08, 0.016)
+    box(0, 0.68, 0.72, 0.74, 0.40, 0.17, w, 0.075, 0.016)
+    c = ("3f6fd0", "ffd24a", "f4f0e4", "e8663a")
+    for i in range(4):
+        for j in range(5):
+            k = c[(i + 2 * j) % 4]
+            box(-0.405 + i * 0.27, -0.82 + j * 0.27, 0.665, 0.262, 0.262, 0.07, mat("toppa" + k, k, noise=0.1), 0.03, 0.008)
+    for s in (-1, 1):
+        for j in range(5):
+            k = c[(j * 2 + s) % 4]
+            box(s * 0.545, -0.82 + j * 0.27, 0.53, 0.05, 0.262, 0.28, mat("toppa" + k, k, noise=0.1), 0.02, 0.008)
+
+
+def nailbox():
+    """bucket full of big nails, a few on the floor"""
+    g, r8 = mat("chiodo", "9aa4b4", 0.35), np.random.default_rng(5)
+    lathe(0, 0, 0, [(0.01, 0), (0.15, 0), (0.20, 0.30), (0.215, 0.30), (0.215, 0.33), (0.18, 0.33), (0.17, 0.22), (0.01, 0.22)], mat("secchio", "e8b53a", 0.4), 0.018, 20)
+    def nail(x, y, z, rot):
+        group(made(lambda: (cyl(0, 0, 0, 0.0, 0.016, 0.24, g, 0.008, 8), cyl(0, 0, 0.12, 0.042, 0.042, 0.02, g, 0.008, 10))), (x, y, z), rot)
+    for _ in range(12):
+        nail(r8.uniform(-0.12, 0.12), r8.uniform(-0.12, 0.12), 0.34, (r8.uniform(-0.5, 0.5), r8.uniform(-0.5, 0.5), 0))
+    for _ in range(7):
+        a, q = r8.uniform(0, 6.28), r8.uniform(0.32, 0.6)
+        nail(q * math.cos(a), q * math.sin(a), 0.04, (math.pi / 2, 0, r8.uniform(0, 6.28)))
+
+
+def shelf(x, z):
+    """on the back wall: pots and books"""
+    y = ROOM[1] - 0.17
+    box(x, y, z, 0.95, 0.30, 0.06, mat("trave", "7a4a2c", 0.7, 0.22, 1.2, True), 0.015, 0.014)
+    for i, (h, c) in enumerate(((0.30, "d8473a"), (0.26, "f2c65a"), (0.32, "3f6fd0"), (0.27, "f4f0e4"))):
+        box(x - 0.38 + i * 0.085, y, z + 0.03 + h / 2, 0.075, 0.2, h, mat("libro" + c, c), 0.01, 0.010)
+    lathe(x + 0.10, y, z + 0.03, [(0.01, 0), (0.09, 0), (0.12, 0.10), (0.07, 0.19), (0.085, 0.22), (0.01, 0.22)], mat("vaso", "e8663a", 0.4), 0.012, 18)
+    lathe(x + 0.34, y, z + 0.03, [(0.01, 0), (0.08, 0), (0.10, 0.14), (0.01, 0.14)], mat("vaso2", "f4f0e4", 0.4), 0.012, 18)
+    for k in range(5):
+        ball(x + 0.34 + 0.07 * math.cos(k * 1.3), y + 0.05 * math.sin(k * 1.3), z + 0.24 + 0.05 * (k % 2), 0.07, mat("foglia", "5fa52c", noise=0.14), 0.010, sub=2)
+
+
+def rug(w=1.9, d=1.3):
+    box(0, 0, 0.02, w, d, 0.03, mat("tappeto", "7a4fb0", noise=0.1), 0.01, 0.012)
+    box(0, 0, 0.035, w - 0.25, d - 0.25, 0.02, mat("tappeto2", "f2c65a", noise=0.1), 0.01, 0.006)
+    box(0, 0, 0.045, w - 0.38, d - 0.38, 0.02, mat("tappeto", "7a4fb0", noise=0.1), 0.01, 0.006)

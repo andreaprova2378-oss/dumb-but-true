@@ -50,6 +50,15 @@ if HILL or SNOWY:
     def path_x(y):
         return 0.6 * np.sin(np.asarray(y, float) * 0.3)
 
+if SET == "room":                         # the cottage stands on flat ground, the path starts at its door
+    def height(x, y):
+        x, y = np.asarray(x, float), np.asarray(y, float)
+        return -0.08 * (1 - ss(y, 2.4, 3.2)) + ss(y, 9, 32) * 3.6 + ss(np.hypot(x, y), 9, 26) * 0.8 * np.sin(x * 0.22 + 0.8)
+
+    def path_x(y):
+        y = np.asarray(y, float)
+        return 1.1 + 0.16 * (y - 2.4) - 2.6 * ss(y, 9, 24)
+
 SHADE = "16204a" if NIGHT else "3a2030" if SUNSET else "4a6aa8" if SNOWY else "1f3a28"
 BACK = SET == "back"
 SUN = Vector((-0.62, -0.7, -0.55) if BACK else (0.62, 0.7, -0.62) if SUNSET else (0.6, 0.7, -0.95))
@@ -108,7 +117,7 @@ STAT, _ = shade_mat("OMBRA", 0.42)
 def drape(v):
     """appoggia i vertici (x, y) al terreno"""
     v = np.asarray(v, float)
-    return np.column_stack([v[:, 0], v[:, 1], height(v[:, 0], v[:, 1]) + 0.035 + (0 if NIGHT or SNOWY else 0.13) * ss(np.abs(v[:, 0] - path_x(v[:, 1])), 0.8, 1.1)])
+    return np.column_stack([v[:, 0], v[:, 1], height(v[:, 0], v[:, 1]) + (0.10 if SET == "room" else 0.035) + (0 if NIGHT or SNOWY or SET == "room" else 0.13) * ss(np.abs(v[:, 0] - path_x(v[:, 1])), 0.8, 1.1)])
 
 
 def quad_shadow(x0, x1, z0, z1, y=0.0, nx=6, nz=8, name="om"):
@@ -215,6 +224,14 @@ elif SET == "snowtown":                    # the street of the village; on the h
         cannon(0.3, 29, 176, -6, True, 2.7, 2.0)
         for x, y, q in ((-4.6, 31, 2.0), (4.9, 31, 2.1), (-8.4, 33, 2.0), (8.6, 33, 2.0)):
             tent(x, y, q)
+elif SET == "room":                        # inside a cottage (film "ceiling"): S["props"] = models of mondo.py, ("upturned", "table", x, y, turn) nails one to the ceiling
+    room()
+    castle(-1.8, 40, 0.8)
+    homes(((3.6, 17, 1.2) + W[0], (5.6, 22, 1.3) + W[1], (-0.6, 21, 1.1) + W[2]))
+    trees(((3.9, 9.5, 0.8, "4f9e34"), (0.2, 12, 0.75, "3f8f3a"), (6.5, 14, 1.2, "6fb03a")))
+    cloud(2, 50, 17, 1.9), cloud(9, 55, 22, 2.0)
+    for m_ in S.get("props", ()):
+        globals()[m_[0]](*m_[1:])
 else:
     K = 1.7
     castle(0, 16, K)
@@ -288,7 +305,7 @@ if HILL or SET == "snowtown":
 faraway()
 ground()
 seen = []
-for k in ([] if NIGHT else S["cam"]):                        # erba e fiori davanti a ogni posizione della camera
+for k in ([] if NIGHT else [(0, (1.1, 1.6, 1.0))] if SET == "room" else S["cam"]):                        # erba e fiori davanti a ogni posizione della camera
     if all(math.hypot(k[1][0] - p[0], k[1][1] - p[1]) > 1.4 for p in seen):
         seen.append(k[1])
 for p in seen:
